@@ -11,7 +11,9 @@
     "profile_rows_since": "2026-07-02",
     "profile_source": "synthetic_test_fixture",
     "month_usable_fraction_threshold": 0.9,
-    "_source": "ニチコンESS-H2L1製品仕様値を基に自宅の実測較正値で補正（蓄電池パラメータ出典）",
+    "nichicon_charge_model": "west_roof_pv_house_first",
+    "nichicon_charge_model_note": "蓄電池の充電は実測の充電電力を参照せず、西屋根PVを 宅内→蓄電池→売電 の順に配分する規則とSOCの空き容量で決める（SolarChargeControllerがニチコンへAC充電する分・その結果早く満充電になる分を、SolarChargeControllerなしの試算から除くため、2026-12-02変更）。期間の開始時とデータが途切れた箇所のSOCは実測値で初期化する。介入前の実測PV充電との差は合計で−1.4〜−2.2%（日別−12〜+5%）。",
+    "_source": "ニチコンESS-H2L1製品仕様値を基に実測較正値で補正（蓄電池パラメータ出典）",
     "l1s_model": {
       "unit_count": 4,
       "capacity_kwh_nominal": 14.336,
@@ -110,26 +112,26 @@
         "L2": {
           "kind": "estimated",
           "available": true,
-          "buy_kwh": 171.208,
-          "sell_kwh": 537.666,
+          "buy_kwh": 65.684,
+          "sell_kwh": 413.617,
           "bill": {
-            "buy_kwh": 171.208,
+            "buy_kwh": 65.684,
             "basic_fee_yen": 0,
-            "energy_charge_yen": 4622,
-            "fuel_adjustment_yen": 1777,
-            "renewable_levy_yen": 715,
+            "energy_charge_yen": 1773,
+            "fuel_adjustment_yen": 681,
+            "renewable_levy_yen": 274,
             "capacity_contribution_yen": 213,
-            "total_yen": 7327
+            "total_yen": 2942
           },
-          "net_cost_fit_yen": -1276,
-          "net_cost_post_fit_yen": 3026,
+          "net_cost_fit_yen": -3676,
+          "net_cost_post_fit_yen": -367,
           "estimation": "full",
           "days_usable": 31,
           "days_total": 31,
           "scale_factor": 1.0,
           "excluded_dates": [],
           "soc_start_pct": 50.0,
-          "soc_end_pct": 0.0
+          "soc_end_pct": 9.8
         },
         "L3": {
           "kind": "measured",
@@ -153,7 +155,7 @@
       },
       "boundary_storage_kwh": {
         "nichicon_soc_start_pct": 50.0,
-        "nichicon_soc_end_pct": 0.0
+        "nichicon_soc_end_pct": 9.8
       },
       "max_export_w": 6050.0,
       "uncertainty": {
@@ -162,8 +164,8 @@
           "net_cost_fit_yen_max": 3141
         },
         "L2": {
-          "net_cost_fit_yen_min": -1277,
-          "net_cost_fit_yen_max": -1066
+          "net_cost_fit_yen_min": -3678,
+          "net_cost_fit_yen_max": -3567
         },
         "note": "バケット5/15/30分 × pv_ac_efficiency 1.00/0.95 の組み合わせでのnet_cost_fit_yenの範囲（DDR §0既知のノイズ参照）。L1Sの帯はL1S単独のパラメータ不確かさによるもので、L1とL1Sの帯どうしを引き算して差の帯にすることはできない。",
         "L1S": {
@@ -251,7 +253,7 @@
     "net_cost_fit_yen": {
       "L0": 31337,
       "L1": 2775,
-      "L2": -1276,
+      "L2": -3676,
       "L3": -2867,
       "L1S": 1542
     },
@@ -286,10 +288,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 1.207,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -227,
-          "net_cost_post_fit_yen": -89
+          "buy_kwh": 0.0,
+          "sell_kwh": 14.92,
+          "net_cost_fit_yen": -239,
+          "net_cost_post_fit_yen": -119
         },
         "L3": {
           "available": true,
@@ -333,10 +335,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -380,10 +382,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -427,10 +429,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -474,10 +476,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -521,10 +523,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -568,10 +570,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -615,10 +617,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -662,10 +664,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -709,10 +711,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -756,10 +758,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -803,10 +805,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -850,10 +852,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -897,10 +899,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -944,10 +946,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -991,10 +993,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -1038,10 +1040,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -1085,10 +1087,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -1132,10 +1134,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -1179,10 +1181,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -1226,10 +1228,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -1273,10 +1275,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -1320,10 +1322,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -1367,10 +1369,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -1414,10 +1416,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -1461,10 +1463,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -1508,10 +1510,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -1555,10 +1557,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -1602,10 +1604,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -1649,10 +1651,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -1696,10 +1698,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -1739,10 +1741,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 1.207,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -227,
-          "net_cost_post_fit_yen": -89
+          "buy_kwh": 0.0,
+          "sell_kwh": 14.92,
+          "net_cost_fit_yen": -239,
+          "net_cost_post_fit_yen": -119
         },
         "L3": {
           "available": true,
@@ -1782,10 +1784,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -1825,10 +1827,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -1868,10 +1870,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -1911,10 +1913,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -1954,10 +1956,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -1997,10 +1999,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2040,10 +2042,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2083,10 +2085,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2126,10 +2128,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2169,10 +2171,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2212,10 +2214,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2255,10 +2257,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2298,10 +2300,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2341,10 +2343,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2384,10 +2386,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2427,10 +2429,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2470,10 +2472,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2513,10 +2515,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2556,10 +2558,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2599,10 +2601,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2642,10 +2644,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2685,10 +2687,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2728,10 +2730,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2771,10 +2773,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2814,10 +2816,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2857,10 +2859,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2900,10 +2902,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2943,10 +2945,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -2986,10 +2988,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -3029,10 +3031,10 @@
         },
         "L2": {
           "available": true,
-          "buy_kwh": 5.667,
-          "sell_kwh": 17.344,
-          "net_cost_fit_yen": -42,
-          "net_cost_post_fit_yen": 97
+          "buy_kwh": 2.189,
+          "sell_kwh": 13.29,
+          "net_cost_fit_yen": -122,
+          "net_cost_post_fit_yen": -15
         },
         "L3": {
           "available": true,
@@ -3117,26 +3119,26 @@
         "L2": {
           "kind": "estimated",
           "available": true,
-          "buy_kwh": 171.208,
-          "sell_kwh": 537.666,
+          "buy_kwh": 65.684,
+          "sell_kwh": 413.617,
           "bill": {
-            "buy_kwh": 171.208,
+            "buy_kwh": 65.684,
             "basic_fee_yen": 0,
-            "energy_charge_yen": 4622,
-            "fuel_adjustment_yen": 1777,
-            "renewable_levy_yen": 715,
+            "energy_charge_yen": 1773,
+            "fuel_adjustment_yen": 681,
+            "renewable_levy_yen": 274,
             "capacity_contribution_yen": 213,
-            "total_yen": 7327
+            "total_yen": 2942
           },
-          "net_cost_fit_yen": -1276,
-          "net_cost_post_fit_yen": 3026,
+          "net_cost_fit_yen": -3676,
+          "net_cost_post_fit_yen": -367,
           "estimation": "full",
           "days_usable": 31,
           "days_total": 31,
           "scale_factor": 1.0,
           "excluded_dates": [],
           "soc_start_pct": 50.0,
-          "soc_end_pct": 0.0
+          "soc_end_pct": 9.8
         },
         "L3": {
           "kind": "measured",
@@ -3160,7 +3162,7 @@
       },
       "boundary_storage_kwh": {
         "nichicon_soc_start_pct": 50.0,
-        "nichicon_soc_end_pct": 0.0
+        "nichicon_soc_end_pct": 9.8
       },
       "max_export_w": 6050.0,
       "uncertainty": {
@@ -3169,8 +3171,8 @@
           "net_cost_fit_yen_max": 3141
         },
         "L2": {
-          "net_cost_fit_yen_min": -1277,
-          "net_cost_fit_yen_max": -1066
+          "net_cost_fit_yen_min": -3678,
+          "net_cost_fit_yen_max": -3567
         },
         "note": "バケット5/15/30分 × pv_ac_efficiency 1.00/0.95 の組み合わせでのnet_cost_fit_yenの範囲（DDR §0既知のノイズ参照）。L1Sの帯はL1S単独のパラメータ不確かさによるもので、L1とL1Sの帯どうしを引き算して差の帯にすることはできない。"
       },
@@ -3182,5 +3184,5 @@
     }
   ],
   "_note": "5分プロファイルは本番Pi側の実測集計（synthetic_test_fixture）を使用しています。退避済みCSV（単純平均集計）由来の既知バイアス（+4.1%）は本データには含まれません。",
-  "generated_at": "2026-09-26 20:10:46"
+  "generated_at": "2026-12-02 13:11:38"
 }

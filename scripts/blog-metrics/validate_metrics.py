@@ -125,6 +125,7 @@ LAYERS_KEYS = {
     "generated_at", "in_progress", "includes_scaled_months", "interpolated_buckets",
     "interpolated_slots", "kind", "layer_reasons", "layers", "max_export_w",
     "month_usable_fraction_threshold", "months", "months_included",
+    "nichicon_charge_model", "nichicon_charge_model_note",
     "net_cost_fit_yen", "net_cost_fit_yen_max", "net_cost_fit_yen_min",
     "net_cost_post_fit_yen", "nichicon_soc_end_pct", "nichicon_soc_start_pct",
     "note", "params", "period_end_actual", "preliminary_months", "profile_rows_since",

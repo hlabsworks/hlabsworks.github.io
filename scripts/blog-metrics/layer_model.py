@@ -38,8 +38,11 @@ excluded_dates（除外日と理由コード）を付与する。100%usableな�
 層の定義（オーナー決定 2026-09-05）:
   L0 = 太陽光・蓄電池・本システムなし（推定、buy_L0 = load_true 全量買電）
   L1 = 太陽光のみ 9.4kW 全量（推定、DDR §2.3）
-  L2 = 太陽光＋ニチコン ESS-H2L1（推定、DDR §2.4）
-  L3 = 全部導入（実測。bill_model.build_month_record の bill_actual と同一）
+  L2 = 太陽光＋ニチコン ESS-H2L1（推定、DDR §2.4。蓄電池の充電は実測 nichicon_battery_w を
+       参照せず、西屋根 PV の配分規則と SOC の空き容量で決める。L2_NICHICON_CHARGE_MODEL 参照）
+  L3 = 全部導入（実測。bill_model.build_month_record の bill_actual と同一。2026-11-28 以降は
+       SolarChargeController がニチコンへの AC 充電も制御しているため、L3−L2 の「SCC の効果」は
+       DELTA への振り分けとニチコンへの余剰取り込みの両方を含む）
 
 入力:
   - 5分プロファイル CSV（stdin または --profile）。列名は energy_profile_5min のカラム名
@@ -110,6 +113,30 @@ BATTERY_DISCHARGE_KWH_PER_100SOC = 8.92  # 実測: 放電9.01kWhでSOC降下101%
 BATTERY_MAX_DISCHARGE_KW = 5.9  # 定格出力
 
 PV_CAPACITY_KW = 9.4  # L1 全量（FIT設備認定が9.4kW一体、オーナー決定）
+
+# L2 の蓄電池充電モデル（2026-12-02 変更）。2026-11-28 から SolarChargeController がニチコンを
+# ECHONET Lite で制御し、主屋根の売電余剰を AC 充電で取り込むようになった（SCC 側
+# docs/design/20261123_nichicon-surplus-charge-ddr.md）。それ以降の実測 nichicon_battery_w は
+# 介入の結果（AC 充電分と、AC 充電で早く満充電になって西屋根 PV の充電が止まる分）を含むため、
+# 「太陽光＋蓄電池、SCC なし」の反実仮想の充電量には使えない（旧 min(nb, npv) は後者を見落とし、
+# 満充電後の西屋根 PV を L2 で吸わず SCC の効果を過大評価した。2026-11-30 は PV 8.05kWh のうち
+# 実測の PV 充電は 3.4kWh）。L2 は実測充電を参照せず、西屋根 PV の配分規則
+# 「宅内 → 蓄電池 → 売電」（2026-11-22 オーナー確認の実機挙動。主屋根で足りない宅内負荷を
+# 西屋根が先に賄い、残りを蓄電池へ、空きが無ければ売電）と SOC の空き容量だけで決める。
+# 介入前の実測との比較（実機に空きがあるバケットのみ、Pi の energy_profile_5min）: 2026-08-28〜
+# 2026-09-07 の 6 日で合計 −2.2%、2026-11-15〜2026-11-28 の 12 日で合計 −1.4%（日別 −12〜+5%）。
+# 介入後の 2026-11-30 は +25.6%（実機が AC 充電で満充電になり PV が逃げた分＝修正対象のバイアス）。
+# 期間の開始時とデータが途切れた箇所の SOC は従来どおり実測 nichicon_soc で初期化する
+# （_simulate_l2_series_detailed）。介入後の実測 SOC は AC 充電の結果を含むが、効果を小さく見せる側
+# （保守的）なので許容し、変えない。
+L2_NICHICON_CHARGE_MODEL = "west_roof_pv_house_first"
+L2_NICHICON_CHARGE_MODEL_NOTE = (
+    "蓄電池の充電は実測の充電電力を参照せず、西屋根PVを 宅内→蓄電池→売電 の順に配分する規則と"
+    "SOCの空き容量で決める（SolarChargeControllerがニチコンへAC充電する分・その結果早く"
+    "満充電になる分を、SolarChargeControllerなしの試算から除くため、2026-12-02変更）。"
+    "期間の開始時とデータが途切れた箇所のSOCは実測値で初期化する。介入前の実測PV充電との差は"
+    "合計で−1.4〜−2.2%（日別−12〜+5%）。"
+)
 
 # L1S（太陽光＋SolarChargeController、家庭用蓄電池なし試算。DDR §2.2〜§2.3）:
 # DELTA 4台の構成。台ごとのS/N・load_shareは公開しない（合計値のみ、DDR §5.6）ため
@@ -562,8 +589,15 @@ def _simulate_l2_step(row: dict, dt_h: float, soc_pct: float, pv_ac_efficiency: 
     pv_total_w = solar + npv
 
     # QA #7: 蓄電池が吸えるのは自分のDC結合PV(npv)だけ（AC余剰は吸わない、DDR §0 #3）。
-    # 測定値nbがnpvを超える場合（センサー誤差・丸め等）でも、それを超える充電は創出しない。
-    requested_charge_w = max(0.0, min(nb, npv))
+    # L2_NICHICON_CHARGE_MODEL: 実測 nb は使わない（SCC の AC 充電とその帰結を含むため）。
+    # 西屋根 PV は「宅内 → 蓄電池 → 売電」の順に配分される実機挙動に従い、主屋根(solar)で
+    # 足りない宅内負荷を先に賄い、残りを蓄電池への充電要求にする。
+    # 宅内へ回す量は AC 換算（pv_ac_efficiency で割る）で決め、充電と放電が同じバケットで同時に
+    # 起きないようにする（不確かさ帯の pv_ac_efficiency=0.95 で効く。効率 0 なら PV は宅内に届かない
+    # ので全量を蓄電池へ）。
+    house_gap_w = max(0.0, load_w - solar)
+    pv_to_house_w = min(npv, house_gap_w / pv_ac_efficiency) if pv_ac_efficiency > 0.0 else 0.0
+    requested_charge_w = max(0.0, npv - pv_to_house_w)
     requested_charge_wh = requested_charge_w * dt_h
 
     # QA #6: SOC残headroomを超える分は受け入れない。受け入れられなかった分は消さず、
@@ -600,8 +634,9 @@ def simulate_l2(
 ) -> tuple[LayerTotals, float]:
     """DDR §2.4。太陽光＋ニチコンESS-H2L1、DELTAなし。戻り値: (集計, soc_end_pct)。
 
-    充電電力は実測 nichicon_battery_w と西屋根PV(nichicon_pv_w)の小さい方を採用する
-    （DELTAの有無で変わらない、AC余剰は吸わない、QA #7）。放電は残存負荷(load - pv_house)を
+    充電電力は西屋根PV(nichicon_pv_w)のうち宅内負荷（主屋根で足りない分）に回らなかった残りを
+    採用する（L2_NICHICON_CHARGE_MODEL。実測 nichicon_battery_w は参照しない。AC余剰は吸わない、
+    QA #7）。放電は残存負荷(load - pv_house)を
     蓄電池残量・定格出力の範囲で賄う。満充電で受け入れられなかった充電分はエネルギーとして
     消さず pv_house 側に回す（QA #6）。1バケット分の内訳は _simulate_l2_step 参照。
     """
@@ -1858,6 +1893,8 @@ def build_layers(
             "profile_rows_since": profile_rows_since,
             "profile_source": profile_source,
             "month_usable_fraction_threshold": MONTH_USABLE_FRACTION_THRESHOLD,
+            "nichicon_charge_model": L2_NICHICON_CHARGE_MODEL,
+            "nichicon_charge_model_note": L2_NICHICON_CHARGE_MODEL_NOTE,
             "_source": "ニチコンESS-H2L1製品仕様値を基に実測較正値で補正（蓄電池パラメータ出典）",
             "l1s_model": _l1s_model_params_dict(),
         },

@@ -124,6 +124,22 @@ class RenderMarkdownTest(unittest.TestCase):
         self.assertIn("余剰の多い日に、ポータブル電源へ電気を振り分けた分が効いています", md)
         self.assertNotIn("日照が少ない月でも", md)
 
+    def test_s1_mentions_home_battery_only_for_months_after_nichicon_control_started(self):
+        # 2026-11-28 以降を含む使用期間の月だけ、S1 が家庭用蓄電池への振り分けに触れる。
+        snap = base_snapshot()
+        snap["layers"]["L3"]["net_cost_fit_yen"] = 2000  # < band_min(3000)
+        snap["weather"] = {"sunny_days": 20, "cloudy_days": 5, "overcast_days": 3, "unknown_days": 2}
+        md_before = rmp.render_markdown(snap)  # 使用期間 2026-09-02〜10-01
+        self.assertIn("ポータブル電源へ電気を振り分けた分が効いています", md_before)
+        self.assertNotIn("家庭用蓄電池へ電気を振り分けた", md_before)
+
+        snap["billing_month"] = "2026-12"
+        snap["report_month"] = "2026-11"
+        snap["usage_period"] = {"start": "2026-11-02", "end": "2026-12-01", "days": 30}
+        md_after = rmp.render_markdown(snap)
+        self.assertIn("ポータブル電源や家庭用蓄電池へ電気を振り分けた分が効いています", md_after)
+        self.assertEqual(rmp.check_rendered(md_after), [])
+
     def test_revision_2_after_preliminary_transition_shows_transition_sentence(self):
         snap = base_snapshot(revision=2, revised="2026-11-05", transitioned_from_preliminary=True)
         md = rmp.render_markdown(snap)

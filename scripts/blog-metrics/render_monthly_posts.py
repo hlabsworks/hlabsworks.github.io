@@ -150,14 +150,26 @@ def _headline_sentence(l0_fit: int, l3_fit: int) -> str:
 
 # --- S（SolarChargeControllerの効果）パターン -------------------------------------------------
 _BATTERY_ONLY_ESTIMATE = "家庭用蓄電池だけの試算"
+# SolarChargeController がニチコン蓄電池への余剰取り込み（AC充電）を始めた日。使用期間の終わりが
+# この日以降の月だけ、S1 の文で家庭用蓄電池への振り分けに触れる（それより前の月の記事は、CIが
+# 毎回全件を作り直しても文言が変わらないようにする。layer_model.L2_NICHICON_CHARGE_MODEL 参照）。
+NICHICON_SURPLUS_CHARGE_SINCE = "2026-11-28"
+
+
+def _s1_allocation_sentence(usage_period_end: str) -> str:
+    if usage_period_end >= NICHICON_SURPLUS_CHARGE_SINCE:
+        return "余剰の多い日に、ポータブル電源や家庭用蓄電池へ電気を振り分けた分が効いています。"
+    return "余剰の多い日に、ポータブル電源へ電気を振り分けた分が効いています。"
 
 
 def _scc_sentence(
     l3_fit: int, l2_fit: int, band_min: int, band_max: int, sunny_share: float | None,
+    usage_period_end: str,
 ) -> tuple[str, bool]:
     """S1〜S6の文を組み立てる。戻り値: (本文, B文(停電時の備え)を付けるか)。
     符号の約束: scc = L2 − L3。正ならSCCが得をした月。晴れ多め/少なめの閾値は0.5
-    （W1〜W3判定(0.6/0.3)とは別の、S判定専用の閾値。sunny_shareがNone(天候不明、W0)ならS6）。"""
+    （W1〜W3判定(0.6/0.3)とは別の、S判定専用の閾値。sunny_shareがNone(天候不明、W0)ならS6）。
+    usage_period_end: 使用期間の終わり('YYYY-MM-DD')。S1 の振り分け先の文言を時期で出し分ける。"""
     scc = l2_fit - l3_fit
     band = f"（{_yen(band_min)}〜{_yen(band_max)}）"
     weather_known = sunny_share is not None
@@ -168,7 +180,7 @@ def _scc_sentence(
         if not weather_known:
             return text, False  # S6（below band）
         if sunny_majority:
-            return text + "余剰の多い日に、ポータブル電源へ電気を振り分けた分が効いています。", False  # S1
+            return text + _s1_allocation_sentence(usage_period_end), False  # S1
         return "日照が少ない月でも、" + text, False  # S2
     if l3_fit > band_max:
         loss = _yen(scc * -1)
@@ -343,7 +355,7 @@ def render_markdown(snapshot: dict) -> str:
     parts.append("## SolarChargeController の効果")
     scc_text, add_standby_note = _scc_sentence(
         l3["net_cost_fit_yen"], l2["net_cost_fit_yen"], band["net_cost_fit_yen_min"], band["net_cost_fit_yen_max"],
-        sunny_share,
+        sunny_share, usage_period["end"],
     )
     parts.append(scc_text)
     if add_standby_note:

@@ -9,7 +9,11 @@
  * layers.json は階段表の4つの構成（L0=太陽光も蓄電池もない場合/L1=太陽光だけの場合/
  * L2=太陽光＋蓄電池の場合/L3=太陽光＋蓄電池＋SolarChargeController、実際の構成）の
  * 請求期間ベース比較に、分岐のL1S（太陽光＋SolarChargeController、家庭用蓄電池なし試算）を
- * 加えた5つの構成を持つ。L0・L1・L1S・L2は試算、L3のみ実測。L1Sは「家庭用蓄電池が無い
+ * 加えた5つの構成を持つ。L0・L1・L1S・L2は試算、L3のみ実測。L2の蓄電池は西屋根PVの配分規則
+ * だけで充電する試算（layer_model.py L2_NICHICON_CHARGE_MODEL）で、L3は2026-11-28以降
+ * SolarChargeControllerによるニチコンへの余剰取り込み（AC充電）も含む実測のため、
+ * 「SolarChargeControllerの効果」(L3−L2)はポータブル電源と家庭用蓄電池の両方への振り分けを含む。
+ * L1Sは「家庭用蓄電池が無い
  * ご家庭なら」の分岐（noHomeBatteryBranchHtml/renderL1sBranchTable）でのみ表示し、
  * 階段表(LAYER_ORDER)には含めない。available:false の構成は描画しない（捏造しない）。
  * 数値の算出ロジックの詳細は /labs/solar/metrics/methodology/ を参照。

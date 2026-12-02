@@ -336,8 +336,9 @@ class BatterySimulationTest(unittest.TestCase):
         self.assertEqual(totals.buy_kwh, 0.0)
 
     def test_charge_never_exceeds_west_roof_pv(self):
-        # QA #7・missing-test#2: 蓄電池はAC結合の余剰(nb)がnpvを超えても、npv分しか吸えない。
-        # nb=5000W, npv=2000W → charge_taken は 2000W に制限される（headroom十分と仮定）。
+        # QA #7・missing-test#2: 蓄電池は西屋根PV(npv)分しか吸えない（AC結合の余剰は吸わない）。
+        # 1つ目: nb=2000W, npv=5000W、load=3000W（主屋根0Wなので西屋根が宅内に3000W）→ charge 2000W。
+        # 2つ目: nb=5000W > npv=2000W（実測がnpvを超えても）→ charge は npv の 2000W を超えない。
         row = {
             "solar_w": 0.0, "nichicon_pv_w": 5000.0, "nichicon_battery_w": 2000.0,
             "buy_w": 0.0, "sell_w": 0.0, "eco_ac_out_w": 0.0, "eco_ac_in_w": 0.0,
@@ -382,7 +383,7 @@ class BatterySimulationTest(unittest.TestCase):
         self.assertAlmostEqual(step.discharge_w / 1000.0, 0.0892, places=4)
 
     def test_battery_does_not_charge_from_ac_surplus(self):
-        # 系統への逆潮流(AC余剰)があっても、蓄電池充電は測定値nichicon_battery_wそのまま。
+        # 系統への逆潮流(AC余剰)があっても、西屋根PVが0Wなら蓄電池は充電しない。
         # AC余剰から追加で充電量を作らない（DDR §0 #3, #5-B）。
         row = {
             "solar_w": 5000.0, "nichicon_pv_w": 0.0, "nichicon_battery_w": 0.0,
@@ -443,6 +444,104 @@ class BatterySimulationTest(unittest.TestCase):
         self.assertNotAlmostEqual(l1_5.buy_kwh, l1_15.buy_kwh, places=2)
         # 粗いバケットほど買電・売電が減る方向（山谷が均されるため）。
         self.assertLess(l1_15.buy_kwh, l1_5.buy_kwh)
+
+
+class L2ChargeAllocationTest(unittest.TestCase):
+    """L2 の蓄電池充電は実測 nichicon_battery_w に依存せず、西屋根 PV の配分規則
+    「宅内 → 蓄電池 → 売電」と SOC の空き容量で決まる（lm.L2_NICHICON_CHARGE_MODEL、2026-12-02。
+    SolarChargeController がニチコンへ AC 充電するようになったため、実測充電は反実仮想に使えない）。"""
+
+    def _step(self, row, soc_pct=40.0):
+        return lm._simulate_l2_step(row, dt_h=1.0, soc_pct=soc_pct, pv_ac_efficiency=1.0)
+
+    def test_charge_is_independent_of_measured_battery_power(self):
+        # 実機がAC充電している（nb > npv）バケットでも、負荷が同じならL2の充電量は同じ。
+        # AC充電は売電を同じ量だけ減らすので load_true は不変（3000+1500−1500−2500 = 500W）。
+        base = {"solar_w": 3000.0, "nichicon_pv_w": 1500.0, "nichicon_battery_w": 1500.0,
+                "buy_w": 0.0, "sell_w": 2500.0, "eco_ac_out_w": 0.0, "eco_ac_in_w": 0.0}
+        ac_charging = dict(base, nichicon_battery_w=3500.0, sell_w=500.0)
+        step_base = self._step(base)
+        step_ac = self._step(ac_charging)
+        self.assertAlmostEqual(step_base.load_w, step_ac.load_w, places=6)
+        self.assertAlmostEqual(step_base.charge_taken_w, 1500.0, places=6)
+        self.assertAlmostEqual(step_ac.charge_taken_w, step_base.charge_taken_w, places=6)
+        self.assertAlmostEqual(step_ac.sell_w, step_base.sell_w, places=6)
+
+    def test_charges_from_pv_even_when_actual_battery_is_full(self):
+        # 実機がAC充電で満充電になり nb=0 になっても、L2の蓄電池に空きがあれば西屋根PVを吸う
+        # （旧 min(nb, npv) では 0 になり、SCC の効果を過大評価していたケース）。
+        row = {"solar_w": 2000.0, "nichicon_pv_w": 1200.0, "nichicon_battery_w": 0.0,
+               "buy_w": 0.0, "sell_w": 2700.0, "eco_ac_out_w": 0.0, "eco_ac_in_w": 0.0}
+        step = self._step(row)  # load = 2000+1200−0−2700 = 500W < solar → 西屋根は全量蓄電池へ
+        self.assertAlmostEqual(step.charge_taken_w, 1200.0, places=6)
+        self.assertAlmostEqual(step.sell_w, 1500.0, places=6)  # 主屋根2000 − 負荷500
+        self.assertEqual(step.buy_w, 0.0)
+        self.assertEqual(step.discharge_w, 0.0)
+
+    def test_west_roof_pv_serves_house_gap_before_battery(self):
+        # 主屋根で足りない宅内負荷（load − solar）は西屋根が先に賄い、残りだけが蓄電池へ。
+        # solar=0, npv=1000, load=400 → 宅内400W、蓄電池600W、売電0W（宅内は満たされ放電なし）。
+        row = {"solar_w": 0.0, "nichicon_pv_w": 1000.0, "nichicon_battery_w": 0.0,
+               "buy_w": 0.0, "sell_w": 600.0, "eco_ac_out_w": 0.0, "eco_ac_in_w": 0.0}
+        step = self._step(row)
+        self.assertAlmostEqual(step.load_w, 400.0, places=6)
+        self.assertAlmostEqual(step.charge_taken_w, 600.0, places=6)
+        self.assertEqual(step.discharge_w, 0.0)
+        self.assertEqual(step.buy_w, 0.0)
+        self.assertAlmostEqual(step.sell_w, 0.0, places=6)
+
+    def test_no_charge_when_load_exceeds_all_pv(self):
+        # 宅内負荷が主屋根＋西屋根を超える（曇天・高負荷）なら充電要求は0で、不足は放電で賄う。
+        row = {"solar_w": 500.0, "nichicon_pv_w": 300.0, "nichicon_battery_w": 0.0,
+               "buy_w": 1200.0, "sell_w": 0.0, "eco_ac_out_w": 0.0, "eco_ac_in_w": 0.0}
+        step = self._step(row, soc_pct=50.0)  # load = 500+300+1200 = 2000W
+        self.assertEqual(step.charge_taken_w, 0.0)
+        self.assertAlmostEqual(step.discharge_w, 1200.0, places=6)
+        self.assertEqual(step.buy_w, 0.0)
+        self.assertEqual(step.sell_w, 0.0)
+
+    def test_battery_gets_less_than_measured_when_house_has_gap(self):
+        # 実測では西屋根PV全量(1000W)を充電していても、宅内に不足(400W)があればL2は残り600Wだけ。
+        row = {"solar_w": 0.0, "nichicon_pv_w": 1000.0, "nichicon_battery_w": 1000.0,
+               "buy_w": 400.0, "sell_w": 0.0, "eco_ac_out_w": 0.0, "eco_ac_in_w": 0.0}
+        step = self._step(row)  # load = 1000−1000+400 = 400W
+        self.assertAlmostEqual(step.charge_taken_w, 600.0, places=6)
+        self.assertEqual(step.discharge_w, 0.0)
+        self.assertEqual(step.buy_w, 0.0)
+        self.assertAlmostEqual(step.sell_w, 0.0, places=6)
+
+    def test_charges_while_actual_battery_is_discharging(self):
+        # 実機が放電中(nb<0)でも、西屋根PVに余りがあればL2は充電する（旧式は0だった）。
+        row = {"solar_w": 3000.0, "nichicon_pv_w": 800.0, "nichicon_battery_w": -500.0,
+               "buy_w": 0.0, "sell_w": 3800.0, "eco_ac_out_w": 0.0, "eco_ac_in_w": 0.0}
+        step = self._step(row)  # load = 3000+800+500−3800 = 500W
+        self.assertAlmostEqual(step.charge_taken_w, 800.0, places=6)
+        self.assertAlmostEqual(step.sell_w, 2500.0, places=6)
+
+    def test_negative_load_charges_full_west_pv_and_conserves_energy(self):
+        # センサー誤差で load_w が負でも、西屋根PVは全量充電し保存則は成り立つ。
+        row = {"solar_w": 1000.0, "nichicon_pv_w": 1000.0, "nichicon_battery_w": 0.0,
+               "buy_w": 0.0, "sell_w": 2500.0, "eco_ac_out_w": 0.0, "eco_ac_in_w": 0.0}
+        step = self._step(row)  # load = −500W
+        self.assertAlmostEqual(step.charge_taken_w, 1000.0, places=6)
+        self.assertAlmostEqual(step.sell_w, 1500.0, places=6)
+        balance = step.pv_total_w - step.charge_taken_w + step.buy_w + step.discharge_w - step.load_w - step.sell_w
+        self.assertAlmostEqual(balance, 0.0, places=6)
+
+    def test_no_simultaneous_charge_and_discharge_with_pv_ac_efficiency(self):
+        # 宅内へ回す量をAC換算で決めるので、効率0.95でも充電と放電が同時に起きない。
+        row = {"solar_w": 0.0, "nichicon_pv_w": 3000.0, "nichicon_battery_w": 0.0,
+               "buy_w": 0.0, "sell_w": 2000.0, "eco_ac_out_w": 0.0, "eco_ac_in_w": 0.0}
+        step = lm._simulate_l2_step(row, dt_h=1.0, soc_pct=40.0, pv_ac_efficiency=0.95)  # load = 1000W
+        self.assertEqual(step.discharge_w, 0.0)
+        self.assertEqual(step.buy_w, 0.0)
+        self.assertAlmostEqual(step.charge_taken_w, 3000.0 - 1000.0 / 0.95, places=6)
+
+    def test_params_disclose_charge_model(self):
+        tariff = make_tariff()
+        result = lm.build_layers(tariff, {}, {}, {}, {}, today=date(2026, 9, 15))
+        self.assertEqual(result["params"]["nichicon_charge_model"], lm.L2_NICHICON_CHARGE_MODEL)
+        self.assertEqual(result["params"]["nichicon_charge_model_note"], lm.L2_NICHICON_CHARGE_MODEL_NOTE)
 
 
 class EnergyConservationTest(unittest.TestCase):

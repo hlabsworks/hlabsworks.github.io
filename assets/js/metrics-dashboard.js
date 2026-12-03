@@ -114,7 +114,9 @@
   var layerChartInstance = null;
   var dailyLayerChartInstance = null;
 
-  // 冒頭カード: in_progress期間（今月ここまで）のdaily.json solar_kwhを合算した1行。
+  // 冒頭カード: in_progress期間（今月ここまで）のdaily.json solar_kwhを合算した1行と、
+  // 同じ期間に SolarChargeController が家庭用蓄電池に取り込んだ余剰電力（nichicon_ac_charge_kwh）
+  // の合算1行。後者は値のある日が1日も無い期間（機能追加前・Pi側が未配備）には出さない。
   function renderIntroSolarSummary(daily, layers) {
     var el = document.getElementById("metrics-intro-solar");
     if (!el) return;
@@ -127,17 +129,27 @@
     var end = ip.period_end_actual;
     var sum = 0;
     var any = false;
+    var acSum = 0;
+    var anyAc = false;
     daily.forEach(function (d) {
       if (d.date >= start && d.date <= end) {
         sum += d.solar_kwh || 0;
         any = true;
+        if (typeof d.nichicon_ac_charge_kwh === "number") {
+          acSum += d.nichicon_ac_charge_kwh;
+          anyAc = true;
+        }
       }
     });
     if (!any) {
       el.innerHTML = "";
       return;
     }
-    el.innerHTML = "<p>今月の発電量: " + kwh(sum) + "</p>";
+    var html = "<p>今月の発電量: " + kwh(sum) + "</p>";
+    if (anyAc) {
+      html += "<p>今月 SolarChargeController が家庭用蓄電池に取り込んだ余剰電力: " + kwh(acSum) + "</p>";
+    }
+    el.innerHTML = html;
   }
 
   function inProgressAmountText(layer) {

@@ -44,7 +44,10 @@ def make_tariff(**overrides) -> dict:
     return tariff
 
 
-def make_daily_record(date: str, solar: float, buy: float, sell: float, nichicon=None, ecoflow=None, status=None) -> dict:
+def make_daily_record(
+    date: str, solar: float, buy: float, sell: float, nichicon=None, ecoflow=None, status=None,
+    nichicon_ac=None, include_nichicon_ac_key: bool = True,
+) -> dict:
     record = {
         "date": date,
         "solar_kwh": solar,
@@ -53,6 +56,9 @@ def make_daily_record(date: str, solar: float, buy: float, sell: float, nichicon
         "nichicon_charge_kwh": nichicon,
         "ecoflow_charge_kwh": ecoflow,
     }
+    # 古い版の metrics-export.sh（nichicon_ac_charge_kwh 追加前）の出力を模すときだけキーを落とす
+    if include_nichicon_ac_key:
+        record["nichicon_ac_charge_kwh"] = nichicon_ac
     if status is not None:
         record["status"] = status
     return record
@@ -126,6 +132,44 @@ class BuildDailyRowsTest(unittest.TestCase):
         )
         self.assertEqual(rows[0]["self_consumption_shift_kwh"], 3.111)
 
+    def test_nichicon_ac_charge_is_passed_through(self):
+        rows = build_daily.build_daily_rows(
+            [make_daily_record("2026-11-30", solar=10.0, buy=0.5, sell=3.0, nichicon=8.2, ecoflow=1.0, nichicon_ac=5.94)],
+            tariff=make_tariff(),
+        )
+        self.assertEqual(rows[0]["nichicon_ac_charge_kwh"], 5.94)
+
+    def test_nichicon_ac_charge_zero_stays_zero_not_null(self):
+        # 充電指示を出さなかった日は 0.0 で返る（欠測 null とは区別する）
+        rows = build_daily.build_daily_rows(
+            [make_daily_record("2026-11-30", solar=10.0, buy=0.5, sell=3.0, nichicon_ac=0.0)],
+            tariff=make_tariff(),
+        )
+        self.assertEqual(rows[0]["nichicon_ac_charge_kwh"], 0.0)
+
+    def test_nichicon_ac_charge_null_when_export_value_is_null(self):
+        rows = build_daily.build_daily_rows(
+            [make_daily_record("2026-11-30", solar=10.0, buy=0.5, sell=3.0, nichicon=8.2, nichicon_ac=None)],
+            tariff=make_tariff(),
+        )
+        self.assertIsNone(rows[0]["nichicon_ac_charge_kwh"])
+
+    def test_nichicon_ac_charge_null_when_export_lacks_the_key(self):
+        # 失敗系: Pi 側 metrics-export.sh が旧版でキー自体を返さない場合も KeyError にせず欠測扱い
+        rows = build_daily.build_daily_rows(
+            [make_daily_record("2026-11-30", solar=10.0, buy=0.5, sell=3.0, nichicon=8.2, include_nichicon_ac_key=False)],
+            tariff=make_tariff(),
+        )
+        self.assertIsNone(rows[0]["nichicon_ac_charge_kwh"])
+
+    def test_nichicon_ac_charge_does_not_change_self_consumption_shift(self):
+        # AC 充電量は nichicon_charge_kwh の内訳なので、self_consumption_shift_kwh に重ねて足さない
+        rows = build_daily.build_daily_rows(
+            [make_daily_record("2026-11-30", solar=10.0, buy=0.5, sell=3.0, nichicon=8.0, ecoflow=1.0, nichicon_ac=5.0)],
+            tariff=make_tariff(),
+        )
+        self.assertEqual(rows[0]["self_consumption_shift_kwh"], 9.0)
+
     def test_status_missing_is_excluded(self):
         rows = build_daily.build_daily_rows(
             [make_daily_record("2026-08-05", solar=1.0, buy=0.0, sell=0.0, status="MISSING")],
@@ -176,6 +220,7 @@ class BuildDailyRowsTest(unittest.TestCase):
                 "buy_kwh",
                 "sell_kwh",
                 "nichicon_charge_kwh",
+                "nichicon_ac_charge_kwh",
                 "ecoflow_charge_kwh",
                 "self_consumption_shift_kwh",
                 "saving_yen",
@@ -250,6 +295,34 @@ class BuildMonthlyRowsTest(unittest.TestCase):
         # SQLのSUMと同じくnullは無視して合計する（欠測日を0扱いにしない）
         self.assertAlmostEqual(month["ecoflow_charge_kwh"], 2.0, places=3)
         self.assertEqual(month["saving_yen"], daily_rows[0]["saving_yen"] + daily_rows[1]["saving_yen"])
+
+    def test_monthly_nichicon_ac_charge_sums_non_null_days(self):
+        # SQL の SUM と同じく null の日は無視して合計する（0 扱いにしない）
+        daily_rows = build_daily.build_daily_rows(
+            [
+                make_daily_record("2026-11-29", solar=10.0, buy=1.0, sell=2.0, nichicon=3.0, nichicon_ac=2.11),
+                make_daily_record("2026-11-30", solar=5.0, buy=0.5, sell=1.0, nichicon=7.0, nichicon_ac=5.94),
+                make_daily_record("2026-11-28", solar=5.0, buy=0.5, sell=1.0, nichicon=1.0, nichicon_ac=None),
+            ],
+            tariff=make_tariff(),
+        )
+        monthly_rows = build_daily.build_monthly_rows(daily_rows)
+        self.assertEqual(len(monthly_rows), 1)
+        self.assertAlmostEqual(monthly_rows[0]["nichicon_ac_charge_kwh"], 8.05, places=3)
+        self.assertAlmostEqual(monthly_rows[0]["nichicon_charge_kwh"], 11.0, places=3)
+
+    def test_monthly_nichicon_ac_charge_is_null_when_entire_month_missing(self):
+        # 失敗系: AC 充電の記録が無い月（機能追加前の月）は null のまま。0 を捏造しない
+        daily_rows = build_daily.build_daily_rows(
+            [
+                make_daily_record("2026-09-05", solar=1.0, buy=0.0, sell=0.0, nichicon=2.0, include_nichicon_ac_key=False),
+                make_daily_record("2026-09-06", solar=1.0, buy=0.0, sell=0.0, nichicon=2.0, nichicon_ac=None),
+            ],
+            tariff=make_tariff(),
+        )
+        monthly_rows = build_daily.build_monthly_rows(daily_rows)
+        self.assertIsNone(monthly_rows[0]["nichicon_ac_charge_kwh"])
+        self.assertAlmostEqual(monthly_rows[0]["nichicon_charge_kwh"], 4.0, places=3)
 
     def test_monthly_saving_yen_ignores_null_days(self):
         # QA指摘#3のフォローアップ: saving_yenがNULLの日を含む月でも、NULLでない日だけ

@@ -89,12 +89,12 @@ MAX_LAYERS_DAILY_ROWS = 4000
 # （test_validate_metrics.py の test_layers_json_with_available_month_passes_gate4）。
 DAILY_ROW_KEYS = {
     "date", "solar_kwh", "buy_kwh", "sell_kwh",
-    "nichicon_charge_kwh", "ecoflow_charge_kwh",
+    "nichicon_charge_kwh", "nichicon_ac_charge_kwh", "ecoflow_charge_kwh",
     "self_consumption_shift_kwh", "saving_yen",
 }
 MONTHLY_ROW_KEYS = {
     "month", "solar_kwh", "buy_kwh", "sell_kwh",
-    "nichicon_charge_kwh", "ecoflow_charge_kwh",
+    "nichicon_charge_kwh", "nichicon_ac_charge_kwh", "ecoflow_charge_kwh",
     "self_consumption_shift_kwh", "saving_yen",
 }
 META_KEYS = {
@@ -542,6 +542,7 @@ def gate10_physical_range(daily: list[dict], monthly: list[dict]) -> None:
         _check_range(row.get("buy_kwh"), 0, 200, "data/metrics/daily.json", f"{row['date']} buy_kwh")
         _check_range(row.get("sell_kwh"), 0, 100, "data/metrics/daily.json", f"{row['date']} sell_kwh")
         _check_range(row.get("nichicon_charge_kwh"), 0, 30, "data/metrics/daily.json", f"{row['date']} nichicon_charge_kwh")
+        _check_range(row.get("nichicon_ac_charge_kwh"), 0, 30, "data/metrics/daily.json", f"{row['date']} nichicon_ac_charge_kwh")
         _check_range(row.get("ecoflow_charge_kwh"), 0, 40, "data/metrics/daily.json", f"{row['date']} ecoflow_charge_kwh")
         saving = row.get("saving_yen")
         if saving is not None and abs(saving) > 20000:
@@ -551,6 +552,7 @@ def gate10_physical_range(daily: list[dict], monthly: list[dict]) -> None:
         _check_range(row.get("buy_kwh"), 0, 200 * 31, "data/metrics/monthly.json", f"{row['month']} buy_kwh")
         _check_range(row.get("sell_kwh"), 0, 100 * 31, "data/metrics/monthly.json", f"{row['month']} sell_kwh")
         _check_range(row.get("nichicon_charge_kwh"), 0, 30 * 31, "data/metrics/monthly.json", f"{row['month']} nichicon_charge_kwh")
+        _check_range(row.get("nichicon_ac_charge_kwh"), 0, 30 * 31, "data/metrics/monthly.json", f"{row['month']} nichicon_ac_charge_kwh")
         _check_range(row.get("ecoflow_charge_kwh"), 0, 40 * 31, "data/metrics/monthly.json", f"{row['month']} ecoflow_charge_kwh")
         saving = row.get("saving_yen")
         if saving is not None and abs(saving) > 20000 * 31:

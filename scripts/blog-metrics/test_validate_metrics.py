@@ -68,6 +68,7 @@ def make_daily_fixture() -> list[dict]:
             "buy_kwh": 0.0,
             "sell_kwh": 5.0,
             "nichicon_charge_kwh": None,
+            "nichicon_ac_charge_kwh": None,
             "ecoflow_charge_kwh": None,
             "self_consumption_shift_kwh": None,
             "saving_yen": 500,
@@ -78,6 +79,7 @@ def make_daily_fixture() -> list[dict]:
             "buy_kwh": 0.5,
             "sell_kwh": 4.0,
             "nichicon_charge_kwh": None,
+            "nichicon_ac_charge_kwh": None,
             "ecoflow_charge_kwh": None,
             "self_consumption_shift_kwh": None,
             "saving_yen": 450,
@@ -88,6 +90,7 @@ def make_daily_fixture() -> list[dict]:
             "buy_kwh": 0.0,
             "sell_kwh": 6.0,
             "nichicon_charge_kwh": None,
+            "nichicon_ac_charge_kwh": None,
             "ecoflow_charge_kwh": None,
             "self_consumption_shift_kwh": None,
             "saving_yen": 550,
@@ -112,6 +115,7 @@ def make_monthly_fixture(daily: list[dict]) -> list[dict]:
             "buy_kwh": round(sum(r["buy_kwh"] for r in rows), 3),
             "sell_kwh": round(sum(r["sell_kwh"] for r in rows), 3),
             "nichicon_charge_kwh": None,
+            "nichicon_ac_charge_kwh": None,
             "ecoflow_charge_kwh": None,
             "self_consumption_shift_kwh": None,
             "saving_yen": sum(r["saving_yen"] for r in rows),
@@ -378,6 +382,16 @@ class Gate3Test(unittest.TestCase):
 
 
 class Gate4Test(unittest.TestCase):
+    def test_nichicon_ac_charge_kwh_is_an_allowed_daily_and_monthly_key(self):
+        # SCC が家庭用蓄電池に AC 充電で取り込んだ余剰電力(kWh)。日次・月次とも公開キーとして通す
+        daily = make_daily_fixture()
+        daily[0]["nichicon_ac_charge_kwh"] = 5.94
+        monthly = make_monthly_fixture(daily)
+        monthly[0]["nichicon_ac_charge_kwh"] = 5.94
+        with tempfile.TemporaryDirectory() as tmp:
+            incoming = write_incoming(Path(tmp), daily=daily, monthly=monthly)
+            validate_metrics.validate(incoming, REPO_ROOT, allow_history_change=False)
+
     def test_unknown_daily_row_key_is_rejected(self):
         daily = make_daily_fixture()
         daily[0]["device_serial"] = "XYZ123"
@@ -671,6 +685,35 @@ class Gate10Test(unittest.TestCase):
         daily[0]["solar_kwh"] = 500.0
         with tempfile.TemporaryDirectory() as tmp:
             incoming = write_incoming(Path(tmp), daily=daily)
+            with self.assertRaises(validate_metrics.ValidationFailure) as ctx:
+                validate_metrics.validate(incoming, REPO_ROOT, allow_history_change=False)
+            self.assertEqual(ctx.exception.gate, "G10")
+
+    def test_daily_nichicon_ac_charge_kwh_out_of_range_is_rejected(self):
+        # 日次の上限 30 kWh（定格 12 kWh の蓄電池を 1 日で 2 回満充電しても届かない値）
+        for bad in (30.001, -0.001):
+            daily = make_daily_fixture()
+            daily[0]["nichicon_ac_charge_kwh"] = bad
+            with tempfile.TemporaryDirectory() as tmp:
+                incoming = write_incoming(Path(tmp), daily=daily)
+                with self.assertRaises(validate_metrics.ValidationFailure) as ctx:
+                    validate_metrics.validate(incoming, REPO_ROOT, allow_history_change=False)
+                self.assertEqual(ctx.exception.gate, "G10", f"value={bad}")
+
+    def test_daily_nichicon_ac_charge_kwh_at_upper_bound_is_accepted(self):
+        daily = make_daily_fixture()
+        daily[0]["nichicon_ac_charge_kwh"] = 30.0
+        with tempfile.TemporaryDirectory() as tmp:
+            incoming = write_incoming(Path(tmp), daily=daily)
+            validate_metrics.validate(incoming, REPO_ROOT, allow_history_change=False)
+
+    def test_monthly_nichicon_ac_charge_kwh_out_of_range_is_rejected(self):
+        # 月次は日次上限 × 31 日
+        daily = make_daily_fixture()
+        monthly = make_monthly_fixture(daily)
+        monthly[0]["nichicon_ac_charge_kwh"] = 30 * 31 + 0.001
+        with tempfile.TemporaryDirectory() as tmp:
+            incoming = write_incoming(Path(tmp), daily=daily, monthly=monthly)
             with self.assertRaises(validate_metrics.ValidationFailure) as ctx:
                 validate_metrics.validate(incoming, REPO_ROOT, allow_history_change=False)
             self.assertEqual(ctx.exception.gate, "G10")

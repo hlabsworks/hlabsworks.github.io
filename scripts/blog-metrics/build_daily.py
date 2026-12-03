@@ -10,7 +10,10 @@ power_history 等への直接 SQL 集計を置き換える。日次のkWh積分�
 入力:
   - --daily-export PATH  metrics-export.sh <id> daily の出力(JSON配列)をそのまま保存した
     ファイル。各レコードのキー: date, solar_kwh, buy_kwh, sell_kwh, nichicon_charge_kwh,
-    ecoflow_charge_kwh, status（status の意味は SolarChargeController 側の仕様に従う。
+    nichicon_ac_charge_kwh, ecoflow_charge_kwh, status（status の意味は SolarChargeController
+    側の仕様に従う。nichicon_ac_charge_kwh は SolarChargeController が家庭用蓄電池に AC 充電で
+    取り込んだ余剰電力(kWh)で、nichicon_charge_kwh(PV 充電＋AC 充電の合計)の内訳。古い版の
+    metrics-export.sh はこのキーを返さないため、キー欠落も欠測(null)として扱う。
     本スクリプトは status="MISSING" の日のみ除外し、"COMPLETE"/"FINAL"/"PARTIAL"/未指定は
     採用する — 値を持たない日を勝手に切り捨てない）
   - --meta-export PATH   metrics-export.sh <id> meta の出力(JSONオブジェクト)をそのまま
@@ -77,6 +80,7 @@ MONTHLY_SUM_KEYS = (
     "buy_kwh",
     "sell_kwh",
     "nichicon_charge_kwh",
+    "nichicon_ac_charge_kwh",
     "ecoflow_charge_kwh",
     "self_consumption_shift_kwh",
 )
@@ -133,6 +137,7 @@ def build_daily_rows(daily_export: list[dict], tariff: dict) -> list[dict]:
                 "buy_kwh": record["buy_kwh"],
                 "sell_kwh": sell,
                 "nichicon_charge_kwh": nichicon,
+                "nichicon_ac_charge_kwh": record.get("nichicon_ac_charge_kwh"),
                 "ecoflow_charge_kwh": ecoflow,
                 "self_consumption_shift_kwh": self_consumption_shift,
                 "saving_yen": saving_yen,

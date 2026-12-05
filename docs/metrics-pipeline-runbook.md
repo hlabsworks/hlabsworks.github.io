@@ -320,6 +320,22 @@ homelab 側に `/var/lib/blog-metrics/allow-history-once` フラグを
 を該当デプロイの直前に1回だけ手動で置き、`--allow-history-change` を1回だけ適用すること
 （以後は `publish_since` が動かないため再発しない一度限りの移行措置）。
 
+tariff.json 以外の理由（`daily.json` の全行に新キーを足すなど、過去行が変わる配備）でフラグが
+必要なときは、手で `ssh … touch` せず `deploy-homelab.sh --service-user <…> --allow-history-once`
+を使うのが望ましい（tariff.json に変更が無くても同じ経路でフラグを置く）。
+
+**CI 側の帰結（2026-12-04 に発生）**: このフラグが効くのは homelab の `run-daily.sh` だけである。
+サイトの `.github/workflows/hugo.yml` は `solar-metrics-data` の HEAD と HEAD~1 を比べて
+`validate_metrics.py` を独立に実行するため、フラグ付き run の直後の定期ビルドが G9
+（「確定済み日(…)の値が前コミットと異なります」）で1回失敗し、ダッシュボードが1日古いままになる
+（2026-12-03 に `nichicon_ac_charge_kwh` 追加で実際に発生）。選択肢は2つ:
+
+1. フラグ付き `run-daily.sh` が push した後に手動実行する:
+   `gh workflow run hugo.yml -f allow_history_change=true`（org トークンで）。
+2. 何もせず待つ。翌日のビルドでは HEAD~1 にも変更が入っているため自然に直る（1日古いまま）。
+
+`deploy-homelab.sh` はフラグを置くたびにこの注意を表示する。
+
 ### 月次確定の自動化（DDR実装手順S1、任意）
 
 料金体系の骨格（段階単価・賦課金の年度レンジ・売電単価・`meter_read_day`）は引き続き

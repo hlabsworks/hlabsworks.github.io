@@ -42,7 +42,7 @@
     {{- else }}
     <ul class="home-apps-list">
       {{- range $apps }}
-      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.appTagline }}<span class="home-apps-tagline">{{ . }}</span>{{ end }}</li>
       {{- end }}
     </ul>
     {{- end }}

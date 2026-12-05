@@ -21,7 +21,10 @@
 {{- $apps := where .RegularPages "Params.appEntry" true }}
 {{- range $apps }}
 <article class="post-entry">
-  <header class="entry-header">
+  <header class="entry-header{{ if .Params.appIcon }} app-entry-header{{ end }}">
+    {{- with .Params.appIcon }}
+    <img class="app-entry-icon" src="{{ . }}" alt="" width="56" height="56">
+    {{- end }}
     <h2 class="entry-hint-parent">{{ .Title }}</h2>
   </header>
   {{- if (ne (.Param "hideSummary") true) }}

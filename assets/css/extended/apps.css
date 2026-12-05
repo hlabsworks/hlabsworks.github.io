@@ -1,0 +1,93 @@
+/*
+ * /apps/ の一覧(layouts/apps/list.html)と個別アプリページ(content/apps/<slug>.md)向けの
+ * 補助スタイル。assets/css/extended/ 配下は PaperMod が自動連結する(business.css の冒頭参照)。
+ * 色は PaperMod の CSS 変数(--border / --secondary / --code-bg)を使い、ダーク/ライト両対応にする。
+ */
+.app-entry-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75em;
+}
+
+.app-entry-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  flex: 0 0 auto;
+}
+
+.home-apps-tagline {
+  color: var(--secondary, #6c6c6c);
+  margin-left: 0.5em;
+}
+
+/* PaperMod の `.post-content img { margin: 1rem 0 }` 等(詳細度0,1,1)を上書きするため、
+ * 本文内の要素は `.post-content` 付きで定義する。 */
+.post-content .app-hero {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  margin: 0 0 1em;
+}
+
+.post-content .app-hero-icon {
+  width: 96px;
+  height: 96px;
+  margin: 0;
+  border-radius: 20px;
+  flex: 0 0 auto;
+}
+
+.post-content .app-hero-tagline {
+  font-size: 1.2em;
+  font-weight: bold;
+  margin: 0;
+}
+
+.post-content .app-hero-meta {
+  color: var(--secondary, #6c6c6c);
+  margin: 0.2em 0 0;
+}
+
+.post-content .app-store-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6em;
+}
+
+.post-content .app-store-links a {
+  display: inline-block;
+  padding: 0.5em 1em;
+  border: 1px solid var(--border, #ddd);
+  border-radius: 8px;
+  background: var(--code-bg, #f5f5f5);
+  box-shadow: none;
+}
+
+.post-content .app-shots {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1em;
+}
+
+.post-content .app-shots figure {
+  flex: 1 1 150px;
+  max-width: 220px;
+  margin: 0;
+}
+
+.post-content .app-shots img {
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border: 1px solid var(--border, #ddd);
+  border-radius: 12px;
+}
+
+.post-content .app-shots figure > figcaption {
+  text-align: center;
+  font-size: 0.85em;
+  color: var(--secondary, #6c6c6c);
+  margin: 0.4em 0 0;
+}

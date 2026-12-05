@@ -24,7 +24,12 @@
 #   --install-units       rsync 後、リモートで systemd unit を sudo install + daemon-reload
 #                         する（確認プロンプトあり。指定しない場合はrsyncのみでunit配置は
 #                         オーナーが別途行う）
-#   --dry-run             rsync --dry-run のみ行う（--install-units があっても無視する）
+#   --allow-history-once tariff.json に変更が無くても、homelab に allow-history-once
+#                         フラグを置く（次回の run-daily.sh で1回だけ G9(履歴不変性)を
+#                         スキップする。daily.json に新キーを足すなど過去行が変わる配備用。
+#                         サイトCI側のG9は別なので、設定後の案内に従うこと。--dry-run では無視）
+#   --dry-run             rsync --dry-run のみ行う（--install-units / --allow-history-once が
+#                         あっても無視する）
 #   -h, --help            このヘルプを表示
 #
 # 例:
@@ -41,6 +46,7 @@ DEST="/opt/blog-metrics"
 SERVICE_USER=""
 INSTALL_UNITS=false
 DRY_RUN=false
+ALLOW_HISTORY_ONCE=false
 
 usage() {
     grep -E '^#( |$)' "${BASH_SOURCE[0]}" | sed -E 's/^# ?//'
@@ -53,6 +59,7 @@ while [[ $# -gt 0 ]]; do
         --dest) DEST="$2"; shift 2 ;;
         --service-user) SERVICE_USER="$2"; shift 2 ;;
         --install-units) INSTALL_UNITS=true; shift ;;
+        --allow-history-once) ALLOW_HISTORY_ONCE=true; shift ;;
         --dry-run) DRY_RUN=true; shift ;;
         -h|--help) usage 0 ;;
         *) echo "unknown option: $1" >&2; usage 1 ;;
@@ -172,25 +179,46 @@ else
 fi
 
 if [[ "${DRY_RUN}" == true ]]; then
-    echo "deploy-homelab.sh: --dry-run のため systemd unit のインストール・allow-history-onceフラグ設定は行いません"
+    echo "deploy-homelab.sh: --dry-run のため systemd unit のインストール・allow-history-onceフラグ設定（--allow-history-once 指定を含む）は行いません"
     exit 0
 fi
 
 # state dir は systemd StateDirectory=blog-metrics が作る /var/lib/blog-metrics に統一する
 # （blog-metrics.service の ExecStart --state-dir と揃える。QA指摘#5/#6）。
 STATE_DIR="/var/lib/blog-metrics"
+set_allow_history_once_flag() {
+    if [[ -z "${HOST}" ]]; then
+        # ローカル動作確認用(--hostが空)は /var/lib への書き込み権限が無いことが多いため、
+        # 失敗しても警告のみでスクリプト全体は継続する（本番はHOST指定の下のsudo経路を使う）。
+        if mkdir -p "${STATE_DIR}" 2>/dev/null && touch "${STATE_DIR}/allow-history-once" 2>/dev/null; then
+            return 0
+        fi
+        echo "deploy-homelab.sh: ${STATE_DIR} に書き込めないためallow-history-onceフラグ設定をスキップしました（ローカル動作確認用のため許容）" >&2
+        return 1
+    fi
+    ssh -n "${HOST}" "sudo install -d -o '${SERVICE_USER}' '${STATE_DIR}' && sudo -u '${SERVICE_USER}' touch '${STATE_DIR}/allow-history-once'"
+}
+
+print_allow_history_once_reminder() {
+    echo ""
+    echo "【注意】allow-history-once フラグは homelab の run-daily.sh にしか効きません。"
+    echo "  サイトCI(.github/workflows/hugo.yml)は validate_metrics.py の G9 を独立に実行するため、"
+    echo "  フラグ付き run-daily.sh の直後の定期ビルドが G9 で1回失敗し、ダッシュボードが1日古いままになります。"
+    echo "  避けるには、次の run-daily.sh が push した後に CI を手動実行してください"
+    echo "    gh workflow run hugo.yml -f allow_history_change=true   （org トークンで。手順は docs/metrics-pipeline-runbook.md §6）"
+    echo "  実行しない場合も、翌日のビルドで HEAD~1 にも変更が入るため自然に直ります。"
+}
+
 if [[ -n "${OLD_TARIFF_SHA}" && "${OLD_TARIFF_SHA}" != "${NEW_TARIFF_SHA}" ]]; then
     echo ""
     echo "tariff.json の変更を検出したため、次回 run-daily.sh 実行時のみ G9(履歴不変性)を"
     echo "スキップする allow-history-once フラグを設定します"
-    if [[ -z "${HOST}" ]]; then
-        # ローカル動作確認用(--hostが空)は /var/lib への書き込み権限が無いことが多いため、
-        # 失敗しても警告のみでスクリプト全体は継続する（本番はHOST指定の下のsudo経路を使う）。
-        mkdir -p "${STATE_DIR}" 2>/dev/null && touch "${STATE_DIR}/allow-history-once" 2>/dev/null \
-            || echo "deploy-homelab.sh: ${STATE_DIR} に書き込めないためallow-history-onceフラグ設定をスキップしました（ローカル動作確認用のため許容）" >&2
-    else
-        ssh -n "${HOST}" "sudo install -d -o '${SERVICE_USER}' '${STATE_DIR}' && sudo -u '${SERVICE_USER}' touch '${STATE_DIR}/allow-history-once'"
-    fi
+    set_allow_history_once_flag && print_allow_history_once_reminder
+elif [[ "${ALLOW_HISTORY_ONCE}" == true ]]; then
+    echo ""
+    echo "--allow-history-once 指定のため、次回 run-daily.sh 実行時のみ G9(履歴不変性)を"
+    echo "スキップする allow-history-once フラグを設定します"
+    set_allow_history_once_flag && print_allow_history_once_reminder
 fi
 
 if [[ "${INSTALL_UNITS}" != true ]]; then

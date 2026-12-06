@@ -938,6 +938,14 @@ done
 APP_HTML=$(cat "$DEST/apps/intervalian/index.html" 2>/dev/null || true)
 if printf '%s' "$APP_HTML" | /usr/bin/grep -qF 'https://apps.apple.com/jp/app/id6795600024'; then ok; else fail "アプリ(Intervalian): App Store へのリンクが無い"; fi
 if printf '%s' "$APP_HTML" | /usr/bin/grep -qF 'https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian'; then ok; else fail "アプリ(Intervalian): Google Play へのリンクが無い"; fi
+# 事業トップにも両ストアのリンクと訴求点(front matter の appStores / appHighlights)が出ること。
+# ストアのリンクは外部URLのため(c)の内部リンク検査では拾えず、ここで直接検査する。
+HOME_HTML=$(cat "$DEST/index.html" 2>/dev/null || true)
+if printf '%s' "$HOME_HTML" | /usr/bin/grep -qF 'https://apps.apple.com/jp/app/id6795600024'; then ok; else fail "アプリ(Intervalian): 事業トップに App Store へのリンクが無い"; fi
+if printf '%s' "$HOME_HTML" | /usr/bin/grep -qF 'https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian'; then ok; else fail "アプリ(Intervalian): 事業トップに Google Play へのリンクが無い"; fi
+for kw in 'メニューを作れる' '公開カタログ' '心拍ゾーン' '音声ガイド'; do
+  if printf '%s' "$HOME_HTML" | /usr/bin/grep -qF "$kw"; then ok; else fail "アプリ(Intervalian): 事業トップの訴求点に「$kw」が無い"; fi
+done
 if printf '%s' "$APP_HTML" | /usr/bin/grep -qE 'href="?/docs/intervalian/privacy\.html"?'; then ok; else fail "アプリ(Intervalian): プライバシーポリシー(/docs/intervalian/privacy.html)へのリンクが無い"; fi
 printf '%s' "$APP_HTML" > "$T/app-intervalian.html"
 python3 - "$DEST" "$T/app-intervalian.html" <<'PYEOF' > "$T/appimg.out" 2>"$T/appimg.err"

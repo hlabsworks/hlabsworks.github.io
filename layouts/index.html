@@ -40,11 +40,31 @@
     {{- if eq (len $apps) 0 }}
     <p>現在、インターバルタイマーアプリ（Android / iOS 向け）を開発中です。公開後にアプリページでご案内します。</p>
     {{- else }}
-    <ul class="home-apps-list">
-      {{- range $apps }}
-      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.appTagline }}<span class="home-apps-tagline">{{ . }}</span>{{ end }}</li>
+    {{- /* アプリごとの訴求点(appHighlights)・補足(appNote)・ストアリンク(appStores)は
+         アプリ本体ページの front matter から取る(docs/site-structure-runbook.md §4)。
+         どれも省略可で、無いアプリはタイトルと一言だけが並ぶ。 */ -}}
+    {{- range $apps }}
+    <div class="home-app">
+      <h3 class="home-app-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.appTagline }}<span class="home-apps-tagline">{{ . }}</span>{{ end }}</h3>
+      {{- with .Params.appHighlights }}
+      <ol class="home-app-highlights">
+        {{- range . }}
+        <li>{{ . }}</li>
+        {{- end }}
+      </ol>
       {{- end }}
-    </ul>
+      {{- with .Params.appNote }}
+      <p class="home-app-note">{{ . }}</p>
+      {{- end }}
+      {{- with .Params.appStores }}
+      <p class="app-store-links">
+        {{- range . }}
+        <a href="{{ .url }}" rel="noopener">{{ .name }} で見る{{ with .note }}（{{ . }}）{{ end }}</a>
+        {{- end }}
+      </p>
+      {{- end }}
+    </div>
+    {{- end }}
     {{- end }}
     <p><a href="/apps/">アプリ一覧を見る</a></p>
 

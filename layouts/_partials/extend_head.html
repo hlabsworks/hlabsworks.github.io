@@ -9,6 +9,13 @@
      ただしAdSenseの審査ではトップページのコードを確認される場合があり、審査目的で
      一時的に出したいことがあるため、site.Params.business.adsOnBusinessPagesがtrueの間は
      noAdsページでも出す（運営者判断のための単一の設定値。hugo.toml参照）。 */ -}}
+{{- with site.Params.adsense.client -}}
+{{- /* AdSense のサイト所有権確認用 meta タグ。広告タグ(下の adsbygoogle)は noAds ページで
+     止めることがあるが、所有権確認は全ページ共通で維持したいので、client が設定されていれば
+     noAds / adsOnBusinessPages に関わらず常に出す(広告は配信しない、確認専用のタグ)。
+     出典: https://support.google.com/adsense/answer/12171612（取得日 2026-12-07） */ -}}
+<meta name="google-adsense-account" content="{{ . }}">
+{{- end -}}
 {{- $noAds := and (.Param "noAds") (not site.Params.business.adsOnBusinessPages) -}}
 {{- if not $noAds -}}
 {{- with site.Params.adsense.client -}}

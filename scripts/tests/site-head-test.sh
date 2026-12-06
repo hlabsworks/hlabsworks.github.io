@@ -18,7 +18,7 @@ fail() { FAILS=$((FAILS+1)); echo "FAIL: $*"; }
 assert_none_present() { # $1=destdir $2=label
   local label="$2"
   local hits
-  hits=$(/usr/bin/grep -ril "adsbygoogle\|cloudflareinsights\|gtag(" "$1" 2>/dev/null || true)
+  hits=$(/usr/bin/grep -ril "adsbygoogle\|google-adsense-account\|cloudflareinsights\|gtag(" "$1" 2>/dev/null || true)
   if [ -z "$hits" ]; then ok; else fail "$label: 出力されないはずのタグが見つかった: $hits"; fi
 }
 
@@ -27,6 +27,7 @@ assert_all_present() { # $1=file $2=label
   local content
   content=$(cat "$file" 2>/dev/null || true)
   if printf '%s' "$content" | /usr/bin/grep -qF "adsbygoogle"; then ok; else fail "$label: adsbygoogle が見つからない"; fi
+  if printf '%s' "$content" | /usr/bin/grep -qF 'name="google-adsense-account"'; then ok; else fail "$label: google-adsense-account の meta タグが見つからない"; fi
   if printf '%s' "$content" | /usr/bin/grep -qF "cloudflareinsights"; then ok; else fail "$label: cloudflareinsights が見つからない"; fi
   if printf '%s' "$content" | /usr/bin/grep -qF "gtag("; then ok; else fail "$label: gtag( が見つからない"; fi
 }
@@ -38,6 +39,8 @@ assert_no_ads_but_ga() { # $1=file $2=label
   local content
   content=$(cat "$file" 2>/dev/null || true)
   if printf '%s' "$content" | /usr/bin/grep -qF "adsbygoogle"; then fail "$label: noAdsページなのにadsbygoogleが出力されている"; else ok; fi
+  # サイト所有権確認用の meta タグは広告の有無に関わらず全ページに出す（extend_head.html 参照）。
+  if printf '%s' "$content" | /usr/bin/grep -qF 'name="google-adsense-account"'; then ok; else fail "$label: noAdsページでも google-adsense-account の meta タグは出るはず"; fi
   if printf '%s' "$content" | /usr/bin/grep -qF "gtag("; then ok; else fail "$label: gtag( が見つからない"; fi
 }
 

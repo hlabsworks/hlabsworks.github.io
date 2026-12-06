@@ -19,6 +19,27 @@
 .home-apps-tagline {
   color: var(--secondary, #6c6c6c);
   margin-left: 0.5em;
+  font-size: 0.85em;
+  font-weight: normal;
+}
+
+/* 事業トップのアプリ 1 件分(layouts/index.html の .home-app)。 */
+.post-content .home-app {
+  margin: 0 0 1.5em;
+}
+
+.post-content .home-app-title {
+  margin: 0.5em 0 0.4em;
+}
+
+.post-content .home-app-highlights {
+  margin: 0 0 0.6em;
+}
+
+.post-content .home-app-note {
+  color: var(--secondary, #6c6c6c);
+  font-size: 0.9em;
+  margin: 0 0 0.6em;
 }
 
 /* PaperMod の `.post-content img { margin: 1rem 0 }` 等(詳細度0,1,1)を上書きするため、

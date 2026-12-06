@@ -207,7 +207,12 @@ RSS の `<guid>` は記事の絶対URLを使っているため、URL移設で値
 `/contact/` に集約し、`/apps/<slug>/support/` は作っていない。スクリーンショット・アイコンは
 `static/images/apps/<slug>/`（WebP 540x960 と PNG 256x256）に置く。アプリ本体ページの front
 matter は `appEntry: true` に加え、事業トップの一覧に添える一言 `appTagline` と、`/apps/` 一覧の
-カードに出すアイコン `appIcon` を持てる（どちらも省略可）。
+カードに出すアイコン `appIcon` を持てる（どちらも省略可）。事業トップのアプリ欄に出す訴求点は
+`appHighlights`（文字列の配列、訴求の順に並べる）、対応 OS・言語数・料金の補足は `appNote`、
+ストアへのリンクは `appStores`（`name` / `url` / `note` を持つ配列）に書く。いずれも省略可で、
+`layouts/index.html` が無いものを飛ばして描く。Intervalian の訴求の順はオーナー決定どおり
+「自分でメニューを作れる → 公開カタログから取り込める → Bluetooth 心拍計で心拍ゾーン表示 →
+音声ガイド」で、変えるときはアプリページ本文の「できること」の順も合わせる。
 
 コンテンツファイルの置き方: 個別アプリ・privacy・support は
 `content/apps/` 直下にフラットな `.md` ファイルとして置き、`url:` front matter で個別URLを

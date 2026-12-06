@@ -118,6 +118,7 @@ labs/solar/solar-charge-controller/index.html
 labs/tags/index.html
 labs/tags/お知らせ/index.html
 labs/tags/月次実績/index.html
+apps/intervalian/index.html
 ads.txt
 app-ads.txt
 robots.txt
@@ -371,6 +372,12 @@ for page in sorted(dest.rglob("index.html")):
         if target == "":
             target = "/"
         target = urllib.parse.unquote(target)  # タグ名(日本語)がURLエンコードされているため、実ディレクトリ名に戻す
+        if target.startswith("/docs/"):
+            # /docs/ 配下は別リポジトリ(hlabsworks/docs、GitHub Pages のプロジェクトサイト)が
+            # 同じドメインで配信するアプリ向けの文書(プライバシーポリシー・公開メニューカタログ)。
+            # このリポジトリのビルド出力には含まれないため実在検査の対象外にする
+            # (docs/site-structure-runbook.md §4)。
+            continue
         checked += 1
         if target in alias_paths:
             # alias先(旧URL)自体は実在するが、本文からのリンク先としては不正
@@ -916,6 +923,66 @@ if printf '%s' "$APPS_PAGE_FIXTURE" | /usr/bin/grep -qF "appsフィクスチャ�
 else
   ok
 fi
+
+echo "# アプリ(Intervalian): 事業トップ・/apps/ 一覧に /apps/intervalian/ への導線があり、アプリページにストア・プライバシーポリシーのリンクと画像が揃っていること"
+# content/apps/intervalian.md(appEntry: true)が事業トップ(layouts/index.html)と /apps/ 一覧
+# (layouts/apps/list.html)の両方に並ぶこと。ストアのリンクは外部URLのため(c)の内部リンク検査の
+# 対象外、プライバシーポリシー(/docs/配下、別リポジトリ配信)も対象外なので、ここで文字列として
+# 確認する。<img src>は(c)が見ないため、アプリページの画像の実在もここで確認する。
+# 事業トップは .RelPermalink(/apps/intervalian/)、/apps/ 一覧は PaperMod 既定の .Permalink
+# (https://hlabsworks.com/apps/intervalian/)でリンクするため、ドメインの有無を問わない。
+for rel in index.html apps/index.html; do
+  html=$(cat "$DEST/$rel" 2>/dev/null || true)
+  if printf '%s' "$html" | /usr/bin/grep -qE 'href="?(https://hlabsworks\.com)?/apps/intervalian/"?'; then ok; else fail "アプリ(Intervalian): $rel に /apps/intervalian/ へのリンクが無い"; fi
+done
+APP_HTML=$(cat "$DEST/apps/intervalian/index.html" 2>/dev/null || true)
+if printf '%s' "$APP_HTML" | /usr/bin/grep -qF 'https://apps.apple.com/jp/app/id6795600024'; then ok; else fail "アプリ(Intervalian): App Store へのリンクが無い"; fi
+if printf '%s' "$APP_HTML" | /usr/bin/grep -qF 'https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian'; then ok; else fail "アプリ(Intervalian): Google Play へのリンクが無い"; fi
+if printf '%s' "$APP_HTML" | /usr/bin/grep -qE 'href="?/docs/intervalian/privacy\.html"?'; then ok; else fail "アプリ(Intervalian): プライバシーポリシー(/docs/intervalian/privacy.html)へのリンクが無い"; fi
+printf '%s' "$APP_HTML" > "$T/app-intervalian.html"
+python3 - "$DEST" "$T/app-intervalian.html" <<'PYEOF' > "$T/appimg.out" 2>"$T/appimg.err"
+import re
+import sys
+import pathlib
+
+dest = pathlib.Path(sys.argv[1])
+text = pathlib.Path(sys.argv[2]).read_text(encoding="utf-8")
+# --minify後は属性値の引用符が省略されうる(src=/images/...)ため両対応する。
+img_src_re = re.compile(r'<img\b[^>]*?\bsrc=(?:"([^"]*)"|\'([^\']*)\'|([^\s>]+))', re.IGNORECASE | re.DOTALL)
+checked = 0
+missing = []
+for m in img_src_re.finditer(text):
+    src = m.group(1) if m.group(1) is not None else (m.group(2) if m.group(2) is not None else m.group(3))
+    if not src.startswith("/"):
+        continue
+    checked += 1
+    if not (dest / src.lstrip("/")).is_file():
+        missing.append(src)
+for s in missing:
+    print(f"FAIL:{s}")
+print(f"SUMMARY:{checked}:{len(missing)}")
+PYEOF
+APPIMG_RC=$?
+if [ "$APPIMG_RC" = 0 ]; then ok; else fail "アプリ(Intervalian): 画像検査のPythonが異常終了した(rc=$APPIMG_RC): $(cat "$T/appimg.err")"; fi
+SAW_APPIMG_SUMMARY=0
+while IFS= read -r line; do
+  case "$line" in
+    FAIL:*) fail "アプリ(Intervalian): 画像が出力に無い: ${line#FAIL:}" ;;
+    SUMMARY:*)
+      SAW_APPIMG_SUMMARY=1
+      rest="${line#SUMMARY:}"
+      appimg_checked_n="${rest%%:*}"; appimg_missing_n="${rest#*:}"
+      echo "  アプリ画像検査対象: ${appimg_checked_n} 件、無い画像: ${appimg_missing_n} 件"
+      # アイコン + スクリーンショット4枚の計5件以上を期待する。0件は<img>抽出漏れの疑い。
+      if [ "$appimg_checked_n" -lt 5 ]; then
+        fail "アプリ(Intervalian): 画像検査対象が5件未満(${appimg_checked_n}件)。<img src>の抽出漏れの疑い"
+      elif [ "$appimg_missing_n" = "0" ]; then
+        ok
+      fi
+      ;;
+  esac
+done < "$T/appimg.out"
+if [ "$SAW_APPIMG_SUMMARY" = 1 ]; then ok; else fail "アプリ(Intervalian): 画像検査のSUMMARY行が出力されなかった"; fi
 
 echo "# 前後リンク: 記事の前後リンク(paginav)が同一テーマ内に閉じ、記事以外のページ(Labsについて等)や他テーマを含まないこと"
 # PaperMod既定の前後リンクは.Type(ルートセクション名)だけで絞るため、

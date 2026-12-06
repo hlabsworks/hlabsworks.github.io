@@ -187,15 +187,27 @@ RSS の `<guid>` は記事の絶対URLを使っているため、URL移設で値
 返ることを確認する。`*/page/*` のような前方一致・contains 的なパターンで設定してしまうと
 この2つが誤って `/` に転送されてしまうため、この確認は §3 冒頭の設定ミス検出を兼ねる。
 
-## 4. アプリ URL 規約（Phase 2 で `/apps/` を新設済み。個別アプリは今後追加）
+## 4. アプリ URL 規約（Phase 2 で `/apps/` を新設済み。2026-12-05 に Intervalian を追加）
 
-`/apps/`（アプリ一覧）は Phase 2 で新設済み。個別アプリを追加する際は以下の規約に従う
-（アプリ自体は本ドキュメント作成時点では未公開のため、個別URLは将来のための予約）:
+`/apps/`（アプリ一覧）は Phase 2 で新設済み。個別アプリを追加する際は以下の規約に従う:
 
 - アプリ一覧: `/apps/`
 - 個別アプリ: `/apps/<slug>/`
 - 個別アプリのプライバシーポリシー: `/apps/<slug>/privacy/`
 - 個別アプリのサポート: `/apps/<slug>/support/`
+
+**Intervalian（`content/apps/intervalian.md`、`/apps/intervalian/`、2026-12-05 追加）**:
+プライバシーポリシーは上記の予約 URL ではなく、ストアに登録済みの
+`/docs/intervalian/privacy.html`（英語は `privacy-en.html`）に置いてある。`/docs/` 配下は
+別リポジトリ（hlabsworks/docs、GitHub Pages のプロジェクトサイト）が同じドメインで配信する
+アプリ向けの文書（プライバシーポリシー・公開メニューカタログ）で、このリポジトリのビルド出力には
+含まれない。そのため `scripts/tests/site-structure-test.sh` の内部リンク検査(c)は `/docs/`
+で始まるリンクを実在検査の対象外にしている（`/docs/` 配下のリンク先の実在は、公開前に
+`curl -sI https://hlabsworks.com/docs/intervalian/privacy.html` 等で確認する）。サポート窓口は
+`/contact/` に集約し、`/apps/<slug>/support/` は作っていない。スクリーンショット・アイコンは
+`static/images/apps/<slug>/`（WebP 540x960 と PNG 256x256）に置く。アプリ本体ページの front
+matter は `appEntry: true` に加え、事業トップの一覧に添える一言 `appTagline` と、`/apps/` 一覧の
+カードに出すアイコン `appIcon` を持てる（どちらも省略可）。
 
 コンテンツファイルの置き方: 個別アプリ・privacy・support は
 `content/apps/` 直下にフラットな `.md` ファイルとして置き、`url:` front matter で個別URLを

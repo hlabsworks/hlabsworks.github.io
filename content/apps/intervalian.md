@@ -1,0 +1,96 @@
+---
+title: "Intervalian"
+appEntry: true
+appTagline: "メニューを自分で作れるインターバルタイマー"
+appIcon: "/images/apps/intervalian/icon.png"
+summary: "メニューを自分で作れるインターバルタイマー。筋トレ・HIIT から「集中 25 分・休憩 5 分」の勉強まで。公開メニューの取り込み、心拍ゾーンの色表示、音声ガイドに対応。Android / iOS 向け"
+images: ["/images/apps/intervalian/icon.png"]
+showtoc: false
+ShowReadingTime: false
+ShowShareButtons: false
+---
+
+<div class="app-hero">
+  <img class="app-hero-icon" src="/images/apps/intervalian/icon.png" alt="Intervalian のアプリアイコン" width="96" height="96">
+  <div class="app-hero-text">
+    <p class="app-hero-tagline">メニューを自分で作れるインターバルタイマー</p>
+    <p class="app-hero-meta">Android / iOS 向け · 無料（プレミアムあり）</p>
+  </div>
+</div>
+
+<p class="app-store-links">
+  <a href="https://apps.apple.com/jp/app/id6795600024" rel="noopener">App Store で見る</a>
+  <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian" rel="noopener">Google Play で見る</a>
+</p>
+
+**Intervalian**（インターバリアン）は、アクションと休憩を秒単位で組み合わせて、自分だけのメニューを作れるインターバルタイマーです。筋トレや HIIT はもちろん、「集中 25 分・休憩 5 分」の勉強（ポモドーロ）や、時間を区切って進めたい家事にも使えます。できあいの公開メニューを取り込めばすぐに始められ、音声ガイドと心拍ゾーンの表示が、画面を見ずに続けることを助けます。
+
+## できること
+
+### 1. 自分でメニューを作れる（勉強にも）
+
+アクションと休憩を自由に並べ、それぞれの時間を秒単位で設定できます。セットの繰り返しにも対応しているので、「40 秒全力・20 秒休憩を 8 本」のようなトレーニングも、「集中 25 分・休憩 5 分を 4 回」のような勉強の区切りも、同じ手順で作れます。
+
+### 2. 公開メニューを取り込んですぐ開始
+
+H Labs Works が公開しているメニューカタログから、トレーニングや勉強のメニューをそのまま取り込めます。複数のメニューをまとめたルーティンは、中身をツリー表示で実行順に確認してから取り込めます。カタログは順次拡充しています。
+
+### 3. 心拍計をつなぐと心拍ゾーンを色で表示
+
+Bluetooth の心拍計（胸ベルト、または標準の Bluetooth LE で心拍を送信できるスポーツウォッチ）をつなぐと、実行中の画面上部に心拍数と心拍ゾーンを色分けで表示します。脂肪燃焼ゾーンにいるか、追い込みすぎていないかが、ひと目で分かります。音声ガイドをオンにしていれば、ゾーンが変わったときに読み上げます。
+
+ウォッチ側で心拍の送信（心拍転送）をオンにする必要があります。Apple Watch と Galaxy Watch は専用アプリが必要なため対象外です。
+
+### 4. 音声ガイドで画面を見ずに進められる
+
+各ステップの開始を名前つきで読み上げます。バックグラウンドでも画面ロック中でも動作するので、スマートフォンをポケットに入れたまま、机に伏せたままでも進められます。
+
+### 5. そのほかの機能
+
+- **ルーティン**: 複数のメニューを連続実行。準備運動からクールダウンまで 1 タップで
+- **ポーズ図**: ステップに運動の棒人間イラストを表示。一部は動きで見せます
+- **履歴**: 実行の記録を自動保存
+- **ダークテーマ・20 言語対応**
+
+## 画面
+
+<div class="app-shots">
+  <figure>
+    <img src="/images/apps/intervalian/01_editor.webp" alt="メニュー編集画面。「集中して勉強 25:00」と「休憩 5:00」の 2 つのステップが並んでいる" loading="lazy" width="540" height="960">
+    <figcaption>自分で作れるから、勉強にも</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/apps/intervalian/02_catalog.webp" alt="カタログ画面。自転車向けのメニューがタグ付きで一覧表示されている" loading="lazy" width="540" height="960">
+    <figcaption>公開メニューを取り込んですぐ開始</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/apps/intervalian/03_heart_rate.webp" alt="実行画面。上部に心拍数 118 とゾーン Z2 脂肪燃焼が表示されている" loading="lazy" width="540" height="960">
+    <figcaption>脂肪燃焼ゾーンを色でひと目で</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/apps/intervalian/04_routine.webp" alt="ルーティン実行画面。メニュー 1 / 4 と次のステップ名が表示されている" loading="lazy" width="540" height="960">
+    <figcaption>準備運動からクールダウンまで連続で</figcaption>
+  </figure>
+</div>
+
+## 料金
+
+- **無料**: 広告が表示されます。実行にはポイントを使い、ポイントは時間で自然に回復するほか、短い動画を見るとすぐにチャージできます
+- **プレミアム（買い切り）**: 広告なし、実行無制限、保存できるメニュー数も無制限
+
+## プライバシー
+
+- 作成したメニュー・履歴・設定は、すべて端末内にのみ保存されます
+- 心拍数は表示と読み上げにだけ使い、保存も送信もしません
+- アカウント登録は不要です
+
+詳しくは [Intervalian プライバシーポリシー](/docs/intervalian/privacy.html) をご覧ください（[English](/docs/intervalian/privacy-en.html)）。
+
+## ダウンロード
+
+- [App Store](https://apps.apple.com/jp/app/id6795600024)（iPhone / iPad）
+- [Google Play](https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian)（Android）
+
+## サポート
+
+アプリについてのご質問・不具合のご報告は、[お問い合わせページ](/contact/) からご連絡ください。

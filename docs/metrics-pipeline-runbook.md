@@ -129,6 +129,12 @@ Host solarchgctl-metrics
     IdentitiesOnly yes
 ```
 
+`HostName` には mDNS 名（`xxx.local`）ではなく **固定 IP** を書く。制御機は毎週の定期メンテで
+再起動し、その際に avahi が mDNS の名前衝突を検出すると `-2`/`-3` の接尾辞付きで登録し直す
+ことがあり、`.local` 名での解決が次の再起動まで失敗する（2026-12-05 19:20 の再起動後に
+`SOLARCHGCTL-3.local` となり、12/5 19:30 と 12/6 07:30 の run-daily.sh が
+`Could not resolve hostname` で連続失敗。制御機の IPv4 は手動固定なので IP 直指定で問題ない）。
+
 solarchgctl 側の `~/.ssh/authorized_keys` に、**この鍵で `metrics-export.sh --from-ssh`
 以外を実行できず、かつ homelab 以外からの接続を拒否するよう** `from=` と forced-command
 付きで追記する（鍵が漏洩しても集計値取得以外に使えず、他ホストから使い回すこともできない

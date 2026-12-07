@@ -75,7 +75,10 @@ AdSense の審査は独自コンテンツの量・質を見る。2026-09-26 時�
 2. サイト所有権確認: AdSense が提示する確認用 `<script>` タグは、
    `hugo.toml` の `[params.adsense]` `client` に発行された `ca-pub-XXXXXXXXXXXXXXXX` を
    設定すれば、`extend_head.html` が出力する自動広告タグで同じ確認要件を満たせる
-   （確認用に別のタグを追加する必要はない）。
+   （確認用に別のタグを追加する必要はない）。加えて `extend_head.html` は所有権確認専用の
+   `<meta name="google-adsense-account" content="ca-pub-…">` を、`noAds` /
+   `adsOnBusinessPages` に関わらず本番ビルドの全ページに出す（2026-12-07 追加。広告タグを
+   事業ページで止めた後も、AdSense の「メタタグ」方式で所有権確認が維持される）。
    **前提**: この確認方法はトップページ（`/`）等の事業ページで広告タグが出力されていること
    （§3-3の `adsOnBusinessPages` が `true`）が前提。`false` にしている間は事業ページに
    広告タグが出ないため、サイト所有権確認にトップページを使う場合は事前に `true` であることを
@@ -107,7 +110,10 @@ AdSense の審査は独自コンテンツの量・質を見る。2026-09-26 時�
 「`adsOnBusinessPages` が `false` になったときに広告を止める」ためのフラグであり、単独では
 広告出力の有無を決めない。
 
-- **現状（2026-09-28確認）**: hlabsworks.com は AdSense 未承認（審査リクエスト前または審査待ち）。
+- **現状（2026-12-07確認）**: AdSense 管理画面の「サイト」で hlabsworks.com は登録済み・
+  承認状況「要審査」。「サイトの所有権を確認」は完了（方法: AdSense コードスニペット）、
+  残りはオーナーが「審査をリクエスト」を押す段階。ads.txt のステータスは「不明」（配信は
+  `https://hlabsworks.com/ads.txt` で 200、AdSense 側の取得待ち）。
   `adsOnBusinessPages` の既定値は `true`（審査対応のため事業ページにも広告コードを出す）
 - **AdSense 承認後**: `hugo.toml` の `adsOnBusinessPages` を `false` に変更し、main に push する
   （事業ページ（`/`, `/about/`, `/contact/`, `/privacy-policy/`, `/apps/` 配下）には広告を

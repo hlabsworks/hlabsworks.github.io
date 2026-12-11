@@ -119,6 +119,9 @@ labs/tags/index.html
 labs/tags/お知らせ/index.html
 labs/tags/月次実績/index.html
 apps/intervalian/index.html
+apps/intervalian/guides/tabata/index.html
+apps/intervalian/guides/hiit-40-20/index.html
+apps/intervalian/guides/pomodoro/index.html
 ads.txt
 app-ads.txt
 robots.txt
@@ -991,6 +994,49 @@ while IFS= read -r line; do
   esac
 done < "$T/appimg.out"
 if [ "$SAW_APPIMG_SUMMARY" = 1 ]; then ok; else fail "アプリ(Intervalian): 画像検査のSUMMARY行が出力されなかった"; fi
+
+echo "# アプリ(Intervalian)のやり方ページ: 開発元の明記・ストアのリンク・出典・アプリページとの相互リンクが揃い、一覧やRSSに混入しないこと"
+# content/apps/intervalian-guide-*.md(url: /apps/intervalian/guides/<slug>/、appEntry なし)。
+# 開発元が自分のアプリを紹介するページなので、開発元が書いたことの明記を必須にする
+# (景品表示法のステマ告示、2023-10-01 施行。事業者の表示だと読む人に分かるようにする)。
+# 出典は外部URLで(c)の内部リンク検査の対象外のため、ここで文字列として確認する。
+GUIDE_APP_HTML=$(cat "$DEST/apps/intervalian/index.html" 2>/dev/null || true)
+GUIDE_APPS_LIST_HTML=$(cat "$DEST/apps/index.html" 2>/dev/null || true)
+GUIDE_HOME_HTML=$(cat "$DEST/index.html" 2>/dev/null || true)
+GUIDE_HOME_RSS=$(cat "$DEST/index.xml" 2>/dev/null || true)
+while IFS='|' read -r slug source; do
+  [ -z "$slug" ] && continue
+  ghtml=$(cat "$DEST/apps/intervalian/guides/$slug/index.html" 2>/dev/null || true)
+  if printf '%s' "$ghtml" | /usr/bin/grep -qF 'Intervalian の開発元である H Labs Works が書いています'; then ok; else fail "やり方ページ($slug): 開発元が書いたことの明記が無い"; fi
+  # 明記は本文の冒頭(最初の見出し <h2 より前)に置く。末尾に移すと、読む人が広告だと気づく前に
+  # 本文を読み終えてしまう。
+  gbody="${ghtml#*post-content}"
+  ghead="${gbody%%<h2*}"
+  if [ "$gbody" != "$ghtml" ] && [ "$ghead" != "$gbody" ] && printf '%s' "$ghead" | /usr/bin/grep -qF 'Intervalian の開発元である H Labs Works が書いています'; then ok; else fail "やり方ページ($slug): 開発元の明記が本文の冒頭(最初の見出しより前)に無い"; fi
+  if printf '%s' "$ghtml" | /usr/bin/grep -qF 'https://apps.apple.com/jp/app/id6795600024'; then ok; else fail "やり方ページ($slug): App Store へのリンクが無い"; fi
+  if printf '%s' "$ghtml" | /usr/bin/grep -qF 'https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian'; then ok; else fail "やり方ページ($slug): Google Play へのリンクが無い"; fi
+  if printf '%s' "$ghtml" | /usr/bin/grep -qE 'href="?/apps/intervalian/"?[ >]'; then ok; else fail "やり方ページ($slug): アプリページ(/apps/intervalian/)へのリンクが無い"; fi
+  if printf '%s' "$ghtml" | /usr/bin/grep -qF "$source"; then ok; else fail "やり方ページ($slug): 出典のURL($source)が無い"; fi
+  if printf '%s' "$GUIDE_APP_HTML" | /usr/bin/grep -qE "href=\"?/apps/intervalian/guides/$slug/\"?[ >]"; then ok; else fail "やり方ページ($slug): アプリページから /apps/intervalian/guides/$slug/ へのリンクが無い"; fi
+  for other in tabata hiit-40-20 pomodoro; do
+    [ "$other" = "$slug" ] && continue
+    if printf '%s' "$ghtml" | /usr/bin/grep -qE "href=\"?/apps/intervalian/guides/$other/\"?[ >]"; then ok; else fail "やり方ページ($slug): ほかのやり方ページ($other)へのリンクが無い"; fi
+  done
+done <<'GUIDES'
+tabata|https://pubmed.ncbi.nlm.nih.gov/8897392/
+hiit-40-20|https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/undou/index.html
+pomodoro|https://www.pomodorotechnique.com/
+GUIDES
+# やり方ページは appEntry を持たないので、アプリ一覧(事業トップ・/apps/)にアプリとして並ばず、
+# tags を持たないので事業トップのRSSにも入らない。
+if printf '%s' "$GUIDE_APPS_LIST_HTML" | /usr/bin/grep -qF '/apps/intervalian/guides/'; then fail "やり方ページ: /apps/ 一覧にやり方ページが混入している"; else ok; fi
+if printf '%s' "$GUIDE_HOME_HTML" | /usr/bin/grep -qF '/apps/intervalian/guides/'; then fail "やり方ページ: 事業トップにやり方ページが混入している"; else ok; fi
+if printf '%s' "$GUIDE_HOME_RSS" | /usr/bin/grep -qF '/apps/intervalian/guides/'; then fail "やり方ページ: 事業トップのRSSにやり方ページが混入している"; else ok; fi
+# /apps/ のRSS(/apps/ ページの <link rel=alternate> から案内される)にも入れない(hiddenInRss: true)。
+# 空振り防止に、同じRSSにアプリ本体(/apps/intervalian/)が入っていることも確かめる。
+GUIDE_APPS_RSS=$(cat "$DEST/apps/index.xml" 2>/dev/null || true)
+if printf '%s' "$GUIDE_APPS_RSS" | /usr/bin/grep -qF '/apps/intervalian/</link>'; then ok; else fail "やり方ページ: /apps/ のRSSにアプリ本体(/apps/intervalian/)が無い(検査が空振りしている疑い)"; fi
+if printf '%s' "$GUIDE_APPS_RSS" | /usr/bin/grep -qF '/apps/intervalian/guides/'; then fail "やり方ページ: /apps/ のRSSにやり方ページが混入している"; else ok; fi
 
 echo "# 前後リンク: 記事の前後リンク(paginav)が同一テーマ内に閉じ、記事以外のページ(Labsについて等)や他テーマを含まないこと"
 # PaperMod既定の前後リンクは.Type(ルートセクション名)だけで絞るため、

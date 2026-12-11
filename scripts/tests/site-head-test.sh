@@ -129,5 +129,13 @@ RC=$?
 if [ "$RC" = 0 ]; then ok; else fail "3 hugo build failed: $(cat "$T/hugo3.log")"; fi
 assert_none_present "$DEST3" "3"
 
+echo "# 4. ファビコン: head が参照する 5 ファイル(PaperMod の既定パス)がビルド出力に実在する"
+# PaperMod の head.html は site.Params.assets.* 未設定時に favicon.ico などの既定パスを
+# 無条件で出力するため、static/ に無いとブラウザが 404 を取りに行く。
+for f in favicon.ico favicon-16x16.png favicon-32x32.png apple-touch-icon.png safari-pinned-tab.svg; do
+  if [ -s "$DEST1/$f" ]; then ok; else fail "4: $f がビルド出力に無い"; fi
+  if /usr/bin/grep -qF "/$f" "$DEST1/index.html"; then ok; else fail "4: index.html の head に /$f の参照が無い"; fi
+done
+
 echo "passed=$PASSES failed=$FAILS"
 [ "$FAILS" = 0 ]

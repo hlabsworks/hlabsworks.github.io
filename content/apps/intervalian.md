@@ -65,6 +65,14 @@ Bluetooth の心拍計（胸ベルト、または標準の Bluetooth LE で心�
 - **履歴**: 実行の記録を自動保存
 - **ダークテーマ・19 言語対応**
 
+## やり方ページ
+
+代表的な使い方を、設定の手順つきで説明しています。
+
+- [タバタ式トレーニングのやり方とタイマーの設定（20 秒・10 秒 × 8）](/apps/intervalian/guides/tabata/)
+- [HIIT のタイマーの設定（運動 40 秒・休憩 20 秒）](/apps/intervalian/guides/hiit-40-20/)
+- [ポモドーロ・テクニックのやり方とタイマーの設定（25 分・5 分）](/apps/intervalian/guides/pomodoro/)
+
 ## 画面
 
 <div class="app-shots">

@@ -98,7 +98,7 @@ hugo --quiet -e production --config "hugo.toml,$OVERRIDE" --destination "$DEST2"
 RC=$?
 if [ "$RC" = 0 ]; then ok; else fail "2 hugo build failed: $(cat "$T/hugo2.log")"; fi
 assert_all_present "$DEST2/labs/solar/index.html" "2-labs"
-assert_all_present "$DEST2/labs/solar/2026/hello/index.html" "2-labs-post"
+assert_all_present "$DEST2/labs/solar/2026/cloudy-september-portable-batteries/index.html" "2-labs-post"
 assert_all_present "$DEST2/labs/tags/index.html" "2-labs-tags"
 for rel in index.html about/index.html apps/index.html contact/index.html privacy-policy/index.html; do
   assert_all_present "$DEST2/$rel" "2-${rel}(adsOnBusinessPages既定true)"
@@ -136,6 +136,49 @@ for f in favicon.ico favicon-16x16.png favicon-32x32.png apple-touch-icon.png sa
   if [ -s "$DEST1/$f" ]; then ok; else fail "4: $f がビルド出力に無い"; fi
   if /usr/bin/grep -qF "/$f" "$DEST1/index.html"; then ok; else fail "4: index.html の head に /$f の参照が無い"; fi
 done
+
+echo "# 5. robots メタ: タグ一覧・タグ個別ページは本番ビルドで noindex, follow、記事・事業ページは index, follow"
+# 本文がほぼ空のタグページを検索対象から外す。ただしサイト内ナビゲーション用にページ自体は残し、リンクは
+# たどらせる(follow)。テーマの head.html は robotsNoIndex のとき noindex, nofollow を出すため、
+# layouts/_partials/head.html の上書きで出し分ける。name= の引用符は minify の有無どちらでも一致させる。
+robots_meta() { # $1=file → content 属性の値だけを出力
+  /usr/bin/grep -oE '<meta name="?robots"? content="[^"]*"' "$1" 2>/dev/null | /usr/bin/sed -E 's/.*content="([^"]*)"/\1/' | head -n 1
+}
+ROBOTS_NOINDEX_PAGES='labs/tags/index.html
+labs/tags/ポータブル電源/index.html
+labs/tags/運用/index.html'
+while IFS= read -r rel; do
+  [ -z "$rel" ] && continue
+  actual=$(robots_meta "$DEST2/$rel")
+  if [ "$actual" = "noindex, follow" ]; then ok; else fail "5: $rel の robots メタが noindex, follow でない（実際: ${actual:-なし}）"; fi
+done <<< "$ROBOTS_NOINDEX_PAGES"
+ROBOTS_INDEX_PAGES='index.html
+about/index.html
+apps/index.html
+apps/intervalian/index.html
+contact/index.html
+privacy-policy/index.html
+labs/index.html
+labs/about/index.html
+labs/solar/index.html
+labs/solar/2026/cloudy-september-portable-batteries/index.html
+labs/solar/2026/portable-battery-usable-capacity/index.html
+labs/solar/metrics/index.html
+labs/solar/solar-charge-controller/index.html'
+while IFS= read -r rel; do
+  [ -z "$rel" ] && continue
+  actual=$(robots_meta "$DEST2/$rel")
+  if [ "$actual" = "index, follow" ]; then ok; else fail "5: $rel の robots メタが index, follow でない（実際: ${actual:-なし}）"; fi
+done <<< "$ROBOTS_INDEX_PAGES"
+# タグページ以外に noindex が紛れ込んでいないこと（出力全体を横断検査）。aliases の転送用ページは
+# Hugo の版によって内蔵テンプレートが noindex を出すことがあるため対象外にする。
+NOINDEX_OUTSIDE_TAGS=$(/usr/bin/grep -rlE '<meta name="?robots"? content="noindex' "$DEST2" 2>/dev/null | /usr/bin/grep -v "^$DEST2/labs/tags/" | while IFS= read -r f; do /usr/bin/grep -qE 'http-equiv="?refresh' "$f" || echo "$f"; done || true)
+if [ -z "$NOINDEX_OUTSIDE_TAGS" ]; then ok; else fail "5: タグページ以外に noindex が出力されている: $NOINDEX_OUTSIDE_TAGS"; fi
+# development ビルドでは従来どおり全ページ noindex, nofollow（テーマの挙動を変えない）。
+actual=$(robots_meta "$DEST3/labs/tags/index.html")
+if [ "$actual" = "noindex, nofollow" ]; then ok; else fail "5: development ビルドのタグ一覧の robots メタが noindex, nofollow でない（実際: ${actual:-なし}）"; fi
+actual=$(robots_meta "$DEST3/labs/solar/index.html")
+if [ "$actual" = "noindex, nofollow" ]; then ok; else fail "5: development ビルドの /labs/solar/ の robots メタが noindex, nofollow でない（実際: ${actual:-なし}）"; fi
 
 echo "passed=$PASSES failed=$FAILS"
 [ "$FAILS" = 0 ]

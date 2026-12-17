@@ -11,7 +11,7 @@ hlabsworks.com に GA4・Cloudflare Web Analytics・Google AdSense を「ID を�
 実装箇所:
 - GA4: `hugo.toml` の `[services.googleAnalytics]` `ID`（Hugo 内蔵の
   `google_analytics.html` テンプレートが本番ビルドでのみ出力する。テーマの
-  `themes/PaperMod/layouts/_partials/head.html` が `hugo.IsProduction` 判定の内側で呼ぶ）
+  `head.html` を上書きした `layouts/_partials/head.html` が `hugo.IsProduction` 判定の内側で呼ぶ）
 - Cloudflare Web Analytics / AdSense: `hugo.toml` の `[params.cloudflareAnalytics]` `token` /
   `[params.adsense]` `client`。`layouts/_partials/extend_head.html`（このリポジトリ側の
   上書き partial）が同じ本番判定（`hugo.IsProduction | or (eq site.Params.env "production")`）
@@ -134,6 +134,31 @@ H Labs Works のアプリ（Intervalian・EcoLoop 等）の AdMob 販売者確�
   （`hlabsworks.github.io` は別ドメインへの 301 になるため、そこを登録すると確認できない可能性がある）
 - 発行者 ID を変えるときは `ads.txt` と `app-ads.txt` を同時に直す。
   `scripts/tests/site-structure-test.sh` が両者の行の一致を検証する
+
+### 3-5. 本文の薄いページを検索対象から外す設定（2026-12-18）
+
+2026-12-16 時点の sitemap の公開 URL 39 件のうち 14 件がタグ一覧（`/labs/tags/`）・タグ個別ページ
+（`/labs/tags/<tag>/`）で本文がほぼ空（83〜955 文字）、さらに `/labs/solar/2026/hello/` は
+「公開予定」を並べただけの開設告知（本文約 440 文字）だった。
+記事本文は変えず、これらの薄いページを検索対象から外した:
+
+- **タグページ**: `content/tags/_index.md` の front matter で `robots: "noindex, follow"` と
+  `sitemap.disable: true` を設定し、`cascade` で個別タグページにも継承する。
+  `layouts/_partials/head.html`（テーマの `head.html` の上書き。差分は robots メタの出し分け
+  だけ）が本番ビルドで `Params.robots` の値をそのまま `<meta name="robots">` に出す
+  （テーマ本来の `robotsNoIndex` は `noindex, nofollow` しか出せないため、リンクをたどらせる
+  `follow` にできない）。sitemap からの除外は Hugo 内蔵の sitemap テンプレートが
+  `.Sitemap.Disable` を見る仕組みをそのまま使う。ページ自体はサイト内ナビゲーション用に
+  残す（個別タグページへのリンクは記事ページの tags 欄から張られている）
+- **開設告知 `hello`**: `content/labs/solar/2026/hello.md` を `draft: true` にして非公開にした。
+  draft のページは `aliases`（`/posts/2026/hello/`）のリダイレクトページも生成されない
+- **回帰テスト**: `scripts/tests/site-head-test.sh`（§5: タグページが `noindex, follow`、
+  記事・事業ページが `index, follow`、development ビルドは従来どおり全ページ
+  `noindex, nofollow`）、`scripts/tests/site-structure-test.sh`（sitemap にタグページ・hello が
+  含まれず記事・事業ページは残ること、hello と旧URLが出力に無いこと）、
+  `scripts/tests/no-draft-leak-test.sh`（`--buildFuture` でも hello が出ないこと）
+- 本番反映後に、`/sitemap.xml` にタグページと hello が無いこと、
+  `/labs/tags/` の `<meta name="robots">` が `noindex, follow` であることを curl で確認する
 
 ## 4. ロールバック
 

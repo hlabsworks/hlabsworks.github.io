@@ -8,7 +8,7 @@ appHighlights:
   - "公開カタログからメニューやルーティンを取り込める（勉強系・脂肪燃焼メニューあり）"
   - "Bluetooth 心拍計をつなぐと、心拍数と心拍ゾーン（脂肪燃焼ゾーンなど）を表示"
   - "音声ガイドがステップ名とカウントダウンを読み上げ、再生中の音楽は自動で小さく"
-appNote: "iOS / Android · 19 言語対応 · 無料（広告あり）· プレミアム（買い切り）で広告なし"
+appNote: "iOS / Android · 18 言語対応 · 無料（広告あり）· プレミアム（買い切り）で広告なし"
 appStores:
   - name: "App Store"
     url: "https://apps.apple.com/jp/app/id6795600024"
@@ -27,7 +27,7 @@ ShowShareButtons: false
   <img class="app-hero-icon" src="/images/apps/intervalian/icon.png" alt="Intervalian のアプリアイコン" width="96" height="96">
   <div class="app-hero-text">
     <p class="app-hero-tagline">メニューを自分で作れるインターバルタイマー</p>
-    <p class="app-hero-meta">iOS / Android 向け · 19 言語対応 · 無料（広告あり）· プレミアム（買い切り）で広告なし</p>
+    <p class="app-hero-meta">iOS / Android 向け · 18 言語対応 · 無料（広告あり）· プレミアム（買い切り）で広告なし</p>
   </div>
 </div>
 
@@ -63,7 +63,7 @@ Bluetooth の心拍計（胸ベルト、または標準の Bluetooth LE で心�
 - **ルーティン**: 複数のメニューを連続実行。準備運動からクールダウンまで 1 タップで
 - **ポーズ図**: ステップに運動の棒人間イラストを表示。一部は動きで見せます
 - **履歴**: 実行の記録を自動保存
-- **ダークテーマ・19 言語対応**
+- **ダークテーマ・18 言語対応**
 
 ## やり方ページ
 

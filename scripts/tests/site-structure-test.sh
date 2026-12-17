@@ -122,6 +122,7 @@ apps/intervalian/index.html
 apps/intervalian/guides/tabata/index.html
 apps/intervalian/guides/hiit-40-20/index.html
 apps/intervalian/guides/pomodoro/index.html
+apps/intervalian/guides/interval-walking/index.html
 ads.txt
 app-ads.txt
 robots.txt
@@ -1018,7 +1019,7 @@ while IFS='|' read -r slug source; do
   if printf '%s' "$ghtml" | /usr/bin/grep -qE 'href="?/apps/intervalian/"?[ >]'; then ok; else fail "やり方ページ($slug): アプリページ(/apps/intervalian/)へのリンクが無い"; fi
   if printf '%s' "$ghtml" | /usr/bin/grep -qF "$source"; then ok; else fail "やり方ページ($slug): 出典のURL($source)が無い"; fi
   if printf '%s' "$GUIDE_APP_HTML" | /usr/bin/grep -qE "href=\"?/apps/intervalian/guides/$slug/\"?[ >]"; then ok; else fail "やり方ページ($slug): アプリページから /apps/intervalian/guides/$slug/ へのリンクが無い"; fi
-  for other in tabata hiit-40-20 pomodoro; do
+  for other in tabata hiit-40-20 pomodoro interval-walking; do
     [ "$other" = "$slug" ] && continue
     if printf '%s' "$ghtml" | /usr/bin/grep -qE "href=\"?/apps/intervalian/guides/$other/\"?[ >]"; then ok; else fail "やり方ページ($slug): ほかのやり方ページ($other)へのリンクが無い"; fi
   done
@@ -1026,6 +1027,7 @@ done <<'GUIDES'
 tabata|https://pubmed.ncbi.nlm.nih.gov/8897392/
 hiit-40-20|https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/undou/index.html
 pomodoro|https://www.pomodorotechnique.com/
+interval-walking|https://pubmed.ncbi.nlm.nih.gov/17605959/
 GUIDES
 # やり方ページは appEntry を持たないので、アプリ一覧(事業トップ・/apps/)にアプリとして並ばず、
 # tags を持たないので事業トップのRSSにも入らない。

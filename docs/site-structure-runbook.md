@@ -215,7 +215,7 @@ matter は `appEntry: true` に加え、事業トップの一覧に添える一�
 音声ガイド」で、変えるときはアプリページ本文の「できること」の順も合わせる。
 
 **やり方ページ（`/apps/<slug>/guides/<guide>/`、2026-12-11 追加）**: アプリを使った具体的な方法
-（タバタ式、HIIT、ポモドーロ）を 1 ページに 1 つずつ説明する。`content/apps/<slug>-guide-<guide>.md`
+（タバタ式、HIIT、ポモドーロ、インターバルウォーキング）を 1 ページに 1 つずつ説明する。`content/apps/<slug>-guide-<guide>.md`
 に置き、`url:` で URL を指定する。`appEntry` は付けない（アプリ一覧に並べない）。`hiddenInRss: true`
 を付ける（付けないと `/apps/index.xml` に入る）。開発元が自分の
 アプリを紹介するページなので、冒頭に「このページは、<アプリ名> の開発元である H Labs Works が

@@ -143,3 +143,5 @@ Intervalian は iPhone / iPad と Android で使えます。無料版では、�
 - [タバタ式トレーニングのやり方とタイマーの設定（20 秒・10 秒 × 8）](/apps/intervalian/guides/tabata/)
 - [HIIT のタイマーの設定（運動 40 秒・休憩 20 秒）](/apps/intervalian/guides/hiit-40-20/)
 - [ポモドーロ・テクニックのやり方とタイマーの設定（25 分・5 分）](/apps/intervalian/guides/pomodoro/)
+
+すべてのやり方ページは [やり方ページの一覧](/apps/intervalian/guides/) にまとめています。

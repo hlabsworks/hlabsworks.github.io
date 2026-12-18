@@ -74,6 +74,8 @@ Bluetooth の心拍計（胸ベルト、または標準の Bluetooth LE で心�
 - [ポモドーロ・テクニックのやり方とタイマーの設定（25 分・5 分）](/apps/intervalian/guides/pomodoro/)
 - [インターバルウォーキングのやり方とタイマーの設定（速歩 3 分・ゆっくり 3 分 × 5）](/apps/intervalian/guides/interval-walking/)
 
+すべてのやり方ページは [やり方ページの一覧](/apps/intervalian/guides/) にまとめています。
+
 ## 画面
 
 <div class="app-shots">

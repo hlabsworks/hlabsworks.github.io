@@ -34,5 +34,12 @@ echo "# 2. --buildFuture 本番ビルドの出力に「TODO」を含むページ
 hits=$(/usr/bin/grep -rl "TODO" "$DEST" 2>/dev/null || true)
 if [ -z "$hits" ]; then ok; else fail "「TODO」が残っているページが見つかった: $hits"; fi
 
+echo "# 3. 開設告知(labs/solar/2026/hello、draft: true)とその旧URL(posts/2026/hello)が --buildFuture 本番ビルドの出力に無い"
+# 「公開予定」を並べただけの開設告知は、役目を終えたため
+# 非公開にした。draft の解除ミスで再公開されないことを、alias の旧URL側も含めて検査する。
+for p in labs/solar/2026/hello posts/2026/hello; do
+  if [ ! -e "$DEST/$p" ]; then ok; else fail "draft: true のはずの開設告知が出力されている: $p"; fi
+done
+
 echo "passed=$PASSES failed=$FAILS"
 [ "$FAILS" = 0 ]

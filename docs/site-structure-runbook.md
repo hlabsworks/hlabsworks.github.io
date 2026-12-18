@@ -66,7 +66,7 @@ Phase 1・Phase 2 をまとめて公開する際の手順を、実行順に1か�
 | `/contact/`, `/privacy-policy/` | 据え置き | |
 | `/labs/` | Labs トップ（Labsの紹介＋テーマ一覧、`content/labs/_index.md`） | 新設。テーマ一覧には現在のテーマ(solar)のみ掲載し、予告・準備中のテーマは載せない |
 | `/labs/about/` | Labs について（Labs全体の方針・運営者情報・免責、`content/labs/about.md`） | 旧`content/blog-about.md`から改称。太陽光固有の設備紹介・想定読者は`/labs/solar/`へ移した |
-| `/labs/tags/`, `/labs/tags/<tag>/` | タグ別一覧（テーマ横断） | 旧 `/tags/<tag>/`（`hugo.toml` の `[permalinks.taxonomy]`/`[permalinks.term]`） |
+| `/labs/tags/`, `/labs/tags/<tag>/` | タグ別一覧（テーマ横断） | 旧 `/tags/<tag>/`（`hugo.toml` の `[permalinks.taxonomy]`/`[permalinks.term]`）。2026-12-18 から `noindex, follow`・sitemap 除外（本文が薄いため。`content/tags/_index.md`、`docs/ads-analytics-runbook.md` §3-5） |
 | `/labs/solar/` | 太陽光テーマのトップ（概要・設備紹介・記事一覧） | 旧 `/posts/`（`content/labs/solar/_index.md`） |
 | `/labs/solar/2026/<slug>/` | 記事 | 旧 `/posts/2026/<slug>/` |
 | `/labs/solar/metrics/` | 実績ダッシュボード | 旧 `/metrics/`。`content/labs/solar/metrics/_index.md` に `type: metrics` を付け、`layouts/metrics/list.html` のレイアウト引き当てを保つ（`url:` オーバーライドは廃止し、ディレクトリ構成そのままの素のpermalinkにした。実ビルドで確認済み。§7参照） |
@@ -84,7 +84,7 @@ Phase 1・Phase 2 をまとめて公開する際の手順を、実行順に1か�
 | 旧URL | 新URL | 備考 |
 |---|---|---|
 | `/posts/` | `/labs/solar/` | Hugo alias |
-| `/posts/2026/hello/` | `/labs/solar/2026/hello/` | Hugo alias |
+| `/posts/2026/hello/` | `/labs/solar/2026/hello/` | Hugo alias（2026-12-18 に `draft: true` で非公開にしたため alias は生成されない。`docs/ads-analytics-runbook.md` §3-5。Cloudflare の `redirect-posts` は転送するが転送先も 404） |
 | `/posts/2026/cloudy-september-portable-batteries/` | `/labs/solar/2026/cloudy-september-portable-batteries/` | Hugo alias |
 | `/posts/2026/soc-4percent-deep-discharge/` | `/labs/solar/2026/soc-4percent-deep-discharge/` | Hugo alias（`draft: true` のため記事公開まではaliasは生成されない。§2末尾の注記参照） |
 | `/posts/2026/voltage-only-sell-detection/` | `/labs/solar/2026/voltage-only-sell-detection/` | Hugo alias（`draft: true` のため記事公開まではaliasは生成されない。§2末尾の注記参照） |
@@ -166,14 +166,14 @@ Hugo の `aliases` はサイト内で静的ページとして生成されるた�
 ### 確認用 curl（本番反映後）
 
 ```sh
-curl -sI https://hlabsworks.com/posts/2026/hello/ | grep -i '^location\|^HTTP'
+curl -sI https://hlabsworks.com/posts/2026/cloudy-september-portable-batteries/ | grep -i '^location\|^HTTP'
 curl -sI https://hlabsworks.com/posts/index.xml | grep -i '^location\|^HTTP'
 curl -sI https://hlabsworks.com/metrics/ | grep -i '^location\|^HTTP'
 curl -sI https://hlabsworks.com/solar-charge-controller/ | grep -i '^location\|^HTTP'
-curl -sI https://hlabsworks.com/tags/お知らせ/ | grep -i '^location\|^HTTP'
+curl -sI https://hlabsworks.com/tags/ポータブル電源/ | grep -i '^location\|^HTTP'
 curl -sI https://hlabsworks.com/page/2/ | grep -i '^location\|^HTTP'
 curl -sI https://hlabsworks.com/labs/solar/page/1/ | grep -i '^location\|^HTTP'
-curl -sI https://hlabsworks.com/labs/tags/お知らせ/page/1/ | grep -i '^location\|^HTTP'
+curl -sI https://hlabsworks.com/labs/tags/ポータブル電源/page/1/ | grep -i '^location\|^HTTP'
 ```
 
 先頭5行はいずれも `HTTP/2 301` と `location: https://hlabsworks.com/labs/...` が返ることを
@@ -181,7 +181,7 @@ curl -sI https://hlabsworks.com/labs/tags/お知らせ/page/1/ | grep -i '^locat
 RSS の `<guid>` は記事の絶対URLを使っているため、URL移設で値が変わる。購読リーダーに
 よっては同じ記事でも guid の変化を「新着」とみなし再配信する場合がある）。
 `/page/2/` は `redirect-page` により `HTTP/2 301` で `location: https://hlabsworks.com/`
-を返すことを確認する。`/labs/solar/page/1/`・`/labs/tags/お知らせ/page/1/` は
+を返すことを確認する。`/labs/solar/page/1/`・`/labs/tags/ポータブル電源/page/1/` は
 `redirect-page` のパターン（`https://hlabsworks.com/page/*`、URL全体に先頭から一致）に
 マッチしないため 301 されず、通常のページ（`HTTP/2 200`、Hugo のページネーション）が
 返ることを確認する。`*/page/*` のような前方一致・contains 的なパターンで設定してしまうと
@@ -268,10 +268,10 @@ Cloudflare 側の無効化が完了するまでの間、Cloudflare が `/posts/X
    `type:`/`aliases:` も戻る。
 3. **確認**: revert 後は curl で直接確認する:
    ```sh
-   curl -s https://hlabsworks.com/posts/2026/hello/ -o /dev/null -w '%{http_code}\n'
+   curl -s https://hlabsworks.com/posts/2026/cloudy-september-portable-batteries/ -o /dev/null -w '%{http_code}\n'
    curl -s https://hlabsworks.com/ -o /dev/null -w '%{http_code}\n'
    ```
-   revert 後はいずれも `200` を返し、`/posts/2026/hello/` は（新URLへのリダイレクトではなく）
+   revert 後はいずれも `200` を返し、`/posts/2026/cloudy-september-portable-batteries/` は（新URLへのリダイレクトではなく）
    旧URL構成の記事ページそのものが表示されることを確認する。
    - revert 後は、`/labs/...`（新URL）・`/`（事業トップ）・`/about/`（事業者情報）への
      外部からのリンクや検索エンジンのインデックスは、旧URL構成のページに置き換わるか
@@ -295,7 +295,8 @@ Cloudflare 側の無効化が完了するまでの間、Cloudflare が `/posts/X
   一覧に他テーマの記事が混ざらないことを検証する）に加えて、記事の `tags` 未設定検出・
   `/index.xml`（事業トップ）への月次レポートのリンク混入・`og:locale`・`/categories/`
   無効化・`github.com/hlabsworks` へのリンク不在・電話番号らしき文字列の検出（`js/vendor/`
-  配下の外部ライブラリは対象外）等を確認する（`.github/workflows/hugo.yml`
+  配下の外部ライブラリは対象外）・sitemap からのタグページと開設告知（hello）の除外（
+  `docs/ads-analytics-runbook.md` §3-5）等を確認する（`.github/workflows/hugo.yml`
   の「Run site head tests」直後に実行）。CI が `render_monthly_posts.py` で生成する
   `content/labs/solar/monthly-report/` 配下のページも、同スクリプト内でフィクスチャ
   （`test_render_monthly_posts.py` の `base_snapshot()`）を使って一時的に生成し、リンク
@@ -309,8 +310,9 @@ Cloudflare 側の無効化が完了するまでの間、Cloudflare が `/posts/X
   見ておらず、Pythonの例外で検査が空振りしても「合格」してしまっていた）。bash 3.2（macOS標準）と
   bash 5.x のどちらでも構文エラーにならないよう、ヒアドキュメントはコマンド置換の中に
   直接書かず、一度ファイルに出力してから読む。
-- `scripts/tests/site-head-test.sh`: GA4/AdSense/Cloudflare Web Analyticsのタグ出力を
-  検証する回帰テスト。site-structure-test.shと同じ、一時ディレクトリへコピーしてから
+- `scripts/tests/site-head-test.sh`: GA4/AdSense/Cloudflare Web Analyticsのタグ出力と、
+  robots メタの出し分け（タグページは `noindex, follow`、記事・事業ページは `index, follow`。
+  `layouts/_partials/head.html`）を検証する回帰テスト。site-structure-test.shと同じ、一時ディレクトリへコピーしてから
   ビルドする方式にそろえてある（旧実装はREPO_ROOTで直接ビルドしており
   `.hugo_build.lock`を作業ツリーに書き、既存の`content/*/monthly-report/`もビルドに
   取り込んでいた）。

@@ -111,12 +111,12 @@ REQUIRED_FILES='index.html
 labs/index.html
 labs/solar/index.html
 labs/solar/index.xml
-labs/solar/2026/hello/index.html
+labs/solar/2026/cloudy-september-portable-batteries/index.html
 labs/solar/metrics/index.html
 labs/solar/metrics/methodology/index.html
 labs/solar/solar-charge-controller/index.html
 labs/tags/index.html
-labs/tags/お知らせ/index.html
+labs/tags/ポータブル電源/index.html
 labs/tags/月次実績/index.html
 apps/intervalian/index.html
 apps/intervalian/guides/tabata/index.html
@@ -168,6 +168,26 @@ for old_root in posts tags metrics solar-charge-controller blog labs/metrics lab
   else
     ok
   fi
+done
+
+echo "# sitemap の除外: タグ一覧・タグ個別ページ(/labs/tags/...)と開設告知(hello)が sitemap.xml に含まれないこと"
+# タグページは本文がほぼ空のため
+# content/tags/_index.md の sitemap.disable(cascade で個別タグにも継承)で sitemap から外し、
+# hello は draft: true で非公開にした。タグページ自体はサイト内ナビゲーション用に出力は残す
+# (上の必須ファイル検査で labs/tags/index.html 等の存在を確認している)。
+if printf '%s' "$SITEMAP" | /usr/bin/grep -qF 'https://hlabsworks.com/labs/tags/'; then
+  fail "sitemap.xml にタグページ(https://hlabsworks.com/labs/tags/...)が含まれている"
+else
+  ok
+fi
+if printf '%s' "$SITEMAP" | /usr/bin/grep -qF 'https://hlabsworks.com/labs/solar/2026/hello/'; then
+  fail "sitemap.xml に開設告知(/labs/solar/2026/hello/)が含まれている"
+else
+  ok
+fi
+# 除外が効きすぎて記事・事業ページまで消えていないこと。
+for keep_url in / /labs/ /about/ /apps/intervalian/ /labs/solar/2026/cloudy-september-portable-batteries/ /labs/solar/metrics/ "/labs/solar/monthly-report/${FIXTURE_REPORT_MONTH}/"; do
+  if printf '%s' "$SITEMAP" | /usr/bin/grep -qF "<loc>https://hlabsworks.com${keep_url}</loc>"; then ok; else fail "sitemap.xml に https://hlabsworks.com${keep_url} が含まれない（除外が効きすぎている疑い）"; fi
 done
 
 echo "# 旧/中間URLのパス: 出力ディレクトリそのものに旧/中間URLのパスが存在しないこと(文字列一致だけだとaliasで生成されたファイルを見逃す)"
@@ -229,9 +249,13 @@ for word in "うちで" "うちには" "うちでは" "うちも" "うちは"; d
 done
 if [ "$V4_FALSE_POSITIVE" = 0 ]; then ok; fi
 
-echo "# 未完成記事: 未完成の予約記事2本(draft: true)が出力に含まれないこと"
+echo "# 未完成記事: 未完成の予約記事2本(draft: true)と開設告知(hello、draft: true)が出力に含まれないこと"
+# hello は「公開予定」を並べただけの開設告知で、役目を終えたため非公開にした。draft のページは aliases も生成されないため、旧URL
+# (/posts/2026/hello/)のリダイレクトページも出力に無いことを併せて確認する。
 DRAFT_PATHS='labs/solar/2026/soc-4percent-deep-discharge
-labs/solar/2026/voltage-only-sell-detection'
+labs/solar/2026/voltage-only-sell-detection
+labs/solar/2026/hello
+posts/2026/hello'
 while IFS= read -r p; do
   [ -z "$p" ] && continue
   if [ ! -e "$DEST/$p" ]; then ok; else fail "draft: true の記事が出力されている: $p"; fi
@@ -298,8 +322,10 @@ echo "# (b) 旧URLのリダイレクト（http-equiv=refresh で新URLへ）"
 # soc-4percent-deep-discharge/voltage-only-sell-detectionは
 # 本文に下書きメモ・TODOが残る未完成記事のため draft: true にした(本番未公開)。
 # 一度も公開されていない旧URLのalias検査対象からは外す(下の draft 検査で別途確認する)。
+# hello(開設告知)も 2026-12-18 に draft: true にしたため alias は生成されない(旧URL
+# /posts/2026/hello/ は Cloudflare の redirect-posts ルールが /labs/solar/2026/hello/ へ
+# 転送するが、転送先も非公開のため 404 になる。runbook §2 参照)。
 OLD_NEW_MAP='posts/ /labs/solar/
-posts/2026/hello/ /labs/solar/2026/hello/
 posts/2026/cloudy-september-portable-batteries/ /labs/solar/2026/cloudy-september-portable-batteries/
 posts/2026/portable-battery-usable-capacity/ /labs/solar/2026/portable-battery-usable-capacity/
 metrics/ /labs/solar/metrics/
@@ -500,7 +526,7 @@ if printf '%s' "$INDEX_HTML" | /usr/bin/grep -qF "gtag("; then ok; else fail "in
 
 echo "# home RSS: /index.xmlに事業ページが無く、Labsの記事が入ること"
 HOME_RSS=$(cat "$DEST/index.xml" 2>/dev/null || true)
-if printf '%s' "$HOME_RSS" | /usr/bin/grep -qF "<link>https://hlabsworks.com/labs/solar/2026/hello/</link>"; then ok; else fail "home RSS: /index.xml にLabsの記事(hello)が無い"; fi
+if printf '%s' "$HOME_RSS" | /usr/bin/grep -qF "<link>https://hlabsworks.com/labs/solar/2026/cloudy-september-portable-batteries/</link>"; then ok; else fail "home RSS: /index.xml にLabsの記事(cloudy-september-portable-batteries)が無い"; fi
 for bad_link in "https://hlabsworks.com/about/" "https://hlabsworks.com/contact/" "https://hlabsworks.com/privacy-policy/" "https://hlabsworks.com/labs/about/"; do
   if printf '%s' "$HOME_RSS" | /usr/bin/grep -qF "<link>${bad_link}</link>"; then
     fail "home RSS: /index.xml に事業ページ(${bad_link})が混入している"
@@ -1045,25 +1071,25 @@ echo "# 前後リンク: 記事の前後リンク(paginav)が同一テーマ内�
 # テーマ別パス化後は content/labs/ 配下の全ページ(Labsについて等の非記事ページ・他テーマの記事)が
 # 同じ.Typeとして混ざる。layouts/_partials/post_nav_links.html のオーバーライドで
 # .CurrentSection配下かつtagsを持つページだけに絞ったことを、2テーマ構成のフィクスチャで確認する。
-HELLO_MULTI=$(cat "$DEST_MULTI/labs/solar/2026/hello/index.html" 2>/dev/null || true)
-if printf '%s' "$HELLO_MULTI" | /usr/bin/grep -qE 'class="?paginav"?'; then
-  if printf '%s' "$HELLO_MULTI" | /usr/bin/grep -qF "/labs/about/"; then
-    fail "前後リンク: 記事(hello)の前後リンクに記事以外のページ(/labs/about/)が混ざっている"
+ARTICLE_MULTI=$(cat "$DEST_MULTI/labs/solar/2026/cloudy-september-portable-batteries/index.html" 2>/dev/null || true)
+if printf '%s' "$ARTICLE_MULTI" | /usr/bin/grep -qE 'class="?paginav"?'; then
+  if printf '%s' "$ARTICLE_MULTI" | /usr/bin/grep -qF "/labs/about/"; then
+    fail "前後リンク: 記事(cloudy-september-portable-batteries)の前後リンクに記事以外のページ(/labs/about/)が混ざっている"
   else
     ok
   fi
-  if printf '%s' "$HELLO_MULTI" | /usr/bin/grep -qF "/labs/fixture-theme/"; then
-    fail "前後リンク: 記事(hello)の前後リンクに他テーマ(フィクスチャテーマ)が混ざっている"
+  if printf '%s' "$ARTICLE_MULTI" | /usr/bin/grep -qF "/labs/fixture-theme/"; then
+    fail "前後リンク: 記事(cloudy-september-portable-batteries)の前後リンクに他テーマ(フィクスチャテーマ)が混ざっている"
   else
     ok
   fi
 else
-  fail "前後リンク: 記事(hello)にpaginavが出力されていない(前後リンク検査ができない)"
+  fail "前後リンク: 記事(cloudy-september-portable-batteries)にpaginavが出力されていない(前後リンク検査ができない)"
 fi
 
 echo "# RSS: RSSに記事以外のページが混入しないこと。/labs/index.xmlは全テーマの記事、/labs/solar/index.xmlはそのテーマの記事(月次レポート含む)だけが入ること"
 LABS_RSS_MULTI=$(cat "$DEST_MULTI/labs/index.xml" 2>/dev/null || true)
-if printf '%s' "$LABS_RSS_MULTI" | /usr/bin/grep -qF "<link>https://hlabsworks.com/labs/solar/2026/hello/</link>"; then ok; else fail "RSS: /labs/index.xml に太陽光テーマの記事が無い"; fi
+if printf '%s' "$LABS_RSS_MULTI" | /usr/bin/grep -qF "<link>https://hlabsworks.com/labs/solar/2026/cloudy-september-portable-batteries/</link>"; then ok; else fail "RSS: /labs/index.xml に太陽光テーマの記事が無い"; fi
 if printf '%s' "$LABS_RSS_MULTI" | /usr/bin/grep -qF "<link>https://hlabsworks.com/labs/fixture-theme/2026/fixture-article/</link>"; then ok; else fail "RSS: /labs/index.xml にフィクスチャテーマの記事が無い(全テーマの記事が入っていない)"; fi
 if printf '%s' "$LABS_RSS_MULTI" | /usr/bin/grep -qF "/labs/about/"; then fail "RSS: /labs/index.xml に記事以外のページ(/labs/about/)が混入している"; else ok; fi
 

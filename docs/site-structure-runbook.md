@@ -228,6 +228,15 @@ matter は `appEntry: true` に加え、事業トップの一覧に添える一�
 `site-structure-test.sh` が、一覧の存在、開発元の明記（本文の冒頭）、4 本へのリンク、ストアへのリンク、
 各ページからの一覧へのリンクを検査する。やり方ページを足したら、一覧にも足す。
 
+### メニュー QR コードの着地ページ（/apps/intervalian/import/）
+
+アプリの「メニューを共有」が作る QR コードは `https://hlabsworks.com/apps/intervalian/import/#v1.<圧縮したメニュー>`
+を指す。メニューの中身はフラグメント（`#` 以降）なのでサーバーには届かず、ページはアプリで読み取る案内だけを
+載せる（`content/apps/intervalian-import.md`、`appEntry` なし、`hiddenInRss: true`）。本文がほぼ無いので
+`robots: "noindex, follow"` と `sitemap.disable: true` にしてあり、site-head-test はこのページだけ noindex を
+許して、値が noindex, follow であることを別に検査する。URL を変えるとアプリが作る QR の行き先が変わるので、
+変えるならアプリ側（lib/domain/logic/menu_share_codec.dart）と同時に。
+
 コンテンツファイルの置き方: 個別アプリ・privacy・support は
 `content/apps/` 直下にフラットな `.md` ファイルとして置き、`url:` front matter で個別URLを
 指定する（`content/labs/solar/metrics/methodology.md` 等、既存の他ページと同じパターン）。

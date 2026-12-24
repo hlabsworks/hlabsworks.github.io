@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-sunpm-m0-solo",
+    "name": "日曜午後ウォームアップ: 関節ほぐし",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-07-26T00:00:00Z",
+    "updatedAt": "2026-08-08T13:00:00Z",
+    "segments": [
+      {
+        "id": "cat-sunpm-m0-s1-solo",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "首回し（ゆっくり左右に）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "首をゆっくり左右に倒し、力を抜いて回す",
+        "illustrationId": "neck-side-stretch"
+      },
+      {
+        "id": "cat-sunpm-m0-s2-solo",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "軽く体を揺すりながら次の動きに備える"
+      },
+      {
+        "id": "cat-sunpm-m0-s3-solo",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "手首・足首回し（座って軽く回す）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "座った姿勢で手首・足首をゆっくり回し、末端の血流を促す",
+        "illustrationId": "wrist-forearm-stretch"
+      },
+      {
+        "id": "cat-sunpm-m0-s4-solo",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "軽く体を揺すりながら次の動きに備える"
+      },
+      {
+        "id": "cat-sunpm-m0-s5-solo",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "肩甲骨回し（軽く上下に動かす）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "肩をすくめて下げるを繰り返し、肩甲骨まわりをほぐす",
+        "illustrationId": "arm-circles-standing"
+      },
+      {
+        "id": "cat-sunpm-m0-s6-solo",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "軽く体を揺すりながら次の動きに備える"
+      },
+      {
+        "id": "cat-sunpm-m0-s7-solo",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "呼吸を整える（深呼吸をしながら軽く体を揺らす）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "深呼吸をしながら体を軽く揺らし、リラックスして心拍を落ち着ける",
+        "illustrationId": "corpse-pose-supine"
+      }
+    ],
+    "description": "首・手首・足首・肩甲骨を30秒ずつゆっくり動かして関節をゆるめる軽いウォームアップ。",
+    "estimatedKcalMin": 8,
+    "estimatedKcalMax": 16
+  }
+}

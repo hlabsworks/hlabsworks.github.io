@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-belly-m1-solo",
+    "name": "お腹まわりメイン①: 全身脂肪燃焼HIIT",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 60,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-11-14T00:00:00Z",
+    "updatedAt": "2026-11-14T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-belly-m1-s1-solo",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "マウンテンクライマー",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "ゆっくりでもOK。プランクから膝を交互に胸へ、腰は落とさない",
+        "illustrationId": "mountain-climber-plank"
+      },
+      {
+        "id": "cat-belly-m1-s2-solo",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整え、次のセットに備える"
+      },
+      {
+        "id": "cat-belly-m1-s3-solo",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "ジャンピングスクワット",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "ジャンプなしでもOK。底から跳び、膝を曲げて静かに着地",
+        "illustrationId": "squat-jump"
+      },
+      {
+        "id": "cat-belly-m1-s4-solo",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整え、次のセットに備える"
+      },
+      {
+        "id": "cat-belly-m1-s5-solo",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "ハイニー（反対の肘へ）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "跳ばない足踏みでもOK。腿を上げ、膝と反対の肘を近づける",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-belly-m1-s6-solo",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整え、次のセットに備える"
+      },
+      {
+        "id": "cat-belly-m1-s7-solo",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "スケーターホップ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "横へのステップでもOK。横に跳び、片脚で着地して反対へ",
+        "illustrationId": "skater-hop"
+      },
+      {
+        "id": "cat-belly-m1-s8-solo",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整え、次のセットに備える"
+      },
+      {
+        "id": "cat-belly-m1-s1-r2-solo",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "マウンテンクライマー",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "ゆっくりでもOK。プランクから膝を交互に胸へ、腰は落とさない",
+        "illustrationId": "mountain-climber-plank"
+      },
+      {
+        "id": "cat-belly-m1-s2-r2-solo",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整え、次のセットに備える"
+      },
+      {
+        "id": "cat-belly-m1-s3-r2-solo",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "ジャンピングスクワット",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "ジャンプなしでもOK。底から跳び、膝を曲げて静かに着地",
+        "illustrationId": "squat-jump"
+      },
+      {
+        "id": "cat-belly-m1-s4-r2-solo",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整え、次のセットに備える"
+      },
+      {
+        "id": "cat-belly-m1-s5-r2-solo",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "ハイニー（反対の肘へ）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "跳ばない足踏みでもOK。腿を上げ、膝と反対の肘を近づける",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-belly-m1-s6-r2-solo",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整え、次のセットに備える"
+      },
+      {
+        "id": "cat-belly-m1-s7-r2-solo",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "スケーターホップ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "横へのステップでもOK。横に跳び、片脚で着地して反対へ",
+        "illustrationId": "skater-hop"
+      }
+    ],
+    "description": "準備1分: 軽く足踏みしながら心拍を上げ、着地の姿勢を確認する。マウンテンクライマー→ジャンピングスクワット→ハイニー→スケーターホップを40秒+休憩20秒で2周。ジャンプが難しいときは低衝撃アレンジで。手首がつらいときはマウンテンクライマーを椅子やソファの座面に手をついて行う。クールダウン1分: 呼吸を整えて心拍を落ち着け、メイン②へ。痛みや体調不良を感じたらすぐに中止してください。",
+    "estimatedKcalMin": 80,
+    "estimatedKcalMax": 120
+  }
+}

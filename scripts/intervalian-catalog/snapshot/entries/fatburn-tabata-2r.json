@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-tabata-m1",
+    "name": "脂肪燃焼タバタ 2ラウンド",
+    "sets": 2,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 120,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 60,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-tabata-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "ジャンピングスクワット",
+        "durationSeconds": 20,
+        "type": 1,
+        "description": "跳ばないスクワットでもOK。全力で",
+        "illustrationId": "squat-jump"
+      },
+      {
+        "id": "cat-tabata-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-tabata-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "ハイニー",
+        "durationSeconds": 20,
+        "type": 1,
+        "description": "その場で走る。つらければ足踏みで",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-tabata-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-tabata-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "マウンテンクライマー",
+        "durationSeconds": 20,
+        "type": 1,
+        "description": "手首がつらければ椅子に手をついて",
+        "illustrationId": "mountain-climber-plank"
+      },
+      {
+        "id": "cat-tabata-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-tabata-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "スケーターホップ",
+        "durationSeconds": 20,
+        "type": 1,
+        "description": "跳ばずに横へ足を踏み出すだけでもOK",
+        "illustrationId": "skater-hop"
+      },
+      {
+        "id": "cat-tabata-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-tabata-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "ジャンピングスクワット",
+        "durationSeconds": 20,
+        "type": 1,
+        "description": "跳ばないスクワットでもOK。全力で",
+        "illustrationId": "squat-jump"
+      },
+      {
+        "id": "cat-tabata-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-tabata-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "ハイニー",
+        "durationSeconds": 20,
+        "type": 1,
+        "description": "その場で走る。つらければ足踏みで",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-tabata-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-tabata-m1-s13",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "マウンテンクライマー",
+        "durationSeconds": 20,
+        "type": 1,
+        "description": "手首がつらければ椅子に手をついて",
+        "illustrationId": "mountain-climber-plank"
+      },
+      {
+        "id": "cat-tabata-m1-s14",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 10,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-tabata-m1-s15",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "スケーターホップ",
+        "durationSeconds": 20,
+        "type": 1,
+        "description": "跳ばずに横へ足を踏み出すだけでもOK",
+        "illustrationId": "skater-hop"
+      }
+    ],
+    "description": "準備1分→(20秒全力+10秒休憩)を8本→ラウンド間休憩2分→もう1ラウンド→クールダウン1分。ジャンプが難しければ跳ばないスクワットや足踏みに置き換えてください。痛みや体調不良を感じたらすぐに中止してください。",
+    "estimatedKcalMin": 65,
+    "estimatedKcalMax": 90
+  }
+}

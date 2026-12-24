@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-vocab-m1",
+    "name": "語学: 単語暗記サイクル",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-vocab-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "新しい単語を声に出して読む",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "20 語を目安に、発音と意味をセットで",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-vocab-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "意味を隠してテスト",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "言えなかった単語に印を付ける",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-vocab-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "立って肩を回す"
+      },
+      {
+        "id": "cat-vocab-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "印の単語を書いて覚える",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "つづりと例文を 1 つずつ書く",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-vocab-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "もう一度テスト",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "印の単語だけ。言えたら印を消す",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-vocab-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "水を一口"
+      },
+      {
+        "id": "cat-vocab-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "例文を作って声に出す",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "残った単語で自分の例文を作る",
+        "illustrationId": null
+      }
+    ],
+    "description": "準備1分→音読5分→テスト5分→休憩→書き取り5分→再テスト5分→休憩→例文作り5分。覚える語は20語程度に絞ると回しやすくなります。"
+  }
+}

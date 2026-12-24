@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-kids-m1",
+    "name": "子どもの宿題タイム",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-kids-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "宿題その 1",
+        "durationSeconds": 600,
+        "type": 1,
+        "description": "まず一番やりたくないものから",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kids-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 180,
+        "type": 2,
+        "description": "立って体を伸ばす。画面は見ない"
+      },
+      {
+        "id": "cat-kids-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "宿題その 2",
+        "durationSeconds": 600,
+        "type": 1,
+        "description": "終わったら明日の持ち物も確認",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-kids-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "水を一口"
+      },
+      {
+        "id": "cat-kids-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "音読・見直し",
+        "durationSeconds": 240,
+        "type": 1,
+        "description": "今日やった所を声に出して 1 回",
+        "illustrationId": null
+      }
+    ],
+    "description": "準備1分→宿題10分→休憩3分→宿題10分→休憩2分→音読・見直し4分。休憩のときは画面を見ず、体を動かすのがコツです。"
+  }
+}

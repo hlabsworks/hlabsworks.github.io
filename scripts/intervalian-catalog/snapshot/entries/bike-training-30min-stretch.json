@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-bike-m3-solo",
+    "name": "自転車クールダウン: 乗車のまま6分",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-07-20T09:15:00Z",
+    "updatedAt": "2026-08-08T13:00:00Z",
+    "segments": [
+      {
+        "id": "cat-bike-m3-solo-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "流しペダリング",
+        "durationSeconds": 90,
+        "type": 1,
+        "description": "軽いギア・ケイデンス60前後で心拍を落ち着かせる",
+        "illustrationId": "cycling-riding"
+      },
+      {
+        "id": "cat-bike-m3-solo-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "カーフリリース(右)",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "安全な直線で立ちこぎ姿勢になり、右かかとを深く下げてふくらはぎを伸ばす",
+        "illustrationId": "calf-stretch-wall"
+      },
+      {
+        "id": "cat-bike-m3-solo-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "カーフリリース(左)",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "左かかとも同様に深く下げて伸ばす",
+        "illustrationId": "calf-stretch-wall"
+      },
+      {
+        "id": "cat-bike-m3-solo-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "肩・首リセット",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "停車中か安全な場所で片手ずつハンドルを離し、肩を回して首・肩をゆるめる",
+        "illustrationId": "neck-side-stretch"
+      },
+      {
+        "id": "cat-bike-m3-solo-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "背中・骨盤リセット",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "背中を丸める→軽く反らすを繰り返し、前傾で固まった背面をほぐし骨盤を立て直す",
+        "illustrationId": "cat-cow-quadruped"
+      },
+      {
+        "id": "cat-bike-m3-solo-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "イージースピン",
+        "durationSeconds": 90,
+        "type": 1,
+        "description": "呼吸が完全に整うまでゆっくり回して終了",
+        "illustrationId": "cycling-riding"
+      }
+    ],
+    "description": "ウォームアップ→メイン①→メイン②で使った脚・ふくらはぎ・肩まわりを、自転車に乗ったままケアするクールダウン。",
+    "estimatedKcalMin": 20,
+    "estimatedKcalMax": 30
+  }
+}

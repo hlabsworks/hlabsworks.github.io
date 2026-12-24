@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 6,
+  "routine": {
+    "id": "cat-tue-r1",
+    "name": "火曜: 全身HIIT",
+    "createdAt": "2026-07-20T15:00:00Z",
+    "updatedAt": "2026-08-08T13:00:00Z",
+    "items": [
+      {
+        "id": "cat-tue-r1-i1",
+        "orderIndex": 0,
+        "menuId": "cat-tue-m0",
+        "setsOverride": null
+      },
+      {
+        "id": "cat-tue-r1-i2",
+        "orderIndex": 1,
+        "menuId": "cat-tue-m1",
+        "setsOverride": null
+      },
+      {
+        "id": "cat-tue-r1-i3",
+        "orderIndex": 2,
+        "menuId": "cat-tue-m2",
+        "setsOverride": null
+      },
+      {
+        "id": "cat-tue-r1-i4",
+        "orderIndex": 3,
+        "menuId": "cat-tue-m3",
+        "setsOverride": null
+      }
+    ]
+  },
+  "menus": [
+    {
+      "id": "cat-tue-m0",
+      "name": "準備運動（全身ダイナミックモビリティ）",
+      "sets": 1,
+      "prepareSeconds": 60,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 10,
+      "restCountdownSeconds": 5,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-07-26T00:00:00Z",
+      "updatedAt": "2026-08-08T13:00:00Z",
+      "segments": [
+        {
+          "id": "cat-tue-m0-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "その場足踏み（軽く腕を振って全身を温める）",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "腿を軽く上げながらその場で足踏みし、腕も振って全身の血流を上げる",
+          "illustrationId": "high-knees-run"
+        },
+        {
+          "id": "cat-tue-m0-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "軽く体を揺すりながら次の動きに備える"
+        },
+        {
+          "id": "cat-tue-m0-s3",
+          "orderIndex": 2,
+          "sourceTemplateId": null,
+          "name": "ハイニー（軽いテンポで）",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "腿を高く上げながら軽いテンポでその場足踏みする。体幹を軽く締めて安定させる",
+          "illustrationId": "high-knees-run"
+        },
+        {
+          "id": "cat-tue-m0-s4",
+          "orderIndex": 3,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "軽く体を揺すりながら次の動きに備える"
+        },
+        {
+          "id": "cat-tue-m0-s5",
+          "orderIndex": 4,
+          "sourceTemplateId": null,
+          "name": "バットキック（かかとをお尻に近づける）",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "かかとをお尻に近づけるように軽く跳ね、ハムストリングを温める",
+          "illustrationId": "high-knees-run"
+        },
+        {
+          "id": "cat-tue-m0-s6",
+          "orderIndex": 5,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "軽く体を揺すりながら次の動きに備える"
+        },
+        {
+          "id": "cat-tue-m0-s7",
+          "orderIndex": 6,
+          "sourceTemplateId": null,
+          "name": "アームサークル（腕を大きく回す）",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "腕を大きく円を描くように回し、肩甲骨まわりをほぐす",
+          "illustrationId": "arm-circles-standing"
+        },
+        {
+          "id": "cat-tue-m0-s8",
+          "orderIndex": 7,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "軽く体を揺すりながら次の動きに備える"
+        },
+        {
+          "id": "cat-tue-m0-s9",
+          "orderIndex": 8,
+          "sourceTemplateId": null,
+          "name": "ヒップサークル（腰を回す）",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "骨盤を大きく回し、股関節まわりをほぐす",
+          "illustrationId": "hip-circle-standing"
+        },
+        {
+          "id": "cat-tue-m0-s10",
+          "orderIndex": 9,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "軽く体を揺すりながら次の動きに備える"
+        },
+        {
+          "id": "cat-tue-m0-s11",
+          "orderIndex": 10,
+          "sourceTemplateId": null,
+          "name": "ダイナミックランジ（交互に踏み込む）",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "前後に交互に踏み込み、股関節と太もも前面を動的に伸ばす",
+          "illustrationId": "lunge-forward"
+        }
+      ],
+      "description": "足踏み・ハイニーなど全身を軽く動かして温める動的ウォームアップ。",
+      "estimatedKcalMin": 12,
+      "estimatedKcalMax": 24
+    },
+    {
+      "id": "cat-tue-m1",
+      "name": "メインブロック①（全身HIIT）",
+      "sets": 1,
+      "prepareSeconds": 60,
+      "prepareCountdownSeconds": 5,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 10,
+      "restCountdownSeconds": 5,
+      "cooldownSeconds": 60,
+      "cooldownCountdownSeconds": 5,
+      "createdAt": "2026-07-20T15:00:00Z",
+      "updatedAt": "2026-08-08T13:00:00Z",
+      "segments": [
+        {
+          "id": "cat-tue-m1-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "マウンテンクライマー",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "プランク姿勢から膝を交互に胸へ引き寄せる。体幹を締めて腰が落ちないようにする",
+          "illustrationId": "mountain-climber-plank"
+        },
+        {
+          "id": "cat-tue-m1-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整え、次のセットに備える"
+        },
+        {
+          "id": "cat-tue-m1-s3",
+          "orderIndex": 2,
+          "sourceTemplateId": null,
+          "name": "ジャンピングスクワット",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "スクワットの底から力強くジャンプし、着地は膝を軽く曲げて衝撃を吸収する",
+          "illustrationId": "squat-jump"
+        },
+        {
+          "id": "cat-tue-m1-s4",
+          "orderIndex": 3,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整え、次のセットに備える"
+        },
+        {
+          "id": "cat-tue-m1-s5",
+          "orderIndex": 4,
+          "sourceTemplateId": null,
+          "name": "ハイニー",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "腿を高く上げながらその場で走る。体幹を締めてリズムよく",
+          "illustrationId": "high-knees-run"
+        },
+        {
+          "id": "cat-tue-m1-s6",
+          "orderIndex": 5,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整え、次のセットに備える"
+        },
+        {
+          "id": "cat-tue-m1-s7",
+          "orderIndex": 6,
+          "sourceTemplateId": null,
+          "name": "スケーターホップ",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "横に大きくジャンプして片脚で着地し、バランスを取る。反対側も交互に行う",
+          "illustrationId": "skater-hop"
+        },
+        {
+          "id": "cat-tue-m1-s8",
+          "orderIndex": 7,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整え、次のセットに備える"
+        },
+        {
+          "id": "cat-tue-m1-s1-r2",
+          "orderIndex": 8,
+          "sourceTemplateId": null,
+          "name": "マウンテンクライマー",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "プランク姿勢から膝を交互に胸へ引き寄せる。体幹を締めて腰が落ちないようにする",
+          "illustrationId": "mountain-climber-plank"
+        },
+        {
+          "id": "cat-tue-m1-s2-r2",
+          "orderIndex": 9,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整え、次のセットに備える"
+        },
+        {
+          "id": "cat-tue-m1-s3-r2",
+          "orderIndex": 10,
+          "sourceTemplateId": null,
+          "name": "ジャンピングスクワット",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "スクワットの底から力強くジャンプし、着地は膝を軽く曲げて衝撃を吸収する",
+          "illustrationId": "squat-jump"
+        },
+        {
+          "id": "cat-tue-m1-s4-r2",
+          "orderIndex": 11,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整え、次のセットに備える"
+        },
+        {
+          "id": "cat-tue-m1-s5-r2",
+          "orderIndex": 12,
+          "sourceTemplateId": null,
+          "name": "ハイニー",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "腿を高く上げながらその場で走る。体幹を締めてリズムよく",
+          "illustrationId": "high-knees-run"
+        },
+        {
+          "id": "cat-tue-m1-s6-r2",
+          "orderIndex": 13,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "呼吸を整え、次のセットに備える"
+        },
+        {
+          "id": "cat-tue-m1-s7-r2",
+          "orderIndex": 14,
+          "sourceTemplateId": null,
+          "name": "スケーターホップ",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "横に大きくジャンプして片脚で着地し、バランスを取る。反対側も交互に行う",
+          "illustrationId": "skater-hop"
+        }
+      ],
+      "description": "準備1分: 軽く足踏みしながら心拍を上げ、着地の姿勢を確認する。マウンテンクライマー→ジャンピングスクワット→ハイニー→スケーターホップを40秒+休憩20秒で2周。クールダウン1分: 呼吸を整えて心拍を落ち着け、メイン②へ。",
+      "estimatedKcalMin": 80,
+      "estimatedKcalMax": 120
+    },
+    {
+      "id": "cat-tue-m2",
+      "name": "メインブロック②（体幹）",
+      "sets": 1,
+      "prepareSeconds": 60,
+      "prepareCountdownSeconds": 5,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 10,
+      "restCountdownSeconds": 5,
+      "cooldownSeconds": 60,
+      "cooldownCountdownSeconds": 5,
+      "createdAt": "2026-07-20T15:00:00Z",
+      "updatedAt": "2026-08-08T13:00:00Z",
+      "segments": [
+        {
+          "id": "cat-tue-m2-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "プランクツイスト",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "プランク姿勢で腰を左右にひねり、脇腹を意識して床に近づける",
+          "illustrationId": "side-plank"
+        },
+        {
+          "id": "cat-tue-m2-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "力を抜いて次の種目に備える"
+        },
+        {
+          "id": "cat-tue-m2-s3",
+          "orderIndex": 2,
+          "sourceTemplateId": null,
+          "name": "レッグレイズ",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "仰向けで脚を天井方向へ持ち上げ、下腹部を意識してゆっくり下ろす",
+          "illustrationId": "leg-raise-supine"
+        },
+        {
+          "id": "cat-tue-m2-s4",
+          "orderIndex": 3,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "力を抜いて次の種目に備える"
+        },
+        {
+          "id": "cat-tue-m2-s5",
+          "orderIndex": 4,
+          "sourceTemplateId": null,
+          "name": "ニートゥーチェスト",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "座った姿勢で上体を後傾させ、膝を胸に引き寄せて下腹部を収縮させる",
+          "illustrationId": "knee-hug-supine"
+        },
+        {
+          "id": "cat-tue-m2-s6",
+          "orderIndex": 5,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "力を抜いて次の種目に備える"
+        },
+        {
+          "id": "cat-tue-m2-s1-r2",
+          "orderIndex": 6,
+          "sourceTemplateId": null,
+          "name": "プランクツイスト",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "プランク姿勢で腰を左右にひねり、脇腹を意識して床に近づける",
+          "illustrationId": "side-plank"
+        },
+        {
+          "id": "cat-tue-m2-s2-r2",
+          "orderIndex": 7,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "力を抜いて次の種目に備える"
+        },
+        {
+          "id": "cat-tue-m2-s3-r2",
+          "orderIndex": 8,
+          "sourceTemplateId": null,
+          "name": "レッグレイズ",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "仰向けで脚を天井方向へ持ち上げ、下腹部を意識してゆっくり下ろす",
+          "illustrationId": "leg-raise-supine"
+        },
+        {
+          "id": "cat-tue-m2-s4-r2",
+          "orderIndex": 9,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "力を抜いて次の種目に備える"
+        },
+        {
+          "id": "cat-tue-m2-s5-r2",
+          "orderIndex": 10,
+          "sourceTemplateId": null,
+          "name": "ニートゥーチェスト",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "座った姿勢で上体を後傾させ、膝を胸に引き寄せて下腹部を収縮させる",
+          "illustrationId": "knee-hug-supine"
+        },
+        {
+          "id": "cat-tue-m2-s6-r2",
+          "orderIndex": 11,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 30,
+          "type": 2,
+          "description": "力を抜いて次の種目に備える"
+        },
+        {
+          "id": "cat-tue-m2-s1-r3",
+          "orderIndex": 12,
+          "sourceTemplateId": null,
+          "name": "プランクツイスト",
+          "durationSeconds": 30,
+          "type": 1,
+          "description": "プランク姿勢で腰を左右にひねり、脇腹を意識して床に近づける",
+          "illustrationId": "side-plank"
+        }
+      ],
+      "description": "準備1分: プランク姿勢を軽く確認し、体幹に意識を向ける。プランクツイスト→レッグレイズ→ニートゥーチェストを30秒+休憩30秒で2周、仕上げにプランクツイストをもう1本追加。クールダウン1分: 腰を伸ばして呼吸を整える。",
+      "estimatedKcalMin": 46,
+      "estimatedKcalMax": 72
+    },
+    {
+      "id": "cat-tue-m3",
+      "name": "ストレッチ（下肢・体幹ケアストレッチ）",
+      "sets": 1,
+      "prepareSeconds": 60,
+      "prepareCountdownSeconds": 0,
+      "restBetweenSetsSeconds": 0,
+      "restBetweenSetsCountdownSeconds": 0,
+      "workCountdownSeconds": 10,
+      "restCountdownSeconds": 5,
+      "cooldownSeconds": 0,
+      "cooldownCountdownSeconds": 0,
+      "createdAt": "2026-07-26T00:00:00Z",
+      "updatedAt": "2026-08-08T13:00:00Z",
+      "segments": [
+        {
+          "id": "cat-tue-m3-s1",
+          "orderIndex": 0,
+          "sourceTemplateId": null,
+          "name": "大腿四頭筋ストレッチ（右脚）",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "片脚立ちで足首を持ち、かかとをお尻に近づけて太もも前面を伸ばす",
+          "illustrationId": "quad-stretch-standing"
+        },
+        {
+          "id": "cat-tue-m3-s2",
+          "orderIndex": 1,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "深呼吸をして体の力を抜く"
+        },
+        {
+          "id": "cat-tue-m3-s3",
+          "orderIndex": 2,
+          "sourceTemplateId": null,
+          "name": "大腿四頭筋ストレッチ（左脚）",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "片脚立ちで足首を持ち、かかとをお尻に近づけて太もも前面を伸ばす（左脚）",
+          "illustrationId": "quad-stretch-standing"
+        },
+        {
+          "id": "cat-tue-m3-s4",
+          "orderIndex": 3,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "深呼吸をして体の力を抜く"
+        },
+        {
+          "id": "cat-tue-m3-s5",
+          "orderIndex": 4,
+          "sourceTemplateId": null,
+          "name": "ハムストリングストレッチ（右脚）",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "脚を前に伸ばし、股関節から上体を倒して太もも裏を伸ばす",
+          "illustrationId": "hamstring-fold-standing"
+        },
+        {
+          "id": "cat-tue-m3-s6",
+          "orderIndex": 5,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "深呼吸をして体の力を抜く"
+        },
+        {
+          "id": "cat-tue-m3-s7",
+          "orderIndex": 6,
+          "sourceTemplateId": null,
+          "name": "ハムストリングストレッチ（左脚）",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "脚を前に伸ばし、股関節から上体を倒して太もも裏を伸ばす（左脚）",
+          "illustrationId": "hamstring-fold-standing"
+        },
+        {
+          "id": "cat-tue-m3-s8",
+          "orderIndex": 7,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "深呼吸をして体の力を抜く"
+        },
+        {
+          "id": "cat-tue-m3-s9",
+          "orderIndex": 8,
+          "sourceTemplateId": null,
+          "name": "腸腰筋ストレッチ（右脚・ランジ姿勢）",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "右脚を前に出したランジ姿勢から骨盤を前に押し出し、股関節前面を伸ばす",
+          "illustrationId": "hip-flexor-stretch-kneeling"
+        },
+        {
+          "id": "cat-tue-m3-s10",
+          "orderIndex": 9,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "深呼吸をして体の力を抜く"
+        },
+        {
+          "id": "cat-tue-m3-s11",
+          "orderIndex": 10,
+          "sourceTemplateId": null,
+          "name": "腸腰筋ストレッチ（左脚）",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "左脚を前に出したランジ姿勢から骨盤を前に押し出し、股関節前面を伸ばす",
+          "illustrationId": "hip-flexor-stretch-kneeling"
+        },
+        {
+          "id": "cat-tue-m3-s12",
+          "orderIndex": 11,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "深呼吸をして体の力を抜く"
+        },
+        {
+          "id": "cat-tue-m3-s13",
+          "orderIndex": 12,
+          "sourceTemplateId": null,
+          "name": "体側伸ばし（腹斜筋・右側）",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "右腕を頭上に伸ばして体を左に倒し、右の脇腹を伸ばす",
+          "illustrationId": "side-bend-standing"
+        },
+        {
+          "id": "cat-tue-m3-s14",
+          "orderIndex": 13,
+          "sourceTemplateId": null,
+          "name": "休憩",
+          "durationSeconds": 20,
+          "type": 2,
+          "description": "深呼吸をして体の力を抜く"
+        },
+        {
+          "id": "cat-tue-m3-s15",
+          "orderIndex": 14,
+          "sourceTemplateId": null,
+          "name": "体側伸ばし（腹斜筋・左側）",
+          "durationSeconds": 40,
+          "type": 1,
+          "description": "左腕を頭上に伸ばして体を右に倒し、左の脇腹を伸ばす",
+          "illustrationId": "side-bend-standing"
+        }
+      ],
+      "description": "全身HIITと体幹種目で疲労した脚・股関節・腹斜筋を、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",
+      "estimatedKcalMin": 16,
+      "estimatedKcalMax": 32
+    }
+  ]
+}

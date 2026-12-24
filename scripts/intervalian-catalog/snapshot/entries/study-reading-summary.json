@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-read-m1",
+    "name": "読書: 集中読書と要約",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-read-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "集中して読む",
+        "durationSeconds": 1200,
+        "type": 1,
+        "description": "気になった所に付箋だけ。戻らず進む",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-read-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 180,
+        "type": 2,
+        "description": "目を休める。遠くを見る"
+      },
+      {
+        "id": "cat-read-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "続きを読む",
+        "durationSeconds": 900,
+        "type": 1,
+        "description": "付箋の所と結論を意識して",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-read-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "要約を書く",
+        "durationSeconds": 360,
+        "type": 1,
+        "description": "3 行で。筆者の主張と自分の気づき",
+        "illustrationId": null
+      }
+    ],
+    "description": "準備1分→集中読書20分→休憩3分→続き15分→要約6分。読んでいる間は戻らず付箋だけにして、要約で内容を自分の言葉にまとめましょう。"
+  }
+}

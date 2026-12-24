@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-hist-m1",
+    "name": "歴史・暗記: 読む→隠す→書く",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-hist-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "年表・用語を読む",
+        "durationSeconds": 480,
+        "type": 1,
+        "description": "出来事の順番と理由をつなげて読む",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-hist-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "隠して書き出す",
+        "durationSeconds": 420,
+        "type": 1,
+        "description": "見ずに思い出せるだけ書く。順番も",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-hist-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 180,
+        "type": 2,
+        "description": "席を離れて体を伸ばす"
+      },
+      {
+        "id": "cat-hist-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "答え合わせ",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "抜けた所・順番の違いに印を付ける",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-hist-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "印の所だけ読み直す",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "語呂やストーリーで覚え直す",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-hist-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "目を閉じて深呼吸"
+      },
+      {
+        "id": "cat-hist-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "もう一度書き出す",
+        "durationSeconds": 420,
+        "type": 1,
+        "description": "最初から全部。前回より増えたか確認",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-hist-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "最終確認",
+        "durationSeconds": 120,
+        "type": 1,
+        "description": "まだ抜ける所を明日の課題にメモ",
+        "illustrationId": null
+      }
+    ],
+    "description": "準備1分→読む8分→書き出し7分→休憩→答え合わせ5分→読み直し5分→休憩→再度書き出し7分→最終確認2分。見直すより思い出す作業を中心にすると定着します。"
+  }
+}

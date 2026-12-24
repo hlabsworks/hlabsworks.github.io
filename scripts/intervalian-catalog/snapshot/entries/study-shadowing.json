@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-shadow-m1",
+    "name": "語学: リスニング&シャドーイング",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-shadow-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "音声を通して聞く",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "スクリプトは見ない。内容の大枠をつかむ",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadow-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "スクリプトを見ながら復唱",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "音声に 1 語遅れでついていく",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadow-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 60,
+        "type": 2,
+        "description": "のどを休める"
+      },
+      {
+        "id": "cat-shadow-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "スクリプトなしでシャドーイング",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "聞こえたまま。止まらずに続ける",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-shadow-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 60,
+        "type": 2,
+        "description": "水を一口"
+      },
+      {
+        "id": "cat-shadow-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "録音して聞き比べる",
+        "durationSeconds": 240,
+        "type": 1,
+        "description": "自分の声と音声の違いを 1 つ直す",
+        "illustrationId": null
+      }
+    ],
+    "description": "準備1分→通して聞く3分→復唱5分→休憩→シャドーイング5分→休憩→録音比較4分。音声は1〜2分ほどの短い素材を使うと繰り返しやすくなります。"
+  }
+}

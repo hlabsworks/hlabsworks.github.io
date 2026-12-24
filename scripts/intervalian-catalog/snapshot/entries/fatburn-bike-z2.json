@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-bikez2-m1",
+    "name": "脂肪燃焼 自転車 Z2 ライド",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-bikez2-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "イージースピン",
+        "durationSeconds": 240,
+        "type": 1,
+        "description": "軽いギアでくるくる回して体を温める",
+        "illustrationId": "cycling-riding"
+      },
+      {
+        "id": "cat-bikez2-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "Z2 クルーズ①",
+        "durationSeconds": 900,
+        "type": 1,
+        "description": "会話できる強さ。心拍は最大の 60〜70%",
+        "illustrationId": "cycling-riding"
+      },
+      {
+        "id": "cat-bikez2-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "ケイデンスアップ",
+        "durationSeconds": 120,
+        "type": 1,
+        "description": "ギアは軽いまま回転だけ上げる",
+        "illustrationId": "cycling-riding"
+      },
+      {
+        "id": "cat-bikez2-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "Z2 クルーズ②",
+        "durationSeconds": 900,
+        "type": 1,
+        "description": "①と同じ強さで。姿勢をゆるめて",
+        "illustrationId": "cycling-riding"
+      },
+      {
+        "id": "cat-bikez2-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "イージースピン(クールダウン)",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "ペースを落として呼吸を整える",
+        "illustrationId": "cycling-riding"
+      }
+    ],
+    "description": "準備1分→イージースピン4分→Z2 15分→ケイデンスアップ2分→Z2 15分→イージースピン3分。話せる強さを保ち、きつくなったらギアを軽くしてください。",
+    "estimatedKcalMin": 215,
+    "estimatedKcalMax": 300
+  }
+}

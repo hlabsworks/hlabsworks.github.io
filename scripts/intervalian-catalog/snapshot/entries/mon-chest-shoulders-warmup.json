@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-mon-m0-solo",
+    "name": "月曜ウォームアップ: 動的モビリティ",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-07-26T00:00:00Z",
+    "updatedAt": "2026-08-08T13:00:00Z",
+    "segments": [
+      {
+        "id": "cat-mon-m0-s1-solo",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "肩回し（大きく前後に）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "腕を伸ばしたまま肩関節を大きく前後に回し、肩まわりの可動域を広げる",
+        "illustrationId": "arm-circles-standing"
+      },
+      {
+        "id": "cat-mon-m0-s2-solo",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "軽く体を揺すりながら次の動きに備える"
+      },
+      {
+        "id": "cat-mon-m0-s3-solo",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "アームサークル（腕を大きく回す）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "腕を大きく円を描くように回し、肩甲骨まわりをほぐす",
+        "illustrationId": "arm-circles-standing"
+      },
+      {
+        "id": "cat-mon-m0-s4-solo",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "軽く体を揺すりながら次の動きに備える"
+      },
+      {
+        "id": "cat-mon-m0-s5-solo",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "動的チェストオープナー（胸を開いて閉じる）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "両腕を前で交差させてから大きく開くを繰り返し、胸筋を温める",
+        "illustrationId": "thoracic-rotation-quadruped"
+      },
+      {
+        "id": "cat-mon-m0-s6-solo",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "軽く体を揺すりながら次の動きに備える"
+      },
+      {
+        "id": "cat-mon-m0-s7-solo",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "肩甲骨プッシュアップ（プランク姿勢で肩甲骨を出し入れ）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "プランク姿勢のまま肩甲骨を寄せて開くを繰り返し、体幹と肩の連動を高める",
+        "illustrationId": "push-up-prone"
+      },
+      {
+        "id": "cat-mon-m0-s8-solo",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "軽く体を揺すりながら次の動きに備える"
+      },
+      {
+        "id": "cat-mon-m0-s9-solo",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "キャット&カウ（背骨を丸めて反らす）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "四つ這いで背中を丸める→反らすをゆっくり繰り返し、背骨全体をほぐす",
+        "illustrationId": "cat-cow-quadruped"
+      },
+      {
+        "id": "cat-mon-m0-s10-solo",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "軽く体を揺すりながら次の動きに備える"
+      },
+      {
+        "id": "cat-mon-m0-s11-solo",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "ニーリング・ヒップフレクサーストレッチ（動的・左右交互）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "片膝立ちで骨盤を前に押し出し、股関節前面を動的に伸ばす。左右交互に行う",
+        "illustrationId": "hip-flexor-stretch-kneeling"
+      }
+    ],
+    "description": "肩・胸・股関節前面を30秒ずつ動かして温める動的ウォームアップ。",
+    "estimatedKcalMin": 12,
+    "estimatedKcalMax": 24
+  }
+}

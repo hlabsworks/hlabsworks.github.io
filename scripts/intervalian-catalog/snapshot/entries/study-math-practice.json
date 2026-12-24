@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-mathp-m1",
+    "name": "数学: 例題→自力→解き直し",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-mathp-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "例題を読んで解き方をつかむ",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "答えを見ながら、なぜその式になるかを追う",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-mathp-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "自力で解く",
+        "durationSeconds": 900,
+        "type": 1,
+        "description": "ヒントなしで。詰まっても 3 分は粘る",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-mathp-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 180,
+        "type": 2,
+        "description": "席を離れて水を一口"
+      },
+      {
+        "id": "cat-mathp-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "解答を確認して解き直す",
+        "durationSeconds": 600,
+        "type": 1,
+        "description": "間違えた問題は解答を閉じてもう一度",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-mathp-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "類題にチャレンジ",
+        "durationSeconds": 660,
+        "type": 1,
+        "description": "同じ型の別問題で定着を確かめる",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-mathp-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "目を閉じて深呼吸"
+      },
+      {
+        "id": "cat-mathp-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "振り返りメモ",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "つまずいた所と次に解く問題を書く",
+        "illustrationId": null
+      }
+    ],
+    "description": "準備1分→例題5分→自力15分→休憩→解き直し10分→類題11分→休憩→振り返り3分。自力パートは解答を見ずに粘ると定着しやすくなります。"
+  }
+}

@@ -119,9 +119,11 @@ labs/tags/index.html
 labs/tags/ポータブル電源/index.html
 labs/tags/月次実績/index.html
 apps/intervalian/index.html
+apps/intervalian/guides/index.html
 apps/intervalian/guides/tabata/index.html
 apps/intervalian/guides/hiit-40-20/index.html
 apps/intervalian/guides/pomodoro/index.html
+apps/intervalian/guides/interval-walking/index.html
 apps/intervalian/menus/index.html
 apps/intervalian/import/index.html
 ads.txt
@@ -1052,7 +1054,8 @@ while IFS='|' read -r slug source; do
   if printf '%s' "$ghtml" | /usr/bin/grep -qE 'href="?/apps/intervalian/"?[ >]'; then ok; else fail "やり方ページ($slug): アプリページ(/apps/intervalian/)へのリンクが無い"; fi
   if printf '%s' "$ghtml" | /usr/bin/grep -qF "$source"; then ok; else fail "やり方ページ($slug): 出典のURL($source)が無い"; fi
   if printf '%s' "$GUIDE_APP_HTML" | /usr/bin/grep -qE "href=\"?/apps/intervalian/guides/$slug/\"?[ >]"; then ok; else fail "やり方ページ($slug): アプリページから /apps/intervalian/guides/$slug/ へのリンクが無い"; fi
-  for other in tabata hiit-40-20 pomodoro; do
+  if printf '%s' "$ghtml" | /usr/bin/grep -qE 'href="?/apps/intervalian/guides/"?[ >]'; then ok; else fail "やり方ページ($slug): やり方ページの一覧(/apps/intervalian/guides/)へのリンクが無い"; fi
+  for other in tabata hiit-40-20 pomodoro interval-walking; do
     [ "$other" = "$slug" ] && continue
     if printf '%s' "$ghtml" | /usr/bin/grep -qE "href=\"?/apps/intervalian/guides/$other/\"?[ >]"; then ok; else fail "やり方ページ($slug): ほかのやり方ページ($other)へのリンクが無い"; fi
   done
@@ -1060,7 +1063,28 @@ done <<'GUIDES'
 tabata|https://pubmed.ncbi.nlm.nih.gov/8897392/
 hiit-40-20|https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/undou/index.html
 pomodoro|https://www.pomodorotechnique.com/
+interval-walking|https://pubmed.ncbi.nlm.nih.gov/17605959/
 GUIDES
+# やり方ページの一覧(/apps/intervalian/guides/): 開発元の明記・4本へのリンク・ストアのリンク・アプリページとの相互リンク
+GUIDE_INDEX_HTML=$(cat "$DEST/apps/intervalian/guides/index.html" 2>/dev/null || true)
+if printf '%s' "$GUIDE_INDEX_HTML" | /usr/bin/grep -qF 'Intervalian の開発元である H Labs Works が書いています'; then ok; else fail "やり方ページの一覧: 開発元が書いたことの明記が無い"; fi
+gi_body="${GUIDE_INDEX_HTML#*post-content}"
+gi_head="${gi_body%%<h2*}"
+if [ "$gi_body" != "$GUIDE_INDEX_HTML" ] && [ "$gi_head" != "$gi_body" ] && printf '%s' "$gi_head" | /usr/bin/grep -qF 'Intervalian の開発元である H Labs Works が書いています'; then ok; else fail "やり方ページの一覧: 開発元の明記が本文の冒頭(最初の見出しより前)に無い"; fi
+# 一覧に載せる slug は content/apps/intervalian-guide-*.md の url: から作る。固定の 4 本を並べると、
+# 5 本目のやり方ページを足して一覧に足し忘れたときに検出できない。空振り防止に件数の下限も見る。
+GUIDE_SLUGS=$(sed -n 's#^url: /apps/intervalian/guides/\([^/][^/]*\)/.*#\1#p' content/apps/intervalian-guide-*.md)
+GUIDE_SLUG_COUNT=$(printf '%s\n' "$GUIDE_SLUGS" | /usr/bin/grep -c .)
+if [ "$GUIDE_SLUG_COUNT" -ge 4 ]; then ok; else fail "やり方ページの一覧: content/apps/intervalian-guide-*.md から slug を $GUIDE_SLUG_COUNT 件しか取れなかった(4 件以上のはず)"; fi
+for g in $GUIDE_SLUGS; do
+  if printf '%s' "$GUIDE_INDEX_HTML" | /usr/bin/grep -qE "href=\"?/apps/intervalian/guides/$g/\"?[ >]"; then ok; else fail "やり方ページの一覧: /apps/intervalian/guides/$g/ へのリンクが無い"; fi
+done
+# 検索流入のためのページなので sitemap に入っていること(sitemap.disable で消えていないこと)。
+if printf '%s' "$SITEMAP" | /usr/bin/grep -qF '<loc>https://hlabsworks.com/apps/intervalian/guides/</loc>'; then ok; else fail "やり方ページの一覧: sitemap.xml に https://hlabsworks.com/apps/intervalian/guides/ が無い"; fi
+if printf '%s' "$GUIDE_INDEX_HTML" | /usr/bin/grep -qF 'https://apps.apple.com/jp/app/id6795600024'; then ok; else fail "やり方ページの一覧: App Store へのリンクが無い"; fi
+if printf '%s' "$GUIDE_INDEX_HTML" | /usr/bin/grep -qF 'https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian'; then ok; else fail "やり方ページの一覧: Google Play へのリンクが無い"; fi
+if printf '%s' "$GUIDE_INDEX_HTML" | /usr/bin/grep -qE 'href="?/apps/intervalian/"?[ >]'; then ok; else fail "やり方ページの一覧: アプリページ(/apps/intervalian/)へのリンクが無い"; fi
+if printf '%s' "$GUIDE_APP_HTML" | /usr/bin/grep -qE 'href="?/apps/intervalian/guides/"?[ >]'; then ok; else fail "やり方ページの一覧: アプリページから /apps/intervalian/guides/ へのリンクが無い"; fi
 # やり方ページは appEntry を持たないので、アプリ一覧(事業トップ・/apps/)にアプリとして並ばず、
 # tags を持たないので事業トップのRSSにも入らない。
 if printf '%s' "$GUIDE_APPS_LIST_HTML" | /usr/bin/grep -qF '/apps/intervalian/guides/'; then fail "やり方ページ: /apps/ 一覧にやり方ページが混入している"; else ok; fi

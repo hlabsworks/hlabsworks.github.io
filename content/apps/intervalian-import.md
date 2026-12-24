@@ -1,23 +1,25 @@
 ---
 title: "Intervalian のメニューを受け取る"
 url: /apps/intervalian/import/
-summary: "Intervalian で共有されたメニューの QR コードのリンク先です。アプリの「メニューを読み込む」から読み取ります。"
+summary: "Intervalian で共有されたメニューの QR コードのリンク先です。メニューはアプリの「メニューを読み込む」から読み取ります。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
 ShowReadingTime: false
 ShowShareButtons: false
+# QR コードのリンク先。本文がほぼ無いので検索対象から外し(robots noindex, follow)、sitemap にも
+# 載せない。メニューの中身は URL の # 以降(フラグメント)にあり、このサーバーには送られない。
 robots: "noindex, follow"
 sitemap:
   disable: true
-# このページの URL は # より後ろにメニューの中身が入る。解析・広告のスクリプトは表示中の URL を
-# 外部へ送るので、このページには読み込まない(docs/ads-analytics-runbook.md §3-6)。
+# 解析・広告のスクリプトは表示中の URL を外部へ送るので、このページには読み込まない
+# (docs/ads-analytics-runbook.md §3-6)。
 noThirdPartyTags: true
 ---
 
 > このページは、Intervalian の開発元である H Labs Works が書いています。
 
-この QR コード（リンク）は、インターバルタイマー Intervalian で共有されたメニューです。このページを開いただけでは、メニューは取り込まれません。次の手順で、アプリから読み取ります。
+このページは、インターバルタイマー Intervalian で共有されたメニューの QR コードが指す場所です。メニューの中身はリンクの `#` 以降に入っていて、この部分はサーバーに送られません。このページは、解析や広告のスクリプトも読み込みません。ページを開いただけでは、メニューは取り込まれません。
 
 ## アプリで取り込む
 
@@ -25,11 +27,11 @@ noThirdPartyTags: true
 2. 「QR を読み取る」を選びます。
 3. 共有してくれた相手の画面や印刷物にある QR コードに、カメラを向けます。
 
-読み取ったメニューは、自分のメニューとして追加されます。保存できる数に空きがない場合は、アプリに案内が表示されます。
+読み取ったメニューは自分のメニューとして保存され、名前や時間を変えられます。保存できる数に空きがない場合は、アプリに案内が表示されます。
 
 ## Intervalian を入れていない場合
 
-Intervalian は iPhone / iPad と Android で使えます。インストールしたあと、上の手順で同じ QR コードを読み取ります。料金とそのほかの機能は [Intervalian のページ](/apps/intervalian/) に書いています。
+Intervalian は iPhone / iPad と Android で使えます。まだ入れていない場合は、先にインストールしてから、同じ QR コードを読み取ります。アプリの説明は [Intervalian の紹介ページ](/apps/intervalian/) にあります。
 
 <p class="app-store-links">
   <a href="https://apps.apple.com/jp/app/id6795600024" rel="noopener">App Store で見る</a>

@@ -215,7 +215,7 @@ matter は `appEntry: true` に加え、事業トップの一覧に添える一�
 音声ガイド」で、変えるときはアプリページ本文の「できること」の順も合わせる。
 
 **やり方ページ（`/apps/<slug>/guides/<guide>/`、2026-12-11 追加）**: アプリを使った具体的な方法
-（タバタ式、HIIT、ポモドーロ）を 1 ページに 1 つずつ説明する。`content/apps/<slug>-guide-<guide>.md`
+（タバタ式、HIIT、ポモドーロ、インターバルウォーキング）を 1 ページに 1 つずつ説明する。`content/apps/<slug>-guide-<guide>.md`
 に置き、`url:` で URL を指定する。`appEntry` は付けない（アプリ一覧に並べない）。`hiddenInRss: true`
 を付ける（付けないと `/apps/index.xml` に入る）。開発元が自分の
 アプリを紹介するページなので、冒頭に「このページは、<アプリ名> の開発元である H Labs Works が
@@ -223,6 +223,19 @@ matter は `appEntry: true` に加え、事業トップの一覧に添える一�
 効果や健康に関する数字には出典の URL と確認日を付け、出典の無いことは書かない。アプリの手順は
 実際の画面の文言（`lib/l10n/app_ja.arb`）に合わせ、文言が変わったらページも直す。アプリページ
 本文の「やり方ページ」からリンクし、やり方ページ同士も相互にリンクする。
+やり方ページの一覧は `content/apps/intervalian-guides.md`（`/apps/intervalian/guides/`）に置く。
+各やり方ページの「ほかのやり方ページ」節とアプリページの「やり方ページ」節から、この一覧へリンクする。
+`site-structure-test.sh` が、一覧の存在、開発元の明記（本文の冒頭）、4 本へのリンク、ストアへのリンク、
+各ページからの一覧へのリンクを検査する。やり方ページを足したら、一覧にも足す。
+
+### メニュー QR コードの着地ページ（/apps/intervalian/import/）
+
+アプリの「メニューを共有」が作る QR コードは `https://hlabsworks.com/apps/intervalian/import/#v1.<圧縮したメニュー>`
+を指す。メニューの中身はフラグメント（`#` 以降）なのでサーバーには届かず、ページはアプリで読み取る案内だけを
+載せる（`content/apps/intervalian-import.md`、`appEntry` なし、`hiddenInRss: true`）。本文がほぼ無いので
+`robots: "noindex, follow"` と `sitemap.disable: true` にしてあり、site-head-test はこのページだけ noindex を
+許して、値が noindex, follow であることを別に検査する。URL を変えるとアプリが作る QR の行き先が変わるので、
+変えるならアプリ側（lib/domain/logic/menu_share_codec.dart）と同時に。
 
 **公開メニューのページ（`/apps/intervalian/menus/`、2026-12-24 追加）**: Intervalian の公開カタログ
 （`https://hlabsworks.com/docs/intervalian/catalog/v1/`）の日本語の項目を紹介するページ。

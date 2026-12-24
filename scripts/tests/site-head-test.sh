@@ -187,13 +187,14 @@ while IFS= read -r rel; do
   actual=$(robots_meta "$DEST2/$rel")
   if [ "$actual" = "index, follow" ]; then ok; else fail "5: $rel の robots メタが index, follow でない（実際: ${actual:-なし}）"; fi
 done <<< "$ROBOTS_INDEX_PAGES"
-# QR の着地ページ(content/apps/intervalian-import.md)も検索結果に出さない。
-actual=$(robots_meta "$DEST2/apps/intervalian/import/index.html")
-if [ "$actual" = "noindex, follow" ]; then ok; else fail "5: 着地ページの robots メタが noindex, follow でない（実際: ${actual:-なし}）"; fi
 # タグページと着地ページ以外に noindex が紛れ込んでいないこと（出力全体を横断検査）。aliases の転送用ページは
-# Hugo の版によって内蔵テンプレートが noindex を出すことがあるため対象外にする。
+# Hugo の版によって内蔵テンプレートが noindex を出すことがあるため対象外にする。Intervalian の
+# メニュー QR コードの着地ページ(/apps/intervalian/import/、本文がほぼ無い案内だけ)は意図して
+# noindex, follow にしているので対象外にし、値が noindex, follow であることを別に確かめる。
 NOINDEX_OUTSIDE_TAGS=$(/usr/bin/grep -rlE '<meta name="?robots"? content="noindex' "$DEST2" 2>/dev/null | /usr/bin/grep -v "^$DEST2/labs/tags/" | /usr/bin/grep -v "^$DEST2/apps/intervalian/import/index.html$" | while IFS= read -r f; do /usr/bin/grep -qE 'http-equiv="?refresh' "$f" || echo "$f"; done || true)
 if [ -z "$NOINDEX_OUTSIDE_TAGS" ]; then ok; else fail "5: タグページと着地ページ以外に noindex が出力されている: $NOINDEX_OUTSIDE_TAGS"; fi
+IMPORT_ROBOTS=$(robots_meta "$DEST2/apps/intervalian/import/index.html")
+if [ "$IMPORT_ROBOTS" = "noindex, follow" ]; then ok; else fail "5: /apps/intervalian/import/ の robots メタが noindex, follow でない（実際: ${IMPORT_ROBOTS:-なし}）"; fi
 # development ビルドでは従来どおり全ページ noindex, nofollow（テーマの挙動を変えない）。
 actual=$(robots_meta "$DEST3/labs/tags/index.html")
 if [ "$actual" = "noindex, nofollow" ]; then ok; else fail "5: development ビルドのタグ一覧の robots メタが noindex, nofollow でない（実際: ${actual:-なし}）"; fi

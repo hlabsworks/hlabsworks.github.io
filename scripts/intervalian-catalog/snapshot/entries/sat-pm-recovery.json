@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-satpm-m1",
+    "name": "リカバリーライド",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 60,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-07-20T15:00:00Z",
+    "updatedAt": "2026-08-06T13:00:00Z",
+    "segments": [
+      {
+        "id": "cat-satpm-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "軽い散歩・クルージング",
+        "durationSeconds": 1680,
+        "type": 1,
+        "description": "会話できるペースで歩く、または軽く漕ぐ。疲労を抜くため強度は上げない",
+        "illustrationId": "cycling-riding"
+      }
+    ],
+    "description": "準備1分: 呼吸を整え、歩き出しのペースを確認する。会話ができる強度で28分歩く(または軽く自転車を漕ぐ)。クールダウン1分: ペースを落として呼吸を整え、心拍を落ち着ける。",
+    "estimatedKcalMin": 110,
+    "estimatedKcalMax": 140
+  }
+}

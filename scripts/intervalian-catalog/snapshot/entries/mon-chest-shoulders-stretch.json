@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-mon-m3-solo",
+    "name": "月曜クールダウン: 筋肉痛ケアストレッチ",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-07-26T00:00:00Z",
+    "updatedAt": "2026-08-08T13:00:00Z",
+    "segments": [
+      {
+        "id": "cat-mon-m3-s1-solo",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "胸のドアフレームストレッチ（右腕・呼吸を意識）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "壁やドア枠に右前腕を当て、深呼吸しながら体を前に倒して胸を伸ばす",
+        "illustrationId": "chest-stretch-doorway"
+      },
+      {
+        "id": "cat-mon-m3-s2-solo",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "深呼吸をして体の力を抜く"
+      },
+      {
+        "id": "cat-mon-m3-s3-solo",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "胸のドアフレームストレッチ（左腕・呼吸を意識）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "壁やドア枠に左前腕を当て、深呼吸しながら体を前に倒して胸を伸ばす",
+        "illustrationId": "chest-stretch-doorway"
+      },
+      {
+        "id": "cat-mon-m3-s4-solo",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "深呼吸をして体の力を抜く"
+      },
+      {
+        "id": "cat-mon-m3-s5-solo",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "三頭筋オーバーヘッドストレッチ（右腕）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "右腕を頭の後ろに曲げ、左手で肘を軽く押して三頭筋を伸ばす",
+        "illustrationId": "triceps-overhead-stretch"
+      },
+      {
+        "id": "cat-mon-m3-s6-solo",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "深呼吸をして体の力を抜く"
+      },
+      {
+        "id": "cat-mon-m3-s7-solo",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "三頭筋オーバーヘッドストレッチ（左腕）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "左腕を頭の後ろに曲げ、右手で肘を軽く押して三頭筋を伸ばす",
+        "illustrationId": "triceps-overhead-stretch"
+      },
+      {
+        "id": "cat-mon-m3-s8-solo",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "深呼吸をして体の力を抜く"
+      },
+      {
+        "id": "cat-mon-m3-s9-solo",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "チャイルドポーズ（肩・体側を伸ばし呼吸を深く）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "膝立ちから前に伸び、腕を伸ばしたまま深呼吸して肩・体側を伸ばす",
+        "illustrationId": "child-pose"
+      },
+      {
+        "id": "cat-mon-m3-s10-solo",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "深呼吸をして体の力を抜く"
+      },
+      {
+        "id": "cat-mon-m3-s11-solo",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "コブラストレッチ（腹部・股関節前面を伸ばす）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "うつ伏せから上体をゆっくり起こし、腹部と股関節前面を伸ばす",
+        "illustrationId": "cobra-prone"
+      },
+      {
+        "id": "cat-mon-m3-s12-solo",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "深呼吸をして体の力を抜く"
+      },
+      {
+        "id": "cat-mon-m3-s13-solo",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "キャットストレッチ（呼吸を意識して背中を丸める）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "四つ這いで背中を丸め、呼吸に合わせてゆっくり伸ばす",
+        "illustrationId": "cat-cow-quadruped"
+      },
+      {
+        "id": "cat-mon-m3-s14-solo",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "深呼吸をして体の力を抜く"
+      },
+      {
+        "id": "cat-mon-m3-s15-solo",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "仰向けニーハグ（腰・下腹部をリラックス）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "仰向けで両膝を抱え、腰と下腹部の力を抜く",
+        "illustrationId": "knee-hug-supine"
+      }
+    ],
+    "description": "プッシュアップ・下腹部種目で使った胸・三頭筋・肩・体幹を、40秒+休憩20秒のペースで一つずつケアするクールダウンストレッチ。",
+    "estimatedKcalMin": 16,
+    "estimatedKcalMax": 32
+  }
+}

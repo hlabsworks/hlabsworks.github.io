@@ -67,6 +67,10 @@ jobs:
       # 上書きするより前に実行する。
       - name: Run blog-metrics unit tests
         run: python3 -m unittest discover -s scripts/blog-metrics -p 'test_*.py'
+      # content/apps/ の公開メニューのページは、リポジトリの写し(scripts/intervalian-catalog/snapshot)
+      # から生成してコミットする。CI はネットワークから取得せず、生成し忘れと手編集だけを検出する。
+      - name: Run intervalian-catalog unit tests (公開メニューのページ生成)
+        run: python3 -m unittest discover -s scripts/intervalian-catalog -p 'test_*.py'
       - name: Run site head tests (GA4 / AdSense / Cloudflare Web Analytics)
         run: bash scripts/tests/site-head-test.sh
       - name: Run site structure tests (/labs/ 配下・旧URLリダイレクト・内部リンク)

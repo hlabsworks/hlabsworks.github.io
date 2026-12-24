@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-tue-m0-solo",
+    "name": "火曜ウォームアップ: 全身ダイナミックモビリティ",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-07-26T00:00:00Z",
+    "updatedAt": "2026-08-08T13:00:00Z",
+    "segments": [
+      {
+        "id": "cat-tue-m0-s1-solo",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "その場足踏み（軽く腕を振って全身を温める）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "腿を軽く上げながらその場で足踏みし、腕も振って全身の血流を上げる",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-tue-m0-s2-solo",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "軽く体を揺すりながら次の動きに備える"
+      },
+      {
+        "id": "cat-tue-m0-s3-solo",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "ハイニー（軽いテンポで）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "腿を高く上げながら軽いテンポでその場足踏みする。体幹を軽く締めて安定させる",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-tue-m0-s4-solo",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "軽く体を揺すりながら次の動きに備える"
+      },
+      {
+        "id": "cat-tue-m0-s5-solo",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "バットキック（かかとをお尻に近づける）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "かかとをお尻に近づけるように軽く跳ね、ハムストリングを温める",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-tue-m0-s6-solo",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "軽く体を揺すりながら次の動きに備える"
+      },
+      {
+        "id": "cat-tue-m0-s7-solo",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "アームサークル（腕を大きく回す）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "腕を大きく円を描くように回し、肩甲骨まわりをほぐす",
+        "illustrationId": "arm-circles-standing"
+      },
+      {
+        "id": "cat-tue-m0-s8-solo",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "軽く体を揺すりながら次の動きに備える"
+      },
+      {
+        "id": "cat-tue-m0-s9-solo",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "ヒップサークル（腰を回す）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "骨盤を大きく回し、股関節まわりをほぐす",
+        "illustrationId": "hip-circle-standing"
+      },
+      {
+        "id": "cat-tue-m0-s10-solo",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "軽く体を揺すりながら次の動きに備える"
+      },
+      {
+        "id": "cat-tue-m0-s11-solo",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "ダイナミックランジ（交互に踏み込む）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "前後に交互に踏み込み、股関節と太もも前面を動的に伸ばす",
+        "illustrationId": "lunge-forward"
+      }
+    ],
+    "description": "足踏み・ハイニーなど全身を軽く動かして温める動的ウォームアップ。",
+    "estimatedKcalMin": 12,
+    "estimatedKcalMax": 24
+  }
+}

@@ -1,7 +1,7 @@
 ---
 title: "ポモドーロ・テクニックのやり方とタイマーの設定（25 分・5 分）"
 url: /apps/intervalian/guides/pomodoro/
-summary: "ポモドーロ・テクニックは、25 分の作業と 5 分の休憩をくり返す時間管理の方法。基本の流れと、インターバルタイマー Intervalian で 25 分・5 分 × 4 回を設定する手順をまとめました。"
+summary: "ポモドーロ・テクニックは 25 分集中と 5 分休憩を繰り返す勉強法です。受験勉強での使い方と、スマホに触らずに時間を刻む方法を紹介します。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -35,6 +35,21 @@ Francesco Cirillo 氏が、大学生だった 1980 年代に考え始めた方�
 | 回数 | 4 回 |
 | 合計 | 1 時間 55 分（4 回目のあとの長い休憩を除く） |
 
+## 受験勉強での使い方の例
+
+受験勉強に使うときのねらいは 2 つあります。
+
+- 「25 分だけ」と区切ることで、始めやすくする
+- 休憩を先に決めておくことで、だらだら続けずに切り上げる
+
+失敗しやすいのは、タイマーをスマートフォンで操作するうちに、SNS を開いてしまうことです。音声ガイド付きのタイマーなら、開始と終了を耳で知らせるので、画面に触る回数を減らせます。Android と iPhone / iPad（バージョン 1.0.32 以降）では、画面をロックしたまま、スマートフォンを裏返して置いておけます。iPhone / iPad では、画面をロックしていないときも含めて、実行している間はずっと小さな時計の音が鳴ります（一時停止中は鳴りません）。
+
+使い方の例です。
+
+- 25 分: 過去問を解く
+- 5 分: 立ち上がって水を飲む（スマートフォンは見ない）
+- 4 回終えたら: 20 分の長い休憩（15〜30 分の範囲で決める）
+
 ## Intervalian での設定
 
 1. メニューの一覧で「＋」（メニューを作成）をタップします。
@@ -48,13 +63,27 @@ Francesco Cirillo 氏が、大学生だった 1980 年代に考え始めた方�
 
 25 分が長く感じるときは、ステップの継続時間を 15 分などに変えて試せます。時間は秒単位で決められます。
 
-実行中は、音声ガイドが作業と休憩の切り替わりを読み上げます。画面を見ていなくても、切り替わりが分かります。Android では、画面をロックしていても読み上げます。
+実行中は、音声ガイドが作業と休憩の切り替わりを読み上げます。画面を見ていなくても、切り替わりが分かります。画面をロックしていても読み上げます（iPhone / iPad はバージョン 1.0.32 以降）。
 
 ## 公開メニューを取り込む
 
 自分で作らずに、公開メニューから始めることもできます。メニューの一覧の上部にあるカタログのアイコン（地球と虫めがねの絵）をタップし、「ポモドーロ 4セット」を選んで「取得」をタップします。中身は、25 分の作業を 4 回、間に 5 分の休憩、最初に 60 秒の準備です。
 
 カタログには、暗記や模擬試験など、勉強向けのメニューがほかにもあります。
+
+このやり方に合う公開メニューの時間配分は、[ポモドーロ 4セット](/apps/intervalian/menus/study-pomodoro-4/) と [ポモドーロ勉強 25/5](/apps/intervalian/menus/pomodoro-25-5/) のページで確かめられます。
+
+ほかの公開メニューの時間配分は、[公開メニューの一覧](/apps/intervalian/menus/) にまとめています。
+
+## よくある質問
+
+### 25 分で終わらない問題はどうしますか？
+
+キリのよいところまで進めてから休憩し、再開する位置をメモしておく方法があります。
+
+### 休憩中にスマートフォンを見てもいいですか？
+
+見ないことをおすすめします。スマートフォンを置いて、立ち上がる、水を飲むなど、画面から離れて休んでください。
 
 ## 名前について
 
@@ -72,10 +101,13 @@ Intervalian は iPhone / iPad と Android で使えます。無料版では、�
 
 <p class="app-store-links">
   <a href="https://apps.apple.com/jp/app/id6795600024" rel="noopener">App Store で見る</a>
-  <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian" rel="noopener">Google Play で見る</a>
+  <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_guides" rel="noopener">Google Play で見る</a>
 </p>
 
 ## ほかのやり方ページ
 
 - [タバタ式トレーニングのやり方とタイマーの設定（20 秒・10 秒 × 8）](/apps/intervalian/guides/tabata/)
 - [HIIT のタイマーの設定（運動 40 秒・休憩 20 秒）](/apps/intervalian/guides/hiit-40-20/)
+- [インターバルウォーキングのやり方とタイマーの設定（速歩 3 分・ゆっくり 3 分 × 5）](/apps/intervalian/guides/interval-walking/)
+
+すべてのやり方ページは [やり方ページの一覧](/apps/intervalian/guides/) にまとめています。

@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-fri-m0-solo",
+    "name": "金曜ウォームアップ: 全身ダイナミックモビリティ",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-07-26T00:00:00Z",
+    "updatedAt": "2026-08-08T13:00:00Z",
+    "segments": [
+      {
+        "id": "cat-fri-m0-s1-solo",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "プランクトゥスタンド（前屈からプランク姿勢を経由して立ち上がる）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "前屈からプランクを経由し、手を階段状に歩かせて立ち上がる。全身を大きく使う",
+        "illustrationId": "plank-to-stand"
+      },
+      {
+        "id": "cat-fri-m0-s2-solo",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "軽く体を揺すりながら次の動きに備える"
+      },
+      {
+        "id": "cat-fri-m0-s3-solo",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "スケーターホップ（左右に軽くジャンプ）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "左右に軽くジャンプして着地し、股関節と外側の筋肉を温める",
+        "illustrationId": "skater-hop"
+      },
+      {
+        "id": "cat-fri-m0-s4-solo",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "軽く体を揺すりながら次の動きに備える"
+      },
+      {
+        "id": "cat-fri-m0-s5-solo",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "アームサークル（腕を大きく回す）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "腕を大きく円を描くように回し、肩甲骨まわりをほぐす",
+        "illustrationId": "arm-circles-standing"
+      },
+      {
+        "id": "cat-fri-m0-s6-solo",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "軽く体を揺すりながら次の動きに備える"
+      },
+      {
+        "id": "cat-fri-m0-s7-solo",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "ハイニー（軽いテンポで）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "腿を高く上げながら軽いテンポでその場足踏みする。体幹を軽く締めて安定させる",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-fri-m0-s8-solo",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "軽く体を揺すりながら次の動きに備える"
+      },
+      {
+        "id": "cat-fri-m0-s9-solo",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "ヒップサークル（腰を回す）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "骨盤を大きく回し、股関節まわりをほぐす",
+        "illustrationId": "hip-circle-standing"
+      },
+      {
+        "id": "cat-fri-m0-s10-solo",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "軽く体を揺すりながら次の動きに備える"
+      },
+      {
+        "id": "cat-fri-m0-s11-solo",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "ワールドグレイテストストレッチ（股関節・胸椎の可動域出し）",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "ランジ姿勢から胸を大きく捻り開く複合ストレッチ。股関節と胸椎を同時にほぐす",
+        "illustrationId": "thoracic-rotation-quadruped"
+      }
+    ],
+    "description": "全身を大きく動かして温める動的ウォームアップ。",
+    "estimatedKcalMin": 12,
+    "estimatedKcalMax": 24
+  }
+}

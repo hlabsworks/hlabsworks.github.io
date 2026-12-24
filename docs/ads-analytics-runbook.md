@@ -18,7 +18,7 @@ hlabsworks.com に GA4・Cloudflare Web Analytics・Google AdSense を「ID を�
   の内側で出力する
 - 回帰テスト: `scripts/tests/site-head-test.sh`（ID未設定/設定済み × production/development の
   3パターンを `hugo` の実ビルド出力で検証。CI では `.github/workflows/hugo.yml` の
-  「Run blog-metrics unit tests」の直後に実行される）。URL移設(Phase 1、2026-09-27。テーマ別
+  「Run blog-metrics unit tests」「Run intervalian-catalog unit tests」の後に実行される）。URL移設(Phase 1、2026-09-27。テーマ別
   パス化R1'、2026-09-28)後は`scripts/tests/site-structure-test.sh`
   （`docs/site-structure-runbook.md` §6）がその直後に続けて実行され、GA4/AdSense/Cloudflare
   のタグ出力とは別に、`/labs/<テーマ>/` 配下への移設・旧URLのリダイレクト・内部リンクの
@@ -144,8 +144,8 @@ H Labs Works のアプリ（Intervalian・EcoLoop 等）の AdMob 販売者確�
 
 - **タグページ**: `content/tags/_index.md` の front matter で `robots: "noindex, follow"` と
   `sitemap.disable: true` を設定し、`cascade` で個別タグページにも継承する。
-  `layouts/_partials/head.html`（テーマの `head.html` の上書き。差分は robots メタの出し分け
-  だけ）が本番ビルドで `Params.robots` の値をそのまま `<meta name="robots">` に出す
+  `layouts/_partials/head.html`（テーマの `head.html` の上書き。差分は robots メタの出し分けと
+  §3-6 の分岐だけ）が本番ビルドで `Params.robots` の値をそのまま `<meta name="robots">` に出す
   （テーマ本来の `robotsNoIndex` は `noindex, nofollow` しか出せないため、リンクをたどらせる
   `follow` にできない）。sitemap からの除外は Hugo 内蔵の sitemap テンプレートが
   `.Sitemap.Disable` を見る仕組みをそのまま使う。ページ自体はサイト内ナビゲーション用に
@@ -159,6 +159,41 @@ H Labs Works のアプリ（Intervalian・EcoLoop 等）の AdMob 販売者確�
   `scripts/tests/no-draft-leak-test.sh`（`--buildFuture` でも hello が出ないこと）
 - 本番反映後に、`/sitemap.xml` にタグページと hello が無いこと、
   `/labs/tags/` の `<meta name="robots">` が `noindex, follow` であることを curl で確認する
+
+### 3-6. URL に利用者のデータが入るページには解析・広告のタグを出さない（2026-12-24）
+
+`/apps/intervalian/import/`（Intervalian の QR 共有の着地ページ）は、URL の `#` より後ろに
+共有されたメニューの中身が入る。`#` より後ろはサーバーには送られないが、ページ上の解析・広告の
+スクリプトは表示中の URL を読めて、外部へ送りうる。そのため front matter の
+`noThirdPartyTags: true` を付けたページでは、ほかの設定（`noAds` / `adsOnBusinessPages` / ID の
+有無）に関わらず GA4（`layouts/_partials/head.html`）・AdSense の広告タグ・Cloudflare の
+ビーコン（`layouts/_partials/extend_head.html`）を出さない。何も送らない所有権確認の meta タグ
+（`google-adsense-account`）は出したままにする。
+
+さらに `head` の charset の直後に
+`<meta http-equiv="Content-Security-Policy" content="script-src 'unsafe-inline'; connect-src 'none'">`
+を出し（`layouts/_partials/head.html`）、次をブラウザーに止めさせる。
+
+- 止まる: `src` 付きのスクリプト（同じオリジンのファイルも）の読み込み、eval、動的 import、
+  スクリプトが使う通信の機能（fetch、XHR、sendBeacon、WebSocket、EventSource）
+- 止まらない: 画像、スタイルシート、フォント、動画、iframe、object、embed の読み込み、フォーム送信、
+  ページの移動など（この CSP は `script-src` と `connect-src` しか指定していないので、この 2 つに
+  当たらない読み込みと送信は、ここに挙げていないものも止まらない）
+
+このページに `src` 付きのスクリプトや、通信するスクリプトを足しても動かないので、足すときは CSP も
+見直す。「止まらない」に挙げた方法で外へ送るコードは、CSP では防げないので、このページに足さない。
+
+- このページの閲覧数は GA4 に入らない。QR からのインストールは、ストアのリンクの
+  `utm_campaign=intervalian_qr`（Google Play の referrer）で分かる
+- Cloudflare の自動挿入（RUM、§2）はリポジトリからは止められないので、このページは CSP の meta で
+  ブラウザー側から止めている。公開後に本番で、このページから外部への通信が無いことを確かめる
+  （ブラウザーの開発者ツールのネットワーク欄で見る）
+- 2026-12-24 の確認: 日本から取得した `/apps/intervalian/` の HTML には、Cloudflare のビーコン
+  （`cloudflareinsights`、`/cdn-cgi/`）は入っていなかった（配信は Cloudflare 経由。応答ヘッダーに
+  `server: cloudflare` と `cf-ray` がある）。Cloudflare の設定しだいで入りうる
+- プライバシーポリシー（`content/privacy-policy.md`）の「外部送信される利用者情報について」にも、
+  この例外を書いている
+- 回帰テスト: `scripts/tests/site-head-test.sh` の 2c
 
 ## 4. ロールバック
 

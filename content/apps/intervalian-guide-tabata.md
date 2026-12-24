@@ -1,7 +1,7 @@
 ---
 title: "タバタ式トレーニングのやり方とタイマーの設定（20 秒・10 秒 × 8）"
 url: /apps/intervalian/guides/tabata/
-summary: "タバタ式は、20 秒の運動と 10 秒の休憩を 8 回くり返す約 4 分のトレーニング。もとになった論文の内容と、インターバルタイマー Intervalian での設定手順をまとめました。"
+summary: "タバタ式トレーニングは 20 秒の全力運動と 10 秒の休憩を 8 回繰り返す 4 分間の運動です。種目の組み方と、音声ガイド付きタイマーで正確に刻む方法を紹介します。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -35,6 +35,19 @@ ShowShareButtons: false
 | 回数 | 8 回 |
 | 合計 | 3 分 50 秒（最後の運動のあとの休憩を数えない場合） |
 
+## 種目の組み方の例
+
+8 回の運動の組み方の一例です。種目は自由に入れ替えられます。
+
+1. スクワット
+2. 腕立て伏せ
+3. マウンテンクライマー
+4. バーピー
+5. スクワット
+6. 腕立て伏せ
+7. マウンテンクライマー
+8. バーピー
+
 ## Intervalian での設定
 
 同じ運動を 8 回くり返す場合の手順です。
@@ -64,6 +77,10 @@ ShowShareButtons: false
 - これを 2 ラウンド行い、ラウンドの間に 2 分休む（アプリの画面では「セット数」が 2、「セット間休憩」が 2 分）
 - 最初に 60 秒の準備、最後に 60 秒のクールダウンが入り、合計は 11 分 40 秒
 
+このやり方に合う公開メニューの時間配分は、[タバタ式ベーシック](/apps/intervalian/menus/tabata-basic/) と [脂肪燃焼タバタ 2ラウンド](/apps/intervalian/menus/fatburn-tabata-2r/) のページで確かめられます。
+
+ほかの公開メニューの時間配分は、[公開メニューの一覧](/apps/intervalian/menus/) にまとめています。
+
 ## 気をつけること
 
 - 始める前に、軽い準備運動をします。
@@ -72,6 +89,16 @@ ShowShareButtons: false
 - 持病がある人、治療中の人は、始める前に医師に相談してください。
 
 運動の量や強さの目安は、厚生労働省の「[健康づくりのための身体活動・運動ガイド 2023](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/undou/index.html)」にまとめられています。
+
+## よくある質問
+
+### 毎日やってもいいですか？
+
+出典の論文の実験は週 5 日で、7〜8 セットで疲れ切るほどの全力の運動でした。論文は毎日行った場合を調べていないため、毎日行ってよいかどうかの目安は示せません。運動の習慣がない人は、回数や強さを減らして始め、少しずつ増やしてください。体調が悪い日は休みます。
+
+### 種目は変えられますか？
+
+はい。Intervalian では、ステップの名前と継続時間を自由に編集できます。1 回ごとに種目を変える方法は、上の「Intervalian での設定」に書いています。
 
 ## 出典
 
@@ -85,10 +112,13 @@ Intervalian は iPhone / iPad と Android で使えます。無料版では、�
 
 <p class="app-store-links">
   <a href="https://apps.apple.com/jp/app/id6795600024" rel="noopener">App Store で見る</a>
-  <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian" rel="noopener">Google Play で見る</a>
+  <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_guides" rel="noopener">Google Play で見る</a>
 </p>
 
 ## ほかのやり方ページ
 
 - [HIIT のタイマーの設定（運動 40 秒・休憩 20 秒）](/apps/intervalian/guides/hiit-40-20/)
 - [ポモドーロ・テクニックのやり方とタイマーの設定（25 分・5 分）](/apps/intervalian/guides/pomodoro/)
+- [インターバルウォーキングのやり方とタイマーの設定（速歩 3 分・ゆっくり 3 分 × 5）](/apps/intervalian/guides/interval-walking/)
+
+すべてのやり方ページは [やり方ページの一覧](/apps/intervalian/guides/) にまとめています。

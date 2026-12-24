@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-pomo-m1",
+    "name": "ポモドーロ 4セット",
+    "sets": 4,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 300,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-pomo-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "集中して取り組む",
+        "durationSeconds": 1500,
+        "type": 1,
+        "description": "1 つの課題だけ。通知は切り、席を立たない",
+        "illustrationId": null
+      }
+    ],
+    "description": "準備1分→25分集中→5分休憩を4セット。最後のセットの後は休憩なしで終了。タイマーが鳴ったら区切りよく手を止め、休憩では必ず席を離れましょう。"
+  }
+}

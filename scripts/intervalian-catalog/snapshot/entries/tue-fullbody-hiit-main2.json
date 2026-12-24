@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-tue-m2-solo",
+    "name": "火曜メイン②: 体幹",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 60,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-07-21T00:00:00Z",
+    "updatedAt": "2026-08-08T13:00:00Z",
+    "segments": [
+      {
+        "id": "cat-tue-m2-s1-solo",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "プランクツイスト",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "プランク姿勢で腰を左右にひねり、脇腹を意識して床に近づける",
+        "illustrationId": "side-plank"
+      },
+      {
+        "id": "cat-tue-m2-s2-solo",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "力を抜いて次の種目に備える"
+      },
+      {
+        "id": "cat-tue-m2-s3-solo",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "レッグレイズ",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "仰向けで脚を天井方向へ持ち上げ、下腹部を意識してゆっくり下ろす",
+        "illustrationId": "leg-raise-supine"
+      },
+      {
+        "id": "cat-tue-m2-s4-solo",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "力を抜いて次の種目に備える"
+      },
+      {
+        "id": "cat-tue-m2-s5-solo",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "ニートゥーチェスト",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "座った姿勢で上体を後傾させ、膝を胸に引き寄せて下腹部を収縮させる",
+        "illustrationId": "knee-hug-supine"
+      },
+      {
+        "id": "cat-tue-m2-s6-solo",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "力を抜いて次の種目に備える"
+      },
+      {
+        "id": "cat-tue-m2-s1-r2-solo",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "プランクツイスト",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "プランク姿勢で腰を左右にひねり、脇腹を意識して床に近づける",
+        "illustrationId": "side-plank"
+      },
+      {
+        "id": "cat-tue-m2-s2-r2-solo",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "力を抜いて次の種目に備える"
+      },
+      {
+        "id": "cat-tue-m2-s3-r2-solo",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "レッグレイズ",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "仰向けで脚を天井方向へ持ち上げ、下腹部を意識してゆっくり下ろす",
+        "illustrationId": "leg-raise-supine"
+      },
+      {
+        "id": "cat-tue-m2-s4-r2-solo",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "力を抜いて次の種目に備える"
+      },
+      {
+        "id": "cat-tue-m2-s5-r2-solo",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "ニートゥーチェスト",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "座った姿勢で上体を後傾させ、膝を胸に引き寄せて下腹部を収縮させる",
+        "illustrationId": "knee-hug-supine"
+      },
+      {
+        "id": "cat-tue-m2-s6-r2-solo",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "力を抜いて次の種目に備える"
+      },
+      {
+        "id": "cat-tue-m2-s1-r3-solo",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "プランクツイスト",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "プランク姿勢で腰を左右にひねり、脇腹を意識して床に近づける",
+        "illustrationId": "side-plank"
+      }
+    ],
+    "description": "準備1分: プランク姿勢を軽く確認し、体幹に意識を向ける。プランクツイスト→レッグレイズ→ニートゥーチェストを30秒+休憩30秒で2周、仕上げにプランクツイストをもう1本追加。クールダウン1分: 腰を伸ばして呼吸を整える。",
+    "estimatedKcalMin": 46,
+    "estimatedKcalMax": 72
+  }
+}

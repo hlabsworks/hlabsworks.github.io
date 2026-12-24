@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-exam-m1",
+    "name": "資格試験: 過去問演習+復習",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-exam-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "過去問を本番形式で解く",
+        "durationSeconds": 3600,
+        "type": 1,
+        "description": "時計と鉛筆だけ。本番と同じ順で解く",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-exam-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 300,
+        "type": 2,
+        "description": "席を離れて水を一口"
+      },
+      {
+        "id": "cat-exam-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "採点",
+        "durationSeconds": 300,
+        "type": 1,
+        "description": "正誤だけ付けて、分野別の正答数をメモ",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-exam-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "間違えた問題の解説を読む",
+        "durationSeconds": 900,
+        "type": 1,
+        "description": "正解の理由と、選んだ誤答の理由を確認",
+        "illustrationId": null
+      },
+      {
+        "id": "cat-exam-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "弱点メモ",
+        "durationSeconds": 240,
+        "type": 1,
+        "description": "落とした分野と次に復習する範囲を書く",
+        "illustrationId": null
+      }
+    ],
+    "description": "準備1分→過去問60分→休憩5分→採点5分→解説読み15分→弱点メモ4分。演習中は参考書やスマホを閉じ、本番と同じ条件で時間配分を練習しましょう。"
+  }
+}

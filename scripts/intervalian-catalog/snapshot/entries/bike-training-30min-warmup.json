@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-bike-m0-solo",
+    "name": "自転車ウォームアップ: 乗車のまま6分",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-07-20T09:15:00Z",
+    "updatedAt": "2026-08-06T13:00:00Z",
+    "segments": [
+      {
+        "id": "cat-bike-m0-solo-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "ゆるゆるペダリング",
+        "durationSeconds": 60,
+        "type": 1,
+        "description": "一番軽いギアでゆっくり回し、脚と心拍を目覚めさせる",
+        "illustrationId": "cycling-riding"
+      },
+      {
+        "id": "cat-bike-m0-solo-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "ケイデンスアップ",
+        "durationSeconds": 60,
+        "type": 1,
+        "description": "ギアは軽いまま回転数を上げる(目安90rpm)。上体はリラックス",
+        "illustrationId": "cycling-riding"
+      },
+      {
+        "id": "cat-bike-m0-solo-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "ギアを上げて巡航",
+        "durationSeconds": 60,
+        "type": 1,
+        "description": "1〜2段重くして、呼吸が少し弾む強度で巡航",
+        "illustrationId": "cycling-riding"
+      },
+      {
+        "id": "cat-bike-m0-solo-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "高回転ドリル",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "軽いギアで30秒だけ高回転(100rpm前後)。お尻が跳ねない範囲で",
+        "illustrationId": "cycling-riding"
+      },
+      {
+        "id": "cat-bike-m0-solo-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "流し",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "軽く回して呼吸を整える"
+      },
+      {
+        "id": "cat-bike-m0-solo-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "ビルドアップ",
+        "durationSeconds": 60,
+        "type": 1,
+        "description": "メイン①に向けて8割程度まで強度を上げて準備完了",
+        "illustrationId": "cycling-riding"
+      }
+    ],
+    "description": "すべて自転車に乗ったまま行うウォームアップ。軽いギアから段階的に上げ、最後にメイン①へつなげる。",
+    "estimatedKcalMin": 25,
+    "estimatedKcalMax": 35
+  }
+}

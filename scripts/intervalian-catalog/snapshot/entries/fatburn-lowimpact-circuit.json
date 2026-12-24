@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-circuit-m1",
+    "name": "脂肪燃焼 低衝撃サーキット",
+    "sets": 3,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 60,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 60,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-circuit-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "スクワット",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "跳ばない・静かに。お尻を引いて膝を曲げる",
+        "illustrationId": "squat-bodyweight"
+      },
+      {
+        "id": "cat-circuit-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-circuit-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "フロントランジ",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "前に踏み出し、静かに戻る。左右交互に",
+        "illustrationId": "lunge-forward"
+      },
+      {
+        "id": "cat-circuit-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-circuit-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "マウンテンクライマー(ゆっくり)",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "音を立てず、ゆっくり膝を胸へ",
+        "illustrationId": "mountain-climber-plank"
+      },
+      {
+        "id": "cat-circuit-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-circuit-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "プランク→立ち上がり",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "プランクから静かに立ち上がり、繰り返す",
+        "illustrationId": "plank-to-stand"
+      },
+      {
+        "id": "cat-circuit-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-circuit-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "その場足踏み(膝高く)",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "跳ばずに膝を高く。腕もしっかり振る",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-circuit-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "呼吸を整える"
+      },
+      {
+        "id": "cat-circuit-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "ヒップリフト",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "仰向けでお尻を持ち上げ、ゆっくり下ろす",
+        "illustrationId": "glute-bridge-supine"
+      }
+    ],
+    "description": "準備1分→6種目(各40秒、間に休憩20秒)を3周(周回間休憩1分)→クールダウン1分。跳ばず静かに行える種目だけで構成しています。痛みや体調不良を感じたらすぐに中止してください。",
+    "estimatedKcalMin": 95,
+    "estimatedKcalMax": 135
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-walk-m1",
+    "name": "脂肪燃焼ウォーキング インターバル",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 5,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 180,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-12-05T00:00:00Z",
+    "updatedAt": "2026-12-05T00:00:00Z",
+    "segments": [
+      {
+        "id": "cat-walk-m1-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "ゆっくり歩く(ウォームアップ)",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "会話できるペースで心拍を少し上げる",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-walk-m1-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "早歩き",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-walk-m1-s3",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "ゆっくり歩く",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "ペースを落として呼吸を整える"
+      },
+      {
+        "id": "cat-walk-m1-s4",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "早歩き",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-walk-m1-s5",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "ゆっくり歩く",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "ペースを落として呼吸を整える"
+      },
+      {
+        "id": "cat-walk-m1-s6",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "早歩き",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-walk-m1-s7",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "ゆっくり歩く",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "ペースを落として呼吸を整える"
+      },
+      {
+        "id": "cat-walk-m1-s8",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "早歩き",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-walk-m1-s9",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "ゆっくり歩く",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "ペースを落として呼吸を整える"
+      },
+      {
+        "id": "cat-walk-m1-s10",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "早歩き",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
+        "illustrationId": "high-knees-run"
+      },
+      {
+        "id": "cat-walk-m1-s11",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "ゆっくり歩く",
+        "durationSeconds": 120,
+        "type": 2,
+        "description": "ペースを落として呼吸を整える"
+      },
+      {
+        "id": "cat-walk-m1-s12",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "早歩き",
+        "durationSeconds": 180,
+        "type": 1,
+        "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
+        "illustrationId": "high-knees-run"
+      }
+    ],
+    "description": "準備1分→ウォームアップ3分→(早歩き3分+ゆっくり2分)を繰り返し、最後は早歩きで終了→クールダウン3分。早歩きは話せるが歌えないくらいの強さが目安です。",
+    "estimatedKcalMin": 110,
+    "estimatedKcalMax": 155
+  }
+}

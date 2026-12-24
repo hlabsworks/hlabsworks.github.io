@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-bike-m1-solo",
+    "name": "自転車メイン①: 高強度ペダリング",
+    "sets": 8,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 60,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-07-20T09:15:00Z",
+    "updatedAt": "2026-08-06T13:00:00Z",
+    "segments": [
+      {
+        "id": "cat-bike-m1-solo-s1",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "高強度ペダリング",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "重めのギアで全力の8〜9割。サドルに座ったまま上体を安定させて踏む",
+        "illustrationId": "cycling-riding"
+      },
+      {
+        "id": "cat-bike-m1-solo-s2",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "流し(リカバリー)",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "軽いギアでゆっくり回し、呼吸を戻して次の1本に備える"
+      }
+    ],
+    "description": "準備1分: 軽いギアで回しながら呼吸を整え、前方の安全を確認。40秒全力+20秒流しを8本。クールダウン1分: ギアを軽くして脚をゆるめ、メイン②へ。",
+    "estimatedKcalMin": 100,
+    "estimatedKcalMax": 140
+  }
+}

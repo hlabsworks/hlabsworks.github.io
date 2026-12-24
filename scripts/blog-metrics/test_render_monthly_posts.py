@@ -542,6 +542,16 @@ class PipelineWiringTest(unittest.TestCase):
                 f"run: bash {script}", workflow, f"hugo.yml が {script} を実行していません"
             )
 
+    def test_hugo_workflow_runs_intervalian_catalog_tests(self):
+        """公開メニューのページの unittest が CI から外れると、生成し忘れや手編集が素通りする。
+        そのテスト自身では自分が呼ばれないことを検出できないので、ここで確かめる。"""
+        workflow = (self.REPO_ROOT / ".github/workflows/hugo.yml").read_text(encoding="utf-8")
+        self.assertIn(
+            "run: python3 -m unittest discover -s scripts/intervalian-catalog -p 'test_*.py'",
+            workflow,
+            "hugo.yml が scripts/intervalian-catalog の unittest を実行していません",
+        )
+
     def test_labs_solar_index_exists(self):
         self.assertTrue((self.REPO_ROOT / "content/labs/solar/_index.md").exists())
 

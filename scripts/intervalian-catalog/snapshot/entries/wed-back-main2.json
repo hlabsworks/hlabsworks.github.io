@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-wed-m2-solo",
+    "name": "水曜メイン②: 体幹側面",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 5,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 60,
+    "cooldownCountdownSeconds": 5,
+    "createdAt": "2026-07-21T00:00:00Z",
+    "updatedAt": "2026-08-08T13:00:00Z",
+    "segments": [
+      {
+        "id": "cat-wed-m2-s1-solo",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "サイドプランク右",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "右肘と足の側面で体を支え、体幹側面を締めて一直線を保つ",
+        "illustrationId": "side-plank"
+      },
+      {
+        "id": "cat-wed-m2-s2-solo",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "力を抜いて次の種目に備える"
+      },
+      {
+        "id": "cat-wed-m2-s3-solo",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "サイドプランク左",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "左肘と足の側面で体を支え、体幹側面を締めて一直線を保つ",
+        "illustrationId": "side-plank"
+      },
+      {
+        "id": "cat-wed-m2-s4-solo",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "力を抜いて次の種目に備える"
+      },
+      {
+        "id": "cat-wed-m2-s5-solo",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "レッグレイズ",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "仰向けで脚を天井方向へ持ち上げ、下腹部を意識してゆっくり下ろす",
+        "illustrationId": "leg-raise-supine"
+      },
+      {
+        "id": "cat-wed-m2-s6-solo",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "力を抜いて次の種目に備える"
+      },
+      {
+        "id": "cat-wed-m2-s1-r2-solo",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "サイドプランク右",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "右肘と足の側面で体を支え、体幹側面を締めて一直線を保つ",
+        "illustrationId": "side-plank"
+      },
+      {
+        "id": "cat-wed-m2-s2-r2-solo",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "力を抜いて次の種目に備える"
+      },
+      {
+        "id": "cat-wed-m2-s3-r2-solo",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "サイドプランク左",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "左肘と足の側面で体を支え、体幹側面を締めて一直線を保つ",
+        "illustrationId": "side-plank"
+      },
+      {
+        "id": "cat-wed-m2-s4-r2-solo",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "力を抜いて次の種目に備える"
+      },
+      {
+        "id": "cat-wed-m2-s5-r2-solo",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "レッグレイズ",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "仰向けで脚を天井方向へ持ち上げ、下腹部を意識してゆっくり下ろす",
+        "illustrationId": "leg-raise-supine"
+      },
+      {
+        "id": "cat-wed-m2-s6-r2-solo",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 30,
+        "type": 2,
+        "description": "力を抜いて次の種目に備える"
+      },
+      {
+        "id": "cat-wed-m2-s1-r3-solo",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "サイドプランク右",
+        "durationSeconds": 30,
+        "type": 1,
+        "description": "右肘と足の側面で体を支え、体幹側面を締めて一直線を保つ",
+        "illustrationId": "side-plank"
+      }
+    ],
+    "description": "準備1分: サイドプランクの姿勢を軽く確認する。サイドプランク右→サイドプランク左→レッグレイズを30秒+休憩30秒で2周、仕上げにサイドプランク右をもう1本追加。クールダウン1分: 体側を伸ばして呼吸を整える。",
+    "estimatedKcalMin": 46,
+    "estimatedKcalMax": 72
+  }
+}

@@ -1,12 +1,20 @@
 {{- /* themes/PaperMod/layouts/_partials/head.html (サブモジュール d376885) の上書き。
-     差分は robots メタの出し分けだけで、他はテーマのまま。テーマを更新したら本ファイルも
-     同期し、この差分を再適用すること。
+     差分は robots メタの出し分けと、noThirdPartyTags のページで CSP の meta を出して GA4 を
+     出さない分岐だけで、他はテーマのまま。テーマを更新したら本ファイルも同期し、この差分を再適用すること。
      テーマは本番ビルドで robotsNoIndex のとき noindex, nofollow しか出せないが、
      タグ一覧・タグ個別ページ(content/tags/_index.md の robots: "noindex, follow"、cascade で
      個別タグにも継承)は本文が薄いため検索対象から外しつつ、サイト内リンクはたどらせたい
      (docs/ads-analytics-runbook.md §3-5)。本番ビルドでページの Params.robots があればその値をそのまま出す。
      development ビルドはテーマどおり全ページ noindex, nofollow。 */ -}}
 <meta charset="utf-8">
+{{- /* noThirdPartyTags: 配信側(Cloudflare の自動挿入など)で足される src 付きのスクリプトの読み込みと、
+     スクリプトが使う通信の機能(fetch、XHR、sendBeacon、WebSocket、EventSource、動的 import)と eval を、
+     ブラウザーに止めさせる。画像、スタイルシート、iframe などの読み込みと、フォーム送信やページの移動は
+     止まらない(script-src と connect-src に当たらないものは対象外。一覧は docs/ads-analytics-runbook.md §3-6)。
+     CSP の meta は後ろの要素にだけ効くので charset の直後に置く。 */ -}}
+{{- if .Params.noThirdPartyTags }}
+<meta http-equiv="Content-Security-Policy" content="script-src 'unsafe-inline'; connect-src 'none'">
+{{- end }}
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 {{- if hugo.IsProduction | or (eq site.Params.env "production") }}
@@ -201,7 +209,9 @@
 
 {{- /* Misc */}}
 {{- if hugo.IsProduction | or (eq site.Params.env "production") }}
+{{- if not .Params.noThirdPartyTags }}
 {{- partial "google_analytics.html" . }}
+{{- end }}
 {{- partial "templates/opengraph.html" . }}
 {{- partial "templates/twitter_cards.html" . }}
 {{- partial "templates/schema_json.html" . }}

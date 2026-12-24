@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 6,
+  "menu": {
+    "id": "cat-sunpm-m3-solo",
+    "name": "日曜午後クールダウン: 仕上げのディープリラックス",
+    "sets": 1,
+    "prepareSeconds": 60,
+    "prepareCountdownSeconds": 0,
+    "restBetweenSetsSeconds": 0,
+    "restBetweenSetsCountdownSeconds": 0,
+    "workCountdownSeconds": 10,
+    "restCountdownSeconds": 5,
+    "cooldownSeconds": 0,
+    "cooldownCountdownSeconds": 0,
+    "createdAt": "2026-07-26T00:00:00Z",
+    "updatedAt": "2026-08-08T13:00:00Z",
+    "segments": [
+      {
+        "id": "cat-sunpm-m3-s1-solo",
+        "orderIndex": 0,
+        "sourceTemplateId": null,
+        "name": "仰向け脊柱ひねり（膝を倒してリラックス・右）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "仰向けで両膝を揃えて右に倒し、背骨をゆるめる",
+        "illustrationId": "supine-twist"
+      },
+      {
+        "id": "cat-sunpm-m3-s2-solo",
+        "orderIndex": 1,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "深呼吸をして体の力を抜く"
+      },
+      {
+        "id": "cat-sunpm-m3-s3-solo",
+        "orderIndex": 2,
+        "sourceTemplateId": null,
+        "name": "仰向け脊柱ひねり（膝を倒してリラックス・左）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "仰向けで両膝を揃えて左に倒し、背骨をゆるめる",
+        "illustrationId": "supine-twist"
+      },
+      {
+        "id": "cat-sunpm-m3-s4-solo",
+        "orderIndex": 3,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "深呼吸をして体の力を抜く"
+      },
+      {
+        "id": "cat-sunpm-m3-s5-solo",
+        "orderIndex": 4,
+        "sourceTemplateId": null,
+        "name": "レッグスアップウォール（壁に脚を上げてリラックス）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "壁に脚を上げて仰向けになり、脚の疲れを抜く",
+        "illustrationId": "legs-up-wall"
+      },
+      {
+        "id": "cat-sunpm-m3-s6-solo",
+        "orderIndex": 5,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "深呼吸をして体の力を抜く"
+      },
+      {
+        "id": "cat-sunpm-m3-s7-solo",
+        "orderIndex": 6,
+        "sourceTemplateId": null,
+        "name": "ハッピーベイビーポーズ（仰向けで股関節を開いてリラックス）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "仰向けで両膝を抱え、足裏を持って股関節を開く",
+        "illustrationId": "glute-stretch-figure4"
+      },
+      {
+        "id": "cat-sunpm-m3-s8-solo",
+        "orderIndex": 7,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "深呼吸をして体の力を抜く"
+      },
+      {
+        "id": "cat-sunpm-m3-s9-solo",
+        "orderIndex": 8,
+        "sourceTemplateId": null,
+        "name": "仰向けニーハグ（腰・お尻をリラックス）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "仰向けで両膝を抱え、腰とお尻の力を抜く",
+        "illustrationId": "knee-hug-supine"
+      },
+      {
+        "id": "cat-sunpm-m3-s10-solo",
+        "orderIndex": 9,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "深呼吸をして体の力を抜く"
+      },
+      {
+        "id": "cat-sunpm-m3-s11-solo",
+        "orderIndex": 10,
+        "sourceTemplateId": null,
+        "name": "リクライニングバタフライ（仰向けで股関節を開き呼吸を深める）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "仰向けで足裏を合わせ、膝を開いて深呼吸する",
+        "illustrationId": "glute-stretch-figure4"
+      },
+      {
+        "id": "cat-sunpm-m3-s12-solo",
+        "orderIndex": 11,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "深呼吸をして体の力を抜く"
+      },
+      {
+        "id": "cat-sunpm-m3-s13-solo",
+        "orderIndex": 12,
+        "sourceTemplateId": null,
+        "name": "コープスポーズ（仰向けで全身の力を抜き深呼吸）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "仰向けで手足を投げ出し、全身の力を抜いて深呼吸する",
+        "illustrationId": "corpse-pose-supine"
+      },
+      {
+        "id": "cat-sunpm-m3-s14-solo",
+        "orderIndex": 13,
+        "sourceTemplateId": null,
+        "name": "休憩",
+        "durationSeconds": 20,
+        "type": 2,
+        "description": "深呼吸をして体の力を抜く"
+      },
+      {
+        "id": "cat-sunpm-m3-s15-solo",
+        "orderIndex": 14,
+        "sourceTemplateId": null,
+        "name": "コープスポーズ（呼吸を整えながら仕上げのリラックス）",
+        "durationSeconds": 40,
+        "type": 1,
+        "description": "仰向けで手足を投げ出したまま、呼吸を整えて仕上げのリラックスをする",
+        "illustrationId": "corpse-pose-supine"
+      }
+    ],
+    "description": "モビリティストレッチとコアスタビリティの後、仰向けの姿勢で全身をゆるめる仕上げのディープリラックスストレッチ。",
+    "estimatedKcalMin": 16,
+    "estimatedKcalMax": 32
+  }
+}

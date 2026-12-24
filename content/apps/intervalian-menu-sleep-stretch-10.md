@@ -1,7 +1,7 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "睡眠前ストレッチ 10分の時間配分（10 分）"
+title: "睡眠前ストレッチ 10分のメニューとタイマー設定"
 url: /apps/intervalian/menus/sleep-stretch-10/
 summary: "睡眠前ストレッチ 10分の時間配分（合計 10 分）。首回しから足首回しまで8種目を50秒ずつ行い、最後に深呼吸2分。"
 images: ["/images/apps/intervalian/icon.png"]
@@ -57,7 +57,7 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sleep-stretch-10.js
 公開メニューは、アプリから取り込んで使えます。
 
 1. メニューの一覧の上部にあるカタログのアイコン（地球と虫めがねの絵）をタップします。
-2. 「睡眠前ストレッチ 10分」を選びます。
+2. 「睡眠前ストレッチ 10分」を選びます。一覧では、このメニューはルーティンの中に折りたたまれています。ルーティン「就寝前ルーティン」の展開ボタン（下向きの矢印）をタップすると出てきます。
 3. 「取得」をタップします。
 
 Intervalian は iPhone / iPad と Android で使えます。料金とそのほかの機能は [Intervalian のページ](/apps/intervalian/) に書いています。
@@ -67,14 +67,22 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
+
+### このメニューを含むルーティン
+
+- [就寝前ルーティン](/apps/intervalian/menus/routine-bedtime/)（13 分 20 秒）
 
 ### 同じ種類のメニュー
 
 - [椅子ヨガ・デスクストレッチ 5分](/apps/intervalian/menus/chair-yoga-5/)（5 分）
-- [日曜午後ウォームアップ\: 関節ほぐし（5分）](/apps/intervalian/menus/sun-pm-conditioning-warmup/)（4 分 30 秒）
-- [日曜午後メイン①\: モビリティストレッチ（10分）](/apps/intervalian/menus/sun-pm-conditioning-main1/)（9 分 40 秒）
-- [日曜午後メイン②\: コアスタビリティ（9分）](/apps/intervalian/menus/sun-pm-conditioning-main2/)（8 分 30 秒）
-- [日曜午後クールダウン\: 仕上げのディープリラックス（9分）](/apps/intervalian/menus/sun-pm-conditioning-stretch/)（8 分 40 秒）
+- [肩こり・首ストレッチ 8分](/apps/intervalian/menus/neck-shoulder-stretch/)（8 分）
+- [朝のモビリティ 6分](/apps/intervalian/menus/morning-mobility-6/)（6 分）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

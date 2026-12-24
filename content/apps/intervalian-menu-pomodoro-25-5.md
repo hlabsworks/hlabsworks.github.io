@@ -1,7 +1,7 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "ポモドーロ勉強 25/5の時間配分（30 分）"
+title: "ポモドーロ勉強 25/5のメニューとタイマー設定（30 分）"
 url: /apps/intervalian/menus/pomodoro-25-5/
 summary: "ポモドーロ勉強 25\\/5の時間配分（合計 30 分）。25分の集中と5分の休憩を1回行う学習タイマー。"
 images: ["/images/apps/intervalian/icon.png"]
@@ -23,6 +23,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/pomodoro-25-5.json"
 - 種類: 学習
 - レベル: 初級
 
+このメニューのやり方: [ポモドーロ・テクニックのやり方とタイマーの設定（25 分・5 分）](/apps/intervalian/guides/pomodoro/)
+
 ## 時間配分
 
 | 項目 | 内容 |
@@ -42,7 +44,7 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/pomodoro-25-5.json"
 公開メニューは、アプリから取り込んで使えます。
 
 1. メニューの一覧の上部にあるカタログのアイコン（地球と虫めがねの絵）をタップします。
-2. 「ポモドーロ勉強 25\/5」を選びます。
+2. 「ポモドーロ勉強 25\/5」を選びます。一覧では、このメニューはルーティンの中に折りたたまれています。ルーティン「勉強フルセット（ポモドーロ×4）」か「仕事開始ルーティン」の展開ボタン（下向きの矢印）をタップすると出てきます。
 3. 「取得」をタップします。
 
 Intervalian は iPhone / iPad と Android で使えます。料金とそのほかの機能は [Intervalian のページ](/apps/intervalian/) に書いています。
@@ -54,6 +56,11 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 ## 関連
 
+### このメニューを含むルーティン
+
+- [勉強フルセット（ポモドーロ×4）](/apps/intervalian/menus/routine-study-full/)（140 分）
+- [仕事開始ルーティン](/apps/intervalian/menus/routine-work-start/)（33 分 10 秒）
+
 ### 同じ種類のメニュー
 
 - [受験スプリント 50\/10](/apps/intervalian/menus/exam-sprint-50-10/)（60 分）
@@ -64,6 +71,6 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 ### やり方ページ
 
-- [ポモドーロ・テクニックのやり方とタイマーの設定（25 分・5 分）](/apps/intervalian/guides/pomodoro/)
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

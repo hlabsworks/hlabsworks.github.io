@@ -1,9 +1,9 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "脂肪燃焼タバタ 2ラウンドの時間配分（約 12 分）"
+title: "脂肪燃焼タバタ 2ラウンド(12分)のメニューとタイマー設定"
 url: /apps/intervalian/menus/fatburn-tabata-2r/
-summary: "脂肪燃焼タバタ 2ラウンドの時間配分（合計 11 分 40 秒）。20秒全力\\+10秒休憩を8本、これを2ラウンド行う脂肪燃焼タバタ。"
+summary: "脂肪燃焼タバタ 2ラウンド\\(12分\\)の時間配分（合計 11 分 40 秒）。20秒全力\\+10秒休憩を8本、これを2ラウンド行う脂肪燃焼タバタ。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -21,6 +21,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fatburn-tabata-2r.j
 
 - 合計時間: 11 分 40 秒（約 12 分）
 - 種類: HIIT・有酸素運動
+
+このメニューのやり方: [タバタ式トレーニングのやり方とタイマーの設定（20 秒・10 秒 × 8）](/apps/intervalian/guides/tabata/)
 
 ## 時間配分
 
@@ -67,19 +69,21 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
 
 ### 同じ種類のメニュー
 
 - [脂肪燃焼 低衝撃サーキット\(21分\)](/apps/intervalian/menus/fatburn-lowimpact-circuit/)（21 分）
-- [火曜ウォームアップ\: 全身ダイナミックモビリティ（7分）](/apps/intervalian/menus/tue-fullbody-hiit-warmup/)（6 分 30 秒）
-- [火曜メイン①\: 全身HIIT（10分）](/apps/intervalian/menus/tue-fullbody-hiit-main1/)（9 分 40 秒）
-- [火曜メイン②\: 体幹（9分）](/apps/intervalian/menus/tue-fullbody-hiit-main2/)（8 分 30 秒）
-- [火曜クールダウン\: 下肢・体幹ケアストレッチ（9分）](/apps/intervalian/menus/tue-fullbody-hiit-stretch/)（8 分 40 秒）
+- [正月リセットHIIT 15分](/apps/intervalian/menus/newyear-reset-hiit-15/)（15 分）
+- [タバタ式ベーシック](/apps/intervalian/menus/tabata-basic/)（4 分 10 秒）
+- [HIIT脂肪燃焼 20分](/apps/intervalian/menus/hiit-20min/)（20 分）
+- [EMOM 10分](/apps/intervalian/menus/emom-10/)（10 分）
 
 ### やり方ページ
 
-- [タバタ式トレーニングのやり方とタイマーの設定（20 秒・10 秒 × 8）](/apps/intervalian/guides/tabata/)
 - [HIIT のタイマーの設定（運動 40 秒・休憩 20 秒）](/apps/intervalian/guides/hiit-40-20/)
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

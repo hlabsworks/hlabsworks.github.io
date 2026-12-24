@@ -66,7 +66,7 @@ Intervalian の公開メニューの説明では、「息が弾むが会話は�
 
 Android では、画面をロックしていても読み上げます。ポケットに入れたままでも、速歩とゆっくり歩きの切り替わりが分かります。
 
-iPhone と iPad では、バージョン 1.0.31 までは、画面をロックしたり、ほかのアプリに切り替えたりすると、読み上げが止まります。読み上げを聞きながら歩くときは、Intervalian の実行画面を開いたままにしてください。実行中は、画面が自動で消えることはありません。
+iPhone と iPad でも、バージョン 1.0.32 以降は、画面をロックしたり、ほかのアプリに切り替えたりしても読み上げが続きます。実行中は小さな時計の音が鳴ります。設定の「画面ロック中も読み上げを続ける」は初期設定でオンです。オフにすると、ロック中やほかのアプリを使っている間の読み上げは止まります。1.0.31 までのバージョンでも止まるので、その場合は実行画面を開いたままにしてください。実行中は、画面が自動で消えることはありません。
 
 ## 公開メニューを取り込む
 
@@ -79,6 +79,10 @@ iPhone と iPad では、バージョン 1.0.31 までは、画面をロック�
 - 準備とクールダウンの時間も入らず、合計は 30 分
 
 実行ボタンをタップすると、すぐに最初の速歩が始まります。先に数分ゆっくり歩いて体を慣らしてから、実行してください。取り込んだメニューの「準備」と「クールダウン」に、時間を足すこともできます。
+
+「インターバルウォーキング 30分」の時間配分は、[このメニューのページ](/apps/intervalian/menus/interval-walking-30/) で確かめられます。
+
+ほかの公開メニューの時間配分は、[公開メニューの一覧](/apps/intervalian/menus/) にまとめています。
 
 ## 心拍ゾーンを見ながら歩く
 
@@ -135,7 +139,7 @@ Intervalian は iPhone / iPad と Android で使えます。無料版では、�
 
 <p class="app-store-links">
   <a href="https://apps.apple.com/jp/app/id6795600024" rel="noopener">App Store で見る</a>
-  <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian" rel="noopener">Google Play で見る</a>
+  <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_guides" rel="noopener">Google Play で見る</a>
 </p>
 
 ## ほかのやり方ページ

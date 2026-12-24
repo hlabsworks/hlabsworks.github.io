@@ -1,7 +1,7 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "宿題集中 15/5の時間配分（20 分）"
+title: "宿題集中 15/5のメニューとタイマー設定（20 分）"
 url: /apps/intervalian/menus/kids-homework-15-5/
 summary: "宿題集中 15\\/5の時間配分（合計 20 分）。集中15分と休憩5分を音声で区切る宿題タイマー。"
 images: ["/images/apps/intervalian/icon.png"]
@@ -61,5 +61,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [語学\: 単語暗記サイクル\(30分\)](/apps/intervalian/menus/study-vocab-cycle/)（30 分）
 - [語学\: リスニング\&シャドーイング\(20分\)](/apps/intervalian/menus/study-shadowing/)（20 分）
 - [歴史・暗記\: 読む→隠す→書く\(40分\)](/apps/intervalian/menus/study-history-recall/)（40 分）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

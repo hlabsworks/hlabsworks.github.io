@@ -1,7 +1,7 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "1分スピーチ練習 9分の時間配分（9 分）"
+title: "1分スピーチ練習 9分のメニューとタイマー設定"
 url: /apps/intervalian/menus/speech-1min-9/
 summary: "1分スピーチ練習 9分の時間配分（合計 9 分）。自己紹介から10年後の自分まで6つのテーマで1分話し、30秒振り返るを繰り返す9分。"
 images: ["/images/apps/intervalian/icon.png"]
@@ -71,5 +71,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [数学\: 例題→自力→解き直し\(50分\)](/apps/intervalian/menus/study-math-practice/)（50 分）
 - [語学\: 単語暗記サイクル\(30分\)](/apps/intervalian/menus/study-vocab-cycle/)（30 分）
 - [語学\: リスニング\&シャドーイング\(20分\)](/apps/intervalian/menus/study-shadowing/)（20 分）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

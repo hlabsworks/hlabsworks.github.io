@@ -13,6 +13,7 @@
 from __future__ import annotations
 
 import argparse
+import http.client
 import json
 import re
 import string
@@ -39,11 +40,15 @@ MARKER_LINE = f'generatedBy: "{SCRIPT_REL}"'
 INDEX_PAGE_NAME = "intervalian-menus.md"
 MENU_PAGE_PREFIX = "intervalian-menu-"
 
-ID_RE = re.compile(r"[a-z0-9][a-z0-9-]*\Z")
-ENTRY_PATH_RE = re.compile(r"entries/[a-z0-9][a-z0-9-]*\.json\Z")
+# id と entryPath は、生成するページと写しのファイル名になる。長すぎると書き出しの途中で OSError に
+# なるので上限を置く(いまのカタログの id は最長 30 文字。ファイル名の上限は 255 バイト)。
+MAX_ID_LENGTH = 100
+ID_RE = re.compile(rf"[a-z0-9][a-z0-9-]{{0,{MAX_ID_LENGTH - 1}}}\Z")
+ENTRY_PATH_RE = re.compile(rf"entries/[a-z0-9][a-z0-9-]{{0,{MAX_ID_LENGTH - 1}}}\.json\Z")
 
 APP_URL = "/apps/intervalian/"
 MENUS_URL = "/apps/intervalian/menus/"
+GUIDES_URL = "/apps/intervalian/guides/"
 ICON_PATH = "/images/apps/intervalian/icon.png"
 DISCLOSURE = "> このページは、Intervalian の開発元である H Labs Works が書いています。"
 APP_STORE_URL = "https://apps.apple.com/jp/app/id6795600024"
@@ -100,11 +105,35 @@ GUIDES = {
     "tabata": ("/apps/intervalian/guides/tabata/", "タバタ式トレーニングのやり方とタイマーの設定（20 秒・10 秒 × 8）"),
     "hiit-40-20": ("/apps/intervalian/guides/hiit-40-20/", "HIIT のタイマーの設定（運動 40 秒・休憩 20 秒）"),
     "pomodoro": ("/apps/intervalian/guides/pomodoro/", "ポモドーロ・テクニックのやり方とタイマーの設定（25 分・5 分）"),
+    "interval-walking": (
+        "/apps/intervalian/guides/interval-walking/",
+        "インターバルウォーキングのやり方とタイマーの設定（速歩 3 分・ゆっくり 3 分 × 5）",
+    ),
 }
+# やり方ページと、そのページの本文が扱っている公開メニューの対応表(名前からは推測しない)。
+# build は、メニューのページが作られないか、やり方ページのファイルが無いと失敗する。
+GUIDE_MENUS = {
+    "tabata": ("tabata-basic", "fatburn-tabata-2r"),
+    "hiit-40-20": ("fatburn-lowimpact-circuit",),
+    "pomodoro": ("pomodoro-25-5", "study-pomodoro-4"),
+    "interval-walking": ("interval-walking-30",),
+}
+GUIDE_DIR = REPO_ROOT / "content" / "apps"
 MAX_RELATED = 5
 
-# 「(12分)」「（自宅33分）」のような、名前の末尾の時間表記。ページの title では合計時間と重なるので外す。
-_TIME_SUFFIX_RE = re.compile(r"\s*[（(]\s*(?:自宅)?\s*\d+(?:\.\d+)?\s*(?:分|秒|時間)\s*[）)]\s*\Z")
+# 曜日つきの項目の id の先頭。この順に並べる。
+WEEKDAYS = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
+
+# 運動のメニューの分類。学習・生活・音楽のメニューには CAUTION_NOTE を出さない。
+EXERCISE_GROUPS = frozenset({"hiit", "strength", "cardio", "stretch", "cycling", "sports", "health"})
+# アプリの心拍計の注意書き(app_ja.arb の heartRateDisclaimer)をもとにした固定の文。
+CAUTION_NOTE = (
+    "※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。"
+    "運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。"
+)
+
+# 名前に合計時間が入っている(「…(12分)」「…30分」「…(2時間)」)。「3分割」は分け方なので数えない。
+_TIME_IN_NAME_RE = re.compile(r"\d\s*(?:分(?!割)|時間)")
 _PUNCTUATION_RE = re.compile("([" + re.escape(string.punctuation) + "])")
 # 改行とタブ以外の制御文字と、表示の向きを変える文字。
 _CONTROL_RE = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f\u200b\u200e\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
@@ -343,12 +372,18 @@ def parse_item(entry: dict, document: object) -> Item:
     else:
         menus = _parse_routine(body, entry["entryPath"])
 
+    # 題名と説明には目録の秒数が、表にはステップから計算した合計が出る。食い違うページは作らない。
+    seconds = _number(entry, "estimatedSeconds", where, minimum=1)
+    total = sum(menu.total_seconds() for menu in menus)
+    if seconds != total:
+        _fail(where, f"estimatedSeconds({seconds} 秒)がステップから計算した合計({total} 秒)と違います")
+
     return Item(
         id=entry["id"],
         kind=entry["type"],
         title=_one_line(_text(title, "ja", f"{where}.title")),
         lead=_text(description, "ja", f"{where}.description"),
-        seconds=_number(entry, "estimatedSeconds", where, minimum=1),
+        seconds=seconds,
         category=_optional_text(entry, "category", where) or None,
         level=_optional_text(entry, "level", where) or None,
         tags=tuple(tags),
@@ -360,9 +395,14 @@ def parse_item(entry: dict, document: object) -> Item:
 
 def parse_json(data: bytes, where: str) -> object:
     try:
-        return json.loads(data.decode("utf-8"))
-    except (UnicodeDecodeError, ValueError) as error:
+        document = json.loads(data.decode("utf-8"))
+        # "\ud800" のような単独サロゲートは JSON としては読めるが UTF-8 に書けないので、ここで断る。
+        json.dumps(document, ensure_ascii=False).encode("utf-8")
+    except UnicodeEncodeError as error:
+        raise CatalogError(f"{where}: UTF-8 にできない文字(単独サロゲート)があります") from error
+    except (UnicodeDecodeError, ValueError, RecursionError) as error:
         raise CatalogError(f"{where}: JSON として読めません: {error}") from error
+    return document
 
 
 def read_catalog(index: object, read_entry: Callable[[str], bytes]) -> list[Item]:
@@ -422,18 +462,32 @@ def format_total(seconds: int) -> str:
     return exact if about == exact else f"{exact}（{about}）"
 
 
-def base_name(title: str) -> str:
-    return _TIME_SUFFIX_RE.sub("", title).strip() or title
+def page_title(kind: str, name: str, seconds: int) -> str:
+    """探され方(「<名前> メニュー」「<名前> タイマー」)に合わせた題名。名前は省かずに使う。"""
+    noun = "ルーティン" if kind == "routine" else "メニュー"
+    # 「就寝前ルーティン」のように名前がその語で終わるときは、「ルーティンのルーティン」と重ねない。
+    joint = "と" if name.endswith(noun) else f"の{noun}と"
+    total = "" if _TIME_IN_NAME_RE.search(name) else f"（{format_about(seconds)}）"
+    # 名前に「タイマー」があるとき(「片付けタイマー」)は、後ろで重ねない。
+    subject = "" if "タイマー" in name else "タイマー"
+    return f"{name}{joint}{subject}設定{total}"
 
 
 def first_sentence(text: str, limit: int = 80) -> str:
     line = _one_line(text)
     end = line.find("。")
     sentence = line if end < 0 else line[: end + 1]
-    return sentence if len(sentence) <= limit else sentence[: limit - 1] + "…"
+    if len(sentence) <= limit:
+        return sentence
+    # 語の途中で切らないように、上限より前の最後の読点で区切る。読点が無ければ上限で切る。
+    head = sentence[: limit - 1]
+    comma = head.rfind("、")
+    return (head[:comma] if comma > 0 else head) + "…"
 
 
 # --- ページの組み立て ----------------------------------------------------------------------------
+# Google Play の流入元の印。referrer の値は全体をパーセントエンコードする。
+# 書式の出典: https://developer.android.com/games/playgames/user-acquisition (2026-12-24 取得)
 def play_url(campaign: str) -> str:
     referrer = f"utm_source=hlabsworks.com&utm_medium=referral&utm_campaign={campaign}"
     return f"{PLAY_STORE_URL}&referrer={urllib.parse.quote(referrer, safe='')}"
@@ -514,18 +568,28 @@ def _summary_lines(item: Item) -> list[str]:
     return lines
 
 
-def _howto(item: Item) -> list[str]:
+def _howto(item: Item, folded_under: list[Item]) -> list[str]:
     noun = "ルーティン" if item.kind == "routine" else "メニュー"
     # ルーティンのボタンは「取得(1pt)」のように、使うポイント数が添えられることがある
     # (app_ja.arb の catalogDetailInstallActionWithPoints)。
     install = "「取得」のボタン" if item.kind == "routine" else "「取得」"
+    pick = f"2. 「{md_escape(item.title)}」を選びます。"
+    if folded_under:
+        # アプリのカタログは、ルーティンに含まれるメニューを親の中に折りたたむ。検索しても、説明にメニュー名が
+        # ある親は開かないので、展開ボタンを案内する(IntervalMenuEditor の catalog_list_screen.dart と
+        # catalog_filter.dart、commit 60f17e8)。
+        names = "か".join(f"「{md_escape(routine.title)}」" for routine in folded_under)
+        pick += (
+            "一覧では、このメニューはルーティンの中に折りたたまれています。"
+            f"ルーティン{names}の展開ボタン（下向きの矢印）をタップすると出てきます。"
+        )
     return [
         f"## Intervalian でこの{noun}を使う",
         "",
         f"公開{noun}は、アプリから取り込んで使えます。",
         "",
         "1. メニューの一覧の上部にあるカタログのアイコン（地球と虫めがねの絵）をタップします。",
-        f"2. 「{md_escape(item.title)}」を選びます。",
+        pick,
         f"3. {install}をタップします。",
         "",
         f"Intervalian は iPhone / iPad と Android で使えます。料金とそのほかの機能は [Intervalian のページ]({APP_URL}) に書いています。",
@@ -542,11 +606,38 @@ def _guides_for(item: Item) -> list[tuple[str, str]]:
         keys.append("hiit-40-20")
     if "ポモドーロ" in item.title:
         keys.append("pomodoro")
+    if "ウォーキング" in item.title:
+        keys.append("interval-walking")
     return [GUIDES[key] for key in keys]
 
 
-def _related_menus(item: Item, items: list[Item]) -> list[Item]:
-    same = [other for other in items if other.kind == "menu" and other.group == item.group]
+def _own_guides(item: Item) -> list[tuple[str, str]]:
+    return [GUIDES[slug] for slug, menu_ids in GUIDE_MENUS.items() if item.id in menu_ids]
+
+
+def _own_guide_line(item: Item) -> list[str]:
+    links = " ／ ".join(f"[{title}]({url})" for url, title in _own_guides(item))
+    return ["", f"このメニューのやり方: {links}"] if links else []
+
+
+def _link(item: Item) -> str:
+    return f"[{md_escape(item.title)}]({item.url})"
+
+
+def component_ids(items: list[Item]) -> set[str]:
+    """ルーティンの部品のメニューの id。部品は個別ページを作らず、ルーティンのページに中身を載せる。
+    部品は、ルーティンの menuEntryIds にあり、id がそのルーティンの id + "-" で始まるメニュー。"""
+    menus = {item.id for item in items if item.kind == "menu"}
+    return {
+        member
+        for routine in items if routine.kind == "routine"
+        for member in routine.menu_entry_ids
+        if member in menus and member.startswith(f"{routine.id}-")
+    }
+
+
+def _related_menus(item: Item, items: list[Item], parts: set[str]) -> list[Item]:
+    same = [other for other in items if other.kind == "menu" and other.group == item.group and other.id not in parts]
     if item.kind == "menu":
         # 自分の次から一周する。どのメニューにも、ほかのページからのリンクが付くようにする。
         position = next(i for i, other in enumerate(same) if other.id == item.id)
@@ -556,31 +647,73 @@ def _related_menus(item: Item, items: list[Item]) -> list[Item]:
     return candidates[:MAX_RELATED]
 
 
-def _related_section(item: Item, items: list[Item]) -> list[str]:
+def _containing_routines(item: Item, items: list[Item]) -> list[Item]:
+    """item を menuEntryIds に持つルーティン(目録の順)。"""
+    return [other for other in items if other.kind == "routine" and item.id in other.menu_entry_ids]
+
+
+def _related_section(item: Item, items: list[Item], parts: set[str]) -> list[str]:
     lines = ["## 関連", ""]
-    related = _related_menus(item, items)
+    if item.kind == "menu":
+        routines = _containing_routines(item, items)
+        if routines:
+            lines += ["### このメニューを含むルーティン", ""]
+            lines += [f"- {_link(other)}（{format_exact(other.seconds)}）" for other in routines]
+            lines.append("")
+    related = _related_menus(item, items, parts)
     if related:
         lines += ["### 同じ種類のメニュー", ""]
-        lines += [f"- [{md_escape(other.title)}]({other.url})（{format_exact(other.seconds)}）" for other in related]
+        lines += [f"- {_link(other)}（{format_exact(other.seconds)}）" for other in related]
         lines.append("")
-    guides = _guides_for(item)
-    if guides:
-        lines += ["### やり方ページ", ""]
-        lines += [f"- [{title}]({url})" for url, title in guides]
-        lines.append("")
+    lines += ["### やり方ページ", ""]
+    # 本文の「このメニューのやり方」に出したページは、ここでは繰り返さない。
+    own = _own_guides(item)
+    lines += [f"- [{title}]({url})" for url, title in _guides_for(item) if (url, title) not in own]
+    lines += [f"- [やり方ページの一覧]({GUIDES_URL})", ""]
     lines.append(f"[公開メニューの一覧]({MENUS_URL}) ／ [Intervalian のページ]({APP_URL})")
     return lines
 
 
-def _routine_menu_links(routine: Item, items_by_id: dict[str, Item]) -> list[Item | None]:
-    """routine.menus の順に、同じ中身の単体メニューの項目を対応させる(合間の休憩は None)。"""
-    entry_ids = iter(routine.menu_entry_ids)
-    links: list[Item | None] = []
-    for menu in routine.menus:
-        target = None if menu.is_gap() else items_by_id.get(next(entry_ids, ""))
-        matches = target is not None and target.kind == "menu" and target.menus[0].has_same_steps(menu)
-        links.append(target if matches else None)
-    return links
+def _routine_targets(routine: Item, items_by_id: dict[str, Item]) -> list[Item | None]:
+    """routine.menus の順に、同じメニューの目録の項目を返す(対応が付かない位置と合間の休憩は None)。
+
+    menuEntryIds は、合間の休憩(休憩だけのメニュー)を除いた routine.items の順に並ぶ。数が合わない
+    ときは全体を対応なしにする(名前からは推測しない)。順番が合っても、セット数以外の中身が違う項目
+    には対応させない。
+    """
+    targets: list[Item | None] = [None] * len(routine.menus)
+    positions = [index for index, menu in enumerate(routine.menus) if not menu.is_gap()]
+    if len(positions) != len(routine.menu_entry_ids):
+        return targets
+    for position, entry_id in zip(positions, routine.menu_entry_ids):
+        target = items_by_id.get(entry_id)
+        if target is not None and target.kind == "menu" and target.menus[0].has_same_steps(routine.menus[position]):
+            targets[position] = target
+    return targets
+
+
+def unresolved_routines(items: list[Item]) -> list[str]:
+    """含まれるメニューのどれかに、目録の項目の対応が付かないルーティンの id。"""
+    by_id = {item.id: item for item in items}
+    return [
+        routine.id
+        for routine in items if routine.kind == "routine"
+        if any(
+            target is None and not menu.is_gap()
+            for menu, target in zip(routine.menus, _routine_targets(routine, by_id))
+        )
+    ]
+
+
+def _needs_caution_note(item: Item, items_by_id: dict[str, Item]) -> bool:
+    """運動のページか。ルーティンは、含まれるメニューがすべて学習のものだけ対象外にする
+    (含まれるメニューの分類が分からないときは、ルーティンの分類で決める)。"""
+    if item.kind == "menu":
+        return item.group in EXERCISE_GROUPS
+    members = [items_by_id.get(member) for member in item.menu_entry_ids]
+    if members and all(members):
+        return any(member.group != "study" for member in members)
+    return item.group != "study"
 
 
 def _caution_section(cautions: list[str]) -> list[str]:
@@ -604,14 +737,14 @@ def _description_paragraphs(lead: str, description: str) -> list[str]:
     return [line for text in (lead, detail) for p in _paragraphs(text) for line in (p, "")]
 
 
-def _render_menu_page(item: Item, items: list[Item]) -> str:
+def _render_menu_page(item: Item, items: list[Item], parts: set[str]) -> str:
     menu = item.menus[0]
-    name = base_name(item.title)
+    by_id = {other.id: other for other in items}
     lines = [
         *_front_matter(
-            title=f"{name}の時間配分（{format_about(item.seconds)}）",
+            title=page_title(item.kind, item.title, item.seconds),
             url=item.url,
-            summary=f"{name}の時間配分（合計 {format_exact(item.seconds)}）。{first_sentence(item.lead)}",
+            summary=f"{item.title}の時間配分（合計 {format_exact(item.seconds)}）。{first_sentence(item.lead)}",
             source=item.entry_path,
         ),
         "",
@@ -619,41 +752,46 @@ def _render_menu_page(item: Item, items: list[Item]) -> str:
         "",
         *_description_paragraphs(item.lead, menu.description),
         *_summary_lines(item),
+        *_own_guide_line(item),
         "",
         "## 時間配分",
         "",
         *_timing_tables(menu, heading_level=3),
         "",
         *_caution_section([menu.caution]),
-        *_howto(item),
+        *_howto(item, _containing_routines(item, items)),
         "",
-        *_related_section(item, items),
+        *([CAUTION_NOTE, ""] if _needs_caution_note(item, by_id) else []),
+        *_related_section(item, items, parts),
     ]
     return "\n".join(lines) + "\n"
 
 
-def _render_routine_page(item: Item, items: list[Item]) -> str:
-    name = base_name(item.title)
-    links = _routine_menu_links(item, {other.id: other for other in items})
+def _render_routine_page(item: Item, items: list[Item], parts: set[str]) -> str:
+    by_id = {other.id: other for other in items}
     contents = []
     details = []
-    for number, (menu, target) in enumerate(zip(item.menus, links), start=1):
+    for number, (menu, target) in enumerate(zip(item.menus, _routine_targets(item, by_id)), start=1):
         total = format_exact(menu.total_seconds())
         if menu.is_gap():
             contents.append(f"{number}. {md_escape(menu.name)}（{total}）")
             continue
-        label = f"[{md_escape(target.title)}]({target.url})" if target else md_escape(menu.name)
-        contents.append(f"{number}. {label}（{total}）")
+        own_page = target is not None and target.id not in parts
+        contents.append(f"{number}. {_link(target) if own_page else md_escape(menu.name)}（{total}）")
         details += [f"### {number}. {md_escape(menu.name)}", ""]
+        if own_page:
+            details += [f"このメニューだけのページ: {_link(target)}", ""]
+        elif target is not None:
+            details += [f"カタログでは『{md_escape(target.title)}』として、単体のメニューでも公開しています。", ""]
         details += [line for p in _paragraphs(menu.description) for line in (p, "")]
         details += _timing_tables(menu, heading_level=4)
         details.append("")
 
     lines = [
         *_front_matter(
-            title=f"{name}の時間配分（{format_about(item.seconds)}）",
+            title=page_title(item.kind, item.title, item.seconds),
             url=item.url,
-            summary=f"{name}の時間配分（合計 {format_exact(item.seconds)}）。{first_sentence(item.lead)}",
+            summary=f"{item.title}の時間配分（合計 {format_exact(item.seconds)}）。{first_sentence(item.lead)}",
             source=item.entry_path,
         ),
         "",
@@ -670,9 +808,10 @@ def _render_routine_page(item: Item, items: list[Item]) -> str:
         "",
         *details,
         *_caution_section([menu.caution for menu in item.menus]),
-        *_howto(item),
+        *_howto(item, []),
         "",
-        *_related_section(item, items),
+        *([CAUTION_NOTE, ""] if _needs_caution_note(item, by_id) else []),
+        *_related_section(item, items, parts),
     ]
     return "\n".join(lines) + "\n"
 
@@ -681,39 +820,64 @@ def _index_line(item: Item) -> str:
     facts = [format_exact(item.seconds)]
     if item.level in LEVEL_LABELS:
         facts.append(LEVEL_LABELS[item.level])
-    return f"- [{md_escape(item.title)}]({item.url})（{'・'.join(facts)}）— {md_escape(first_sentence(item.lead))}"
+    return f"- {_link(item)}（{'・'.join(facts)}）— {md_escape(first_sentence(item.lead))}"
 
 
-def _render_index_page(items: list[Item]) -> str:
-    menus = [item for item in items if item.kind == "menu"]
-    routines = [item for item in items if item.kind == "routine"]
+def _week_position(item: Item) -> tuple[int, int] | None:
+    """曜日つきの項目(id が mon- などで始まる)の並び順。同じ曜日は午前(-am-)が午後(-pm-)より先。
+    曜日つきでなければ None。"""
+    day, separator, _ = item.id.partition("-")
+    if not separator or day not in WEEKDAYS:
+        return None
+    half = 0 if "-am-" in item.id else 2 if "-pm-" in item.id else 1
+    return WEEKDAYS.index(day), half
+
+
+def _render_index_page(items: list[Item], parts: set[str]) -> str:
+    listed = [item for item in items if item.id not in parts]
+    menus = [item for item in listed if item.kind == "menu"]
+    routines = [item for item in listed if item.kind == "routine"]
+    single = [item for item in menus if _week_position(item) is None]
+    combined = [item for item in routines if _week_position(item) is None]
+    weekly = sorted((item for item in listed if _week_position(item) is not None), key=_week_position)
     counts = f"メニュー {len(menus)} 件とルーティン {len(routines)} 件"
     lines = [
         *_front_matter(
-            title="Intervalian の公開メニュー一覧（時間配分つき）",
+            title="Intervalian の公開メニュー一覧（時間配分とタイマー設定）",
             url=MENUS_URL,
-            summary=f"インターバルタイマー Intervalian の公開カタログにある、日本語の{counts}の一覧。合計時間とレベル、各ステップの時間配分を確認できます。",
+            summary=f"インターバルタイマー Intervalian の公開カタログから、日本語の{counts}を紹介する一覧。合計時間とレベル、各ステップの時間配分を確認できます。",
             source="index.json",
             showtoc=True,
         ),
         "",
         DISCLOSURE,
         "",
-        f"Intervalian の公開カタログにある、日本語の{counts}の一覧です。名前を選ぶと、時間配分と取り込み方を見られます。",
+        f"Intervalian の公開カタログから、日本語の{counts}を紹介します。名前を選ぶと、時間配分と取り込み方を見られます。ルーティンに含まれるメニューの時間配分は、各ルーティンのページにも載せています。",
+        "",
+        f"タイマーの設定のしかたは、[やり方ページの一覧]({GUIDES_URL}) にまとめています。",
         "",
     ]
     for group in GROUP_ORDER:
-        members = [item for item in menus if item.group == group]
+        members = [item for item in single if item.group == group]
         if not members:
             continue
         lines += [f"## {GROUP_LABELS[group]}", "", *[_index_line(item) for item in members], ""]
-    if routines:
+    if combined:
         lines += [
-            "## ルーティン",
+            "## 組み合わせのルーティン",
             "",
             "ルーティンは、複数のメニューを順に実行する組み合わせです。",
             "",
-            *[_index_line(item) for item in routines],
+            *[_index_line(item) for item in combined],
+            "",
+        ]
+    if weekly:
+        lines += [
+            "## 1 週間のトレーニング（月曜〜日曜）",
+            "",
+            "曜日ごとのルーティンとメニューを、月曜から順に並べています。",
+            "",
+            *[_index_line(item) for item in weekly],
             "",
         ]
     lines += [
@@ -727,11 +891,14 @@ def _render_index_page(items: list[Item]) -> str:
 
 
 def render_pages(items: list[Item]) -> dict[str, str]:
-    """ファイル名 -> 内容。並びと内容は items だけで決まる。"""
-    pages = {INDEX_PAGE_NAME: _render_index_page(items)}
+    """ファイル名 -> 内容。並びと内容は items だけで決まる。ルーティンの部品のメニューはページにしない。"""
+    parts = component_ids(items)
+    pages = {INDEX_PAGE_NAME: _render_index_page(items, parts)}
     for item in items:
+        if item.id in parts:
+            continue
         render = _render_menu_page if item.kind == "menu" else _render_routine_page
-        pages[f"{MENU_PAGE_PREFIX}{item.id}.md"] = render(item, items)
+        pages[f"{MENU_PAGE_PREFIX}{item.id}.md"] = render(item, items, parts)
     return pages
 
 
@@ -751,6 +918,8 @@ def _write_if_changed(path: Path, data: bytes) -> None:
 
 
 def write_pages(pages: dict[str, str], out_dir: Path) -> None:
+    # 書けない文字があれば、削除や書き込みを始める前に止まるように、先に全ページを bytes にする。
+    encoded = {name: content.encode("utf-8") for name, content in pages.items()}
     out_dir.mkdir(parents=True, exist_ok=True)
     # 印の無いファイルは、同じ名前でも上書きしない。何も書く前にまとめて確かめる。
     blocked = sorted(
@@ -763,22 +932,47 @@ def write_pages(pages: dict[str, str], out_dir: Path) -> None:
     for path in sorted(out_dir.glob("intervalian-menu*.md")):
         if path.name not in pages and is_generated(path):
             path.unlink()
-    for name, content in pages.items():
-        _write_if_changed(out_dir / name, content.encode("utf-8"))
+    for name, data in encoded.items():
+        _write_if_changed(out_dir / name, data)
+
+
+def check_guide_menus(items: list[Item]) -> None:
+    """対応表のやり方ページのファイルがあり、メニューがページを持つことを確かめる。"""
+    with_page = {item.id for item in items if item.kind == "menu"} - component_ids(items)
+    for slug, menu_ids in GUIDE_MENUS.items():
+        name = f"intervalian-guide-{slug}.md"
+        if slug not in GUIDES or not (GUIDE_DIR / name).is_file():
+            raise CatalogError(f"対応表のやり方ページがありません: {name}")
+        missing = [menu_id for menu_id in menu_ids if menu_id not in with_page]
+        if missing:
+            raise CatalogError(f"対応表のメニューのページがありません({name}): {', '.join(missing)}")
 
 
 def build(snapshot_dir: Path, out_dir: Path) -> list[Item]:
     items = load_snapshot(snapshot_dir)
+    check_guide_menus(items)
     write_pages(render_pages(items), out_dir)
     return items
 
 
+class _SameHostRedirect(urllib.request.HTTPRedirectHandler):
+    """転送は、https で同じホストのときだけ従う(写しに別の場所の内容を入れない)。"""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        origin, target = urllib.parse.urlsplit(req.full_url), urllib.parse.urlsplit(newurl)
+        if target.scheme != "https" or target.netloc.lower() != origin.netloc.lower():
+            raise CatalogError(f"転送先が https の同じホストではありません: {newurl}")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
 def http_get(url: str) -> bytes:
-    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    opener = urllib.request.build_opener(_SameHostRedirect())
     try:
-        with urllib.request.urlopen(request, timeout=30) as response:
+        request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        with opener.open(request, timeout=30) as response:
             data = response.read(MAX_DOWNLOAD_BYTES + 1)
-    except OSError as error:
+    # ValueError: base-url や転送先(Location)の URL が壊れていると、urllib が投げる。
+    except (OSError, http.client.HTTPException, ValueError) as error:
         raise CatalogError(f"取得できませんでした: {url}: {error}") from error
     if len(data) > MAX_DOWNLOAD_BYTES:
         raise CatalogError(f"大きすぎます: {url}")
@@ -833,7 +1027,17 @@ def main(argv: list[str] | None = None) -> int:
             print(f"fetch: {_counts(items)}を {args.snapshot} に保存しました")
         else:
             items = build(args.snapshot, args.out)
-            print(f"build: {_counts(items)}と一覧 1 件を {args.out} に生成しました")
+            parts = component_ids(items)
+            print(
+                f"build: {_counts(items)}を読み、ページ {len(items) - len(parts)} 件"
+                f"(ルーティンの部品のメニュー {len(parts)} 件は作らない)と一覧 1 件を {args.out} に生成しました"
+            )
+            for routine_id in unresolved_routines(items):
+                print(
+                    f"build_menu_pages.py: 注意: {routine_id} は menuEntryIds と含まれるメニューの対応が付かない"
+                    "ため、対応の付かないメニューのリンクと案内を出していません",
+                    file=sys.stderr,
+                )
     except CatalogError as error:
         print(f"build_menu_pages.py: {error}", file=sys.stderr)
         return 1

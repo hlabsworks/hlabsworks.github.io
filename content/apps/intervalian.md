@@ -14,7 +14,7 @@ appStores:
     url: "https://apps.apple.com/jp/app/id6795600024"
     note: "iPhone / iPad"
   - name: "Google Play"
-    url: "https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian"
+    url: "https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_home"
     note: "Android"
 summary: "メニューを自分で作れるインターバルタイマー。筋トレ・HIIT から「集中 25 分・休憩 5 分」の勉強まで。公開メニューの取り込み、心拍ゾーンの色表示、音声ガイドに対応。Android / iOS 向け"
 images: ["/images/apps/intervalian/icon.png"]
@@ -33,7 +33,7 @@ ShowShareButtons: false
 
 <p class="app-store-links">
   <a href="https://apps.apple.com/jp/app/id6795600024" rel="noopener">App Store で見る</a>
-  <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian" rel="noopener">Google Play で見る</a>
+  <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_app_page" rel="noopener">Google Play で見る</a>
 </p>
 
 **Intervalian**（インターバリアン）は、アクションと休憩を秒単位で組み合わせて、自分だけのメニューを作れるインターバルタイマーです。筋トレや HIIT はもちろん、「集中 25 分・休憩 5 分」の勉強（ポモドーロ）や、時間を区切って進めたい家事にも使えます。できあいの公開メニューを取り込めばすぐに始められ、音声ガイドと心拍ゾーンの表示が、画面を見ずに続けることを助けます。
@@ -56,7 +56,7 @@ Bluetooth の心拍計（胸ベルト、または標準の Bluetooth LE で心�
 
 ### 4. 音声ガイドで画面を見ずに進められる
 
-各ステップの開始を名前つきで読み上げ、終わりが近づくとカウントダウンも読み上げます。読み上げの間は再生中の音楽を自動で小さくする（ダッキング）ので、音楽を聴きながらでも聞き逃しません。Android では、バックグラウンドでも画面ロック中でも読み上げるので、スマートフォンをポケットに入れたまま、机に伏せたままでも進められます。iPhone と iPad では、実行画面を開いている間に読み上げます。
+各ステップの開始を名前つきで読み上げ、終わりが近づくとカウントダウンも読み上げます。読み上げの間は再生中の音楽を自動で小さくする（ダッキング）ので、音楽を聴きながらでも聞き逃しません。Android では、バックグラウンドでも画面ロック中でも読み上げます。iPhone と iPad でも、バージョン 1.0.32 以降は画面ロック中やほかのアプリを使っている間も読み上げます（このため、実行中は小さな時計の音が鳴ります。設定の「画面ロック中も読み上げを続ける」をオフにすると、時計の音は鳴らず、画面ロック中やほかのアプリを使っている間は読み上げが止まります）。スマートフォンをポケットに入れたまま、机に伏せたままでも進められます。
 
 ### 5. そのほかの機能
 
@@ -101,13 +101,13 @@ Bluetooth の心拍計（胸ベルト、または標準の Bluetooth LE で心�
 
 ## 料金
 
-- **無料**: 広告が表示されます。実行にはポイントを使い、ポイントは時間で自然に回復するほか、短い動画を見るとすぐにチャージできます
+- **無料**: 広告が表示されます。実行にはポイントを使い、ポイントは時間で自然に回復するほか、短い動画を見るとすぐにチャージできます。公開カタログのルーティンの取得にも 1 ポイント使います（単体のメニューの取得には使いません）
 - **プレミアム（買い切り）**: 広告なし、実行無制限、保存できるメニュー数も無制限
 
 ## プライバシー
 
 - 作成したメニュー・履歴・設定は、すべて端末内にのみ保存されます
-- 心拍数は表示と読み上げにだけ使い、保存も送信もしません
+- 心拍数の値は表示と音声案内にだけ使い、保存も送信もしません。心拍計をつないで実行すると、心拍ゾーンごとの滞在時間を実行履歴の一部として端末内に保存します
 - アカウント登録は不要です
 
 詳しくは [Intervalian プライバシーポリシー](/docs/intervalian/privacy.html) をご覧ください（[English](/docs/intervalian/privacy-en.html)）。
@@ -115,7 +115,7 @@ Bluetooth の心拍計（胸ベルト、または標準の Bluetooth LE で心�
 ## ダウンロード
 
 - [App Store](https://apps.apple.com/jp/app/id6795600024)（iPhone / iPad）
-- [Google Play](https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian)（Android）
+- [Google Play](https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_app_page)（Android）
 
 ## サポート
 

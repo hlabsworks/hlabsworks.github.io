@@ -1,9 +1,9 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "水曜: 背中の時間配分（約 33 分）"
+title: "水曜: 背中（自宅33分）のルーティンとタイマー設定"
 url: /apps/intervalian/menus/wed-back/
-summary: "水曜\\: 背中の時間配分（合計 33 分 20 秒）。スーパーマンやYレイズなど背面を鍛える種目で背中を強化し、サイドプランクで体幹側面も仕上げるメニュー。"
+summary: "水曜\\: 背中（自宅33分）の時間配分（合計 33 分 20 秒）。スーパーマンやYレイズなど背面を鍛える種目で背中を強化し、サイドプランクで体幹側面も仕上げるメニュー。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -22,14 +22,16 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/wed-back.json"
 
 ## 含まれるメニュー（実行する順）
 
-1. [水曜ウォームアップ\: 背中・体幹の動的モビリティ（7分）](/apps/intervalian/menus/wed-back-warmup/)（6 分 30 秒）
-2. [水曜メイン①\: 背面強化（10分）](/apps/intervalian/menus/wed-back-main1/)（9 分 40 秒）
-3. [水曜メイン②\: 体幹側面（9分）](/apps/intervalian/menus/wed-back-main2/)（8 分 30 秒）
-4. [水曜クールダウン\: 背中ケアストレッチ（9分）](/apps/intervalian/menus/wed-back-stretch/)（8 分 40 秒）
+1. 準備運動（背中・体幹の動的モビリティ）（6 分 30 秒）
+2. メインブロック①（背面強化）（9 分 40 秒）
+3. メインブロック②（体幹側面）（8 分 30 秒）
+4. ストレッチ（背中ケアストレッチ）（8 分 40 秒）
 
 ## 時間配分
 
 ### 1. 準備運動（背中・体幹の動的モビリティ）
+
+カタログでは『水曜ウォームアップ\: 背中・体幹の動的モビリティ（7分）』として、単体のメニューでも公開しています。
 
 背中・胸椎・股関節を30秒ずつ動かして温める動的ウォームアップ。
 
@@ -56,6 +58,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/wed-back.json"
 | 11 | アクション | ヒップサークル（腰を回す） | 30 秒 | 骨盤を大きく回し、股関節まわりをほぐす |
 
 ### 2. メインブロック①（背面強化）
+
+カタログでは『水曜メイン①\: 背面強化（10分）』として、単体のメニューでも公開しています。
 
 準備1分\: うつ伏せで肩甲骨を寄せる感覚を確認する。スーパーマン→リバーススノーエンジェル→プローンコブラ→Yレイズを40秒\+休憩20秒で2周。クールダウン1分\: 背中の力を抜いて息を整え、メイン②へ。
 
@@ -88,6 +92,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/wed-back.json"
 
 ### 3. メインブロック②（体幹側面）
 
+カタログでは『水曜メイン②\: 体幹側面（9分）』として、単体のメニューでも公開しています。
+
 準備1分\: サイドプランクの姿勢を軽く確認する。サイドプランク右→サイドプランク左→レッグレイズを30秒\+休憩30秒で2周、仕上げにサイドプランク右をもう1本追加。クールダウン1分\: 体側を伸ばして呼吸を整える。
 
 | 項目 | 内容 |
@@ -116,6 +122,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/wed-back.json"
 | 13 | アクション | サイドプランク右 | 30 秒 | 右肘と足の側面で体を支え、体幹側面を締めて一直線を保つ |
 
 ### 4. ストレッチ（背中ケアストレッチ）
+
+カタログでは『水曜クールダウン\: 背中ケアストレッチ（9分）』として、単体のメニューでも公開しています。
 
 背面種目とサイドプランクで疲労した脊柱起立筋・広背筋・僧帽筋を、40秒\+休憩20秒のペースでケアするクールダウンストレッチ。
 
@@ -160,6 +168,8 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
 
 ### 同じ種類のメニュー
@@ -169,5 +179,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [脚トレ サーキット 12分](/apps/intervalian/menus/legs-circuit-12/)（12 分）
 - [上半身サーキット 12分](/apps/intervalian/menus/upper-body-circuit-12/)（12 分）
 - [腹筋集中 8分](/apps/intervalian/menus/abs-8/)（8 分）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

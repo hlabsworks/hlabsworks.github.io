@@ -1,7 +1,7 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "就寝前ルーティンの時間配分（約 13 分）"
+title: "就寝前ルーティンとタイマー設定（約 13 分）"
 url: /apps/intervalian/menus/routine-bedtime/
 summary: "就寝前ルーティンの時間配分（合計 13 分 20 秒）。睡眠前ストレッチ 10分→4\\-7\\-8呼吸 就寝前を合間10秒でひと続きに\\(合計13分20秒\\)。"
 images: ["/images/apps/intervalian/icon.png"]
@@ -30,6 +30,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-bedtime.jso
 ## 時間配分
 
 ### 1. 睡眠前ストレッチ 10分
+
+このメニューだけのページ: [睡眠前ストレッチ 10分](/apps/intervalian/menus/sleep-stretch-10/)
 
 8種目\(各50秒\+休憩10秒\)→深呼吸2分\(合計10分\)。反動をつけず、痛みのない範囲でゆっくり行ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。
 
@@ -61,6 +63,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-bedtime.jso
 | 17 | 休憩 | 深呼吸 | 2 分 | 目を閉じて、ゆっくり長く息を吐く |
 
 ### 3. 4\-7\-8呼吸 就寝前
+
+このメニューだけのページ: [4\-7\-8呼吸 就寝前](/apps/intervalian/menus/breathing-478/)
 
 吸う4秒→止める7秒→吐く8秒を10回\(合計3分10秒\)。体調に合わせて調整してください。
 
@@ -96,6 +100,8 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
 
 ### 同じ種類のメニュー
@@ -104,5 +110,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [バランス訓練 転倒予防 8分](/apps/intervalian/menus/balance-8/)（8 分）
 - [ボックス呼吸 4分](/apps/intervalian/menus/box-breathing-4/)（4 分）
 - [姿勢リセット 3分](/apps/intervalian/menus/desk-reset-3/)（3 分）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

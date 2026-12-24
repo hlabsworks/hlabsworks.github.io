@@ -1,7 +1,7 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "呼吸・瞑想 5分の時間配分（5 分）"
+title: "呼吸・瞑想 5分のメニューとタイマー設定"
 url: /apps/intervalian/menus/breathing-5/
 summary: "呼吸・瞑想 5分の時間配分（合計 5 分）。吸う4秒と吐く6秒を30回繰り返す5分の呼吸メニュー。"
 images: ["/images/apps/intervalian/icon.png"]
@@ -42,7 +42,7 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/breathing-5.json"
 公開メニューは、アプリから取り込んで使えます。
 
 1. メニューの一覧の上部にあるカタログのアイコン（地球と虫めがねの絵）をタップします。
-2. 「呼吸・瞑想 5分」を選びます。
+2. 「呼吸・瞑想 5分」を選びます。一覧では、このメニューはルーティンの中に折りたたまれています。ルーティン「週末リセット」の展開ボタン（下向きの矢印）をタップすると出てきます。
 3. 「取得」をタップします。
 
 Intervalian は iPhone / iPad と Android で使えます。料金とそのほかの機能は [Intervalian のページ](/apps/intervalian/) に書いています。
@@ -54,10 +54,18 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 ## 関連
 
+### このメニューを含むルーティン
+
+- [週末リセット](/apps/intervalian/menus/routine-weekend-reset/)（55 分）
+
 ### 同じ種類のメニュー
 
 - [15分片付けタイマー](/apps/intervalian/menus/tidy-up-15/)（18 分）
 - [歯磨きガイド 2分](/apps/intervalian/menus/toothbrush-2/)（2 分）
 - [目の休憩 20\-20\-20](/apps/intervalian/menus/eye-rest-20-20-20/)（20 分 20 秒）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

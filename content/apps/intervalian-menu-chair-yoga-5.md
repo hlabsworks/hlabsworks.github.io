@@ -1,7 +1,7 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "椅子ヨガ・デスクストレッチ 5分の時間配分（5 分）"
+title: "椅子ヨガ・デスクストレッチ 5分のメニューとタイマー設定"
 url: /apps/intervalian/menus/chair-yoga-5/
 summary: "椅子ヨガ・デスクストレッチ 5分の時間配分（合計 5 分）。座って背伸び、首回し、肩回し、体側伸ばし、座って前屈、深呼吸の6種目を40秒ずつ。"
 images: ["/images/apps/intervalian/icon.png"]
@@ -62,14 +62,18 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
 
 ### 同じ種類のメニュー
 
-- [日曜午後ウォームアップ\: 関節ほぐし（5分）](/apps/intervalian/menus/sun-pm-conditioning-warmup/)（4 分 30 秒）
-- [日曜午後メイン①\: モビリティストレッチ（10分）](/apps/intervalian/menus/sun-pm-conditioning-main1/)（9 分 40 秒）
-- [日曜午後メイン②\: コアスタビリティ（9分）](/apps/intervalian/menus/sun-pm-conditioning-main2/)（8 分 30 秒）
-- [日曜午後クールダウン\: 仕上げのディープリラックス（9分）](/apps/intervalian/menus/sun-pm-conditioning-stretch/)（8 分 40 秒）
 - [肩こり・首ストレッチ 8分](/apps/intervalian/menus/neck-shoulder-stretch/)（8 分）
+- [朝のモビリティ 6分](/apps/intervalian/menus/morning-mobility-6/)（6 分）
+- [睡眠前ストレッチ 10分](/apps/intervalian/menus/sleep-stretch-10/)（10 分）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

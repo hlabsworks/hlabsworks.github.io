@@ -1,7 +1,7 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "ランニング前後セットの時間配分（54 分）"
+title: "ランニング前後セットのルーティンとタイマー設定（54 分）"
 url: /apps/intervalian/menus/routine-run-full/
 summary: "ランニング前後セットの時間配分（合計 54 分）。ランニング ドリル 15分→インターバル走 30分→肩こり・首ストレッチ 8分を合間30秒でひと続きに\\(合計54分\\)。"
 images: ["/images/apps/intervalian/icon.png"]
@@ -32,6 +32,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-run-full.js
 ## 時間配分
 
 ### 1. ランニング ドリル 15分
+
+このメニューだけのページ: [ランニング ドリル 15分](/apps/intervalian/menus/running-drills-15/)
 
 ウォームアップ3分→ドリル9本\(各30秒\+休憩30秒\)→クールダウン3分\(合計15分\)。膝上げ、スキップ、バウンディング、流しを2周し、最後に流しをもう1本。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。
 
@@ -67,6 +69,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-run-full.js
 
 ### 3. インターバル走 30分
 
+このメニューだけのページ: [インターバル走 30分](/apps/intervalian/menus/interval-run-30/)
+
 ウォームアップ5分→\(速く3分\+ゆっくり2分\)×4→クールダウン5分\(合計30分\)。速くは会話が途切れる程度の速さが目安です。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。
 
 | 項目 | 内容 |
@@ -90,6 +94,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-run-full.js
 | 10 | 休憩 | クールダウン | 5 分 | 歩いて呼吸と心拍を落ち着かせる |
 
 ### 5. 肩こり・首ストレッチ 8分
+
+このメニューだけのページ: [肩こり・首ストレッチ 8分](/apps/intervalian/menus/neck-shoulder-stretch/)
 
 深呼吸40秒→8種目\(各40秒\+休憩10秒\)→深呼吸40秒\(合計8分\)。反動をつけず、痛みのない範囲でゆっくり行ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。
 
@@ -136,11 +142,17 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
 
 ### 同じ種類のメニュー
 
 - [ボクシング 3分×6ラウンド](/apps/intervalian/menus/boxing-rounds-6/)（24 分 30 秒）
 - [ゴルフ素振り 10分](/apps/intervalian/menus/golf-swing-10/)（10 分）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

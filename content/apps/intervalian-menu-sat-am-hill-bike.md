@@ -1,9 +1,9 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "土曜午前: 坂道バイクトレーニングの時間配分（約 34 分）"
+title: "土曜午前: 坂道バイクトレーニング（34分）のルーティンとタイマー設定"
 url: /apps/intervalian/menus/sat-am-hill-bike/
-summary: "土曜午前\\: 坂道バイクトレーニングの時間配分（合計 34 分 10 秒）。立ちこぎでの坂道ダッシュと下り・流しを繰り返す高強度インターバル、その後シッティングでの高負荷走行で仕上げるバイクメニュー。"
+summary: "土曜午前\\: 坂道バイクトレーニング（34分）の時間配分（合計 34 分 10 秒）。立ちこぎでの坂道ダッシュと下り・流しを繰り返す高強度インターバル、その後シッティングでの高負荷走行で仕上げるバイクメニュー。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -22,14 +22,16 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sat-am-hill-bike.js
 
 ## 含まれるメニュー（実行する順）
 
-1. [土曜午前ウォームアップ\: 下肢のダイナミックモビリティ（7分）](/apps/intervalian/menus/sat-am-hill-bike-warmup/)（6 分 30 秒）
-2. [土曜午前メイン①\: 坂道ダッシュ（10分）](/apps/intervalian/menus/sat-am-hill-bike-main1/)（10 分）
-3. [土曜午前メイン②\: 高負荷シッティング（9分）](/apps/intervalian/menus/sat-am-hill-bike-main2/)（9 分）
-4. [土曜午前クールダウン\: 下肢ケアストレッチ（9分）](/apps/intervalian/menus/sat-am-hill-bike-stretch/)（8 分 40 秒）
+1. 準備運動（下肢のダイナミックモビリティ）（6 分 30 秒）
+2. メインブロック①（坂道ダッシュ）（10 分）
+3. メインブロック②（高負荷シッティング）（9 分）
+4. ストレッチ（下肢ケアストレッチ）（8 分 40 秒）
 
 ## 時間配分
 
 ### 1. 準備運動（下肢のダイナミックモビリティ）
+
+カタログでは『土曜午前ウォームアップ\: 下肢のダイナミックモビリティ（7分）』として、単体のメニューでも公開しています。
 
 股関節・カーフ・グリップを30秒ずつ動かして温める、乗車前の動的ウォームアップ。
 
@@ -57,6 +59,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sat-am-hill-bike.js
 
 ### 2. メインブロック①（坂道ダッシュ）
 
+カタログでは『土曜午前メイン①\: 坂道ダッシュ（10分）』として、単体のメニューでも公開しています。
+
 準備1分\: 軽いギアで回しながら呼吸を整え、前方の安全を確認する。40秒立ちこぎダッシュ\+20秒下り・流しを8本。クールダウン1分\: ギアを軽くして脚をゆるめ、メイン②へ。
 
 | 項目 | 内容 |
@@ -75,6 +79,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sat-am-hill-bike.js
 
 ### 3. メインブロック②（高負荷シッティング）
 
+カタログでは『土曜午前メイン②\: 高負荷シッティング（9分）』として、単体のメニューでも公開しています。
+
 準備1分\: サドルに座り直し、ギアを重めに入れ替える。30秒高負荷シッティング\+30秒軽く回すを7本。クールダウン1分\: 脚の力を抜いて流し、仕上げのクールダウンへ。
 
 | 項目 | 内容 |
@@ -92,6 +98,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sat-am-hill-bike.js
 | 2 | 休憩 | 軽く回す | 30 秒 | 軽いギアでゆっくり回し、脚の張りを抜く |
 
 ### 4. ストレッチ（下肢ケアストレッチ）
+
+カタログでは『土曜午前クールダウン\: 下肢ケアストレッチ（9分）』として、単体のメニューでも公開しています。
 
 坂道ダッシュと高負荷シッティングで使った太もも・お尻・カーフ・ハムストリングを、40秒\+休憩20秒のペースでケアするクールダウンストレッチ。
 
@@ -136,18 +144,17 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
 
 ### 同じ種類のメニュー
 
 - [脂肪燃焼 自転車 Z2 ライド\(40分\)](/apps/intervalian/menus/fatburn-bike-z2/)（40 分）
-- [自転車ウォームアップ\: 乗車のまま6分](/apps/intervalian/menus/bike-training-30min-warmup/)（6 分）
-- [自転車メイン①\: 高強度ペダリング\(10分\)](/apps/intervalian/menus/bike-training-30min-main1/)（10 分）
-- [自転車メイン②\: 上半身・体幹強化\(9分\)](/apps/intervalian/menus/bike-training-30min-main2/)（9 分）
-- [自転車クールダウン\: 乗車のまま6分](/apps/intervalian/menus/bike-training-30min-stretch/)（6 分）
 
 ### やり方ページ
 
 - [HIIT のタイマーの設定（運動 40 秒・休憩 20 秒）](/apps/intervalian/guides/hiit-40-20/)
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

@@ -1,9 +1,9 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "金曜: 全身コンディショニングの時間配分（約 33 分）"
+title: "金曜: 全身コンディショニング（自宅33分）のルーティンとタイマー設定"
 url: /apps/intervalian/menus/fri-fullbody-core/
-summary: "金曜\\: 全身コンディショニングの時間配分（合計 33 分 20 秒）。マウンテンクライマーやバーピーで心拍を上げる全身HIITと、ホロウボディホールドなど体幹保持種目を組み合わせたメニュー。"
+summary: "金曜\\: 全身コンディショニング（自宅33分）の時間配分（合計 33 分 20 秒）。マウンテンクライマーやバーピーで心拍を上げる全身HIITと、ホロウボディホールドなど体幹保持種目を組み合わせたメニュー。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -22,14 +22,16 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fri-fullbody-core.j
 
 ## 含まれるメニュー（実行する順）
 
-1. [金曜ウォームアップ\: 全身ダイナミックモビリティ（7分）](/apps/intervalian/menus/fri-fullbody-core-warmup/)（6 分 30 秒）
-2. [金曜メイン①\: 全身HIIT（10分）](/apps/intervalian/menus/fri-fullbody-core-main1/)（9 分 40 秒）
-3. [金曜メイン②\: 体幹保持（9分）](/apps/intervalian/menus/fri-fullbody-core-main2/)（8 分 30 秒）
-4. [金曜クールダウン\: 全身・体幹ケアストレッチ（9分）](/apps/intervalian/menus/fri-fullbody-core-stretch/)（8 分 40 秒）
+1. 準備運動（全身ダイナミックモビリティ）（6 分 30 秒）
+2. メインブロック①（全身HIIT）（9 分 40 秒）
+3. メインブロック②（体幹保持）（8 分 30 秒）
+4. ストレッチ（全身・体幹ケアストレッチ）（8 分 40 秒）
 
 ## 時間配分
 
 ### 1. 準備運動（全身ダイナミックモビリティ）
+
+カタログでは『金曜ウォームアップ\: 全身ダイナミックモビリティ（7分）』として、単体のメニューでも公開しています。
 
 全身を大きく動かして温める動的ウォームアップ。
 
@@ -56,6 +58,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fri-fullbody-core.j
 | 11 | アクション | ワールドグレイテストストレッチ（股関節・胸椎の可動域出し） | 30 秒 | ランジ姿勢から胸を大きく捻り開く複合ストレッチ。股関節と胸椎を同時にほぐす |
 
 ### 2. メインブロック①（全身HIIT）
+
+カタログでは『金曜メイン①\: 全身HIIT（10分）』として、単体のメニューでも公開しています。
 
 準備1分\: 軽く足踏みしながら心拍を上げ、着地の姿勢を確認する。マウンテンクライマー→バーピー→ハイニー→スケーターホップを40秒\+休憩20秒で2周。クールダウン1分\: 呼吸を整えて心拍を落ち着け、メイン②へ。
 
@@ -88,6 +92,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fri-fullbody-core.j
 
 ### 3. メインブロック②（体幹保持）
 
+カタログでは『金曜メイン②\: 体幹保持（9分）』として、単体のメニューでも公開しています。
+
 準備1分\: ホロウボディの姿勢\(腰を床に押し付ける感覚\)を確認する。ホロウボディホールド→プランクキープ→ロシアンツイストを30秒\+休憩30秒で2周、仕上げにホロウボディホールドをもう1本追加。クールダウン1分\: 体幹の力を抜いて呼吸を整える。
 
 | 項目 | 内容 |
@@ -116,6 +122,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fri-fullbody-core.j
 | 13 | アクション | ホロウボディホールド | 30 秒 | 仰向けで肩と脚を浮かせ、腰を床に押し付けたまま体幹を固定する |
 
 ### 4. ストレッチ（全身・体幹ケアストレッチ）
+
+カタログでは『金曜クールダウン\: 全身・体幹ケアストレッチ（9分）』として、単体のメニューでも公開しています。
 
 全身HIITと体幹保持種目\(ホロウボディホールド・ロシアンツイスト\)で疲労した脚・胸・腹斜筋を、40秒\+休憩20秒のペースでケアするクールダウンストレッチ。
 
@@ -160,6 +168,8 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
 
 ### 同じ種類のメニュー
@@ -173,5 +183,6 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 ### やり方ページ
 
 - [HIIT のタイマーの設定（運動 40 秒・休憩 20 秒）](/apps/intervalian/guides/hiit-40-20/)
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

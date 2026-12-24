@@ -29,6 +29,15 @@ REPO_ROOT=$(cd "$HERE/../.." && pwd)
 FAILS=0; PASSES=0
 ok()   { PASSES=$((PASSES+1)); }
 fail() { FAILS=$((FAILS+1)); echo "FAIL: $*"; }
+# Intervalian の Google Play のリンクが 1 件以上あり、すべてに指定の utm_campaign の referrer が
+# 付いていること。書式の出典: https://developer.android.com/games/playgames/user-acquisition (2026-12-24 取得)
+play_tagged() { # $1=HTML $2=utm_campaign
+  local links tagged
+  links=$(printf '%s' "$1" | /usr/bin/grep -oE "https://play\.google\.com/store/apps/details\?id=com\.hlabsworks\.intervalian[^\"' >]*")
+  [ -n "$links" ] || return 1
+  tagged="^https://play\.google\.com/store/apps/details\?id=com\.hlabsworks\.intervalian&(amp;)?referrer=utm_source%3Dhlabsworks\.com%26utm_medium%3Dreferral%26utm_campaign%3D$2\$"
+  ! printf '%s\n' "$links" | /usr/bin/grep -qvE "$tagged"
+}
 
 T=$(mktemp -d)
 trap 'rm -rf "$T"' EXIT
@@ -976,12 +985,12 @@ for rel in index.html apps/index.html; do
 done
 APP_HTML=$(cat "$DEST/apps/intervalian/index.html" 2>/dev/null || true)
 if printf '%s' "$APP_HTML" | /usr/bin/grep -qF 'https://apps.apple.com/jp/app/id6795600024'; then ok; else fail "アプリ(Intervalian): App Store へのリンクが無い"; fi
-if printf '%s' "$APP_HTML" | /usr/bin/grep -qF 'https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian'; then ok; else fail "アプリ(Intervalian): Google Play へのリンクが無い"; fi
+if play_tagged "$APP_HTML" intervalian_app_page; then ok; else fail "アプリ(Intervalian): Google Play へのリンクが無いか、utm_campaign=intervalian_app_page の印が無い"; fi
 # 事業トップにも両ストアのリンクと訴求点(front matter の appStores / appHighlights)が出ること。
 # ストアのリンクは外部URLのため(c)の内部リンク検査では拾えず、ここで直接検査する。
 HOME_HTML=$(cat "$DEST/index.html" 2>/dev/null || true)
 if printf '%s' "$HOME_HTML" | /usr/bin/grep -qF 'https://apps.apple.com/jp/app/id6795600024'; then ok; else fail "アプリ(Intervalian): 事業トップに App Store へのリンクが無い"; fi
-if printf '%s' "$HOME_HTML" | /usr/bin/grep -qF 'https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian'; then ok; else fail "アプリ(Intervalian): 事業トップに Google Play へのリンクが無い"; fi
+if play_tagged "$HOME_HTML" intervalian_home; then ok; else fail "アプリ(Intervalian): 事業トップに Google Play へのリンクが無いか、utm_campaign=intervalian_home の印が無い"; fi
 for kw in 'メニューを作れる' '公開カタログ' '心拍ゾーン' '音声ガイド'; do
   if printf '%s' "$HOME_HTML" | /usr/bin/grep -qF "$kw"; then ok; else fail "アプリ(Intervalian): 事業トップの訴求点に「$kw」が無い"; fi
 done
@@ -1050,7 +1059,7 @@ while IFS='|' read -r slug source; do
   ghead="${gbody%%<h2*}"
   if [ "$gbody" != "$ghtml" ] && [ "$ghead" != "$gbody" ] && printf '%s' "$ghead" | /usr/bin/grep -qF 'Intervalian の開発元である H Labs Works が書いています'; then ok; else fail "やり方ページ($slug): 開発元の明記が本文の冒頭(最初の見出しより前)に無い"; fi
   if printf '%s' "$ghtml" | /usr/bin/grep -qF 'https://apps.apple.com/jp/app/id6795600024'; then ok; else fail "やり方ページ($slug): App Store へのリンクが無い"; fi
-  if printf '%s' "$ghtml" | /usr/bin/grep -qF 'https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian'; then ok; else fail "やり方ページ($slug): Google Play へのリンクが無い"; fi
+  if play_tagged "$ghtml" intervalian_guides; then ok; else fail "やり方ページ($slug): Google Play へのリンクが無いか、utm_campaign=intervalian_guides の印が無い"; fi
   if printf '%s' "$ghtml" | /usr/bin/grep -qE 'href="?/apps/intervalian/"?[ >]'; then ok; else fail "やり方ページ($slug): アプリページ(/apps/intervalian/)へのリンクが無い"; fi
   if printf '%s' "$ghtml" | /usr/bin/grep -qF "$source"; then ok; else fail "やり方ページ($slug): 出典のURL($source)が無い"; fi
   if printf '%s' "$GUIDE_APP_HTML" | /usr/bin/grep -qE "href=\"?/apps/intervalian/guides/$slug/\"?[ >]"; then ok; else fail "やり方ページ($slug): アプリページから /apps/intervalian/guides/$slug/ へのリンクが無い"; fi
@@ -1082,7 +1091,7 @@ done
 # 検索流入のためのページなので sitemap に入っていること(sitemap.disable で消えていないこと)。
 if printf '%s' "$SITEMAP" | /usr/bin/grep -qF '<loc>https://hlabsworks.com/apps/intervalian/guides/</loc>'; then ok; else fail "やり方ページの一覧: sitemap.xml に https://hlabsworks.com/apps/intervalian/guides/ が無い"; fi
 if printf '%s' "$GUIDE_INDEX_HTML" | /usr/bin/grep -qF 'https://apps.apple.com/jp/app/id6795600024'; then ok; else fail "やり方ページの一覧: App Store へのリンクが無い"; fi
-if printf '%s' "$GUIDE_INDEX_HTML" | /usr/bin/grep -qF 'https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian'; then ok; else fail "やり方ページの一覧: Google Play へのリンクが無い"; fi
+if play_tagged "$GUIDE_INDEX_HTML" intervalian_guides; then ok; else fail "やり方ページの一覧: Google Play へのリンクが無いか、utm_campaign=intervalian_guides の印が無い"; fi
 if printf '%s' "$GUIDE_INDEX_HTML" | /usr/bin/grep -qE 'href="?/apps/intervalian/"?[ >]'; then ok; else fail "やり方ページの一覧: アプリページ(/apps/intervalian/)へのリンクが無い"; fi
 if printf '%s' "$GUIDE_APP_HTML" | /usr/bin/grep -qE 'href="?/apps/intervalian/guides/"?[ >]'; then ok; else fail "やり方ページの一覧: アプリページから /apps/intervalian/guides/ へのリンクが無い"; fi
 # やり方ページは appEntry を持たないので、アプリ一覧(事業トップ・/apps/)にアプリとして並ばず、
@@ -1107,7 +1116,14 @@ import sys
 
 dest = pathlib.Path(sys.argv[1])
 index = json.loads(pathlib.Path(sys.argv[2]).read_text(encoding="utf-8"))
-ids = sorted(entry["id"] for entry in index["entries"] if entry.get("language") == "ja")
+japanese = [entry for entry in index["entries"] if entry.get("language") == "ja"]
+menu_ids = {entry["id"] for entry in japanese if entry["type"] == "menu"}
+# ルーティンの部品のメニュー(menuEntryIds にあり、id がルーティンの id + "-" で始まる)はページにしない。
+parts = {
+    member for entry in japanese if entry["type"] == "routine" for member in entry.get("menuEntryIds", [])
+    if member in menu_ids and member.startswith(entry["id"] + "-")
+}
+ids = sorted(entry["id"] for entry in japanese if entry["id"] not in parts)
 app = dest / "apps/intervalian"
 problems = []
 
@@ -1140,7 +1156,7 @@ if not ids:
     problems.append("写しの index.json に日本語の項目が無い")
 built = sorted(path.parent.name for path in app.glob("menus/*/index.html"))
 if built != ids:
-    problems.append(f"メニューのページが index の日本語の項目と一致しない(index {len(ids)} 件、出力 {len(built)} 件)")
+    problems.append(f"メニューのページが index の日本語の項目(部品を除く)と一致しない(index {len(ids)} 件、出力 {len(built)} 件)")
 
 list_body = check_page(app / "menus/index.html", "intervalian_menus")
 listed = set(MENU_HREF.findall(list_body))
@@ -1156,7 +1172,8 @@ for wording in ("「メニューを読み込む」", "「QR を読み取る」")
     if wording not in import_body:
         problems.append(f"着地ページに {wording} の手順が無い")
 
-for rel in ("index.html", "guides/tabata/index.html", "guides/hiit-40-20/index.html", "guides/pomodoro/index.html"):
+for rel in ("index.html", "guides/index.html", "guides/tabata/index.html", "guides/hiit-40-20/index.html",
+            "guides/pomodoro/index.html", "guides/interval-walking/index.html"):
     if not LIST_HREF.search((app / rel).read_text(encoding="utf-8")):
         problems.append(f"apps/intervalian/{rel}: 公開メニューの一覧へのリンクが無い")
 
@@ -1166,6 +1183,8 @@ for url in ["menus/"] + [f"menus/{item_id}/" for item_id in ids]:
         problems.append(f"sitemap.xml に /apps/intervalian/{url} が無い")
 if "/apps/intervalian/import/" in sitemap:
     problems.append("sitemap.xml に QR の着地ページが含まれている")
+if "/apps/intervalian/import/" not in (dest / "privacy-policy/index.html").read_text(encoding="utf-8"):
+    problems.append("プライバシーポリシーに、タグを設置しないページ(/apps/intervalian/import/)の記載が無い")
 
 # appEntry を持たないのでアプリとして並ばず、hiddenInRss: true なので RSS にも入らない。
 for rel in ("index.html", "apps/index.html", "index.xml", "apps/index.xml"):
@@ -1194,6 +1213,114 @@ while IFS= read -r line; do
   esac
 done < "$T/menupages.out"
 if [ "$SAW_MENUPAGES_SUMMARY" = 1 ]; then ok; else fail "公開メニューのページ: 検査のSUMMARY行が出力されなかった"; fi
+
+echo "# 構造化データ(JSON-LD)と説明の meta: 日付の無いページに 0001 年の日付を出さない。公開メニューのページの説明に Markdown のバックスラッシュや実体参照の文字を残さない"
+# テーマの JSON-LD は日付が無くても datePublished / dateModified を出し、本文から作る説明の &amp; などを
+# 戻さない(layouts/_partials/templates/schema_json.html の上書きで直している)。
+python3 - "$DEST" <<'PYEOF' > "$T/ldjson.out" 2>"$T/ldjson.err"
+import json
+import pathlib
+import re
+import sys
+from html.parser import HTMLParser
+
+dest = pathlib.Path(sys.argv[1])
+ENTITY = re.compile(r"&(?:[a-zA-Z][a-zA-Z0-9]*|#\d+|#x[0-9a-fA-F]+);")
+
+
+class Meta(HTMLParser):
+    """説明の meta と、JSON-LD のブロックを取り出す。"""
+
+    def __init__(self):
+        super().__init__()
+        self.metas, self.blocks, self.script = {}, [], None
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "meta" and (a.get("name") or a.get("property")) in ("description", "og:description"):
+            self.metas[a.get("name") or a.get("property")] = a.get("content") or ""
+        elif tag == "script" and a.get("type") == "application/ld+json":
+            self.script = ""
+
+    def handle_data(self, data):
+        if self.script is not None:
+            self.script += data
+
+    def handle_endtag(self, tag):
+        if tag == "script" and self.script is not None:
+            self.blocks.append(self.script)
+            self.script = None
+
+
+def texts(value, key=""):
+    if isinstance(value, dict):
+        for k, v in value.items():
+            yield from texts(v, k)
+    elif isinstance(value, list):
+        for v in value:
+            yield from texts(v, key)
+    elif isinstance(value, str):
+        yield key, value
+
+
+problems, menu_pages = [], 0
+for path in sorted(dest.rglob("*.html")):
+    rel = path.relative_to(dest).as_posix()
+    is_menu = rel.startswith("apps/intervalian/menus/")
+    page = Meta()
+    page.feed(path.read_text(encoding="utf-8"))
+    values = []
+    for block in page.blocks:
+        try:
+            values.extend(texts(json.loads(block)))
+        except ValueError:
+            problems.append(f"{rel}: JSON-LD が壊れている")
+    for key, text in values:
+        if key in ("datePublished", "dateModified") and text.startswith("0001-"):
+            problems.append(f"{rel}: JSON-LD の {key} が {text[:10]}")
+    if not is_menu:
+        continue
+    menu_pages += 1
+    if not page.blocks:
+        problems.append(f"{rel}: JSON-LD が無い")
+    for name in ("description", "og:description"):
+        if "\\" in page.metas.get(name, "\\"):
+            problems.append(f"{rel}: {name} の meta が無いか、バックスラッシュがある")
+    for key, text in values:
+        if "\\" in text:
+            problems.append(f"{rel}: JSON-LD の {key} にバックスラッシュがある")
+        if key == "description" and ENTITY.search(text):
+            problems.append(f"{rel}: JSON-LD の説明に {ENTITY.search(text).group(0)} の文字が残っている")
+
+# 日付のある記事の日付は出たままであること(条件の書き間違いで全ページから消えないように)。
+post = Meta()
+post.feed((dest / "labs/solar/2026/cloudy-september-portable-batteries/index.html").read_text(encoding="utf-8"))
+dated = dict(pair for block in post.blocks for pair in texts(json.loads(block)) if pair[0].startswith("date"))
+for key in ("datePublished", "dateModified"):
+    if not dated.get(key, "").startswith("2026-"):
+        problems.append(f"日付のある記事の JSON-LD に {key} が無い: {dated.get(key)!r}")
+
+if not menu_pages:
+    problems.append("公開メニューのページが無い")
+for problem in problems[:20]:
+    print(f"FAIL:{problem}")
+print(f"SUMMARY:{menu_pages}:{len(problems)}")
+PYEOF
+LDJSON_RC=$?
+if [ "$LDJSON_RC" = 0 ]; then ok; else fail "構造化データ: 検査のPythonが異常終了した(rc=$LDJSON_RC): $(cat "$T/ldjson.err")"; fi
+SAW_LDJSON_SUMMARY=0
+while IFS= read -r line; do
+  case "$line" in
+    FAIL:*) fail "構造化データ: ${line#FAIL:}" ;;
+    SUMMARY:*)
+      SAW_LDJSON_SUMMARY=1
+      rest="${line#SUMMARY:}"
+      echo "  構造化データの検査対象のメニューのページ: ${rest%%:*} 件、不備: ${rest#*:} 件"
+      if [ "${rest#*:}" = "0" ]; then ok; fi
+      ;;
+  esac
+done < "$T/ldjson.out"
+if [ "$SAW_LDJSON_SUMMARY" = 1 ]; then ok; else fail "構造化データ: 検査のSUMMARY行が出力されなかった"; fi
 
 echo "# 前後リンク: 記事の前後リンク(paginav)が同一テーマ内に閉じ、記事以外のページ(Labsについて等)や他テーマを含まないこと"
 # PaperMod既定の前後リンクは.Type(ルートセクション名)だけで絞るため、
@@ -1265,7 +1392,17 @@ entry = {
 (root / "index.json").write_text(json.dumps({"entries": [entry]}), encoding="utf-8")
 (root / "entries/zz-evil.json").write_text(json.dumps({"menu": menu}), encoding="utf-8")
 PYEOF
-if python3 "$SITE/scripts/intervalian-catalog/build_menu_pages.py" build --snapshot "$T/evil-snapshot" --out "$T/evil-out" >"$T/evil-build.log" 2>&1; then ok; else fail "悪意のある文字列: 生成に失敗した: $(cat "$T/evil-build.log")"; fi
+# 合成カタログには、やり方ページとメニューの対応表(GUIDE_MENUS)の id が無いので、表を空にして生成する。
+if python3 - "$SITE/scripts/intervalian-catalog" "$T/evil-snapshot" "$T/evil-out" >"$T/evil-build.log" 2>&1 <<'PYEOF'
+import sys
+
+sys.path.insert(0, sys.argv[1])
+import build_menu_pages
+
+build_menu_pages.GUIDE_MENUS = {}
+sys.exit(build_menu_pages.main(["build", "--snapshot", sys.argv[2], "--out", sys.argv[3]]))
+PYEOF
+then ok; else fail "悪意のある文字列: 生成に失敗した: $(cat "$T/evil-build.log")"; fi
 cp "$T/evil-out/intervalian-menu-zz-evil.md" "$SITE/content/apps/"
 DEST_EVIL="$T/public-evil"
 hugo --quiet --minify -e production --config "hugo.toml,$OVERRIDE" --destination "$DEST_EVIL" >/dev/null 2>"$T/hugo-evil.log"
@@ -1341,6 +1478,9 @@ for kind, data in page.scripts:
             json.loads(data)
         except ValueError:
             problems.append("JSON-LD が壊れた")
+        # 上書きした JSON-LD は説明の実体参照を戻すので、< が JSON の中で逃がされていることを確かめる。
+        if "<" in data:
+            problems.append("JSON-LD に生の < がある")
     elif "alert(" in data:
         problems.append("<script> が差し込まれた")
 if any(tag in ("script", "figure") for tag, _ in body.elements):

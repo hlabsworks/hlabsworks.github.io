@@ -1,9 +1,9 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "読書: 集中読書と要約の時間配分（45 分）"
+title: "読書: 集中読書と要約(45分)のメニューとタイマー設定"
 url: /apps/intervalian/menus/study-reading-summary/
-summary: "読書\\: 集中読書と要約の時間配分（合計 45 分）。集中して読み、休憩をはさんで読み進め、最後に3行で要約する45分の読書メニュー。"
+summary: "読書\\: 集中読書と要約\\(45分\\)の時間配分（合計 45 分）。集中して読み、休憩をはさんで読み進め、最後に3行で要約する45分の読書メニュー。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -63,5 +63,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [ポモドーロ勉強 25\/5](/apps/intervalian/menus/pomodoro-25-5/)（30 分）
 - [受験スプリント 50\/10](/apps/intervalian/menus/exam-sprint-50-10/)（60 分）
 - [音声暗記 英単語50 10分](/apps/intervalian/menus/voice-flashcards-en-50/)（10 分）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

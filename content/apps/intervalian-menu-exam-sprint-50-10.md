@@ -1,7 +1,7 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "受験スプリント 50/10の時間配分（60 分）"
+title: "受験スプリント 50/10のメニューとタイマー設定（60 分）"
 url: /apps/intervalian/menus/exam-sprint-50-10/
 summary: "受験スプリント 50\\/10の時間配分（合計 60 分）。50分の集中と10分の休憩。"
 images: ["/images/apps/intervalian/icon.png"]
@@ -61,5 +61,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [1分スピーチ練習 9分](/apps/intervalian/menus/speech-1min-9/)（9 分）
 - [宿題集中 15\/5](/apps/intervalian/menus/kids-homework-15-5/)（20 分）
 - [ポモドーロ 4セット\(116分\)](/apps/intervalian/menus/study-pomodoro-4/)（116 分）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

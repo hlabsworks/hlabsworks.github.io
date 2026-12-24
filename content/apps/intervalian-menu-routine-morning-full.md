@@ -1,7 +1,7 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "朝のフルセットの時間配分（35 分）"
+title: "朝のフルセットのルーティンとタイマー設定（35 分）"
 url: /apps/intervalian/menus/routine-morning-full/
 summary: "朝のフルセットの時間配分（合計 35 分）。朝のモビリティ 6分→HIIT脂肪燃焼 20分→肩こり・首ストレッチ 8分を合間30秒でひと続きに\\(合計35分\\)。"
 images: ["/images/apps/intervalian/icon.png"]
@@ -33,6 +33,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-morning-ful
 
 ### 1. 朝のモビリティ 6分
 
+このメニューだけのページ: [朝のモビリティ 6分](/apps/intervalian/menus/morning-mobility-6/)
+
 深呼吸30秒→6種目\(各40秒\+休憩10秒\)→深呼吸30秒\(合計6分\)。起き抜けは体が硬いので、ゆっくり小さな動きから始めてください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。
 
 | 項目 | 内容 |
@@ -60,6 +62,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-morning-ful
 | 14 | 休憩 | 終わりの深呼吸 | 30 秒 | ゆっくり呼吸して、体の感覚を確かめる |
 
 ### 3. HIIT脂肪燃焼 20分
+
+このメニューだけのページ: [HIIT脂肪燃焼 20分](/apps/intervalian/menus/hiit-20min/)
 
 ウォームアップ1分→6種目\(各40秒\+休憩20秒\)を3周→クールダウン1分\(合計20分\)。ジャンプが難しければ跳ばずに行ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。
 
@@ -113,6 +117,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-morning-ful
 
 ### 5. 肩こり・首ストレッチ 8分
 
+このメニューだけのページ: [肩こり・首ストレッチ 8分](/apps/intervalian/menus/neck-shoulder-stretch/)
+
 深呼吸40秒→8種目\(各40秒\+休憩10秒\)→深呼吸40秒\(合計8分\)。反動をつけず、痛みのない範囲でゆっくり行ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。
 
 | 項目 | 内容 |
@@ -158,6 +164,8 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
 
 ### 同じ種類のメニュー
@@ -171,5 +179,6 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 ### やり方ページ
 
 - [HIIT のタイマーの設定（運動 40 秒・休憩 20 秒）](/apps/intervalian/guides/hiit-40-20/)
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

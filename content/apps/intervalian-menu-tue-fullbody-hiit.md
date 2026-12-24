@@ -1,9 +1,9 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "火曜: 全身HIITの時間配分（約 33 分）"
+title: "火曜: 全身HIIT（自宅33分）のルーティンとタイマー設定"
 url: /apps/intervalian/menus/tue-fullbody-hiit/
-summary: "火曜\\: 全身HIITの時間配分（合計 33 分 20 秒）。マウンテンクライマーやジャンピングスクワットなど全身を使う高強度種目でカロリーを消費し、体幹種目で締めくくるHIIT。"
+summary: "火曜\\: 全身HIIT（自宅33分）の時間配分（合計 33 分 20 秒）。マウンテンクライマーやジャンピングスクワットなど全身を使う高強度種目でカロリーを消費し、体幹種目で締めくくるHIIT。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -22,14 +22,16 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/tue-fullbody-hiit.j
 
 ## 含まれるメニュー（実行する順）
 
-1. [火曜ウォームアップ\: 全身ダイナミックモビリティ（7分）](/apps/intervalian/menus/tue-fullbody-hiit-warmup/)（6 分 30 秒）
-2. [火曜メイン①\: 全身HIIT（10分）](/apps/intervalian/menus/tue-fullbody-hiit-main1/)（9 分 40 秒）
-3. [火曜メイン②\: 体幹（9分）](/apps/intervalian/menus/tue-fullbody-hiit-main2/)（8 分 30 秒）
-4. [火曜クールダウン\: 下肢・体幹ケアストレッチ（9分）](/apps/intervalian/menus/tue-fullbody-hiit-stretch/)（8 分 40 秒）
+1. 準備運動（全身ダイナミックモビリティ）（6 分 30 秒）
+2. メインブロック①（全身HIIT）（9 分 40 秒）
+3. メインブロック②（体幹）（8 分 30 秒）
+4. ストレッチ（下肢・体幹ケアストレッチ）（8 分 40 秒）
 
 ## 時間配分
 
 ### 1. 準備運動（全身ダイナミックモビリティ）
+
+カタログでは『火曜ウォームアップ\: 全身ダイナミックモビリティ（7分）』として、単体のメニューでも公開しています。
 
 足踏み・ハイニーなど全身を軽く動かして温める動的ウォームアップ。
 
@@ -56,6 +58,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/tue-fullbody-hiit.j
 | 11 | アクション | ダイナミックランジ（交互に踏み込む） | 30 秒 | 前後に交互に踏み込み、股関節と太もも前面を動的に伸ばす |
 
 ### 2. メインブロック①（全身HIIT）
+
+カタログでは『火曜メイン①\: 全身HIIT（10分）』として、単体のメニューでも公開しています。
 
 準備1分\: 軽く足踏みしながら心拍を上げ、着地の姿勢を確認する。マウンテンクライマー→ジャンピングスクワット→ハイニー→スケーターホップを40秒\+休憩20秒で2周。クールダウン1分\: 呼吸を整えて心拍を落ち着け、メイン②へ。
 
@@ -88,6 +92,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/tue-fullbody-hiit.j
 
 ### 3. メインブロック②（体幹）
 
+カタログでは『火曜メイン②\: 体幹（9分）』として、単体のメニューでも公開しています。
+
 準備1分\: プランク姿勢を軽く確認し、体幹に意識を向ける。プランクツイスト→レッグレイズ→ニートゥーチェストを30秒\+休憩30秒で2周、仕上げにプランクツイストをもう1本追加。クールダウン1分\: 腰を伸ばして呼吸を整える。
 
 | 項目 | 内容 |
@@ -116,6 +122,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/tue-fullbody-hiit.j
 | 13 | アクション | プランクツイスト | 30 秒 | プランク姿勢で腰を左右にひねり、脇腹を意識して床に近づける |
 
 ### 4. ストレッチ（下肢・体幹ケアストレッチ）
+
+カタログでは『火曜クールダウン\: 下肢・体幹ケアストレッチ（9分）』として、単体のメニューでも公開しています。
 
 全身HIITと体幹種目で疲労した脚・股関節・腹斜筋を、40秒\+休憩20秒のペースでケアするクールダウンストレッチ。
 
@@ -160,6 +168,8 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
 
 ### 同じ種類のメニュー
@@ -173,5 +183,6 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 ### やり方ページ
 
 - [HIIT のタイマーの設定（運動 40 秒・休憩 20 秒）](/apps/intervalian/guides/hiit-40-20/)
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

@@ -1,7 +1,7 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "上半身サーキット 12分の時間配分（12 分）"
+title: "上半身サーキット 12分のメニューとタイマー設定"
 url: /apps/intervalian/menus/upper-body-circuit-12/
 summary: "上半身サーキット 12分の時間配分（合計 12 分）。腕立て伏せ、椅子ディップス、パイクプッシュアップ、スーパーマン、肩タップ、プランクの6種目を40秒\\+休憩20秒で2周する12分。"
 images: ["/images/apps/intervalian/icon.png"]
@@ -62,6 +62,8 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
 
 ### 同じ種類のメニュー
@@ -69,7 +71,11 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [腹筋集中 8分](/apps/intervalian/menus/abs-8/)（8 分）
 - [お尻トレ 10分](/apps/intervalian/menus/glutes-10/)（10 分）
 - [二の腕・肩 8分](/apps/intervalian/menus/arms-shoulders-8/)（8 分）
-- [月曜ウォームアップ\: 動的モビリティ（7分）](/apps/intervalian/menus/mon-chest-shoulders-warmup/)（6 分 30 秒）
-- [月曜メイン①\: プッシュアップ4種（10分）](/apps/intervalian/menus/mon-chest-shoulders-main1/)（9 分 40 秒）
+- [初心者サーキット 10分](/apps/intervalian/menus/beginner-circuit-10/)（10 分）
+- [コア10分](/apps/intervalian/menus/core-10/)（10 分）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

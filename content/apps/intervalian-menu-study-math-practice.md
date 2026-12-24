@@ -1,9 +1,9 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "数学: 例題→自力→解き直しの時間配分（50 分）"
+title: "数学: 例題→自力→解き直し(50分)のメニューとタイマー設定"
 url: /apps/intervalian/menus/study-math-practice/
-summary: "数学\\: 例題→自力→解き直しの時間配分（合計 50 分）。例題で解き方をつかみ、自力で解き、間違いを解き直して類題で定着させる50分の数学演習メニュー。"
+summary: "数学\\: 例題→自力→解き直し\\(50分\\)の時間配分（合計 50 分）。例題で解き方をつかみ、自力で解き、間違いを解き直して類題で定着させる50分の数学演習メニュー。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -47,7 +47,7 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-math-practice
 公開メニューは、アプリから取り込んで使えます。
 
 1. メニューの一覧の上部にあるカタログのアイコン（地球と虫めがねの絵）をタップします。
-2. 「数学\: 例題→自力→解き直し\(50分\)」を選びます。
+2. 「数学\: 例題→自力→解き直し\(50分\)」を選びます。一覧では、このメニューはルーティンの中に折りたたまれています。ルーティン「学習ブロック\: 暗記→演習→暗記\(2時間\)」の展開ボタン（下向きの矢印）をタップすると出てきます。
 3. 「取得」をタップします。
 
 Intervalian は iPhone / iPad と Android で使えます。料金とそのほかの機能は [Intervalian のページ](/apps/intervalian/) に書いています。
@@ -59,6 +59,10 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 ## 関連
 
+### このメニューを含むルーティン
+
+- [学習ブロック\: 暗記→演習→暗記\(2時間\)](/apps/intervalian/menus/study-morning-block/)（120 分）
+
 ### 同じ種類のメニュー
 
 - [語学\: 単語暗記サイクル\(30分\)](/apps/intervalian/menus/study-vocab-cycle/)（30 分）
@@ -66,5 +70,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [歴史・暗記\: 読む→隠す→書く\(40分\)](/apps/intervalian/menus/study-history-recall/)（40 分）
 - [資格試験\: 過去問演習\+復習\(90分\)](/apps/intervalian/menus/study-exam-mock/)（90 分）
 - [読書\: 集中読書と要約\(45分\)](/apps/intervalian/menus/study-reading-summary/)（45 分）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

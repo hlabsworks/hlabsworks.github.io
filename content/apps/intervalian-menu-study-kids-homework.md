@@ -1,9 +1,9 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "子どもの宿題タイムの時間配分（30 分）"
+title: "子どもの宿題タイム(30分)のメニューとタイマー設定"
 url: /apps/intervalian/menus/study-kids-homework/
-summary: "子どもの宿題タイムの時間配分（合計 30 分）。宿題を10分ずつ2回に区切り、休憩と音読で締める30分の子ども向け学習メニュー。"
+summary: "子どもの宿題タイム\\(30分\\)の時間配分（合計 30 分）。宿題を10分ずつ2回に区切り、休憩と音読で締める30分の子ども向け学習メニュー。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -64,5 +64,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [受験スプリント 50\/10](/apps/intervalian/menus/exam-sprint-50-10/)（60 分）
 - [音声暗記 英単語50 10分](/apps/intervalian/menus/voice-flashcards-en-50/)（10 分）
 - [シャドーイング練習 10分](/apps/intervalian/menus/shadowing-10/)（10 分）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

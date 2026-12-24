@@ -1,9 +1,9 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "日曜午後: モビリティ&コアコンディショニングの時間配分（約 31 分）"
+title: "日曜午後: モビリティ&コアコンディショニング（31分）のルーティンとタイマー設定"
 url: /apps/intervalian/menus/sun-pm-conditioning/
-summary: "日曜午後\\: モビリティ\\&コアコンディショニングの時間配分（合計 31 分 20 秒）。モビリティストレッチで関節の可動域を広げ、コアスタビリティ（プランク）で体幹を整える週末クールダウン。"
+summary: "日曜午後\\: モビリティ\\&コアコンディショニング（31分）の時間配分（合計 31 分 20 秒）。モビリティストレッチで関節の可動域を広げ、コアスタビリティ（プランク）で体幹を整える週末クールダウン。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -22,14 +22,16 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-pm-conditioning
 
 ## 含まれるメニュー（実行する順）
 
-1. [日曜午後ウォームアップ\: 関節ほぐし（5分）](/apps/intervalian/menus/sun-pm-conditioning-warmup/)（4 分 30 秒）
-2. [日曜午後メイン①\: モビリティストレッチ（10分）](/apps/intervalian/menus/sun-pm-conditioning-main1/)（9 分 40 秒）
-3. [日曜午後メイン②\: コアスタビリティ（9分）](/apps/intervalian/menus/sun-pm-conditioning-main2/)（8 分 30 秒）
-4. [日曜午後クールダウン\: 仕上げのディープリラックス（9分）](/apps/intervalian/menus/sun-pm-conditioning-stretch/)（8 分 40 秒）
+1. 準備運動（関節ほぐし）（4 分 30 秒）
+2. メインブロック①（モビリティストレッチ）（9 分 40 秒）
+3. メインブロック②（コアスタビリティ）（8 分 30 秒）
+4. ストレッチ（仕上げのディープリラックス）（8 分 40 秒）
 
 ## 時間配分
 
 ### 1. 準備運動（関節ほぐし）
+
+カタログでは『日曜午後ウォームアップ\: 関節ほぐし（5分）』として、単体のメニューでも公開しています。
 
 首・手首・足首・肩甲骨を30秒ずつゆっくり動かして関節をゆるめる軽いウォームアップ。
 
@@ -52,6 +54,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-pm-conditioning
 | 7 | アクション | 呼吸を整える（深呼吸をしながら軽く体を揺らす） | 30 秒 | 深呼吸をしながら体を軽く揺らし、リラックスして心拍を落ち着ける |
 
 ### 2. メインブロック①（モビリティストレッチ）
+
+カタログでは『日曜午後メイン①\: モビリティストレッチ（10分）』として、単体のメニューでも公開しています。
 
 準備1分\: 呼吸を整え、動かす関節を確認する。肩→股関節→背骨→足首の順にモビリティストレッチを40秒\+休憩20秒で8本。クールダウン1分\: 深呼吸をして体を落ち着け、メイン②へ。
 
@@ -84,6 +88,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-pm-conditioning
 
 ### 3. メインブロック②（コアスタビリティ）
 
+カタログでは『日曜午後メイン②\: コアスタビリティ（9分）』として、単体のメニューでも公開しています。
+
 準備1分\: プランク姿勢を軽く確認し、体幹に意識を向ける。コアスタビリティ\(プランク\)を30秒\+休憩30秒で7本。クールダウン1分\: 腰を伸ばして呼吸を整える。
 
 | 項目 | 内容 |
@@ -112,6 +118,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-pm-conditioning
 | 13 | アクション | コアスタビリティ（プランク） | 30 秒 | 肘とつま先で体を一直線に支え、呼吸を止めずに体幹を締め続ける |
 
 ### 4. ストレッチ（仕上げのディープリラックス）
+
+カタログでは『日曜午後クールダウン\: 仕上げのディープリラックス（9分）』として、単体のメニューでも公開しています。
 
 モビリティストレッチとコアスタビリティの後、仰向けの姿勢で全身をゆるめる仕上げのディープリラックスストレッチ。
 
@@ -156,6 +164,8 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
 
 ### 同じ種類のメニュー
@@ -164,5 +174,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [朝のモビリティ 6分](/apps/intervalian/menus/morning-mobility-6/)（6 分）
 - [睡眠前ストレッチ 10分](/apps/intervalian/menus/sleep-stretch-10/)（10 分）
 - [椅子ヨガ・デスクストレッチ 5分](/apps/intervalian/menus/chair-yoga-5/)（5 分）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

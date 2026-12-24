@@ -1,7 +1,7 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "肩こり・首ストレッチ 8分の時間配分（8 分）"
+title: "肩こり・首ストレッチ 8分のメニューとタイマー設定"
 url: /apps/intervalian/menus/neck-shoulder-stretch/
 summary: "肩こり・首ストレッチ 8分の時間配分（合計 8 分）。首を右へ・左へ、肩をすくめて落とす、胸を開くなど8種目を40秒ずつ。"
 images: ["/images/apps/intervalian/icon.png"]
@@ -58,7 +58,7 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/neck-shoulder-stret
 公開メニューは、アプリから取り込んで使えます。
 
 1. メニューの一覧の上部にあるカタログのアイコン（地球と虫めがねの絵）をタップします。
-2. 「肩こり・首ストレッチ 8分」を選びます。
+2. 「肩こり・首ストレッチ 8分」を選びます。一覧では、このメニューはルーティンの中に折りたたまれています。ルーティン「朝のフルセット」か「ランニング前後セット」の展開ボタン（下向きの矢印）をタップすると出てきます。
 3. 「取得」をタップします。
 
 Intervalian は iPhone / iPad と Android で使えます。料金とそのほかの機能は [Intervalian のページ](/apps/intervalian/) に書いています。
@@ -68,14 +68,23 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
+
+### このメニューを含むルーティン
+
+- [朝のフルセット](/apps/intervalian/menus/routine-morning-full/)（35 分）
+- [ランニング前後セット](/apps/intervalian/menus/routine-run-full/)（54 分）
 
 ### 同じ種類のメニュー
 
 - [朝のモビリティ 6分](/apps/intervalian/menus/morning-mobility-6/)（6 分）
 - [睡眠前ストレッチ 10分](/apps/intervalian/menus/sleep-stretch-10/)（10 分）
 - [椅子ヨガ・デスクストレッチ 5分](/apps/intervalian/menus/chair-yoga-5/)（5 分）
-- [日曜午後ウォームアップ\: 関節ほぐし（5分）](/apps/intervalian/menus/sun-pm-conditioning-warmup/)（4 分 30 秒）
-- [日曜午後メイン①\: モビリティストレッチ（10分）](/apps/intervalian/menus/sun-pm-conditioning-main1/)（9 分 40 秒）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

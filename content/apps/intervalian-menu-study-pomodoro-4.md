@@ -1,9 +1,9 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "ポモドーロ 4セットの時間配分（116 分）"
+title: "ポモドーロ 4セット(116分)のメニューとタイマー設定"
 url: /apps/intervalian/menus/study-pomodoro-4/
-summary: "ポモドーロ 4セットの時間配分（合計 116 分）。25分の集中と5分の休憩を4セット繰り返すポモドーロ。"
+summary: "ポモドーロ 4セット\\(116分\\)の時間配分（合計 116 分）。25分の集中と5分の休憩を4セット繰り返すポモドーロ。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -21,6 +21,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-pomodoro-4.js
 
 - 合計時間: 116 分
 - 種類: 学習
+
+このメニューのやり方: [ポモドーロ・テクニックのやり方とタイマーの設定（25 分・5 分）](/apps/intervalian/guides/pomodoro/)
 
 ## 時間配分
 
@@ -64,6 +66,6 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 ### やり方ページ
 
-- [ポモドーロ・テクニックのやり方とタイマーの設定（25 分・5 分）](/apps/intervalian/guides/pomodoro/)
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

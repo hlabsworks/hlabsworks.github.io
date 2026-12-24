@@ -55,6 +55,8 @@ HIIT の時間配分に、決まった 1 つの形はありません。運動 40
 - 3 セット行い、セットの間に 60 秒休む
 - 最初に 60 秒の準備、最後に 60 秒のクールダウンが入り、合計は 21 分
 
+「脂肪燃焼 低衝撃サーキット」の時間配分は、[このメニューのページ](/apps/intervalian/menus/fatburn-lowimpact-circuit/) で確かめられます。
+
 ほかの公開メニューの時間配分は、[公開メニューの一覧](/apps/intervalian/menus/) にまとめています。
 
 ## 強さの目安に心拍計を使う
@@ -80,7 +82,7 @@ Intervalian は iPhone / iPad と Android で使えます。無料版では、�
 
 <p class="app-store-links">
   <a href="https://apps.apple.com/jp/app/id6795600024" rel="noopener">App Store で見る</a>
-  <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian" rel="noopener">Google Play で見る</a>
+  <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_guides" rel="noopener">Google Play で見る</a>
 </p>
 
 ## ほかのやり方ページ

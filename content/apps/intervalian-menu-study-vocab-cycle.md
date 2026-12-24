@@ -1,9 +1,9 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "語学: 単語暗記サイクルの時間配分（30 分）"
+title: "語学: 単語暗記サイクル(30分)のメニューとタイマー設定"
 url: /apps/intervalian/menus/study-vocab-cycle/
-summary: "語学\\: 単語暗記サイクルの時間配分（合計 30 分）。読む→テスト→書く→再テスト→例文作りの順に単語を定着させる30分の語学メニュー。"
+summary: "語学\\: 単語暗記サイクル\\(30分\\)の時間配分（合計 30 分）。読む→テスト→書く→再テスト→例文作りの順に単語を定着させる30分の語学メニュー。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -47,7 +47,7 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-vocab-cycle.j
 公開メニューは、アプリから取り込んで使えます。
 
 1. メニューの一覧の上部にあるカタログのアイコン（地球と虫めがねの絵）をタップします。
-2. 「語学\: 単語暗記サイクル\(30分\)」を選びます。
+2. 「語学\: 単語暗記サイクル\(30分\)」を選びます。一覧では、このメニューはルーティンの中に折りたたまれています。ルーティン「学習ブロック\: 暗記→演習→暗記\(2時間\)」の展開ボタン（下向きの矢印）をタップすると出てきます。
 3. 「取得」をタップします。
 
 Intervalian は iPhone / iPad と Android で使えます。料金とそのほかの機能は [Intervalian のページ](/apps/intervalian/) に書いています。
@@ -59,6 +59,10 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 ## 関連
 
+### このメニューを含むルーティン
+
+- [学習ブロック\: 暗記→演習→暗記\(2時間\)](/apps/intervalian/menus/study-morning-block/)（120 分）
+
 ### 同じ種類のメニュー
 
 - [語学\: リスニング\&シャドーイング\(20分\)](/apps/intervalian/menus/study-shadowing/)（20 分）
@@ -66,5 +70,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [資格試験\: 過去問演習\+復習\(90分\)](/apps/intervalian/menus/study-exam-mock/)（90 分）
 - [読書\: 集中読書と要約\(45分\)](/apps/intervalian/menus/study-reading-summary/)（45 分）
 - [子どもの宿題タイム\(30分\)](/apps/intervalian/menus/study-kids-homework/)（30 分）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

@@ -1,9 +1,9 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "脂肪燃焼 自転車 Z2 ライドの時間配分（40 分）"
+title: "脂肪燃焼 自転車 Z2 ライド(40分)のメニューとタイマー設定"
 url: /apps/intervalian/menus/fatburn-bike-z2/
-summary: "脂肪燃焼 自転車 Z2 ライドの時間配分（合計 40 分）。会話できる強さ\\(Z2\\)で長く漕ぎ、脂肪燃焼を狙う40分の自転車メニュー。"
+summary: "脂肪燃焼 自転車 Z2 ライド\\(40分\\)の時間配分（合計 40 分）。会話できる強さ\\(Z2\\)で長く漕ぎ、脂肪燃焼を狙う40分の自転車メニュー。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -55,14 +55,12 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
 
-### 同じ種類のメニュー
+### やり方ページ
 
-- [自転車ウォームアップ\: 乗車のまま6分](/apps/intervalian/menus/bike-training-30min-warmup/)（6 分）
-- [自転車メイン①\: 高強度ペダリング\(10分\)](/apps/intervalian/menus/bike-training-30min-main1/)（10 分）
-- [自転車メイン②\: 上半身・体幹強化\(9分\)](/apps/intervalian/menus/bike-training-30min-main2/)（9 分）
-- [自転車クールダウン\: 乗車のまま6分](/apps/intervalian/menus/bike-training-30min-stretch/)（6 分）
-- [土曜午前ウォームアップ\: 下肢のダイナミックモビリティ（7分）](/apps/intervalian/menus/sat-am-hill-bike-warmup/)（6 分 30 秒）
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

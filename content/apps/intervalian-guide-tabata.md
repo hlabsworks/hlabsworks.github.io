@@ -77,6 +77,8 @@ ShowShareButtons: false
 - これを 2 ラウンド行い、ラウンドの間に 2 分休む（アプリの画面では「セット数」が 2、「セット間休憩」が 2 分）
 - 最初に 60 秒の準備、最後に 60 秒のクールダウンが入り、合計は 11 分 40 秒
 
+このやり方に合う公開メニューの時間配分は、[タバタ式ベーシック](/apps/intervalian/menus/tabata-basic/) と [脂肪燃焼タバタ 2ラウンド](/apps/intervalian/menus/fatburn-tabata-2r/) のページで確かめられます。
+
 ほかの公開メニューの時間配分は、[公開メニューの一覧](/apps/intervalian/menus/) にまとめています。
 
 ## 気をつけること
@@ -110,7 +112,7 @@ Intervalian は iPhone / iPad と Android で使えます。無料版では、�
 
 <p class="app-store-links">
   <a href="https://apps.apple.com/jp/app/id6795600024" rel="noopener">App Store で見る</a>
-  <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian" rel="noopener">Google Play で見る</a>
+  <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_guides" rel="noopener">Google Play で見る</a>
 </p>
 
 ## ほかのやり方ページ

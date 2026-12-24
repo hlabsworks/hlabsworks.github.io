@@ -1,7 +1,7 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "コア10分の時間配分（10 分）"
+title: "コア10分のメニューとタイマー設定"
 url: /apps/intervalian/menus/core-10/
 summary: "コア10分の時間配分（合計 10 分）。プランク、デッドバグ、サイドプランク左右、バードドッグの5種目を40秒\\+休憩20秒で2周する10分。"
 images: ["/images/apps/intervalian/icon.png"]
@@ -60,6 +60,8 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
 
 ### 同じ種類のメニュー
@@ -69,5 +71,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [腹筋集中 8分](/apps/intervalian/menus/abs-8/)（8 分）
 - [お尻トレ 10分](/apps/intervalian/menus/glutes-10/)（10 分）
 - [二の腕・肩 8分](/apps/intervalian/menus/arms-shoulders-8/)（8 分）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

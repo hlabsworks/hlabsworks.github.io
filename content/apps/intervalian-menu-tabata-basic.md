@@ -1,7 +1,7 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "タバタ式ベーシックの時間配分（約 4 分）"
+title: "タバタ式ベーシックのメニューとタイマー設定（約 4 分）"
 url: /apps/intervalian/menus/tabata-basic/
 summary: "タバタ式ベーシックの時間配分（合計 4 分 10 秒）。準備10秒のあと、全力20秒と休憩10秒を8本。"
 images: ["/images/apps/intervalian/icon.png"]
@@ -22,6 +22,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/tabata-basic.json"
 - 合計時間: 4 分 10 秒（約 4 分）
 - 種類: HIIT
 - レベル: 上級
+
+このメニューのやり方: [タバタ式トレーニングのやり方とタイマーの設定（20 秒・10 秒 × 8）](/apps/intervalian/guides/tabata/)
 
 ## 時間配分
 
@@ -59,6 +61,8 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
 
 ### 同じ種類のメニュー
@@ -71,7 +75,7 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 ### やり方ページ
 
-- [タバタ式トレーニングのやり方とタイマーの設定（20 秒・10 秒 × 8）](/apps/intervalian/guides/tabata/)
 - [HIIT のタイマーの設定（運動 40 秒・休憩 20 秒）](/apps/intervalian/guides/hiit-40-20/)
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

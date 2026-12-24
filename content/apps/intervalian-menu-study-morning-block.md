@@ -1,9 +1,9 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "学習ブロック: 暗記→演習→暗記の時間配分（120 分）"
+title: "学習ブロック: 暗記→演習→暗記(2時間)のルーティンとタイマー設定"
 url: /apps/intervalian/menus/study-morning-block/
-summary: "学習ブロック\\: 暗記→演習→暗記の時間配分（合計 120 分）。単語暗記 30 分→数学演習 50 分→歴史の暗記 40 分をひと続きで。"
+summary: "学習ブロック\\: 暗記→演習→暗記\\(2時間\\)の時間配分（合計 120 分）。単語暗記 30 分→数学演習 50 分→歴史の暗記 40 分をひと続きで。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -30,6 +30,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-morning-block
 
 ### 1. 語学\: 単語暗記サイクル
 
+このメニューだけのページ: [語学\: 単語暗記サイクル\(30分\)](/apps/intervalian/menus/study-vocab-cycle/)
+
 準備1分→音読5分→テスト5分→休憩→書き取り5分→再テスト5分→休憩→例文作り5分。覚える語は20語程度に絞ると回しやすくなります。
 
 | 項目 | 内容 |
@@ -52,6 +54,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-morning-block
 
 ### 2. 数学\: 例題→自力→解き直し
 
+このメニューだけのページ: [数学\: 例題→自力→解き直し\(50分\)](/apps/intervalian/menus/study-math-practice/)
+
 準備1分→例題5分→自力15分→休憩→解き直し10分→類題11分→休憩→振り返り3分。自力パートは解答を見ずに粘ると定着しやすくなります。
 
 | 項目 | 内容 |
@@ -73,6 +77,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-morning-block
 | 7 | アクション | 振り返りメモ | 3 分 | つまずいた所と次に解く問題を書く |
 
 ### 3. 歴史・暗記\: 読む→隠す→書く
+
+このメニューだけのページ: [歴史・暗記\: 読む→隠す→書く\(40分\)](/apps/intervalian/menus/study-history-recall/)
 
 準備1分→読む8分→書き出し7分→休憩→答え合わせ5分→読み直し5分→休憩→再度書き出し7分→最終確認2分。見直すより思い出す作業を中心にすると定着します。
 
@@ -119,5 +125,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [受験スプリント 50\/10](/apps/intervalian/menus/exam-sprint-50-10/)（60 分）
 - [音声暗記 英単語50 10分](/apps/intervalian/menus/voice-flashcards-en-50/)（10 分）
 - [シャドーイング練習 10分](/apps/intervalian/menus/shadowing-10/)（10 分）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

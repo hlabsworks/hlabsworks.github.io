@@ -1,9 +1,9 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "資格試験: 過去問演習+復習の時間配分（90 分）"
+title: "資格試験: 過去問演習+復習(90分)のメニューとタイマー設定"
 url: /apps/intervalian/menus/study-exam-mock/
-summary: "資格試験\\: 過去問演習\\+復習の時間配分（合計 90 分）。過去問を本番形式で60分解き、採点・解説・弱点メモまでをひと続きで行う90分の試験対策メニュー。"
+summary: "資格試験\\: 過去問演習\\+復習\\(90分\\)の時間配分（合計 90 分）。過去問を本番形式で60分解き、採点・解説・弱点メモまでをひと続きで行う90分の試験対策メニュー。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -64,5 +64,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [受験直前 過去問スプリント 60\/10](/apps/intervalian/menus/exam-final-60-10/)（70 分）
 - [ポモドーロ勉強 25\/5](/apps/intervalian/menus/pomodoro-25-5/)（30 分）
 - [受験スプリント 50\/10](/apps/intervalian/menus/exam-sprint-50-10/)（60 分）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

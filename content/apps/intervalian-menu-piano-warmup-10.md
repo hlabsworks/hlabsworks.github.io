@@ -1,7 +1,7 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "ピアノ指ウォームアップ 10分の時間配分（10 分）"
+title: "ピアノ指ウォームアップ 10分のメニューとタイマー設定"
 url: /apps/intervalian/menus/piano-warmup-10/
 summary: "ピアノ指ウォームアップ 10分の時間配分（合計 10 分）。5本指スケール、アルペジオ、オクターブ、指くぐりを片手ずつ、最後に両手で行う10分の指ならし。"
 images: ["/images/apps/intervalian/icon.png"]
@@ -71,5 +71,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 </p>
 
 ## 関連
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

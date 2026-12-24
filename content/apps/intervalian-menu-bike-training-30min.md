@@ -1,9 +1,9 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "自転車トレーニングの時間配分（31 分）"
+title: "自転車トレーニング(31分)のルーティンとタイマー設定"
 url: /apps/intervalian/menus/bike-training-30min/
-summary: "自転車トレーニングの時間配分（合計 31 分）。全編乗車のまま行える31分ルーティン。"
+summary: "自転車トレーニング\\(31分\\)の時間配分（合計 31 分）。全編乗車のまま行える31分ルーティン。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -22,14 +22,16 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/bike-training-30min
 
 ## 含まれるメニュー（実行する順）
 
-1. [自転車ウォームアップ\: 乗車のまま6分](/apps/intervalian/menus/bike-training-30min-warmup/)（6 分）
-2. [自転車メイン①\: 高強度ペダリング\(10分\)](/apps/intervalian/menus/bike-training-30min-main1/)（10 分）
-3. [自転車メイン②\: 上半身・体幹強化\(9分\)](/apps/intervalian/menus/bike-training-30min-main2/)（9 分）
-4. [自転車クールダウン\: 乗車のまま6分](/apps/intervalian/menus/bike-training-30min-stretch/)（6 分）
+1. 自転車ウォームアップ\: 乗車のまま6分（6 分）
+2. 自転車メイン①\: 高強度ペダリング（10 分）
+3. 自転車メイン②\: 上半身・体幹強化（9 分）
+4. 自転車クールダウン\: 乗車のまま6分（6 分）
 
 ## 時間配分
 
 ### 1. 自転車ウォームアップ\: 乗車のまま6分
+
+カタログでは『自転車ウォームアップ\: 乗車のまま6分』として、単体のメニューでも公開しています。
 
 すべて自転車に乗ったまま行うウォームアップ。軽いギアから段階的に上げ、最後にメイン①へつなげる。
 
@@ -52,6 +54,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/bike-training-30min
 
 ### 2. 自転車メイン①\: 高強度ペダリング
 
+カタログでは『自転車メイン①\: 高強度ペダリング\(10分\)』として、単体のメニューでも公開しています。
+
 準備1分\: 軽いギアで回しながら呼吸を整え、前方の安全を確認。40秒全力\+20秒流しを8本。クールダウン1分\: ギアを軽くして脚をゆるめ、メイン②へ。
 
 | 項目 | 内容 |
@@ -70,6 +74,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/bike-training-30min
 
 ### 3. 自転車メイン②\: 上半身・体幹強化
 
+カタログでは『自転車メイン②\: 上半身・体幹強化\(9分\)』として、単体のメニューでも公開しています。
+
 準備1分\: ギアを軽くし、ハンドル荷重と体幹の意識を確認。40秒\+流し20秒を7本。クールダウン1分\: 上半身の力を抜いて流し、仕上げのクールダウンへ。
 
 | 項目 | 内容 |
@@ -87,6 +93,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/bike-training-30min
 | 2 | 休憩 | 流し | 20 秒 | 軽く回して肩と腕の力を抜く |
 
 ### 4. 自転車クールダウン\: 乗車のまま6分
+
+カタログでは『自転車クールダウン\: 乗車のまま6分』として、単体のメニューでも公開しています。
 
 ウォームアップ→メイン①→メイン②で使った脚・ふくらはぎ・肩まわりを、自転車に乗ったままケアするクールダウン。
 
@@ -122,18 +130,17 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
 
 ### 同じ種類のメニュー
 
 - [脂肪燃焼 自転車 Z2 ライド\(40分\)](/apps/intervalian/menus/fatburn-bike-z2/)（40 分）
-- [土曜午前ウォームアップ\: 下肢のダイナミックモビリティ（7分）](/apps/intervalian/menus/sat-am-hill-bike-warmup/)（6 分 30 秒）
-- [土曜午前メイン①\: 坂道ダッシュ（10分）](/apps/intervalian/menus/sat-am-hill-bike-main1/)（10 分）
-- [土曜午前メイン②\: 高負荷シッティング（9分）](/apps/intervalian/menus/sat-am-hill-bike-main2/)（9 分）
-- [土曜午前クールダウン\: 下肢ケアストレッチ（9分）](/apps/intervalian/menus/sat-am-hill-bike-stretch/)（8 分 40 秒）
 
 ### やり方ページ
 
 - [HIIT のタイマーの設定（運動 40 秒・休憩 20 秒）](/apps/intervalian/guides/hiit-40-20/)
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

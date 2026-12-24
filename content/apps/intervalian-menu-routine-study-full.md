@@ -1,7 +1,7 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "勉強フルセット（ポモドーロ×4）の時間配分（140 分）"
+title: "勉強フルセット（ポモドーロ×4）のルーティンとタイマー設定（140 分）"
 url: /apps/intervalian/menus/routine-study-full/
 summary: "勉強フルセット（ポモドーロ×4）の時間配分（合計 140 分）。ポモドーロ勉強 25\\/5を4回続けたあと、長休憩20分\\(合計2時間20分\\)。"
 images: ["/images/apps/intervalian/icon.png"]
@@ -29,6 +29,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-study-full.
 ## 時間配分
 
 ### 1. ポモドーロ勉強 25\/5
+
+このメニューだけのページ: [ポモドーロ勉強 25\/5](/apps/intervalian/menus/pomodoro-25-5/)
 
 集中25分→休憩5分\(合計30分\)。休憩中は画面から目を離しましょう。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。
 
@@ -72,5 +74,6 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 ### やり方ページ
 
 - [ポモドーロ・テクニックのやり方とタイマーの設定（25 分・5 分）](/apps/intervalian/guides/pomodoro/)
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

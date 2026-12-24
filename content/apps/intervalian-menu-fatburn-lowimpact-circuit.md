@@ -1,9 +1,9 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "脂肪燃焼 低衝撃サーキットの時間配分（21 分）"
+title: "脂肪燃焼 低衝撃サーキット(21分)のメニューとタイマー設定"
 url: /apps/intervalian/menus/fatburn-lowimpact-circuit/
-summary: "脂肪燃焼 低衝撃サーキットの時間配分（合計 21 分）。ジャンプなし・静かに行える全身サーキット。"
+summary: "脂肪燃焼 低衝撃サーキット\\(21分\\)の時間配分（合計 21 分）。ジャンプなし・静かに行える全身サーキット。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -21,6 +21,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fatburn-lowimpact-c
 
 - 合計時間: 21 分
 - 種類: HIIT・有酸素運動・筋力トレーニング
+
+このメニューのやり方: [HIIT のタイマーの設定（運動 40 秒・休憩 20 秒）](/apps/intervalian/guides/hiit-40-20/)
 
 ## 時間配分
 
@@ -63,18 +65,20 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
 
 ### 同じ種類のメニュー
 
-- [火曜ウォームアップ\: 全身ダイナミックモビリティ（7分）](/apps/intervalian/menus/tue-fullbody-hiit-warmup/)（6 分 30 秒）
-- [火曜メイン①\: 全身HIIT（10分）](/apps/intervalian/menus/tue-fullbody-hiit-main1/)（9 分 40 秒）
-- [火曜メイン②\: 体幹（9分）](/apps/intervalian/menus/tue-fullbody-hiit-main2/)（8 分 30 秒）
-- [火曜クールダウン\: 下肢・体幹ケアストレッチ（9分）](/apps/intervalian/menus/tue-fullbody-hiit-stretch/)（8 分 40 秒）
-- [金曜ウォームアップ\: 全身ダイナミックモビリティ（7分）](/apps/intervalian/menus/fri-fullbody-core-warmup/)（6 分 30 秒）
+- [正月リセットHIIT 15分](/apps/intervalian/menus/newyear-reset-hiit-15/)（15 分）
+- [タバタ式ベーシック](/apps/intervalian/menus/tabata-basic/)（4 分 10 秒）
+- [HIIT脂肪燃焼 20分](/apps/intervalian/menus/hiit-20min/)（20 分）
+- [EMOM 10分](/apps/intervalian/menus/emom-10/)（10 分）
+- [全身宅トレ 30分](/apps/intervalian/menus/fullbody-30/)（30 分）
 
 ### やり方ページ
 
-- [HIIT のタイマーの設定（運動 40 秒・休憩 20 秒）](/apps/intervalian/guides/hiit-40-20/)
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

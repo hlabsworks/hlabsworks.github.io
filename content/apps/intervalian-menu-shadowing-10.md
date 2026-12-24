@@ -1,7 +1,7 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "シャドーイング練習 10分の時間配分（10 分）"
+title: "シャドーイング練習 10分のメニューとタイマー設定"
 url: /apps/intervalian/menus/shadowing-10/
 summary: "シャドーイング練習 10分の時間配分（合計 10 分）。英文8文を聞いて繰り返すシャドーイングを3周する10分。"
 images: ["/images/apps/intervalian/icon.png"]
@@ -131,5 +131,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [ポモドーロ 4セット\(116分\)](/apps/intervalian/menus/study-pomodoro-4/)（116 分）
 - [数学\: 例題→自力→解き直し\(50分\)](/apps/intervalian/menus/study-math-practice/)（50 分）
 - [語学\: 単語暗記サイクル\(30分\)](/apps/intervalian/menus/study-vocab-cycle/)（30 分）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

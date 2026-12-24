@@ -13,6 +13,8 @@ ShowShareButtons: false
 
 運動や勉強の時間を区切るときに使われる 4 つの方法について、タイマーの時間配分と、Intervalian での設定の手順を、用途別のページにまとめています。公開メニューのカタログから取り込める場合は、メニューの名前も書いています。
 
+公開カタログのメニューとルーティンの時間配分は、[公開メニューの一覧](/apps/intervalian/menus/) にまとめています。
+
 ## [タバタ式トレーニング](/apps/intervalian/guides/tabata/)
 
 20 秒の運動と 10 秒の休憩を 8 回くり返す、約 4 分のトレーニングです。もとになった論文の内容と、タイマーの設定の手順を説明しています。カタログの「脂肪燃焼タバタ 2ラウンド」を取り込んで始めることもできます。
@@ -35,5 +37,5 @@ Intervalian は iPhone / iPad と Android で使えます。無料版では、�
 
 <p class="app-store-links">
   <a href="https://apps.apple.com/jp/app/id6795600024" rel="noopener">App Store で見る</a>
-  <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian" rel="noopener">Google Play で見る</a>
+  <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_guides" rel="noopener">Google Play で見る</a>
 </p>

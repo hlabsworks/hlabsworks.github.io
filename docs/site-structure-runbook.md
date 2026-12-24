@@ -16,7 +16,7 @@ Phase 1・Phase 2 をまとめて公開する際の手順を、実行順に1か�
    `content/labs/solar/2026/soc-4percent-deep-discharge.md`・`voltage-only-sell-detection.md`
    を `draft: true` に、`scripts/tests/no-draft-leak-test.sh` を追加）は、Phase 1 ブランチに
    先に取り込み済み。main に直接マージする必要はなく、この手順1のマージで一緒に main へ入る。
-   `content/privacy-policy.md` の改定日（§4参照）は、実際の公開日が2026-10-03からずれた
+   `content/privacy-policy.md` の改定日（§4参照）は、実際の公開日が改定日からずれた
    場合はこの手順の前に直す。
 2. **CI の確認**: `.github/workflows/hugo.yml` のビルド・デプロイが緑で完了したことを
    GitHub Actions の実行結果で確認する。
@@ -214,6 +214,12 @@ matter は `appEntry: true` に加え、事業トップの一覧に添える一�
 「自分でメニューを作れる → 公開カタログから取り込める → Bluetooth 心拍計で心拍ゾーン表示 →
 音声ガイド」で、変えるときはアプリページ本文の「できること」の順も合わせる。
 
+Intervalian の Google Play のリンクには、流入元の印（`&referrer=` に `utm_source=hlabsworks.com&utm_medium=referral&utm_campaign=<値>`
+を全体ごとパーセントエンコードして付ける。書式の出典: https://developer.android.com/games/playgames/user-acquisition 、
+2026-12-24 取得）を付ける。`<値>` は、`appStores`（事業トップのカード）= `intervalian_home`、アプリページの本文 =
+`intervalian_app_page`、やり方ページとその一覧 = `intervalian_guides`、公開メニューのページ =
+`intervalian_menus`、QR の着地ページ = `intervalian_qr`。unittest と `site-structure-test.sh` が検査する。
+
 **やり方ページ（`/apps/<slug>/guides/<guide>/`、2026-12-11 追加）**: アプリを使った具体的な方法
 （タバタ式、HIIT、ポモドーロ、インターバルウォーキング）を 1 ページに 1 つずつ説明する。`content/apps/<slug>-guide-<guide>.md`
 に置き、`url:` で URL を指定する。`appEntry` は付けない（アプリ一覧に並べない）。`hiddenInRss: true`
@@ -226,25 +232,19 @@ matter は `appEntry: true` に加え、事業トップの一覧に添える一�
 やり方ページの一覧は `content/apps/intervalian-guides.md`（`/apps/intervalian/guides/`）に置く。
 各やり方ページの「ほかのやり方ページ」節とアプリページの「やり方ページ」節から、この一覧へリンクする。
 `site-structure-test.sh` が、一覧の存在、開発元の明記（本文の冒頭）、4 本へのリンク、ストアへのリンク、
-各ページからの一覧へのリンクを検査する。やり方ページを足したら、一覧にも足す。
-
-### メニュー QR コードの着地ページ（/apps/intervalian/import/）
-
-アプリの「メニューを共有」が作る QR コードは `https://hlabsworks.com/apps/intervalian/import/#v1.<圧縮したメニュー>`
-を指す。メニューの中身はフラグメント（`#` 以降）なのでサーバーには届かず、ページはアプリで読み取る案内だけを
-載せる（`content/apps/intervalian-import.md`、`appEntry` なし、`hiddenInRss: true`）。本文がほぼ無いので
-`robots: "noindex, follow"` と `sitemap.disable: true` にしてあり、site-head-test はこのページだけ noindex を
-許して、値が noindex, follow であることを別に検査する。URL を変えるとアプリが作る QR の行き先が変わるので、
-変えるならアプリ側（lib/domain/logic/menu_share_codec.dart）と同時に。
+各ページからの一覧へのリンクを検査する。やり方ページを足したら、一覧にも足し、
+`scripts/intervalian-catalog/build_menu_pages.py` の `GUIDES` にも足す（unittest が照合する）。
+一覧と各やり方ページからは、公開メニューの一覧へもリンクする。
 
 **公開メニューのページ（`/apps/intervalian/menus/`、2026-12-24 追加）**: Intervalian の公開カタログ
 （`https://hlabsworks.com/docs/intervalian/catalog/v1/`）の日本語の項目を紹介するページ。
 一覧が `/apps/intervalian/menus/`、メニューとルーティンが `/apps/intervalian/menus/<id>/`
-（`<id>` はカタログの `id`。`^[a-z0-9][a-z0-9-]*$` 以外は生成がエラーになる）。
+（`<id>` はカタログの `id`。英小文字・数字・ハイフンで 100 文字まで（先頭は英小文字か数字）。
+それ以外は生成がエラーになる。`entryPath` のファイル名（`entries/<名前>.json`）も同じ条件）。
 `content/apps/intervalian-menus.md` と `content/apps/intervalian-menu-<id>.md` は生成物で、
 手で編集しない（次の生成で上書きされる）。生成スクリプト
 `scripts/intervalian-catalog/build_menu_pages.py` は、front matter に `generatedBy` があるファイル
-だけを上書き・削除する（カタログから消えた項目のページは削除される）。
+だけを上書き・削除する（カタログから消えた項目や、部品になったメニューのページは削除される）。
 
 ページはリポジトリの写し（`scripts/intervalian-catalog/snapshot/`）から生成し、ビルドと CI は
 カタログを取得しない。**カタログを変えてもサイトは自動では更新されない**ので、次の手順で直す:
@@ -252,21 +252,49 @@ matter は `appEntry: true` に加え、事業トップの一覧に添える一�
 ```sh
 python3 scripts/intervalian-catalog/build_menu_pages.py fetch   # 写しを更新
 git diff scripts/intervalian-catalog/snapshot                   # 差分を読む(下の「書かないもの」に当たる文が増えていないか)
-python3 scripts/intervalian-catalog/build_menu_pages.py build   # ページを生成
+python3 scripts/intervalian-catalog/build_menu_pages.py build   # ページを生成(「注意:」が出たら下の対応付けを確かめる)
 python3 -m unittest discover -s scripts/intervalian-catalog -p 'test_*.py'
 bash scripts/tests/site-structure-test.sh
 ```
 
 写しと生成したページは同じコミットに入れる（食い違うと unittest が失敗する）。
+`fetch` と `build` は、目録（index.json）の `estimatedSeconds` がステップの合計と違うと失敗する（カタログ側を直す）。
+`fetch` の転送は、https で同じホストのときだけ従う。
+
+やり方ページとメニューの対応表は、生成スクリプトの定数 `GUIDE_MENUS`（名前からは推測しない）。入れるのは、
+やり方ページの本文が扱っているメニューだけ。表にあるメニューのページには「このメニューのやり方」の
+1 行を出し、やり方ページには各メニューのページへの直リンクを手書きする（unittest が、表とリンクが
+一致することを確かめる）。表のメニューがカタログから消えた・部品になった、またはやり方ページの
+ファイルが無いと、`build` は「対応表の…がありません」で失敗するので、表とやり方ページを直す。
 
 書くもの: 冒頭の開発元の明記（やり方ページと同じ文）、カタログの説明、合計時間、種類、レベル、
 時間配分（準備・各ステップ・セット数・セット間休憩・クールダウン）、ルーティンは含まれるメニュー、
-注意書き、アプリでの取り込み手順（画面の文言は `lib/l10n/app_ja.arb`）、ストアのリンク（Google Play
-は `utm_campaign=intervalian_menus` の referrer 付き）、同じ種類のメニュー（最大 5 件）とやり方ページ。
+注意書き、アプリでの取り込み手順（画面の文言は `lib/l10n/app_ja.arb`）、ストアのリンク、関連リンク
+（このメニューを含むルーティン、同じ種類のメニュー最大 5 件、当てはまるやり方ページとやり方の一覧）。
 
 書かないもの: 消費カロリーの目安（`estimatedKcalMin/Max`。公開中のアプリでまだ出しておらず、健康に
 関する数値のため）、価格や「無料」の断定、効果・効能の新しい主張（カタログの説明文はそのまま出す。
 アプリの料金はアプリページへのリンクで案内する）。
+
+部品のメニュー: ルーティンの `menuEntryIds`（index.json）にあり、id が「ルーティンの id + `-`」で始まる
+メニューは、個別ページを作らず一覧にも並べない（中身はルーティンのページに載る）。それ以外の
+メニューは個別ページを持つ。ルーティンのページでは、含まれるメニューごとに、個別ページがあれば
+「このメニューだけのページ」のリンク、部品なら「カタログでは『<名前>』として、単体のメニューでも
+公開しています。」を出す。対応付けは、合間の休憩（休憩だけのメニュー）を除いた順番と件数が
+`menuEntryIds` と合い、セット数以外の中身も同じときだけ使う（名前からは推測しない）。付かないものは
+リンクも文も出さず、`build` が注意を出す。
+
+題名: 「<名前>のメニュー（ルーティン）とタイマー設定（約 N 分）」。名前に時間（「12分」「2時間」）が
+入っていれば末尾の時間は付けない。名前が「ルーティン」で終わるときは「ルーティン」を重ねない。名前に
+「タイマー」が入っているときは「…のメニューと設定」にする。説明（meta と一覧）は最初の文を使い、80 字を
+超えるときは上限より前の最後の読点で切る（読点が無ければ上限で切る）。
+
+注意書き（固定の文、定数 `CAUTION_NOTE`）: 分類が HIIT・筋力トレーニング・有酸素運動・ストレッチ・
+サイクリング・スポーツ・健康のメニューと、学習だけで構成されるものを除くルーティンの、「関連」の
+前に出す。
+
+一覧ページ: 分類ごとの単体メニュー → 「組み合わせのルーティン」→「1 週間のトレーニング（月曜〜日曜）」
+の順。id が `mon-`〜`sun-` で始まる項目は最後の節にだけ、曜日順（同じ日は `-am-` が先）で並べる。
 
 分類（一覧の見出しと「同じ種類のメニュー」）: カタログに `category` がある項目はそれを使う。
 無い項目は `tags` を次の順に調べて最初に一致したもの: `study` → 学習、`cycling` → サイクリング、
@@ -278,12 +306,16 @@ bash scripts/tests/site-structure-test.sh
 そのまま出す。`site-structure-test.sh` の住居表現の検査は、`/apps/intervalian/menus/` の「自宅」
 だけを対象外にする。
 
-**QR の着地ページ（`/apps/intervalian/import/`、2026-12-24 追加）**: アプリの QR 共有が作る URL
-`https://hlabsworks.com/apps/intervalian/import/#v1.<データ>` の受け先で、URL はアプリに固定されて
-いる（変えない）。`content/apps/intervalian-import.md` は手書き。`#` より後ろはページでは読まない
-（JavaScript を足さない）。`robots: "noindex, follow"` と `sitemap.disable: true` で検索の対象から
-外し、`noThirdPartyTags: true` で解析・広告のタグを出さない（`docs/ads-analytics-runbook.md` §3-6）。
-Google Play のリンクの referrer は `utm_campaign=intervalian_qr`。
+**メニュー QR コードの着地ページ（`/apps/intervalian/import/`、2026-12-24 追加）**: アプリの
+「メニューを共有」が作る QR コードは `https://hlabsworks.com/apps/intervalian/import/#v1.<圧縮したメニュー>`
+を指す（URL はアプリに固定されている。変えるならアプリ側 lib/domain/logic/menu_share_codec.dart と同時に）。
+`content/apps/intervalian-import.md` は手書きで、`appEntry` なし、`hiddenInRss: true`。メニューの中身は
+フラグメント（`#` 以降）なのでサーバーには届かず、ページは読まずに（JavaScript を足さない）アプリで
+読み取る案内だけを載せる。本文がほぼ無いので `robots: "noindex, follow"` と `sitemap.disable: true` にして
+あり、site-head-test はこのページだけ noindex を許して、値が noindex, follow であることを別に検査する。
+解析・広告のスクリプトは表示中の URL を外部へ送るので、`noThirdPartyTags: true` でこのページには出さず、
+Content-Security-Policy の meta でブラウザー側でも止める（`docs/ads-analytics-runbook.md` §3-6、
+プライバシーポリシーにも記載）。
 
 コンテンツファイルの置き方: 個別アプリ・privacy・support は
 `content/apps/` 直下にフラットな `.md` ファイルとして置き、`url:` front matter で個別URLを
@@ -299,9 +331,8 @@ front matter の `appEntry: true` が明示されたページだけを対象に�
 アフィリエイトなど Labs（`/labs/` 配下）に関する記述を主とし、アプリ固有の事項は
 `/apps/<slug>/privacy/` に委任する形に改定済み（Phase 2 実装方針）。
 
-`content/privacy-policy.md` の改定日（2026-10-03）は、Phase 2 を開業日である 2026-10-03
-以降に本番反映する前提で設定している。Phase 2 のマージ・本番反映を
-前倒しする場合は、改定日を実際の公開日に直すこと。
+`content/privacy-policy.md` の改定日（2026-12-25）は、外部送信の説明にメニュー QR コードの着地ページの
+扱いを書き足した改定の公開日を想定している。公開が翌日以降になる場合は、改定日を実際の公開日に直すこと。
 
 ## 5. ロールバック手順
 
@@ -358,7 +389,8 @@ Cloudflare 側の無効化が完了するまでの間、Cloudflare が `/posts/X
   無効化・`github.com/hlabsworks` へのリンク不在・電話番号らしき文字列の検出（`js/vendor/`
   配下の外部ライブラリは対象外）・sitemap からのタグページと開設告知（hello）の除外（
   `docs/ads-analytics-runbook.md` §3-5）・公開メニューのページと QR の着地ページ（件数が写しの
-  日本語の項目と一致・開発元の明記・ストアのリンク・内部リンク・着地ページの sitemap 除外。
+  日本語の項目(部品を除く)と一致・開発元の明記・ストアのリンクと Play の印・内部リンク・着地ページの
+  sitemap 除外とポリシーへの記載。
   悪意のある文字列を入れたメニューを実際の Hugo でビルドし、タグやリンクにならないこと）等を
   確認する（`.github/workflows/hugo.yml`
   の「Run site head tests」直後に実行）。CI が `render_monthly_posts.py` で生成する
@@ -405,7 +437,8 @@ Cloudflare 側の無効化が完了するまでの間、Cloudflare が `/posts/X
   導ける素のpermalink）と一致していること、CI の `--out` と `.gitignore` が
   `content/labs/solar/monthly-report/` を指していることを検証する。
 - `scripts/intervalian-catalog/test_build_menu_pages.py`: 公開メニューのページの生成（合計時間の
-  表記・エスケープ・不正な id と欠けたデータのエラー・生成の印が無いファイルを上書きしないこと・
+  表記・題名・エスケープ・部品の判定とルーティンの対応付け・注意書き・一覧の構成・不正な id と欠けた
+  データのエラー・生成の印が無いファイルを上書きしないこと・手書きページの Play の印・
   同じ入力で同じ出力）と、コミットしたページが写しから生成した内容と一致することを検証する
   （ネットワークを使わない。`hugo.yml` の「Run intervalian-catalog unit tests」）。
 

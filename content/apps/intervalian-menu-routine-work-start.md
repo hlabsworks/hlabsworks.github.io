@@ -1,7 +1,7 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "仕事開始ルーティンの時間配分（約 33 分）"
+title: "仕事開始ルーティンとタイマー設定（約 33 分）"
 url: /apps/intervalian/menus/routine-work-start/
 summary: "仕事開始ルーティンの時間配分（合計 33 分 10 秒）。姿勢リセット 3分→ポモドーロ勉強 25\\/5を合間10秒でひと続きに\\(合計33分10秒\\)。"
 images: ["/images/apps/intervalian/icon.png"]
@@ -31,6 +31,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-work-start.
 
 ### 1. 姿勢リセット 3分
 
+このメニューだけのページ: [姿勢リセット 3分](/apps/intervalian/menus/desk-reset-3/)
+
 首を回す、肩を回す、胸を開く、腰をひねる\(各30秒\+休憩10秒\)→深呼吸20秒\(合計3分\)。座ったままでも行えます。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。
 
 | 項目 | 内容 |
@@ -53,6 +55,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-work-start.
 | 9 | 休憩 | 深呼吸 | 20 秒 | 鼻から吸って口から長く吐く |
 
 ### 3. ポモドーロ勉強 25\/5
+
+このメニューだけのページ: [ポモドーロ勉強 25\/5](/apps/intervalian/menus/pomodoro-25-5/)
 
 集中25分→休憩5分\(合計30分\)。休憩中は画面から目を離しましょう。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。
 
@@ -83,6 +87,8 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
 
 ### 同じ種類のメニュー
@@ -92,5 +98,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [音声暗記 英単語50 10分](/apps/intervalian/menus/voice-flashcards-en-50/)（10 分）
 - [シャドーイング練習 10分](/apps/intervalian/menus/shadowing-10/)（10 分）
 - [1分スピーチ練習 9分](/apps/intervalian/menus/speech-1min-9/)（9 分）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

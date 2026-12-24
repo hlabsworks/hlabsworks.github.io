@@ -1,7 +1,7 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "週末リセットの時間配分（55 分）"
+title: "週末リセットのルーティンとタイマー設定（55 分）"
 url: /apps/intervalian/menus/routine-weekend-reset/
 summary: "週末リセットの時間配分（合計 55 分）。15分片付けタイマー→全身宅トレ 30分→呼吸・瞑想 5分を合間60秒でひと続きに\\(合計55分\\)。"
 images: ["/images/apps/intervalian/icon.png"]
@@ -33,6 +33,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-weekend-res
 
 ### 1. 15分片付けタイマー
 
+このメニューだけのページ: [15分片付けタイマー](/apps/intervalian/menus/tidy-up-15/)
+
 片付け15分→休憩3分\(合計18分\)。名前の15分は片付けブロックの長さです。重い物を持つときは無理をしないでください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。
 
 | 項目 | 内容 |
@@ -48,6 +50,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-weekend-res
 | 2 | 休憩 | 休憩 | 3 分 | 座って水分補給。次に片付ける場所を決める |
 
 ### 3. 全身宅トレ 30分
+
+このメニューだけのページ: [全身宅トレ 30分](/apps/intervalian/menus/fullbody-30/)
 
 ウォームアップ2分→6種目\(スクワット、膝つきプッシュアップ、グルートブリッジ、ステップタッチ、ランジ、プランク。各45秒\+休憩15秒\)を4周→クールダウン4分\(合計30分\)。ジャンプはありません。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。
 
@@ -113,6 +117,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-weekend-res
 
 ### 5. 呼吸・瞑想 5分
 
+このメニューだけのページ: [呼吸・瞑想 5分](/apps/intervalian/menus/breathing-5/)
+
 吸う4秒\+吐く6秒を30回\(合計5分\)。苦しさやめまいを感じたら中止し、普段の呼吸に戻ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。
 
 | 項目 | 内容 |
@@ -142,6 +148,8 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
 
 ### 同じ種類のメニュー
@@ -152,5 +160,6 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 ### やり方ページ
 
 - [HIIT のタイマーの設定（運動 40 秒・休憩 20 秒）](/apps/intervalian/guides/hiit-40-20/)
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

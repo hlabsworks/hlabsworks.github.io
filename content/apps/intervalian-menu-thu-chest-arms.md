@@ -1,9 +1,9 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "木曜: 胸・腕の時間配分（約 33 分）"
+title: "木曜: 胸・腕（自宅33分）のルーティンとタイマー設定"
 url: /apps/intervalian/menus/thu-chest-arms/
-summary: "木曜\\: 胸・腕の時間配分（合計 33 分 20 秒）。プッシュアップのバリエーションで胸と腕を鍛え、クランチ系種目で下腹部も追い込むメニュー。"
+summary: "木曜\\: 胸・腕（自宅33分）の時間配分（合計 33 分 20 秒）。プッシュアップのバリエーションで胸と腕を鍛え、クランチ系種目で下腹部も追い込むメニュー。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -22,14 +22,16 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/thu-chest-arms.json
 
 ## 含まれるメニュー（実行する順）
 
-1. [木曜ウォームアップ\: 胸・肩の動的モビリティ（7分）](/apps/intervalian/menus/thu-chest-arms-warmup/)（6 分 30 秒）
-2. [木曜メイン①\: プッシュアップ4種（10分）](/apps/intervalian/menus/thu-chest-arms-main1/)（9 分 40 秒）
-3. [木曜メイン②\: 下腹部（9分）](/apps/intervalian/menus/thu-chest-arms-main2/)（8 分 30 秒）
-4. [木曜クールダウン\: 胸・腕ケアストレッチ（9分）](/apps/intervalian/menus/thu-chest-arms-stretch/)（8 分 40 秒）
+1. 準備運動（胸・肩の動的モビリティ）（6 分 30 秒）
+2. メインブロック①（プッシュアップ4種）（9 分 40 秒）
+3. メインブロック②（下腹部）（8 分 30 秒）
+4. ストレッチ（胸・腕ケアストレッチ）（8 分 40 秒）
 
 ## 時間配分
 
 ### 1. 準備運動（胸・肩の動的モビリティ）
+
+カタログでは『木曜ウォームアップ\: 胸・肩の動的モビリティ（7分）』として、単体のメニューでも公開しています。
 
 胸・肩・三頭筋を30秒ずつ動かして温める動的ウォームアップ。
 
@@ -56,6 +58,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/thu-chest-arms.json
 | 11 | アクション | キャット\&カウ（背骨を丸めて反らす） | 30 秒 | 四つ這いで背中を丸める→反らすをゆっくり繰り返し、背骨全体をほぐす |
 
 ### 2. メインブロック①（プッシュアップ4種）
+
+カタログでは『木曜メイン①\: プッシュアップ4種（10分）』として、単体のメニューでも公開しています。
 
 準備1分\: 手首・肩を軽く回して押す動作に備える。ノーマル→クローズグリップ→デクライン→ニーリングの4種プッシュアップを40秒\+休憩20秒で2周。クールダウン1分\: 肩と胸の力を抜いて息を整え、メイン②へ。
 
@@ -88,6 +92,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/thu-chest-arms.json
 
 ### 3. メインブロック②（下腹部）
 
+カタログでは『木曜メイン②\: 下腹部（9分）』として、単体のメニューでも公開しています。
+
 準備1分\: 仰向けで骨盤の位置を確認し、下腹部に軽く力を入れる準備をする。トゥタッチクランチ→リバースクランチ→バイシクルクランチを30秒\+休憩30秒で2周、仕上げにトゥタッチクランチをもう1本追加。クールダウン1分\: 腰を伸ばして呼吸を整える。
 
 | 項目 | 内容 |
@@ -116,6 +122,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/thu-chest-arms.json
 | 13 | アクション | トゥタッチクランチ | 30 秒 | 仰向けで脚を天井に伸ばし、上体を丸めてつま先にタッチする |
 
 ### 4. ストレッチ（胸・腕ケアストレッチ）
+
+カタログでは『木曜クールダウン\: 胸・腕ケアストレッチ（9分）』として、単体のメニューでも公開しています。
 
 プッシュアップとクランチ系種目で疲労した胸・三頭筋・手首・腹斜筋を、40秒\+休憩20秒のペースでケアするクールダウンストレッチ。
 
@@ -160,6 +168,8 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
 
 ### 同じ種類のメニュー
@@ -169,5 +179,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [脚トレ サーキット 12分](/apps/intervalian/menus/legs-circuit-12/)（12 分）
 - [上半身サーキット 12分](/apps/intervalian/menus/upper-body-circuit-12/)（12 分）
 - [腹筋集中 8分](/apps/intervalian/menus/abs-8/)（8 分）
+
+### やり方ページ
+
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

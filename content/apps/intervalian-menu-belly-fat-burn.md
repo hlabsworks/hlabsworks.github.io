@@ -1,9 +1,9 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "脂肪燃焼HIIT＋お腹まわり集中の時間配分（約 31 分）"
+title: "脂肪燃焼HIIT＋お腹まわり集中（自宅31分）のルーティンとタイマー設定"
 url: /apps/intervalian/menus/belly-fat-burn/
-summary: "脂肪燃焼HIIT＋お腹まわり集中の時間配分（合計 31 分 20 秒）。脂肪は部分的に落とせないため、全身を使うインターバルでエネルギーを消費しつつ、お腹まわりの腹筋・体幹を鍛える31分ルーティン。"
+summary: "脂肪燃焼HIIT＋お腹まわり集中（自宅31分）の時間配分（合計 31 分 20 秒）。脂肪は部分的に落とせないため、全身を使うインターバルでエネルギーを消費しつつ、お腹まわりの腹筋・体幹を鍛える31分ルーティン。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -22,14 +22,16 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/belly-fat-burn.json
 
 ## 含まれるメニュー（実行する順）
 
-1. [お腹まわりウォームアップ\: 全身ダイナミックモビリティ（7分）](/apps/intervalian/menus/belly-fat-burn-warmup/)（6 分 30 秒）
-2. [お腹まわりメイン①\: 全身脂肪燃焼HIIT（10分）](/apps/intervalian/menus/belly-fat-burn-main1/)（9 分 40 秒）
-3. [お腹まわりメイン②\: 腹筋・体幹（9分）](/apps/intervalian/menus/belly-fat-burn-main2/)（8 分 30 秒）
-4. [お腹まわりクールダウン\: 背中・腰・体幹ほぐし（7分）](/apps/intervalian/menus/belly-fat-burn-stretch/)（6 分 40 秒）
+1. 準備運動（全身ダイナミックモビリティ）（6 分 30 秒）
+2. メインブロック①（全身脂肪燃焼HIIT）（9 分 40 秒）
+3. メインブロック②（腹筋・体幹）（8 分 30 秒）
+4. ストレッチ（背中・腰・体幹ほぐし）（6 分 40 秒）
 
 ## 時間配分
 
 ### 1. 準備運動（全身ダイナミックモビリティ）
+
+カタログでは『お腹まわりウォームアップ\: 全身ダイナミックモビリティ（7分）』として、単体のメニューでも公開しています。
 
 足踏みや股関節・背骨の動きで心拍を上げ、体幹まわりを動かす動的ウォームアップ。30秒\+休憩30秒。
 
@@ -56,6 +58,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/belly-fat-burn.json
 | 11 | アクション | 胸椎ひねり（左） | 30 秒 | 四つ這いから左腕を天井へ開き、胸ごと上体をひねる |
 
 ### 2. メインブロック①（全身脂肪燃焼HIIT）
+
+カタログでは『お腹まわりメイン①\: 全身脂肪燃焼HIIT（10分）』として、単体のメニューでも公開しています。
 
 準備1分\: 軽く足踏みしながら心拍を上げ、着地の姿勢を確認する。マウンテンクライマー→ジャンピングスクワット→ハイニー→スケーターホップを40秒\+休憩20秒で2周。ジャンプが難しいときは低衝撃アレンジで。手首がつらいときはマウンテンクライマーを椅子やソファの座面に手をついて行う。クールダウン1分\: 呼吸を整えて心拍を落ち着け、メイン②へ。痛みや体調不良を感じたらすぐに中止してください。
 
@@ -88,6 +92,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/belly-fat-burn.json
 
 ### 3. メインブロック②（腹筋・体幹）
 
+カタログでは『お腹まわりメイン②\: 腹筋・体幹（9分）』として、単体のメニューでも公開しています。
+
 準備1分\: 床に仰向けになり、お腹に意識を向ける。クランチ→バイシクルクランチ→レッグレイズ→ロシアンツイスト→フォアアームプランク→サイドプランク\(左右\)を30秒\+休憩30秒で1周。クールダウン1分\: 腰を伸ばして呼吸を整える。痛みや体調不良を感じたらすぐに中止してください。
 
 | 項目 | 内容 |
@@ -116,6 +122,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/belly-fat-burn.json
 | 13 | アクション | サイドプランク（左） | 30 秒 | きついときは膝をつく。左手を肩の真下につき体を一直線に |
 
 ### 4. ストレッチ（背中・腰・体幹ほぐし）
+
+カタログでは『お腹まわりクールダウン\: 背中・腰・体幹ほぐし（7分）』として、単体のメニューでも公開しています。
 
 腹筋と体幹で疲れたお腹・腰まわりを、40秒\+休憩20秒のペースでゆるめるクールダウンストレッチ。
 
@@ -156,6 +164,8 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
   <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
 </p>
 
+※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
+
 ## 関連
 
 ### 同じ種類のメニュー
@@ -169,5 +179,6 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 ### やり方ページ
 
 - [HIIT のタイマーの設定（運動 40 秒・休憩 20 秒）](/apps/intervalian/guides/hiit-40-20/)
+- [やり方ページの一覧](/apps/intervalian/guides/)
 
 [公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

@@ -224,6 +224,54 @@ matter は `appEntry: true` に加え、事業トップの一覧に添える一�
 実際の画面の文言（`lib/l10n/app_ja.arb`）に合わせ、文言が変わったらページも直す。アプリページ
 本文の「やり方ページ」からリンクし、やり方ページ同士も相互にリンクする。
 
+**公開メニューのページ（`/apps/intervalian/menus/`、2026-12-24 追加）**: Intervalian の公開カタログ
+（`https://hlabsworks.com/docs/intervalian/catalog/v1/`）の日本語の項目を紹介するページ。
+一覧が `/apps/intervalian/menus/`、メニューとルーティンが `/apps/intervalian/menus/<id>/`
+（`<id>` はカタログの `id`。`^[a-z0-9][a-z0-9-]*$` 以外は生成がエラーになる）。
+`content/apps/intervalian-menus.md` と `content/apps/intervalian-menu-<id>.md` は生成物で、
+手で編集しない（次の生成で上書きされる）。生成スクリプト
+`scripts/intervalian-catalog/build_menu_pages.py` は、front matter に `generatedBy` があるファイル
+だけを上書き・削除する（カタログから消えた項目のページは削除される）。
+
+ページはリポジトリの写し（`scripts/intervalian-catalog/snapshot/`）から生成し、ビルドと CI は
+カタログを取得しない。**カタログを変えてもサイトは自動では更新されない**ので、次の手順で直す:
+
+```sh
+python3 scripts/intervalian-catalog/build_menu_pages.py fetch   # 写しを更新
+git diff scripts/intervalian-catalog/snapshot                   # 差分を読む(下の「書かないもの」に当たる文が増えていないか)
+python3 scripts/intervalian-catalog/build_menu_pages.py build   # ページを生成
+python3 -m unittest discover -s scripts/intervalian-catalog -p 'test_*.py'
+bash scripts/tests/site-structure-test.sh
+```
+
+写しと生成したページは同じコミットに入れる（食い違うと unittest が失敗する）。
+
+書くもの: 冒頭の開発元の明記（やり方ページと同じ文）、カタログの説明、合計時間、種類、レベル、
+時間配分（準備・各ステップ・セット数・セット間休憩・クールダウン）、ルーティンは含まれるメニュー、
+注意書き、アプリでの取り込み手順（画面の文言は `lib/l10n/app_ja.arb`）、ストアのリンク（Google Play
+は `utm_campaign=intervalian_menus` の referrer 付き）、同じ種類のメニュー（最大 5 件）とやり方ページ。
+
+書かないもの: 消費カロリーの目安（`estimatedKcalMin/Max`。公開中のアプリでまだ出しておらず、健康に
+関する数値のため）、価格や「無料」の断定、効果・効能の新しい主張（カタログの説明文はそのまま出す。
+アプリの料金はアプリページへのリンクで案内する）。
+
+分類（一覧の見出しと「同じ種類のメニュー」）: カタログに `category` がある項目はそれを使う。
+無い項目は `tags` を次の順に調べて最初に一致したもの: `study` → 学習、`cycling` → サイクリング、
+`hiit` → HIIT、`strength` → 筋力トレーニング、`cardio` → 有酸素運動、`mobility` / `stretch` →
+ストレッチ、`health` → 健康、`life` → 生活、`sports` → スポーツ、`music` → 音楽。どれも無ければ
+その他。
+
+メニュー名の「自宅」（例:「自宅33分」）は「自宅でできる」の意味でカタログの文字列なので、
+そのまま出す。`site-structure-test.sh` の住居表現の検査は、`/apps/intervalian/menus/` の「自宅」
+だけを対象外にする。
+
+**QR の着地ページ（`/apps/intervalian/import/`、2026-12-24 追加）**: アプリの QR 共有が作る URL
+`https://hlabsworks.com/apps/intervalian/import/#v1.<データ>` の受け先で、URL はアプリに固定されて
+いる（変えない）。`content/apps/intervalian-import.md` は手書き。`#` より後ろはページでは読まない
+（JavaScript を足さない）。`robots: "noindex, follow"` と `sitemap.disable: true` で検索の対象から
+外し、`noThirdPartyTags: true` で解析・広告のタグを出さない（`docs/ads-analytics-runbook.md` §3-6）。
+Google Play のリンクの referrer は `utm_campaign=intervalian_qr`。
+
 コンテンツファイルの置き方: 個別アプリ・privacy・support は
 `content/apps/` 直下にフラットな `.md` ファイルとして置き、`url:` front matter で個別URLを
 指定する（`content/labs/solar/metrics/methodology.md` 等、既存の他ページと同じパターン）。
@@ -296,7 +344,10 @@ Cloudflare 側の無効化が完了するまでの間、Cloudflare が `/posts/X
   `/index.xml`（事業トップ）への月次レポートのリンク混入・`og:locale`・`/categories/`
   無効化・`github.com/hlabsworks` へのリンク不在・電話番号らしき文字列の検出（`js/vendor/`
   配下の外部ライブラリは対象外）・sitemap からのタグページと開設告知（hello）の除外（
-  `docs/ads-analytics-runbook.md` §3-5）等を確認する（`.github/workflows/hugo.yml`
+  `docs/ads-analytics-runbook.md` §3-5）・公開メニューのページと QR の着地ページ（件数が写しの
+  日本語の項目と一致・開発元の明記・ストアのリンク・内部リンク・着地ページの sitemap 除外。
+  悪意のある文字列を入れたメニューを実際の Hugo でビルドし、タグやリンクにならないこと）等を
+  確認する（`.github/workflows/hugo.yml`
   の「Run site head tests」直後に実行）。CI が `render_monthly_posts.py` で生成する
   `content/labs/solar/monthly-report/` 配下のページも、同スクリプト内でフィクスチャ
   （`test_render_monthly_posts.py` の `base_snapshot()`）を使って一時的に生成し、リンク
@@ -311,8 +362,9 @@ Cloudflare 側の無効化が完了するまでの間、Cloudflare が `/posts/X
   bash 5.x のどちらでも構文エラーにならないよう、ヒアドキュメントはコマンド置換の中に
   直接書かず、一度ファイルに出力してから読む。
 - `scripts/tests/site-head-test.sh`: GA4/AdSense/Cloudflare Web Analyticsのタグ出力と、
-  robots メタの出し分け（タグページは `noindex, follow`、記事・事業ページは `index, follow`。
-  `layouts/_partials/head.html`）を検証する回帰テスト。site-structure-test.shと同じ、一時ディレクトリへコピーしてから
+  robots メタの出し分け（タグページと QR の着地ページは `noindex, follow`、記事・事業ページは
+  `index, follow`。`layouts/_partials/head.html`）、着地ページに解析・広告のタグが出ないことを
+  検証する回帰テスト。site-structure-test.shと同じ、一時ディレクトリへコピーしてから
   ビルドする方式にそろえてある（旧実装はREPO_ROOTで直接ビルドしており
   `.hugo_build.lock`を作業ツリーに書き、既存の`content/*/monthly-report/`もビルドに
   取り込んでいた）。
@@ -339,6 +391,10 @@ Cloudflare 側の無効化が完了するまでの間、Cloudflare が `/posts/X
   の実際の配置（front matterに`url:`オーバーライドを持たないため、ディレクトリ構成から
   導ける素のpermalink）と一致していること、CI の `--out` と `.gitignore` が
   `content/labs/solar/monthly-report/` を指していることを検証する。
+- `scripts/intervalian-catalog/test_build_menu_pages.py`: 公開メニューのページの生成（合計時間の
+  表記・エスケープ・不正な id と欠けたデータのエラー・生成の印が無いファイルを上書きしないこと・
+  同じ入力で同じ出力）と、コミットしたページが写しから生成した内容と一致することを検証する
+  （ネットワークを使わない。`hugo.yml` の「Run intervalian-catalog unit tests」）。
 
 ## 7. content/metrics・content/solar-charge-controller.md の配置方式の比較
 

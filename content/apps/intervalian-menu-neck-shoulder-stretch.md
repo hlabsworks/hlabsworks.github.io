@@ -1,0 +1,81 @@
+---
+# 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
+# 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
+title: "肩こり・首ストレッチ 8分の時間配分（8 分）"
+url: /apps/intervalian/menus/neck-shoulder-stretch/
+summary: "肩こり・首ストレッチ 8分の時間配分（合計 8 分）。首を右へ・左へ、肩をすくめて落とす、胸を開くなど8種目を40秒ずつ。"
+images: ["/images/apps/intervalian/icon.png"]
+hiddenInRss: true
+showtoc: false
+ShowReadingTime: false
+ShowShareButtons: false
+generatedBy: "scripts/intervalian-catalog/build_menu_pages.py"
+generatedFrom: "scripts/intervalian-catalog/snapshot/entries/neck-shoulder-stretch.json"
+---
+
+> このページは、Intervalian の開発元である H Labs Works が書いています。
+
+首を右へ・左へ、肩をすくめて落とす、胸を開くなど8種目を40秒ずつ。デスクワークの合間に首や肩まわりを動かしたい人向けの8分メニューです。体調に合わせて調整してください。
+
+深呼吸40秒→8種目\(各40秒\+休憩10秒\)→深呼吸40秒\(合計8分\)。反動をつけず、痛みのない範囲でゆっくり行ってください。痛みや体調不良を感じたらすぐに中止してください。
+
+- 合計時間: 8 分
+- 種類: ストレッチ
+- レベル: 初級
+
+## 時間配分
+
+| 項目 | 内容 |
+|---|---|
+| セット数 | 1 |
+| 合計 | 8 分 |
+
+### ステップ
+
+| 順 | 種類 | ステップ名 | 時間 | 説明 |
+|---|---|---|---|---|
+| 1 | 休憩 | はじめの深呼吸 | 40 秒 | 肩の力を抜いて、ゆっくり呼吸する |
+| 2 | アクション | 首を右へ | 40 秒 | 右へゆっくり首を倒す。反動をつけない |
+| 3 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
+| 4 | アクション | 首を左へ | 40 秒 | 左へゆっくり首を倒す。反動をつけない |
+| 5 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
+| 6 | アクション | 肩をすくめて落とす | 40 秒 | 肩を耳に近づけ、ストンと力を抜いて落とす |
+| 7 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
+| 8 | アクション | 胸を開く | 40 秒 | 両手を後ろで組み、胸を張って肩を後ろへ |
+| 9 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
+| 10 | アクション | 肩甲骨寄せ | 40 秒 | 両肘を後ろへ引き、肩甲骨を寄せる |
+| 11 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
+| 12 | アクション | 腕を回す | 40 秒 | 両腕を大きくゆっくり回す |
+| 13 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
+| 14 | アクション | 背伸び | 40 秒 | 両手を組んで上へ伸ばし、背筋を伸ばす |
+| 15 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
+| 16 | アクション | 深呼吸 | 40 秒 | 鼻から吸って、口からゆっくり吐く |
+| 17 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
+| 18 | 休憩 | 終わりの深呼吸 | 40 秒 | 肩の力を抜いて、ゆっくり呼吸する |
+
+## Intervalian でこのメニューを使う
+
+公開メニューは、アプリから取り込んで使えます。
+
+1. メニューの一覧の上部にあるカタログのアイコン（地球と虫めがねの絵）をタップします。
+2. 「肩こり・首ストレッチ 8分」を選びます。
+3. 「取得」をタップします。
+
+Intervalian は iPhone / iPad と Android で使えます。料金とそのほかの機能は [Intervalian のページ](/apps/intervalian/) に書いています。
+
+<p class="app-store-links">
+  <a href="https://apps.apple.com/jp/app/id6795600024" rel="noopener">App Store で見る</a>
+  <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
+</p>
+
+## 関連
+
+### 同じ種類のメニュー
+
+- [朝のモビリティ 6分](/apps/intervalian/menus/morning-mobility-6/)（6 分）
+- [睡眠前ストレッチ 10分](/apps/intervalian/menus/sleep-stretch-10/)（10 分）
+- [椅子ヨガ・デスクストレッチ 5分](/apps/intervalian/menus/chair-yoga-5/)（5 分）
+- [日曜午後ウォームアップ\: 関節ほぐし（5分）](/apps/intervalian/menus/sun-pm-conditioning-warmup/)（4 分 30 秒）
+- [日曜午後メイン①\: モビリティストレッチ（10分）](/apps/intervalian/menus/sun-pm-conditioning-main1/)（9 分 40 秒）
+
+[公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

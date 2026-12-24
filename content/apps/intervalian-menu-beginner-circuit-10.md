@@ -1,0 +1,83 @@
+---
+# 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
+# 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
+title: "初心者サーキット 10分の時間配分（10 分）"
+url: /apps/intervalian/menus/beginner-circuit-10/
+summary: "初心者サーキット 10分の時間配分（合計 10 分）。その場足踏みから首回しまで、30秒動いて30秒休む。"
+images: ["/images/apps/intervalian/icon.png"]
+hiddenInRss: true
+showtoc: false
+ShowReadingTime: false
+ShowShareButtons: false
+generatedBy: "scripts/intervalian-catalog/build_menu_pages.py"
+generatedFrom: "scripts/intervalian-catalog/snapshot/entries/beginner-circuit-10.json"
+---
+
+> このページは、Intervalian の開発元である H Labs Works が書いています。
+
+その場足踏みから首回しまで、30秒動いて30秒休む。8種目に最初の2種目をもう1周して10分。運動を始めたばかりの人向けです。痛みが出たら中止してください。体調に合わせて調整してください。
+
+8種目\(各30秒\+休憩30秒\)に、最初の2種目をもう1周して合計10分。痛みや体調不良を感じたらすぐに中止してください。
+
+- 合計時間: 10 分
+- 種類: 筋力トレーニング
+- レベル: 初級
+
+## 時間配分
+
+| 項目 | 内容 |
+|---|---|
+| セット数 | 1 |
+| 合計 | 10 分 |
+
+### ステップ
+
+| 順 | 種類 | ステップ名 | 時間 | 説明 |
+|---|---|---|---|---|
+| 1 | アクション | その場足踏み | 30 秒 | その場でリズムよく足を上げて踏む |
+| 2 | 休憩 | 休憩 | 30 秒 | 呼吸を整える |
+| 3 | アクション | 椅子スクワット | 30 秒 | キャスターのない安定した椅子で、座って立つをゆっくり繰り返す |
+| 4 | 休憩 | 休憩 | 30 秒 | 呼吸を整える |
+| 5 | アクション | 壁腕立て | 30 秒 | 壁に手をつき、胸を近づけて押し返す |
+| 6 | 休憩 | 休憩 | 30 秒 | 呼吸を整える |
+| 7 | アクション | かかと上げ | 30 秒 | 壁や椅子に手を添え、かかとを上げ下げする |
+| 8 | 休憩 | 休憩 | 30 秒 | 呼吸を整える |
+| 9 | アクション | 膝上げ | 30 秒 | その場で膝を腰の高さまで交互に上げる |
+| 10 | 休憩 | 休憩 | 30 秒 | 呼吸を整える |
+| 11 | アクション | 肩回し | 30 秒 | 肩を大きく後ろへ回す。力まずゆっくり |
+| 12 | 休憩 | 休憩 | 30 秒 | 呼吸を整える |
+| 13 | アクション | 体側伸ばし | 30 秒 | 片手を上げて体を横に倒す。左右交互に |
+| 14 | 休憩 | 休憩 | 30 秒 | 呼吸を整える |
+| 15 | アクション | 首回し | 30 秒 | 首をゆっくり大きく回す。痛みのない範囲で |
+| 16 | 休憩 | 休憩 | 30 秒 | 呼吸を整える |
+| 17 | アクション | その場足踏み | 30 秒 | その場でリズムよく足を上げて踏む |
+| 18 | 休憩 | 休憩 | 30 秒 | 呼吸を整える |
+| 19 | アクション | 椅子スクワット | 30 秒 | キャスターのない安定した椅子で、座って立つをゆっくり繰り返す |
+| 20 | 休憩 | 休憩 | 30 秒 | 呼吸を整える |
+
+## Intervalian でこのメニューを使う
+
+公開メニューは、アプリから取り込んで使えます。
+
+1. メニューの一覧の上部にあるカタログのアイコン（地球と虫めがねの絵）をタップします。
+2. 「初心者サーキット 10分」を選びます。
+3. 「取得」をタップします。
+
+Intervalian は iPhone / iPad と Android で使えます。料金とそのほかの機能は [Intervalian のページ](/apps/intervalian/) に書いています。
+
+<p class="app-store-links">
+  <a href="https://apps.apple.com/jp/app/id6795600024" rel="noopener">App Store で見る</a>
+  <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
+</p>
+
+## 関連
+
+### 同じ種類のメニュー
+
+- [コア10分](/apps/intervalian/menus/core-10/)（10 分）
+- [脚トレ サーキット 12分](/apps/intervalian/menus/legs-circuit-12/)（12 分）
+- [上半身サーキット 12分](/apps/intervalian/menus/upper-body-circuit-12/)（12 分）
+- [腹筋集中 8分](/apps/intervalian/menus/abs-8/)（8 分）
+- [お尻トレ 10分](/apps/intervalian/menus/glutes-10/)（10 分）
+
+[公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

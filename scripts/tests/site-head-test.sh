@@ -122,6 +122,22 @@ for rel in index.html about/index.html apps/index.html contact/index.html privac
 done
 assert_all_present "$DEST2B/labs/solar/index.html" "2b-labs(adsOnBusinessPagesの影響を受けない)"
 
+echo "# 2c. noThirdPartyTags のページ(QR の着地ページ): ID 設定済み + 本番ビルドでも解析・広告のスクリプトを出さない"
+# URL の # より後ろに利用者のメニューが入るため、表示中の URL を読める外部スクリプトを置かない
+# (docs/ads-analytics-runbook.md §3-6)。所有権確認の meta タグは何も送らないので出したままでよい。
+IMPORT_PAGE="$DEST2/apps/intervalian/import/index.html"
+if [ -s "$IMPORT_PAGE" ]; then ok; else fail "2c: 着地ページが生成されていない"; fi
+for tag in adsbygoogle cloudflareinsights 'gtag(' googletagmanager; do
+  if /usr/bin/grep -qF "$tag" "$IMPORT_PAGE" 2>/dev/null; then fail "2c: 着地ページに ${tag} が出力されている"; else ok; fi
+done
+EXTERNAL_SCRIPTS=$(/usr/bin/grep -oE '<script[^>]*[ ]src=["'\'']?(https?:)?//[^ >"'\'']+' "$IMPORT_PAGE" 2>/dev/null || true)
+if [ -z "$EXTERNAL_SCRIPTS" ]; then ok; else fail "2c: 着地ページが外部のスクリプトを読み込んでいる: $EXTERNAL_SCRIPTS"; fi
+if /usr/bin/grep -qF 'name="google-adsense-account"' "$IMPORT_PAGE" 2>/dev/null; then ok; else fail "2c: 着地ページに google-adsense-account の meta タグが無い"; fi
+# 着地ページだけの扱いで、同じ /apps/ 配下のほかのページは今までどおり出ること。
+for rel in apps/intervalian/index.html apps/intervalian/menus/index.html; do
+  assert_all_present "$DEST2/$rel" "2c-${rel}"
+done
+
 echo "# 3. override設定(ID設定済み) + development ビルド: 3タグとも出力されない"
 DEST3="$T/override-development"
 hugo --quiet -e development --config "hugo.toml,$OVERRIDE" --destination "$DEST3" >/dev/null 2>"$T/hugo3.log"
@@ -156,6 +172,7 @@ ROBOTS_INDEX_PAGES='index.html
 about/index.html
 apps/index.html
 apps/intervalian/index.html
+apps/intervalian/menus/index.html
 contact/index.html
 privacy-policy/index.html
 labs/index.html
@@ -170,10 +187,13 @@ while IFS= read -r rel; do
   actual=$(robots_meta "$DEST2/$rel")
   if [ "$actual" = "index, follow" ]; then ok; else fail "5: $rel の robots メタが index, follow でない（実際: ${actual:-なし}）"; fi
 done <<< "$ROBOTS_INDEX_PAGES"
-# タグページ以外に noindex が紛れ込んでいないこと（出力全体を横断検査）。aliases の転送用ページは
+# QR の着地ページ(content/apps/intervalian-import.md)も検索結果に出さない。
+actual=$(robots_meta "$DEST2/apps/intervalian/import/index.html")
+if [ "$actual" = "noindex, follow" ]; then ok; else fail "5: 着地ページの robots メタが noindex, follow でない（実際: ${actual:-なし}）"; fi
+# タグページと着地ページ以外に noindex が紛れ込んでいないこと（出力全体を横断検査）。aliases の転送用ページは
 # Hugo の版によって内蔵テンプレートが noindex を出すことがあるため対象外にする。
-NOINDEX_OUTSIDE_TAGS=$(/usr/bin/grep -rlE '<meta name="?robots"? content="noindex' "$DEST2" 2>/dev/null | /usr/bin/grep -v "^$DEST2/labs/tags/" | while IFS= read -r f; do /usr/bin/grep -qE 'http-equiv="?refresh' "$f" || echo "$f"; done || true)
-if [ -z "$NOINDEX_OUTSIDE_TAGS" ]; then ok; else fail "5: タグページ以外に noindex が出力されている: $NOINDEX_OUTSIDE_TAGS"; fi
+NOINDEX_OUTSIDE_TAGS=$(/usr/bin/grep -rlE '<meta name="?robots"? content="noindex' "$DEST2" 2>/dev/null | /usr/bin/grep -v "^$DEST2/labs/tags/" | /usr/bin/grep -v "^$DEST2/apps/intervalian/import/index.html$" | while IFS= read -r f; do /usr/bin/grep -qE 'http-equiv="?refresh' "$f" || echo "$f"; done || true)
+if [ -z "$NOINDEX_OUTSIDE_TAGS" ]; then ok; else fail "5: タグページと着地ページ以外に noindex が出力されている: $NOINDEX_OUTSIDE_TAGS"; fi
 # development ビルドでは従来どおり全ページ noindex, nofollow（テーマの挙動を変えない）。
 actual=$(robots_meta "$DEST3/labs/tags/index.html")
 if [ "$actual" = "noindex, nofollow" ]; then ok; else fail "5: development ビルドのタグ一覧の robots メタが noindex, nofollow でない（実際: ${actual:-なし}）"; fi

@@ -1,6 +1,6 @@
 {{- /* themes/PaperMod/layouts/_partials/head.html (サブモジュール d376885) の上書き。
-     差分は robots メタの出し分けだけで、他はテーマのまま。テーマを更新したら本ファイルも
-     同期し、この差分を再適用すること。
+     差分は robots メタの出し分けと、noThirdPartyTags のページで GA4 を出さない分岐だけで、
+     他はテーマのまま。テーマを更新したら本ファイルも同期し、この差分を再適用すること。
      テーマは本番ビルドで robotsNoIndex のとき noindex, nofollow しか出せないが、
      タグ一覧・タグ個別ページ(content/tags/_index.md の robots: "noindex, follow"、cascade で
      個別タグにも継承)は本文が薄いため検索対象から外しつつ、サイト内リンクはたどらせたい
@@ -201,7 +201,9 @@
 
 {{- /* Misc */}}
 {{- if hugo.IsProduction | or (eq site.Params.env "production") }}
+{{- if not .Params.noThirdPartyTags }}
 {{- partial "google_analytics.html" . }}
+{{- end }}
 {{- partial "templates/opengraph.html" . }}
 {{- partial "templates/twitter_cards.html" . }}
 {{- partial "templates/schema_json.html" . }}

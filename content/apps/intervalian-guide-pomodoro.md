@@ -56,6 +56,8 @@ Francesco Cirillo 氏が、大学生だった 1980 年代に考え始めた方�
 
 カタログには、暗記や模擬試験など、勉強向けのメニューがほかにもあります。
 
+ほかの公開メニューの時間配分は、[公開メニューの一覧](/apps/intervalian/menus/) にまとめています。
+
 ## 名前について
 
 Pomodoro® Technique は Francesco Cirillo 氏が作った方法で、公式サイトでは名前に ® を付けて表記されています。H Labs Works と Intervalian は、同氏および公式サイトと関係がありません。

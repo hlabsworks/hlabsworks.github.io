@@ -144,8 +144,8 @@ H Labs Works のアプリ（Intervalian・EcoLoop 等）の AdMob 販売者確�
 
 - **タグページ**: `content/tags/_index.md` の front matter で `robots: "noindex, follow"` と
   `sitemap.disable: true` を設定し、`cascade` で個別タグページにも継承する。
-  `layouts/_partials/head.html`（テーマの `head.html` の上書き。差分は robots メタの出し分け
-  だけ）が本番ビルドで `Params.robots` の値をそのまま `<meta name="robots">` に出す
+  `layouts/_partials/head.html`（テーマの `head.html` の上書き。差分は robots メタの出し分けと
+  §3-6 の分岐だけ）が本番ビルドで `Params.robots` の値をそのまま `<meta name="robots">` に出す
   （テーマ本来の `robotsNoIndex` は `noindex, nofollow` しか出せないため、リンクをたどらせる
   `follow` にできない）。sitemap からの除外は Hugo 内蔵の sitemap テンプレートが
   `.Sitemap.Disable` を見る仕組みをそのまま使う。ページ自体はサイト内ナビゲーション用に
@@ -159,6 +159,21 @@ H Labs Works のアプリ（Intervalian・EcoLoop 等）の AdMob 販売者確�
   `scripts/tests/no-draft-leak-test.sh`（`--buildFuture` でも hello が出ないこと）
 - 本番反映後に、`/sitemap.xml` にタグページと hello が無いこと、
   `/labs/tags/` の `<meta name="robots">` が `noindex, follow` であることを curl で確認する
+
+### 3-6. URL に利用者のデータが入るページには解析・広告のタグを出さない（2026-12-24）
+
+`/apps/intervalian/import/`（Intervalian の QR 共有の着地ページ）は、URL の `#` より後ろに
+共有されたメニューの中身が入る。`#` より後ろはサーバーには送られないが、ページ上の解析・広告の
+スクリプトは表示中の URL を読めて、外部へ送りうる。そのため front matter の
+`noThirdPartyTags: true` を付けたページでは、ほかの設定（`noAds` / `adsOnBusinessPages` / ID の
+有無）に関わらず GA4（`layouts/_partials/head.html`）・AdSense の広告タグ・Cloudflare の
+ビーコン（`layouts/_partials/extend_head.html`）を出さない。何も送らない所有権確認の meta タグ
+（`google-adsense-account`）は出したままにする。
+
+- このページの閲覧数は GA4 に入らない。QR からのインストールは、ストアのリンクの
+  `utm_campaign=intervalian_qr`（Google Play の referrer）で分かる
+- Cloudflare の管理画面の自動挿入（RUM、§2）で入るビーコンは、このリポジトリからは止められない
+- 回帰テスト: `scripts/tests/site-head-test.sh` の 2c
 
 ## 4. ロールバック
 

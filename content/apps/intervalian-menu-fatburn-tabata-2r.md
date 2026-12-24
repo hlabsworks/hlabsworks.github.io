@@ -1,0 +1,85 @@
+---
+# 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
+# 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
+title: "脂肪燃焼タバタ 2ラウンドの時間配分（約 12 分）"
+url: /apps/intervalian/menus/fatburn-tabata-2r/
+summary: "脂肪燃焼タバタ 2ラウンドの時間配分（合計 11 分 40 秒）。20秒全力\\+10秒休憩を8本、これを2ラウンド行う脂肪燃焼タバタ。"
+images: ["/images/apps/intervalian/icon.png"]
+hiddenInRss: true
+showtoc: false
+ShowReadingTime: false
+ShowShareButtons: false
+generatedBy: "scripts/intervalian-catalog/build_menu_pages.py"
+generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fatburn-tabata-2r.json"
+---
+
+> このページは、Intervalian の開発元である H Labs Works が書いています。
+
+20秒全力\+10秒休憩を8本、これを2ラウンド行う脂肪燃焼タバタ。ジャンプ種目は跳ばない低衝撃アレンジが可能です。単体メニュー版\(無料で取得できます\)。
+
+準備1分→\(20秒全力\+10秒休憩\)を8本→ラウンド間休憩2分→もう1ラウンド→クールダウン1分。ジャンプが難しければ跳ばないスクワットや足踏みに置き換えてください。痛みや体調不良を感じたらすぐに中止してください。
+
+- 合計時間: 11 分 40 秒（約 12 分）
+- 種類: HIIT・有酸素運動
+
+## 時間配分
+
+| 項目 | 内容 |
+|---|---|
+| 準備 | 1 分 |
+| セット数 | 2 |
+| セット間休憩 | 2 分（最後のセットのあとには入りません） |
+| クールダウン | 1 分 |
+| 合計 | 11 分 40 秒（約 12 分） |
+
+### ステップ（1 セット分）
+
+| 順 | 種類 | ステップ名 | 時間 | 説明 |
+|---|---|---|---|---|
+| 1 | アクション | ジャンピングスクワット | 20 秒 | 跳ばないスクワットでもOK。全力で |
+| 2 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
+| 3 | アクション | ハイニー | 20 秒 | その場で走る。つらければ足踏みで |
+| 4 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
+| 5 | アクション | マウンテンクライマー | 20 秒 | 手首がつらければ椅子に手をついて |
+| 6 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
+| 7 | アクション | スケーターホップ | 20 秒 | 跳ばずに横へ足を踏み出すだけでもOK |
+| 8 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
+| 9 | アクション | ジャンピングスクワット | 20 秒 | 跳ばないスクワットでもOK。全力で |
+| 10 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
+| 11 | アクション | ハイニー | 20 秒 | その場で走る。つらければ足踏みで |
+| 12 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
+| 13 | アクション | マウンテンクライマー | 20 秒 | 手首がつらければ椅子に手をついて |
+| 14 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
+| 15 | アクション | スケーターホップ | 20 秒 | 跳ばずに横へ足を踏み出すだけでもOK |
+
+## Intervalian でこのメニューを使う
+
+公開メニューは、アプリから取り込んで使えます。
+
+1. メニューの一覧の上部にあるカタログのアイコン（地球と虫めがねの絵）をタップします。
+2. 「脂肪燃焼タバタ 2ラウンド\(12分\)」を選びます。
+3. 「取得」をタップします。
+
+Intervalian は iPhone / iPad と Android で使えます。料金とそのほかの機能は [Intervalian のページ](/apps/intervalian/) に書いています。
+
+<p class="app-store-links">
+  <a href="https://apps.apple.com/jp/app/id6795600024" rel="noopener">App Store で見る</a>
+  <a href="https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&amp;referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_menus" rel="noopener">Google Play で見る</a>
+</p>
+
+## 関連
+
+### 同じ種類のメニュー
+
+- [脂肪燃焼 低衝撃サーキット\(21分\)](/apps/intervalian/menus/fatburn-lowimpact-circuit/)（21 分）
+- [火曜ウォームアップ\: 全身ダイナミックモビリティ（7分）](/apps/intervalian/menus/tue-fullbody-hiit-warmup/)（6 分 30 秒）
+- [火曜メイン①\: 全身HIIT（10分）](/apps/intervalian/menus/tue-fullbody-hiit-main1/)（9 分 40 秒）
+- [火曜メイン②\: 体幹（9分）](/apps/intervalian/menus/tue-fullbody-hiit-main2/)（8 分 30 秒）
+- [火曜クールダウン\: 下肢・体幹ケアストレッチ（9分）](/apps/intervalian/menus/tue-fullbody-hiit-stretch/)（8 分 40 秒）
+
+### やり方ページ
+
+- [タバタ式トレーニングのやり方とタイマーの設定（20 秒・10 秒 × 8）](/apps/intervalian/guides/tabata/)
+- [HIIT のタイマーの設定（運動 40 秒・休憩 20 秒）](/apps/intervalian/guides/hiit-40-20/)
+
+[公開メニューの一覧](/apps/intervalian/menus/) ／ [Intervalian のページ](/apps/intervalian/)

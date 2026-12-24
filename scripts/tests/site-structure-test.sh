@@ -122,6 +122,8 @@ apps/intervalian/index.html
 apps/intervalian/guides/tabata/index.html
 apps/intervalian/guides/hiit-40-20/index.html
 apps/intervalian/guides/pomodoro/index.html
+apps/intervalian/menus/index.html
+apps/intervalian/import/index.html
 ads.txt
 app-ads.txt
 robots.txt
@@ -230,6 +232,12 @@ while IFS= read -r page; do
   html=$(cat "$page" 2>/dev/null || true)
   rel="${page#"$DEST"/}"
   for word in "個人事業" "自宅" "我が家" "わが家" "うちの" "書き手の家" "うちで" "うちには" "うちでは" "うちも" "うちは"; do
+    # 公開カタログのメニュー名と説明の「自宅」は「自宅でできる」の意味で、事業者の住居を示さないため、
+    # /apps/intervalian/menus/ だけは対象外にする。カタログの文字列以外から来ていないことは
+    # scripts/intervalian-catalog の unittest が確かめる。
+    if [ "$word" = "自宅" ]; then
+      case "$rel" in apps/intervalian/menus/*) continue ;; esac
+    fi
     if printf '%s' "$html" | /usr/bin/grep -qF "$word"; then
       fail "住居表現: ${rel} に「${word}」が含まれている"
     else
@@ -1064,6 +1072,105 @@ GUIDE_APPS_RSS=$(cat "$DEST/apps/index.xml" 2>/dev/null || true)
 if printf '%s' "$GUIDE_APPS_RSS" | /usr/bin/grep -qF '/apps/intervalian/</link>'; then ok; else fail "やり方ページ: /apps/ のRSSにアプリ本体(/apps/intervalian/)が無い(検査が空振りしている疑い)"; fi
 if printf '%s' "$GUIDE_APPS_RSS" | /usr/bin/grep -qF '/apps/intervalian/guides/'; then fail "やり方ページ: /apps/ のRSSにやり方ページが混入している"; else ok; fi
 
+echo "# アプリ(Intervalian)の公開メニューのページと QR の着地ページ: 件数・開発元の明記・ストアのリンク・内部リンク・検索の除外"
+# content/apps/intervalian-menus.md と intervalian-menu-*.md は scripts/intervalian-catalog の写しから
+# 生成する(docs/site-structure-runbook.md §4)。content/apps/intervalian-import.md は手書き。
+python3 - "$DEST" "$SITE/scripts/intervalian-catalog/snapshot/index.json" <<'PYEOF' > "$T/menupages.out" 2>"$T/menupages.err"
+import json
+import pathlib
+import re
+import sys
+
+dest = pathlib.Path(sys.argv[1])
+index = json.loads(pathlib.Path(sys.argv[2]).read_text(encoding="utf-8"))
+ids = sorted(entry["id"] for entry in index["entries"] if entry.get("language") == "ja")
+app = dest / "apps/intervalian"
+problems = []
+
+DISCLOSURE = "Intervalian の開発元である H Labs Works が書いています"
+APP_STORE = "https://apps.apple.com/jp/app/id6795600024"
+REFERRER = "referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3D"
+# --minify後は属性値の引用符が省略されうる(href=/apps/...)ため両対応する。
+MENU_HREF = re.compile(r'href=["\']?/apps/intervalian/menus/([a-z0-9-]+)/["\']?[ >]')
+LIST_HREF = re.compile(r'href=["\']?/apps/intervalian/menus/["\']?[ >]')
+
+
+def check_page(path, campaign):
+    html = path.read_text(encoding="utf-8")
+    rel = path.relative_to(dest)
+    body = html.split("post-content", 1)[-1].split("</article>", 1)[0]
+    head_of_body = body.split("<h2", 1)[0]
+    if DISCLOSURE not in head_of_body or head_of_body == body:
+        problems.append(f"{rel}: 開発元の明記が本文の冒頭(最初の見出しより前)に無い")
+    if APP_STORE not in body:
+        problems.append(f"{rel}: App Store へのリンクが無い")
+    if not re.search(r'play\.google\.com/store/apps/details\?id=com\.hlabsworks\.intervalian&(amp;)?'
+                     + re.escape(REFERRER + campaign) + r'["\' >]', body):
+        problems.append(f"{rel}: Google Play へのリンク(utm_campaign={campaign})が無い")
+    if "<script" in body:
+        problems.append(f"{rel}: 本文に <script がある")
+    return body
+
+
+if not ids:
+    problems.append("写しの index.json に日本語の項目が無い")
+built = sorted(path.parent.name for path in app.glob("menus/*/index.html"))
+if built != ids:
+    problems.append(f"メニューのページが index の日本語の項目と一致しない(index {len(ids)} 件、出力 {len(built)} 件)")
+
+list_body = check_page(app / "menus/index.html", "intervalian_menus")
+listed = set(MENU_HREF.findall(list_body))
+if listed != set(ids):
+    problems.append(f"一覧ページのリンクが項目と一致しない(不足 {sorted(set(ids) - listed)[:3]}、余分 {sorted(listed - set(ids))[:3]})")
+for item_id in built:
+    body = check_page(app / f"menus/{item_id}/index.html", "intervalian_menus")
+    if not LIST_HREF.search(body):
+        problems.append(f"menus/{item_id}: 一覧ページへのリンクが無い")
+
+import_body = check_page(app / "import/index.html", "intervalian_qr")
+for wording in ("「メニューを読み込む」", "「QR を読み取る」"):
+    if wording not in import_body:
+        problems.append(f"着地ページに {wording} の手順が無い")
+
+for rel in ("index.html", "guides/tabata/index.html", "guides/hiit-40-20/index.html", "guides/pomodoro/index.html"):
+    if not LIST_HREF.search((app / rel).read_text(encoding="utf-8")):
+        problems.append(f"apps/intervalian/{rel}: 公開メニューの一覧へのリンクが無い")
+
+sitemap = (dest / "sitemap.xml").read_text(encoding="utf-8")
+for url in ["menus/"] + [f"menus/{item_id}/" for item_id in ids]:
+    if f"<loc>https://hlabsworks.com/apps/intervalian/{url}</loc>" not in sitemap:
+        problems.append(f"sitemap.xml に /apps/intervalian/{url} が無い")
+if "/apps/intervalian/import/" in sitemap:
+    problems.append("sitemap.xml に QR の着地ページが含まれている")
+
+# appEntry を持たないのでアプリとして並ばず、hiddenInRss: true なので RSS にも入らない。
+for rel in ("index.html", "apps/index.html", "index.xml", "apps/index.xml"):
+    text = (dest / rel).read_text(encoding="utf-8")
+    for url in ("/apps/intervalian/menus/", "/apps/intervalian/import/"):
+        if url in text:
+            problems.append(f"{rel} に {url} が混入している")
+
+for problem in problems:
+    print(f"FAIL:{problem}")
+print(f"SUMMARY:{len(ids)}:{len(problems)}")
+PYEOF
+MENUPAGES_RC=$?
+if [ "$MENUPAGES_RC" = 0 ]; then ok; else fail "公開メニューのページ: 検査のPythonが異常終了した(rc=$MENUPAGES_RC): $(cat "$T/menupages.err")"; fi
+SAW_MENUPAGES_SUMMARY=0
+while IFS= read -r line; do
+  case "$line" in
+    FAIL:*) fail "公開メニューのページ: ${line#FAIL:}" ;;
+    SUMMARY:*)
+      SAW_MENUPAGES_SUMMARY=1
+      rest="${line#SUMMARY:}"
+      menu_ids_n="${rest%%:*}"; menu_bad_n="${rest#*:}"
+      echo "  公開メニューの検査対象: ${menu_ids_n} 件、不備: ${menu_bad_n} 件"
+      if [ "$menu_bad_n" = "0" ]; then ok; fi
+      ;;
+  esac
+done < "$T/menupages.out"
+if [ "$SAW_MENUPAGES_SUMMARY" = 1 ]; then ok; else fail "公開メニューのページ: 検査のSUMMARY行が出力されなかった"; fi
+
 echo "# 前後リンク: 記事の前後リンク(paginav)が同一テーマ内に閉じ、記事以外のページ(Labsについて等)や他テーマを含まないこと"
 # PaperMod既定の前後リンクは.Type(ルートセクション名)だけで絞るため、
 # テーマ別パス化後は content/labs/ 配下の全ページ(Labsについて等の非記事ページ・他テーマの記事)が
@@ -1108,6 +1215,140 @@ echo "# 個人情報の混入防止(GitHubリンク): 出力にgithub.com/hlabsw
 # content/・layouts/にgithub.com/hlabsworksへのリンクを置かない(content/contact.md参照)。
 GITHUB_LINK_HITS=$(find "$DEST" \( -name '*.html' -o -name '*.xml' \) -exec /usr/bin/grep -lF "github.com/hlabsworks" {} + 2>/dev/null)
 if [ -z "$GITHUB_LINK_HITS" ]; then ok; else fail "個人情報の混入防止(GitHubリンク): github.com/hlabsworksへのリンクを含むページがある: $GITHUB_LINK_HITS"; fi
+
+echo "# 公開カタログの文字列は信頼しない入力: 悪意のある文字列のメニューを生成して hugo でビルドし、タグ・ショートコード・リンクにならないこと"
+# unittest は生成した Markdown までしか見られないため、実際の Hugo(CI は 0.148.2)の出力で確かめる。
+# このコピー($SITE)にページを足すので、ほかの検査より後(最後)に置く。
+python3 - "$T/evil-snapshot" <<'PYEOF'
+import json
+import pathlib
+import sys
+
+root = pathlib.Path(sys.argv[1])
+(root / "entries").mkdir(parents=True)
+evil = ('a|b "c" \'d\' x" onmouseover="alert(2) y\' onfocus=\'alert(3) </script><script>alert(1)</script> '
+        '{{< figure src="x.png" >}} {{% x %}} <img src=x> [x](javascript:alert(1)) https://evil.invalid '
+        '\\ `code`\n\n## injected')
+menu = {
+    "name": evil, "sets": 1, "prepareSeconds": 0, "restBetweenSetsSeconds": 0, "cooldownSeconds": 0,
+    "description": evil, "caution": {"ja": evil},
+    "segments": [{"orderIndex": 0, "name": evil, "durationSeconds": 60, "type": 1, "description": evil}],
+}
+entry = {
+    "id": "zz-evil", "type": "menu", "title": {"ja": evil}, "description": {"ja": evil}, "tags": [evil],
+    "estimatedSeconds": 60, "language": "ja", "entryPath": "entries/zz-evil.json",
+}
+(root / "index.json").write_text(json.dumps({"entries": [entry]}), encoding="utf-8")
+(root / "entries/zz-evil.json").write_text(json.dumps({"menu": menu}), encoding="utf-8")
+PYEOF
+if python3 "$SITE/scripts/intervalian-catalog/build_menu_pages.py" build --snapshot "$T/evil-snapshot" --out "$T/evil-out" >"$T/evil-build.log" 2>&1; then ok; else fail "悪意のある文字列: 生成に失敗した: $(cat "$T/evil-build.log")"; fi
+cp "$T/evil-out/intervalian-menu-zz-evil.md" "$SITE/content/apps/"
+DEST_EVIL="$T/public-evil"
+hugo --quiet --minify -e production --config "hugo.toml,$OVERRIDE" --destination "$DEST_EVIL" >/dev/null 2>"$T/hugo-evil.log"
+RC=$?
+if [ "$RC" = 0 ]; then ok; else fail "悪意のある文字列: hugo build に失敗した: $(cat "$T/hugo-evil.log")"; fi
+python3 - "$DEST_EVIL/apps/intervalian/menus/zz-evil/index.html" <<'PYEOF' > "$T/evil.out" 2>"$T/evil.err"
+import json
+import pathlib
+import sys
+from html.parser import HTMLParser
+
+
+# 属性値の中の "<script>" は文字であってタグではないため、正規表現ではなくパーサで要素を調べる。
+# --minify 後は </td> や </tr> が省略されるので、表の列数は開始タグで数える。
+class Collector(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.elements, self.scripts, self.tables, self.headings, self.text = [], [], [], [], []
+        self.script = self.heading = None
+
+    def handle_starttag(self, tag, attrs):
+        self.elements.append((tag, dict(attrs)))
+        if tag == "script":
+            self.script = [dict(attrs).get("type"), ""]
+        elif tag == "h2":
+            self.heading = ""
+        elif tag == "table":
+            self.tables.append([])
+        elif tag == "tr":
+            self.tables[-1].append(0)
+        elif tag in ("td", "th"):
+            self.tables[-1][-1] += 1
+
+    def handle_data(self, data):
+        if self.script is not None:
+            self.script[1] += data
+            return
+        self.text.append(data)
+        if self.heading is not None:
+            self.heading += data
+
+    def handle_endtag(self, tag):
+        if tag == "script" and self.script is not None:
+            self.scripts.append(self.script)
+            self.script = None
+        elif tag == "h2" and self.heading is not None:
+            self.headings.append(self.heading)
+            self.heading = None
+
+
+def parse(markup):
+    collector = Collector()
+    collector.feed(markup)
+    collector.close()
+    return collector
+
+
+html = pathlib.Path(sys.argv[1]).read_text(encoding="utf-8")
+page = parse(html)
+body = parse(html.split("post-content", 1)[-1].split("</article>", 1)[0])
+problems = []
+for tag, attrs in page.elements:
+    if any(name.startswith("on") and "alert" in (value or "") for name, value in attrs.items()):
+        problems.append(f"<{tag}> にイベント属性が差し込まれた")
+    href = (attrs.get("href") or "").lower()
+    if href.startswith("javascript:") or "evil.invalid" in href:
+        problems.append(f"リンクになった: {href}")
+    if tag == "img" and attrs.get("src") in ("x", "x.png"):
+        problems.append("<img> がタグになった")
+for kind, data in page.scripts:
+    if kind == "application/ld+json":
+        try:
+            json.loads(data)
+        except ValueError:
+            problems.append("JSON-LD が壊れた")
+    elif "alert(" in data:
+        problems.append("<script> が差し込まれた")
+if any(tag in ("script", "figure") for tag, _ in body.elements):
+    problems.append("本文に script か figure の要素がある")
+if any("injected" in heading for heading in body.headings):
+    problems.append("見出しになった")
+body_text = "".join(body.text)
+for wanted in ("<script>alert(1)</script>", "a|b", '{{< figure src="x.png" >}}'):
+    if wanted not in body_text:
+        problems.append(f"文字として出ていない: {wanted}")
+if not body.tables:
+    problems.append("表が無い")
+for table in body.tables:
+    if len(set(table)) != 1:
+        problems.append(f"表の列の数が行ごとに違う: {table}")
+for problem in problems:
+    print(f"FAIL:{problem}")
+print(f"SUMMARY:{len(body.tables)}:{len(problems)}")
+PYEOF
+EVIL_RC=$?
+if [ "$EVIL_RC" = 0 ]; then ok; else fail "悪意のある文字列: 検査のPythonが異常終了した(rc=$EVIL_RC): $(cat "$T/evil.err")"; fi
+SAW_EVIL_SUMMARY=0
+while IFS= read -r line; do
+  case "$line" in
+    FAIL:*) fail "悪意のある文字列: ${line#FAIL:}" ;;
+    SUMMARY:*)
+      SAW_EVIL_SUMMARY=1
+      if [ "${line##*:}" = "0" ]; then ok; fi
+      ;;
+  esac
+done < "$T/evil.out"
+if [ "$SAW_EVIL_SUMMARY" = 1 ]; then ok; else fail "悪意のある文字列: 検査のSUMMARY行が出力されなかった"; fi
 
 echo "passed=$PASSES failed=$FAILS"
 [ "$FAILS" = 0 ]

@@ -133,10 +133,66 @@ done
 EXTERNAL_SCRIPTS=$(/usr/bin/grep -oE '<script[^>]*[ ]src=["'\'']?(https?:)?//[^ >"'\'']+' "$IMPORT_PAGE" 2>/dev/null || true)
 if [ -z "$EXTERNAL_SCRIPTS" ]; then ok; else fail "2c: 着地ページが外部のスクリプトを読み込んでいる: $EXTERNAL_SCRIPTS"; fi
 if /usr/bin/grep -qF 'name="google-adsense-account"' "$IMPORT_PAGE" 2>/dev/null; then ok; else fail "2c: 着地ページに google-adsense-account の meta タグが無い"; fi
+# 配信側(Cloudflare の自動挿入など)でスクリプトが足されても動かないように、着地ページは
+# Content-Security-Policy の meta でブラウザーにも止めさせる。meta は後ろの要素にだけ効くので、
+# head の最初の script より前に置く。ページ自体も src 付きの script を読まない(読むと CSP で止まる)。
+cat > "$T/csp_check.py" <<'PY'
+import sys
+from html.parser import HTMLParser
+
+
+class Page(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.in_head = False
+        self.csp = []       # (content, head の中か)
+        self.order = []     # "csp" と "script" が出た順
+        self.script_srcs = []
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "head":
+            self.in_head = True
+        elif tag == "meta" and (a.get("http-equiv") or "").lower() == "content-security-policy":
+            self.csp.append((a.get("content"), self.in_head))
+            self.order.append("csp")
+        elif tag == "script":
+            self.order.append("script")
+            if a.get("src") is not None:
+                self.script_srcs.append(a.get("src"))
+
+    def handle_endtag(self, tag):
+        if tag == "head":
+            self.in_head = False
+
+
+page = Page()
+with open(sys.argv[1], encoding="utf-8") as f:
+    page.feed(f.read())
+problems = []
+if [c for c, _ in page.csp] != [sys.argv[2]]:
+    problems.append("CSP の meta が 1 つで期待の内容になっていない: %r" % page.csp)
+elif not page.csp[0][1]:
+    problems.append("CSP の meta が head の中に無い")
+elif "script" in page.order and page.order.index("csp") > page.order.index("script"):
+    problems.append("CSP の meta が最初の script より後にある")
+if page.script_srcs:
+    problems.append("src 付きの script がある: %r" % page.script_srcs)
+print("; ".join(problems))
+PY
+CSP_PROBLEMS=$(python3 "$T/csp_check.py" "$IMPORT_PAGE" "script-src 'unsafe-inline'; connect-src 'none'" 2>&1)
+CSP_RC=$?
+if [ "$CSP_RC" = 0 ] && [ -z "$CSP_PROBLEMS" ]; then ok; else fail "2c: 着地ページの CSP (rc=$CSP_RC): $CSP_PROBLEMS"; fi
 # 着地ページだけの扱いで、同じ /apps/ 配下のほかのページは今までどおり出ること。
 for rel in apps/intervalian/index.html apps/intervalian/menus/index.html; do
   assert_all_present "$DEST2/$rel" "2c-${rel}"
 done
+# CSP の meta は着地ページだけに出る(プライバシーポリシーの本文は語を含むので、meta の形で探す)。
+for rel in index.html apps/intervalian/index.html apps/intervalian/menus/tabata-basic/index.html; do
+  if [ -s "$DEST2/$rel" ] && ! /usr/bin/grep -qiE '<meta http-equiv="?content-security-policy' "$DEST2/$rel"; then ok; else fail "2c: $rel が無いか、CSP の meta が出ている"; fi
+done
+CSP_ELSEWHERE=$(/usr/bin/grep -rliE '<meta http-equiv="?content-security-policy' "$DEST2" 2>/dev/null | /usr/bin/grep -v "^$DEST2/apps/intervalian/import/index.html$" || true)
+if [ -z "$CSP_ELSEWHERE" ]; then ok; else fail "2c: 着地ページ以外に CSP の meta がある: $CSP_ELSEWHERE"; fi
 
 echo "# 3. override設定(ID設定済み) + development ビルド: 3タグとも出力されない"
 DEST3="$T/override-development"

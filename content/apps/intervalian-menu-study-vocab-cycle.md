@@ -55,7 +55,7 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-vocab-cycle.j
 公開メニューは、アプリから取り込んで使えます。
 
 1. メニューの一覧の上部にあるカタログのアイコン（地球と虫めがねの絵）をタップします。
-2. 「語学\: 単語暗記サイクル\(30分\)」を選びます。一覧では、このメニューはルーティンの中に折りたたまれています。ルーティン「学習ブロック\: 暗記→演習→暗記\(2時間\)」の展開ボタン（下向きの矢印）をタップすると出てきます。
+2. 「語学\: 単語暗記サイクル\(30分\)」を選びます。一覧では、このメニューはルーティンの中に折りたたまれています。ルーティン「学習ブロック\: 暗記・演習・暗記\(2時間\)」の展開ボタン（下向きの矢印）をタップすると出てきます。
 3. 「取得」をタップします。
 
 Intervalian は iPhone / iPad と Android で使えます。料金とそのほかの機能は [Intervalian のページ](/apps/intervalian/) に書いています。
@@ -69,12 +69,12 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 ### このメニューを含むルーティン
 
-- [学習ブロック\: 暗記→演習→暗記\(2時間\)](/apps/intervalian/menus/study-morning-block/)（120 分）
+- [学習ブロック\: 暗記・演習・暗記\(2時間\)](/apps/intervalian/menus/study-morning-block/)（120 分）
 
 ### 同じ種類のメニュー
 
 - [語学\: リスニング\&シャドーイング\(20分\)](/apps/intervalian/menus/study-shadowing/)（20 分）
-- [歴史・暗記\: 読む→隠す→書く\(40分\)](/apps/intervalian/menus/study-history-recall/)（40 分）
+- [歴史・暗記\: 読む、隠す、書く\(40分\)](/apps/intervalian/menus/study-history-recall/)（40 分）
 - [資格試験\: 過去問演習\+復習\(90分\)](/apps/intervalian/menus/study-exam-mock/)（90 分）
 - [読書\: 集中読書と要約\(45分\)](/apps/intervalian/menus/study-reading-summary/)（45 分）
 - [子どもの宿題タイム\(30分\)](/apps/intervalian/menus/study-kids-homework/)（30 分）

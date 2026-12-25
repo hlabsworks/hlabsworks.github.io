@@ -503,7 +503,7 @@
           "name": "バーピー",
           "durationSeconds": 40,
           "type": 1,
-          "description": "しゃがむ→キック→ジャンプの複合動作。体幹を締めて一連の流れをスムーズに",
+          "description": "しゃがむ、キック、ジャンプの複合動作。体幹を締めて一連の流れをスムーズに",
           "illustrationId": "plank-to-stand",
           "names": {
             "ja": "バーピー",
@@ -739,7 +739,7 @@
           "name": "バーピー",
           "durationSeconds": 40,
           "type": 1,
-          "description": "しゃがむ→キック→ジャンプの複合動作。体幹を締めて一連の流れをスムーズに",
+          "description": "しゃがむ、キック、ジャンプの複合動作。体幹を締めて一連の流れをスムーズに",
           "illustrationId": "plank-to-stand",
           "names": {
             "ja": "バーピー",

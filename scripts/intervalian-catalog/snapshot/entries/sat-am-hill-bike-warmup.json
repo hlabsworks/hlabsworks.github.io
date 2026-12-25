@@ -101,7 +101,7 @@
           "th": "ยกน่องแบบเคลื่อนไหว (ยกและลดส้นเท้า)",
           "vi": "Nhón bắp chân động (nâng hạ gót)",
           "my": "တက်ကြွ ခြေသလုံး မြှောက် (ဖနောင့် တင်လိုက် ချလိုက်)",
-          "sw": "Kuinua shavu la mguu kwa mwendo (inua na shusha visigino)"
+          "sw": "Kuinua visigino kwa mwendo (inua na shusha)"
         }
       },
       {
@@ -160,7 +160,7 @@
           "th": "สะพานก้น (เคลื่อนไหว เกร็งก้นแล้วยกขึ้น)",
           "vi": "Cầu mông (động, siết mông rồi nâng lên)",
           "my": "တင်ပါး တံတား (တက်ကြွ၊ တင်ပါး ညှစ်ပြီး မြှောက်)",
-          "sw": "Daraja la makalio (kwa mwendo, kaza makalio na uinue)"
+          "sw": "Kuinua nyonga (kwa mwendo, kaza makalio na uinue)"
         }
       },
       {
@@ -200,7 +200,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "壁などに手を添え、片脚を前後に振って股関節の可動域を広げる。左右交互に",
-        "illustrationId": "high-knees-run",
+        "illustrationId": null,
         "names": {
           "ja": "レッグスイング（前後に振る・左右交互）",
           "en": "Leg swings (front to back, alternating sides)",
@@ -278,7 +278,7 @@
           "th": "วอล์กกิ้งลันจ์ (ก้าวสลับอยู่กับที่)",
           "vi": "Lunge bước (đổi chân tại chỗ)",
           "my": "လမ်းလျှောက် ခြေလှမ်းကျယ် (နေရာတွင် တစ်လှည့်စီ လှမ်း)",
-          "sw": "Lunge za kutembea (kupokezana mahali pamoja)"
+          "sw": "Lunge za kutembea (mahali pamoja, badilisha mguu kila hatua)"
         }
       },
       {

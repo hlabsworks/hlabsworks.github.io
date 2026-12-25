@@ -73,10 +73,10 @@ Intervalian の公開カタログから、日本語のメニュー 61 件とル�
 - [1分スピーチ練習 9分](/apps/intervalian/menus/speech-1min-9/)（9 分・中級）— 自己紹介から10年後の自分まで6つのテーマで1分話し、30秒振り返るを繰り返す9分。
 - [宿題集中 15\/5](/apps/intervalian/menus/kids-homework-15-5/)（20 分・初級）— 集中15分と休憩5分を音声で区切る宿題タイマー。
 - [ポモドーロ 4セット\(116分\)](/apps/intervalian/menus/study-pomodoro-4/)（116 分）— 25分の集中と5分の休憩を4セット繰り返すポモドーロ。
-- [数学\: 例題→自力→解き直し\(50分\)](/apps/intervalian/menus/study-math-practice/)（50 分）— 例題で解き方をつかみ、自力で解き、間違いを解き直して類題で定着させる50分の数学演習メニュー。
+- [数学\: 例題・自力・解き直し\(50分\)](/apps/intervalian/menus/study-math-practice/)（50 分）— 例題で解き方をつかみ、自力で解き、間違いを解き直して類題で定着させる50分の数学演習メニュー。
 - [語学\: 単語暗記サイクル\(30分\)](/apps/intervalian/menus/study-vocab-cycle/)（30 分）— 読む→テスト→書く→再テスト→例文作りの順に単語を定着させる30分の語学メニュー。
 - [語学\: リスニング\&シャドーイング\(20分\)](/apps/intervalian/menus/study-shadowing/)（20 分）— 聞く→スクリプト付き復唱→シャドーイング→録音比較で耳と口を鍛える20分の語学メニュー。
-- [歴史・暗記\: 読む→隠す→書く\(40分\)](/apps/intervalian/menus/study-history-recall/)（40 分）— 読む→隠して書く→答え合わせ→再び書き出す流れで、歴史や用語を思い出す力を鍛える40分の暗記メニュー。
+- [歴史・暗記\: 読む、隠す、書く\(40分\)](/apps/intervalian/menus/study-history-recall/)（40 分）— 読む→隠して書く→答え合わせ→再び書き出す流れで、歴史や用語を思い出す力を鍛える40分の暗記メニュー。
 - [資格試験\: 過去問演習\+復習\(90分\)](/apps/intervalian/menus/study-exam-mock/)（90 分）— 過去問を本番形式で60分解き、採点・解説・弱点メモまでをひと続きで行う90分の試験対策メニュー。
 - [読書\: 集中読書と要約\(45分\)](/apps/intervalian/menus/study-reading-summary/)（45 分）— 集中して読み、休憩をはさんで読み進め、最後に3行で要約する45分の読書メニュー。
 - [子どもの宿題タイム\(30分\)](/apps/intervalian/menus/study-kids-homework/)（30 分）— 宿題を10分ずつ2回に区切り、休憩と音読で締める30分の子ども向け学習メニュー。
@@ -119,7 +119,7 @@ Intervalian の公開カタログから、日本語のメニュー 61 件とル�
 - [就寝前ルーティン](/apps/intervalian/menus/routine-bedtime/)（13 分 20 秒・初級）— 睡眠前ストレッチ 10分→4\-7\-8呼吸 就寝前を合間10秒でひと続きに\(合計13分20秒\)。
 - [週末リセット](/apps/intervalian/menus/routine-weekend-reset/)（55 分・中級）— 15分片付けタイマー→全身宅トレ 30分→呼吸・瞑想 5分を合間60秒でひと続きに\(合計55分\)。
 - [仕事開始ルーティン](/apps/intervalian/menus/routine-work-start/)（33 分 10 秒・初級）— 姿勢リセット 3分→ポモドーロ勉強 25\/5を合間10秒でひと続きに\(合計33分10秒\)。
-- [学習ブロック\: 暗記→演習→暗記\(2時間\)](/apps/intervalian/menus/study-morning-block/)（120 分）— 単語暗記 30 分→数学演習 50 分→歴史の暗記 40 分をひと続きで。
+- [学習ブロック\: 暗記・演習・暗記\(2時間\)](/apps/intervalian/menus/study-morning-block/)（120 分）— 単語暗記 30 分→数学演習 50 分→歴史の暗記 40 分をひと続きで。
 - [自転車トレーニング\(31分\)](/apps/intervalian/menus/bike-training-30min/)（31 分）— 全編乗車のまま行える31分ルーティン。
 - [脂肪燃焼HIIT＋お腹まわり集中（自宅31分）](/apps/intervalian/menus/belly-fat-burn/)（31 分 20 秒）— 脂肪は部分的に落とせないため、全身を使うインターバルでエネルギーを消費しつつ、お腹まわりの腹筋・体幹を鍛える31分ルーティン。
 

@@ -23,7 +23,7 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾むが会話はできる程度の速さで歩く",
-        "illustrationId": "high-knees-run",
+        "illustrationId": null,
         "names": {
           "ja": "速歩",
           "en": "Brisk walk",

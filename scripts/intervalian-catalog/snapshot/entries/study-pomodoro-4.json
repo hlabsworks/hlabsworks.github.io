@@ -23,9 +23,53 @@
         "durationSeconds": 1500,
         "type": 1,
         "description": "1 つの課題だけ。通知は切り、席を立たない",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "集中して取り組む",
+          "en": "Focus on one task",
+          "de": "Konzentriert arbeiten",
+          "fr": "Travaillez avec concentration",
+          "es": "Trabaja con concentración",
+          "pt": "Trabalhe com concentração",
+          "it": "Lavora con concentrazione",
+          "ru": "Работайте сосредоточенно",
+          "ko": "집중해서 하기",
+          "zh-Hans": "专注投入",
+          "zh-Hant": "專注投入",
+          "ar": "اعمل بتركيز",
+          "hi": "ध्यान लगाकर काम करो",
+          "id": "Kerjakan dengan fokus",
+          "th": "ตั้งใจทำอย่างมีสมาธิ",
+          "vi": "Tập trung làm việc",
+          "my": "အာရုံစိုက် လုပ်ဆောင်",
+          "sw": "Fanya kwa umakini"
+        }
       }
     ],
-    "description": "準備1分→25分集中→5分休憩を4セット。最後のセットの後は休憩なしで終了。タイマーが鳴ったら区切りよく手を止め、休憩では必ず席を離れましょう。"
+    "description": "準備1分→25分集中→5分休憩を4セット。最後のセットの後は休憩なしで終了。タイマーが鳴ったら区切りよく手を止め、休憩では必ず席を離れましょう。",
+    "names": {
+      "ja": "ポモドーロ 4セット",
+      "en": "Pomodoro ×4",
+      "de": "Pomodoro x4",
+      "fr": "Pomodoro x4",
+      "es": "Pomodoro x4",
+      "pt": "Pomodoro x4",
+      "it": "Pomodoro, 4 serie",
+      "ru": "Помодоро, 4 подхода",
+      "ko": "뽀모도로 4세트",
+      "zh-Hans": "番茄钟 4组",
+      "zh-Hant": "番茄學習法 4組",
+      "ar": "بومودورو 4 مجموعات",
+      "hi": "पोमोडोरो 4 सेट",
+      "id": "Pomodoro 4 Set",
+      "th": "โพโมโดโร 4 เซ็ต",
+      "vi": "Pomodoro 4 hiệp",
+      "my": "Pomodoro 4 စုံ",
+      "sw": "Pomodoro Seti 4"
+    },
+    "descriptions": {
+      "ja": "準備1分→25分集中→5分休憩を4セット。最後のセットの後は休憩なしで終了。タイマーが鳴ったら区切りよく手を止め、休憩では必ず席を離れましょう。",
+      "en": "One minute to prepare, then four rounds of 25 minutes of focus and 5 minutes of rest (no rest after the last round). When the timer sounds, stop at a clean break, and really leave your seat during each rest."
+    }
   }
 }

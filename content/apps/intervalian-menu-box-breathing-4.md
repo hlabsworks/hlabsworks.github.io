@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/box-breathing-4.jso
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 15 |
 | 合計 | 4 分 |
 
+</div>
+
 ### ステップ（1 セット分）
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -38,6 +44,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/box-breathing-4.jso
 | 2 | 休憩 | 止める | 4 秒 | 4秒止める。苦しければ短くてよい |
 | 3 | アクション | 吐く | 4 秒 | 口から4秒かけて吐く |
 | 4 | 休憩 | 止める | 4 秒 | 4秒止める。苦しければ短くてよい |
+
+</div>
 
 ## 注意書き
 

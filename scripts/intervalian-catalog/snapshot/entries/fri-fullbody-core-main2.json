@@ -23,7 +23,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで肩と脚を浮かせ、腰を床に押し付けたまま体幹を固定する",
-        "illustrationId": "hollow-body-hold"
+        "illustrationId": "hollow-body-hold",
+        "names": {
+          "ja": "ホロウボディホールド",
+          "en": "Hollow body hold",
+          "de": "Hollow Body Hold",
+          "fr": "Hollow body hold",
+          "es": "Hollow body hold",
+          "pt": "Hollow body hold",
+          "it": "Hollow body hold",
+          "ru": "Удержание «лодочка» на спине",
+          "ko": "할로우 보디 홀드",
+          "zh-Hans": "空心体支撑",
+          "zh-Hant": "空心支撐",
+          "ar": "ثبات الجسم المجوف",
+          "hi": "हॉलो बॉडी होल्ड",
+          "id": "Hollow body hold",
+          "th": "ฮอลโลว์บอดี้โฮลด์",
+          "vi": "Hollow body hold",
+          "my": "Hollow body hold",
+          "sw": "Hollow body hold"
+        }
       },
       {
         "id": "cat-fri-m2-s2-solo",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fri-m2-s3-solo",
@@ -42,7 +82,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "肘とつま先で体を一直線に支え、腰が反らないよう体幹を締め続ける",
-        "illustrationId": "plank-forearm"
+        "illustrationId": "plank-forearm",
+        "names": {
+          "ja": "プランクキープ",
+          "en": "Plank hold",
+          "de": "Plank halten",
+          "fr": "Planche tenue",
+          "es": "Mantener plancha",
+          "pt": "Manter prancha",
+          "it": "Tenuta in plank",
+          "ru": "Удержание планки",
+          "ko": "플랭크 버티기",
+          "zh-Hans": "平板支撑保持",
+          "zh-Hant": "平板支撐維持",
+          "ar": "ثبات البلانك",
+          "hi": "प्लैंक होल्ड",
+          "id": "Tahan plank",
+          "th": "แพลงก์ค้าง",
+          "vi": "Giữ plank",
+          "my": "Plank ထိန်းထား",
+          "sw": "Shikilia plank"
+        }
       },
       {
         "id": "cat-fri-m2-s4-solo",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fri-m2-s5-solo",
@@ -61,7 +141,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "座って上体を少し後傾させ、体幹をひねって左右に手を振る",
-        "illustrationId": "russian-twist-seated"
+        "illustrationId": "russian-twist-seated",
+        "names": {
+          "ja": "ロシアンツイスト",
+          "en": "Russian twists",
+          "de": "Russian Twist",
+          "fr": "Russian twist",
+          "es": "Giro ruso",
+          "pt": "Giro russo",
+          "it": "Russian twist",
+          "ru": "Русский твист",
+          "ko": "러시안 트위스트",
+          "zh-Hans": "俄罗斯转体",
+          "zh-Hant": "俄羅斯轉體",
+          "ar": "الالتواء الروسي",
+          "hi": "रशियन ट्विस्ट",
+          "id": "Russian twist",
+          "th": "รัสเซียนทวิสต์",
+          "vi": "Xoay người kiểu Nga",
+          "my": "Russian twist",
+          "sw": "Russian twist"
+        }
       },
       {
         "id": "cat-fri-m2-s6-solo",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fri-m2-s1-r2-solo",
@@ -80,7 +200,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで肩と脚を浮かせ、腰を床に押し付けたまま体幹を固定する",
-        "illustrationId": "hollow-body-hold"
+        "illustrationId": "hollow-body-hold",
+        "names": {
+          "ja": "ホロウボディホールド",
+          "en": "Hollow body hold",
+          "de": "Hollow Body Hold",
+          "fr": "Hollow body hold",
+          "es": "Hollow body hold",
+          "pt": "Hollow body hold",
+          "it": "Hollow body hold",
+          "ru": "Удержание «лодочка» на спине",
+          "ko": "할로우 보디 홀드",
+          "zh-Hans": "空心体支撑",
+          "zh-Hant": "空心支撐",
+          "ar": "ثبات الجسم المجوف",
+          "hi": "हॉलो बॉडी होल्ड",
+          "id": "Hollow body hold",
+          "th": "ฮอลโลว์บอดี้โฮลด์",
+          "vi": "Hollow body hold",
+          "my": "Hollow body hold",
+          "sw": "Hollow body hold"
+        }
       },
       {
         "id": "cat-fri-m2-s2-r2-solo",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fri-m2-s3-r2-solo",
@@ -99,7 +259,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "肘とつま先で体を一直線に支え、腰が反らないよう体幹を締め続ける",
-        "illustrationId": "plank-forearm"
+        "illustrationId": "plank-forearm",
+        "names": {
+          "ja": "プランクキープ",
+          "en": "Plank hold",
+          "de": "Plank halten",
+          "fr": "Planche tenue",
+          "es": "Mantener plancha",
+          "pt": "Manter prancha",
+          "it": "Tenuta in plank",
+          "ru": "Удержание планки",
+          "ko": "플랭크 버티기",
+          "zh-Hans": "平板支撑保持",
+          "zh-Hant": "平板支撐維持",
+          "ar": "ثبات البلانك",
+          "hi": "प्लैंक होल्ड",
+          "id": "Tahan plank",
+          "th": "แพลงก์ค้าง",
+          "vi": "Giữ plank",
+          "my": "Plank ထိန်းထား",
+          "sw": "Shikilia plank"
+        }
       },
       {
         "id": "cat-fri-m2-s4-r2-solo",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fri-m2-s5-r2-solo",
@@ -118,7 +318,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "座って上体を少し後傾させ、体幹をひねって左右に手を振る",
-        "illustrationId": "russian-twist-seated"
+        "illustrationId": "russian-twist-seated",
+        "names": {
+          "ja": "ロシアンツイスト",
+          "en": "Russian twists",
+          "de": "Russian Twist",
+          "fr": "Russian twist",
+          "es": "Giro ruso",
+          "pt": "Giro russo",
+          "it": "Russian twist",
+          "ru": "Русский твист",
+          "ko": "러시안 트위스트",
+          "zh-Hans": "俄罗斯转体",
+          "zh-Hant": "俄羅斯轉體",
+          "ar": "الالتواء الروسي",
+          "hi": "रशियन ट्विस्ट",
+          "id": "Russian twist",
+          "th": "รัสเซียนทวิสต์",
+          "vi": "Xoay người kiểu Nga",
+          "my": "Russian twist",
+          "sw": "Russian twist"
+        }
       },
       {
         "id": "cat-fri-m2-s6-r2-solo",
@@ -127,7 +347,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fri-m2-s1-r3-solo",
@@ -137,11 +377,55 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで肩と脚を浮かせ、腰を床に押し付けたまま体幹を固定する",
-        "illustrationId": "hollow-body-hold"
+        "illustrationId": "hollow-body-hold",
+        "names": {
+          "ja": "ホロウボディホールド",
+          "en": "Hollow body hold",
+          "de": "Hollow Body Hold",
+          "fr": "Hollow body hold",
+          "es": "Hollow body hold",
+          "pt": "Hollow body hold",
+          "it": "Hollow body hold",
+          "ru": "Удержание «лодочка» на спине",
+          "ko": "할로우 보디 홀드",
+          "zh-Hans": "空心体支撑",
+          "zh-Hant": "空心支撐",
+          "ar": "ثبات الجسم المجوف",
+          "hi": "हॉलो बॉडी होल्ड",
+          "id": "Hollow body hold",
+          "th": "ฮอลโลว์บอดี้โฮลด์",
+          "vi": "Hollow body hold",
+          "my": "Hollow body hold",
+          "sw": "Hollow body hold"
+        }
       }
     ],
     "description": "準備1分: ホロウボディの姿勢(腰を床に押し付ける感覚)を確認する。ホロウボディホールド→プランクキープ→ロシアンツイストを30秒+休憩30秒で2周、仕上げにホロウボディホールドをもう1本追加。クールダウン1分: 体幹の力を抜いて呼吸を整える。",
     "estimatedKcalMin": 46,
-    "estimatedKcalMax": 72
+    "estimatedKcalMax": 72,
+    "names": {
+      "ja": "金曜メイン②: 体幹保持",
+      "en": "Fri Main 2: Core Hold",
+      "de": "Fr – Hauptteil 2: Rumpf halten",
+      "fr": "Ven. – Principal 2 : gainage statique",
+      "es": "Vie. – Principal 2: core isométrico",
+      "pt": "Sex. – Principal 2: core isométrico",
+      "it": "Venerdì, parte principale 2: tenuta del core",
+      "ru": "Пятница, основная часть 2: удержание кора",
+      "ko": "금요일 메인 2: 코어 버티기",
+      "zh-Hans": "周五主训练2：核心保持",
+      "zh-Hant": "週五主訓練②：核心維持",
+      "ar": "تمرين الجمعة الرئيسي 2: ثبات الجذع",
+      "hi": "शुक्रवार मेन 2: कोर होल्ड",
+      "id": "Latihan Utama Jumat 2: Tahan Core",
+      "th": "ช่วงหลัก 2 วันศุกร์: เกร็งค้างแกนกลางลำตัว",
+      "vi": "Phần chính 2 thứ Sáu: Giữ cơ lõi",
+      "my": "သောကြာ အဓိက 2: ကိုယ် အလယ်ပိုင်း ထိန်းထား",
+      "sw": "Sehemu Kuu 2 Ijumaa: Kushikilia Kiini"
+    },
+    "descriptions": {
+      "ja": "準備1分: ホロウボディの姿勢(腰を床に押し付ける感覚)を確認する。ホロウボディホールド→プランクキープ→ロシアンツイストを30秒+休憩30秒で2周、仕上げにホロウボディホールドをもう1本追加。クールダウン1分: 体幹の力を抜いて呼吸を整える。",
+      "en": "Prep (1 min): check your hollow body position (feel your lower back press into the floor). Hollow body hold → plank hold → Russian twists, 30s + 30s rest, 2 rounds, then finish with one extra set of hollow body hold. Cooldown (1 min): relax your core and settle your breathing."
+    }
   }
 }

@@ -23,7 +23,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "軽いテンポで浅めのスクワットを繰り返し、下半身の血流を上げる",
-        "illustrationId": "squat-bodyweight"
+        "illustrationId": "squat-bodyweight",
+        "names": {
+          "ja": "自重スクワット（軽いテンポで動的に）",
+          "en": "Bodyweight squats (dynamic, light tempo)",
+          "de": "Kniebeugen ohne Gewicht (dynamisch, lockeres Tempo)",
+          "fr": "Squats au poids du corps (dynamiques, rythme léger)",
+          "es": "Sentadillas con peso corporal (dinámicas, ritmo ligero)",
+          "pt": "Agachamentos com peso do corpo (dinâmicos, ritmo leve)",
+          "it": "Squat a corpo libero (dinamico, ritmo leggero)",
+          "ru": "Приседания с весом тела (динамично, в лёгком темпе)",
+          "ko": "맨몸 스쿼트 (가벼운 템포로 동적으로)",
+          "zh-Hans": "自重深蹲（轻快动态）",
+          "zh-Hant": "徒手深蹲（輕快節奏、動態）",
+          "ar": "قرفصاء بوزن الجسم (ديناميكي بإيقاع خفيف)",
+          "hi": "बॉडीवेट स्क्वैट (हल्की गति से डायनेमिक)",
+          "id": "Squat beban tubuh (dinamis, tempo ringan)",
+          "th": "สควอทน้ำหนักตัว (เคลื่อนไหวจังหวะเบา)",
+          "vi": "Squat trọng lượng cơ thể (động, nhịp nhẹ)",
+          "my": "ကိုယ်အလေးချိန် ထိုင်ထ (ပေါ့ပေါ့ နှုန်းဖြင့် တက်ကြွ)",
+          "sw": "Squat za uzito wa mwili (kwa mwendo mwepesi)"
+        }
       },
       {
         "id": "cat-sunam-m0-s2-solo",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "軽く体を揺すりながら次の動きに備える"
+        "description": "軽く体を揺すりながら次の動きに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunam-m0-s3-solo",
@@ -42,7 +82,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "その場で前後に交互に踏み込み、太もも・お尻を温める",
-        "illustrationId": "lunge-forward"
+        "illustrationId": "lunge-forward",
+        "names": {
+          "ja": "ウォーキングランジ（その場で交互に踏み込む）",
+          "en": "Walking lunges (in place, alternating steps)",
+          "de": "Walking Lunges (auf der Stelle, abwechselnd)",
+          "fr": "Fentes marchées (sur place, alternées)",
+          "es": "Zancadas caminando (en el sitio, alternas)",
+          "pt": "Afundos caminhando (no lugar, alternados)",
+          "it": "Affondi camminati (sul posto, alternati)",
+          "ru": "Шагающие выпады (на месте, поочерёдно)",
+          "ko": "워킹 런지 (제자리에서 번갈아 내딛기)",
+          "zh-Hans": "行进弓步（原地交替迈步）",
+          "zh-Hant": "行走弓步（原地左右交替跨步）",
+          "ar": "اندفاع المشي (في المكان بالتناوب)",
+          "hi": "वॉकिंग लंज (जगह पर बारी-बारी से कदम बढ़ाओ)",
+          "id": "Walking lunge (di tempat, bergantian)",
+          "th": "วอล์กกิ้งลันจ์ (ก้าวสลับอยู่กับที่)",
+          "vi": "Lunge bước (đổi chân tại chỗ)",
+          "my": "လမ်းလျှောက် ခြေလှမ်းကျယ် (နေရာတွင် တစ်လှည့်စီ လှမ်း)",
+          "sw": "Lunge za kutembea (kupokezana mahali)"
+        }
       },
       {
         "id": "cat-sunam-m0-s4-solo",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "軽く体を揺すりながら次の動きに備える"
+        "description": "軽く体を揺すりながら次の動きに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunam-m0-s5-solo",
@@ -61,7 +141,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "プランク姿勢のまま肩甲骨を寄せて開くを繰り返し、体幹と肩の連動を高める",
-        "illustrationId": "push-up-prone"
+        "illustrationId": "push-up-prone",
+        "names": {
+          "ja": "肩甲骨プッシュアップ（プランク姿勢で肩甲骨を出し入れ）",
+          "en": "Scapular push-ups (plank position, squeeze and spread the shoulder blades)",
+          "de": "Scapula-Liegestütze (Schulterblätter in der Plank bewegen)",
+          "fr": "Pompes scapulaires (mobilisez les omoplates en planche)",
+          "es": "Flexiones escapulares (mueve los omóplatos en plancha)",
+          "pt": "Flexões escapulares (mova as escápulas em prancha)",
+          "it": "Flessioni scapolari (muovi le scapole in plank)",
+          "ru": "Лопаточные отжимания (движение лопатками в планке)",
+          "ko": "견갑골 푸시업 (플랭크 자세로 견갑골 움직이기)",
+          "zh-Hans": "肩胛骨俯卧撑（平板姿势下活动肩胛骨）",
+          "zh-Hant": "肩胛骨俯臥撐（平板姿勢下肩胛骨前推後收）",
+          "ar": "ضغط لوحي الكتف (ادفع اللوحين وضمهما في وضعية البلانك)",
+          "hi": "स्कैपुला पुश-अप (प्लैंक में कंधे की हड्डियाँ फैलाओ और मिलाओ)",
+          "id": "Push-up skapula (dorong dan rapatkan tulang belikat dalam posisi plank)",
+          "th": "วิดพื้นสะบัก (ท่าแพลงก์ บีบและกางสะบัก)",
+          "vi": "Chống đẩy xương bả vai (tư thế plank, ép và mở bả vai)",
+          "my": "ပခုံးရိုး ဒိုက်ထိုး (Plank ပုံစံဖြင့် ပခုံးရိုး စုလိုက် ခွာလိုက်)",
+          "sw": "Push-up za mifupa ya mabega (mkao wa plank, bana na achia)"
+        }
       },
       {
         "id": "cat-sunam-m0-s6-solo",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "軽く体を揺すりながら次の動きに備える"
+        "description": "軽く体を揺すりながら次の動きに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunam-m0-s7-solo",
@@ -80,7 +200,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "腕を大きく円を描くように回し、肩甲骨まわりをほぐす",
-        "illustrationId": "arm-circles-standing"
+        "illustrationId": "arm-circles-standing",
+        "names": {
+          "ja": "アームサークル（腕を大きく回す）",
+          "en": "Arm circles (big swings)",
+          "de": "Armkreisen (große Kreise)",
+          "fr": "Cercles de bras (grands cercles)",
+          "es": "Círculos con los brazos (amplios)",
+          "pt": "Círculos com os braços (amplos)",
+          "it": "Cerchi con le braccia (ampi)",
+          "ru": "Вращение руками (широкие круги)",
+          "ko": "암 서클 (팔을 크게 돌리기)",
+          "zh-Hans": "手臂绕环（大幅转动）",
+          "zh-Hant": "手臂繞環（大幅轉動手臂）",
+          "ar": "تدوير الذراعين (بدوائر واسعة)",
+          "hi": "बाँहें घुमाना (बड़े घेरे में)",
+          "id": "Putar lengan (lingkaran besar)",
+          "th": "หมุนแขน (วงกว้าง)",
+          "vi": "Xoay tay (vòng rộng)",
+          "my": "လက် လှည့် (ကျယ်ကျယ်)",
+          "sw": "Kuzungusha mikono (kwa upana)"
+        }
       },
       {
         "id": "cat-sunam-m0-s8-solo",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "軽く体を揺すりながら次の動きに備える"
+        "description": "軽く体を揺すりながら次の動きに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunam-m0-s9-solo",
@@ -99,7 +259,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "腿を高く上げながら軽いテンポでその場足踏みする。体幹を軽く締めて安定させる",
-        "illustrationId": "high-knees-run"
+        "illustrationId": "high-knees-run",
+        "names": {
+          "ja": "ハイニー（軽いテンポで）",
+          "en": "High knees (light tempo)",
+          "de": "Kniehebelauf (lockeres Tempo)",
+          "fr": "Montées de genoux rapides (rythme léger)",
+          "es": "Rodillas altas (ritmo ligero)",
+          "pt": "Joelhos altos (ritmo leve)",
+          "it": "Ginocchia alte (ritmo leggero)",
+          "ru": "Бег с высоким подъёмом колен (в лёгком темпе)",
+          "ko": "하이니 (가벼운 템포로)",
+          "zh-Hans": "高抬腿跑（轻快节奏）",
+          "zh-Hant": "高抬腿跑（輕快節奏）",
+          "ar": "الجري برفع الركبتين (بإيقاع خفيف)",
+          "hi": "हाई नीज़ (हल्की गति से)",
+          "id": "High knees (tempo ringan)",
+          "th": "วิ่งยกเข่าสูง (จังหวะเบา)",
+          "vi": "Chạy nâng cao gối (nhịp nhẹ)",
+          "my": "ဒူးမြှောက် ပြေး (ပေါ့ပေါ့ နှုန်းဖြင့်)",
+          "sw": "Kukimbia magoti juu (mwendo mwepesi)"
+        }
       },
       {
         "id": "cat-sunam-m0-s10-solo",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "軽く体を揺すりながら次の動きに備える"
+        "description": "軽く体を揺すりながら次の動きに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunam-m0-s11-solo",
@@ -118,11 +318,55 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "骨盤を大きく回し、股関節まわりをほぐす",
-        "illustrationId": "hip-circle-standing"
+        "illustrationId": "hip-circle-standing",
+        "names": {
+          "ja": "ヒップサークル（腰を回す）",
+          "en": "Hip circles (rotate the hips)",
+          "de": "Hüftkreisen (Hüfte kreisen lassen)",
+          "fr": "Cercles de hanches (tournez le bassin)",
+          "es": "Círculos de cadera (gira la cadera)",
+          "pt": "Círculos de quadril (gire o quadril)",
+          "it": "Cerchi con le anche (ruota il bacino)",
+          "ru": "Вращение тазом (круги бёдрами)",
+          "ko": "힙 서클 (허리 돌리기)",
+          "zh-Hans": "髋部绕环（转动腰胯）",
+          "zh-Hant": "髖部繞環（轉動腰部）",
+          "ar": "دوائر الورك (أدر خصرك)",
+          "hi": "हिप सर्कल (कमर घुमाओ)",
+          "id": "Putaran pinggul (putar pinggang)",
+          "th": "หมุนสะโพก (หมุนเอว)",
+          "vi": "Xoay hông (xoay eo)",
+          "my": "တင်ပါး လှည့် (ခါး လှည့်)",
+          "sw": "Kuzungusha nyonga (zungusha kiuno)"
+        }
       }
     ],
     "description": "スクワット・ランジなど全身を軽く動かして温める動的ウォームアップ。",
     "estimatedKcalMin": 12,
-    "estimatedKcalMax": 24
+    "estimatedKcalMax": 24,
+    "names": {
+      "ja": "日曜午前ウォームアップ: 全身ダイナミックモビリティ",
+      "en": "Sun AM Warm-up: Full-Body Dynamic Mobility",
+      "de": "So Vormittag – Aufwärmen: Dynamische Ganzkörper-Mobilität",
+      "fr": "Dim. matin – Échauffement : mobilité dynamique du corps entier",
+      "es": "Dom. mañana – Calentamiento: movilidad dinámica de cuerpo completo",
+      "pt": "Dom. manhã – Aquecimento: mobilidade dinâmica de corpo inteiro",
+      "it": "Domenica mattina, riscaldamento: mobilità dinamica corpo intero",
+      "ru": "Воскресенье утром, разминка: динамическая мобильность всего тела",
+      "ko": "일요일 오전 워밍업: 전신 다이내믹 모빌리티",
+      "zh-Hans": "周日上午热身：全身动态活动",
+      "zh-Hant": "週日上午熱身：全身動態活動度",
+      "ar": "إحماء صباح الأحد: حركة ديناميكية للجسم كاملاً",
+      "hi": "रविवार सुबह वार्म-अप: पूरे शरीर की डायनेमिक मोबिलिटी",
+      "id": "Pemanasan Minggu Pagi: Mobilitas Dinamis Seluruh Tubuh",
+      "th": "วอร์มอัพเช้าวันอาทิตย์: ขยับร่างกายทั้งตัว",
+      "vi": "Khởi động sáng Chủ nhật: Vận động linh hoạt toàn thân",
+      "my": "တနင်္ဂနွေ နံနက် အပူပေး: တစ်ကိုယ်လုံး တက်ကြွ လှုပ်ရှားမှု",
+      "sw": "Kuamsha Mwili Jumapili Asubuhi: Uhamaji wa Mwili Mzima"
+    },
+    "descriptions": {
+      "ja": "スクワット・ランジなど全身を軽く動かして温める動的ウォームアップ。",
+      "en": "Dynamic warm-up that gently moves and warms the whole body with squats, lunges and more."
+    }
   }
 }

@@ -24,6 +24,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fatburn-walk-interv
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | 準備 | 1 分 |
@@ -31,7 +33,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fatburn-walk-interv
 | クールダウン | 3 分 |
 | 合計 | 35 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -47,6 +53,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fatburn-walk-interv
 | 10 | アクション | 早歩き | 3 分 | 息が弾む程度。脂肪燃焼ゾーン\(Z2\)を目安に |
 | 11 | 休憩 | ゆっくり歩く | 2 分 | ペースを落として呼吸を整える |
 | 12 | アクション | 早歩き | 3 分 | 息が弾む程度。脂肪燃焼ゾーン\(Z2\)を目安に |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

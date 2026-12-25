@@ -23,7 +23,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "うつ伏せで手足を同時に持ち上げ、背中全体を収縮させる。反動は使わない",
-        "illustrationId": "superman-prone"
+        "illustrationId": "superman-prone",
+        "names": {
+          "ja": "スーパーマン",
+          "en": "Superman",
+          "de": "Superman",
+          "fr": "Superman",
+          "es": "Superman",
+          "pt": "Superman",
+          "it": "Superman",
+          "ru": "Супермен",
+          "ko": "슈퍼맨",
+          "zh-Hans": "超人式",
+          "zh-Hant": "超人式",
+          "ar": "سوبرمان",
+          "hi": "सुपरमैन",
+          "id": "Superman",
+          "th": "ซูเปอร์แมน",
+          "vi": "Superman",
+          "my": "Superman",
+          "sw": "Superman"
+        }
       },
       {
         "id": "cat-wed-m1-s2-solo",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-wed-m1-s3-solo",
@@ -42,7 +82,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "うつ伏せで腕を体側から頭上へ弧を描くように動かし、背中と肩甲骨まわりを鍛える",
-        "illustrationId": "y-raise-prone"
+        "illustrationId": "y-raise-prone",
+        "names": {
+          "ja": "リバーススノーエンジェル",
+          "en": "Reverse snow angels",
+          "de": "Umgekehrter Schneeengel",
+          "fr": "Ange de neige inversé",
+          "es": "Ángel de nieve inverso",
+          "pt": "Anjo de neve invertido",
+          "it": "Angeli di neve inversi",
+          "ru": "Обратный снежный ангел",
+          "ko": "리버스 스노 엔젤",
+          "zh-Hans": "反向雪天使",
+          "zh-Hant": "反向雪天使",
+          "ar": "ملاك الثلج العكسي",
+          "hi": "रिवर्स स्नो एंजेल",
+          "id": "Reverse snow angel",
+          "th": "รีเวิร์สสโนว์แองเจิล",
+          "vi": "Thiên thần tuyết úp người",
+          "my": "Reverse snow angel",
+          "sw": "Reverse snow angel"
+        }
       },
       {
         "id": "cat-wed-m1-s4-solo",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-wed-m1-s5-solo",
@@ -61,7 +141,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "うつ伏せで上体を反らし、肩甲骨を寄せて背中上部を締める",
-        "illustrationId": "cobra-prone"
+        "illustrationId": "cobra-prone",
+        "names": {
+          "ja": "プローンコブラ",
+          "en": "Prone cobra",
+          "de": "Kobra in Bauchlage",
+          "fr": "Cobra à plat ventre",
+          "es": "Cobra boca abajo",
+          "pt": "Cobra de bruços",
+          "it": "Cobra prono",
+          "ru": "Кобра лёжа на животе",
+          "ko": "프론 코브라",
+          "zh-Hans": "俯卧眼镜蛇式",
+          "zh-Hant": "俯臥眼鏡蛇式",
+          "ar": "كوبرا الانبطاح",
+          "hi": "प्रोन कोबरा",
+          "id": "Prone cobra",
+          "th": "ท่างูเห่านอนคว่ำ",
+          "vi": "Rắn hổ mang nằm sấp",
+          "my": "မှောက်လျက် မြွေဟောက်",
+          "sw": "Kobra ya kulala kifudifudi"
+        }
       },
       {
         "id": "cat-wed-m1-s6-solo",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-wed-m1-s7-solo",
@@ -80,7 +200,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "うつ伏せで腕をYの字に上げ、僧帽筋下部を意識して肩甲骨を寄せる",
-        "illustrationId": "y-raise-prone"
+        "illustrationId": "y-raise-prone",
+        "names": {
+          "ja": "Yレイズ",
+          "en": "Y raises",
+          "de": "Y-Heben",
+          "fr": "Élévations en Y",
+          "es": "Elevaciones en Y",
+          "pt": "Elevações em Y",
+          "it": "Sollevamenti a Y",
+          "ru": "Y-подъёмы",
+          "ko": "Y 레이즈",
+          "zh-Hans": "Y字上举",
+          "zh-Hant": "Y字上舉",
+          "ar": "رفع الذراعين على شكل Y",
+          "hi": "Y रेज़",
+          "id": "Y raise",
+          "th": "ยกแขนรูปตัว Y",
+          "vi": "Nâng tay chữ Y",
+          "my": "Y ပုံ လက်မြှောက်",
+          "sw": "Kuinua mikono umbo la Y"
+        }
       },
       {
         "id": "cat-wed-m1-s8-solo",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-wed-m1-s1-r2-solo",
@@ -99,7 +259,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "うつ伏せで手足を同時に持ち上げ、背中全体を収縮させる。反動は使わない",
-        "illustrationId": "superman-prone"
+        "illustrationId": "superman-prone",
+        "names": {
+          "ja": "スーパーマン",
+          "en": "Superman",
+          "de": "Superman",
+          "fr": "Superman",
+          "es": "Superman",
+          "pt": "Superman",
+          "it": "Superman",
+          "ru": "Супермен",
+          "ko": "슈퍼맨",
+          "zh-Hans": "超人式",
+          "zh-Hant": "超人式",
+          "ar": "سوبرمان",
+          "hi": "सुपरमैन",
+          "id": "Superman",
+          "th": "ซูเปอร์แมน",
+          "vi": "Superman",
+          "my": "Superman",
+          "sw": "Superman"
+        }
       },
       {
         "id": "cat-wed-m1-s2-r2-solo",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-wed-m1-s3-r2-solo",
@@ -118,7 +318,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "うつ伏せで腕を体側から頭上へ弧を描くように動かし、背中と肩甲骨まわりを鍛える",
-        "illustrationId": "y-raise-prone"
+        "illustrationId": "y-raise-prone",
+        "names": {
+          "ja": "リバーススノーエンジェル",
+          "en": "Reverse snow angels",
+          "de": "Umgekehrter Schneeengel",
+          "fr": "Ange de neige inversé",
+          "es": "Ángel de nieve inverso",
+          "pt": "Anjo de neve invertido",
+          "it": "Angeli di neve inversi",
+          "ru": "Обратный снежный ангел",
+          "ko": "리버스 스노 엔젤",
+          "zh-Hans": "反向雪天使",
+          "zh-Hant": "反向雪天使",
+          "ar": "ملاك الثلج العكسي",
+          "hi": "रिवर्स स्नो एंजेल",
+          "id": "Reverse snow angel",
+          "th": "รีเวิร์สสโนว์แองเจิล",
+          "vi": "Thiên thần tuyết úp người",
+          "my": "Reverse snow angel",
+          "sw": "Reverse snow angel"
+        }
       },
       {
         "id": "cat-wed-m1-s4-r2-solo",
@@ -127,7 +347,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-wed-m1-s5-r2-solo",
@@ -137,7 +377,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "うつ伏せで上体を反らし、肩甲骨を寄せて背中上部を締める",
-        "illustrationId": "cobra-prone"
+        "illustrationId": "cobra-prone",
+        "names": {
+          "ja": "プローンコブラ",
+          "en": "Prone cobra",
+          "de": "Kobra in Bauchlage",
+          "fr": "Cobra à plat ventre",
+          "es": "Cobra boca abajo",
+          "pt": "Cobra de bruços",
+          "it": "Cobra prono",
+          "ru": "Кобра лёжа на животе",
+          "ko": "프론 코브라",
+          "zh-Hans": "俯卧眼镜蛇式",
+          "zh-Hant": "俯臥眼鏡蛇式",
+          "ar": "كوبرا الانبطاح",
+          "hi": "प्रोन कोबरा",
+          "id": "Prone cobra",
+          "th": "ท่างูเห่านอนคว่ำ",
+          "vi": "Rắn hổ mang nằm sấp",
+          "my": "မှောက်လျက် မြွေဟောက်",
+          "sw": "Kobra ya kulala kifudifudi"
+        }
       },
       {
         "id": "cat-wed-m1-s6-r2-solo",
@@ -146,7 +406,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-wed-m1-s7-r2-solo",
@@ -156,11 +436,55 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "うつ伏せで腕をYの字に上げ、僧帽筋下部を意識して肩甲骨を寄せる",
-        "illustrationId": "y-raise-prone"
+        "illustrationId": "y-raise-prone",
+        "names": {
+          "ja": "Yレイズ",
+          "en": "Y raises",
+          "de": "Y-Heben",
+          "fr": "Élévations en Y",
+          "es": "Elevaciones en Y",
+          "pt": "Elevações em Y",
+          "it": "Sollevamenti a Y",
+          "ru": "Y-подъёмы",
+          "ko": "Y 레이즈",
+          "zh-Hans": "Y字上举",
+          "zh-Hant": "Y字上舉",
+          "ar": "رفع الذراعين على شكل Y",
+          "hi": "Y रेज़",
+          "id": "Y raise",
+          "th": "ยกแขนรูปตัว Y",
+          "vi": "Nâng tay chữ Y",
+          "my": "Y ပုံ လက်မြှောက်",
+          "sw": "Kuinua mikono umbo la Y"
+        }
       }
     ],
     "description": "準備1分: うつ伏せで肩甲骨を寄せる感覚を確認する。スーパーマン→リバーススノーエンジェル→プローンコブラ→Yレイズを40秒+休憩20秒で2周。クールダウン1分: 背中の力を抜いて息を整え、メイン②へ。",
     "estimatedKcalMin": 50,
-    "estimatedKcalMax": 80
+    "estimatedKcalMax": 80,
+    "names": {
+      "ja": "水曜メイン①: 背面強化",
+      "en": "Wed Main 1: Back Strengthening",
+      "de": "Mi – Hauptteil 1: Rückenkräftigung",
+      "fr": "Mer. – Principal 1 : renforcement du dos",
+      "es": "Mié. – Principal 1: fortalecimiento de espalda",
+      "pt": "Qua. – Principal 1: fortalecimento das costas",
+      "it": "Mercoledì, parte principale 1: rinforzo della schiena",
+      "ru": "Среда, основная часть 1: укрепление спины",
+      "ko": "수요일 메인 1: 등 강화",
+      "zh-Hans": "周三主训练1：背部强化",
+      "zh-Hant": "週三主訓練①：背面強化",
+      "ar": "تمرين الأربعاء الرئيسي 1: تقوية الظهر",
+      "hi": "बुधवार मेन 1: पीठ की मज़बूती",
+      "id": "Latihan Utama Rabu 1: Penguatan Punggung",
+      "th": "ช่วงหลัก 1 วันพุธ: เสริมกล้ามเนื้อด้านหลัง",
+      "vi": "Phần chính 1 thứ Tư: Tăng cường mặt sau cơ thể",
+      "my": "ဗုဒ္ဓဟူး အဓိက 1: ကိုယ်နောက်ပိုင်း အားဖြည့်",
+      "sw": "Sehemu Kuu 1 Jumatano: Kuimarisha Upande wa Nyuma"
+    },
+    "descriptions": {
+      "ja": "準備1分: うつ伏せで肩甲骨を寄せる感覚を確認する。スーパーマン→リバーススノーエンジェル→プローンコブラ→Yレイズを40秒+休憩20秒で2周。クールダウン1分: 背中の力を抜いて息を整え、メイン②へ。",
+      "en": "Prep (1 min): lie face down and feel your shoulder blades draw together. Superman → reverse snow angels → prone cobra → Y raises, 40s + 20s rest, 2 rounds. Cooldown (1 min): relax your back and catch your breath before Main 2."
+    }
   }
 }

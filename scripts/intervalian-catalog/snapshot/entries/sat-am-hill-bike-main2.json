@@ -23,7 +23,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "座ったまま重いギアを踏み、お尻と太もも裏を意識してじっくり負荷をかける",
-        "illustrationId": "cycling-riding"
+        "illustrationId": "cycling-riding",
+        "names": {
+          "ja": "高負荷シッティング",
+          "en": "High-resistance seated pedaling",
+          "de": "Hoher Widerstand im Sitzen",
+          "fr": "Assis, forte résistance",
+          "es": "Sentado, alta resistencia",
+          "pt": "Sentado, alta resistência",
+          "it": "Pedalata da seduti ad alta resistenza",
+          "ru": "Езда сидя с высокой нагрузкой",
+          "ko": "고부하 시팅",
+          "zh-Hans": "高阻力坐姿骑行",
+          "zh-Hant": "高阻力坐姿騎乘",
+          "ar": "تبديل جالساً بمقاومة عالية",
+          "hi": "हाई-रेज़िस्टेंस सीटेड राइड",
+          "id": "Kayuh duduk beban tinggi",
+          "th": "นั่งปั่นแรงต้านสูง",
+          "vi": "Ngồi đạp kháng lực cao",
+          "my": "ခုခံအားမြင့် ထိုင်နင်း",
+          "sw": "Kukanyaga ukikaa kwa mzigo mkubwa"
+        }
       },
       {
         "id": "cat-satam-m2-s2-solo",
@@ -32,11 +52,55 @@
         "name": "軽く回す",
         "durationSeconds": 30,
         "type": 2,
-        "description": "軽いギアでゆっくり回し、脚の張りを抜く"
+        "description": "軽いギアでゆっくり回し、脚の張りを抜く",
+        "names": {
+          "ja": "軽く回す",
+          "en": "Easy spin",
+          "de": "Locker kurbeln",
+          "fr": "Tournez les jambes en souplesse",
+          "es": "Pedalea suave",
+          "pt": "Pedale leve",
+          "it": "Pedala leggero",
+          "ru": "Крутите легко",
+          "ko": "가볍게 돌리기",
+          "zh-Hans": "轻松踩踏",
+          "zh-Hant": "輕鬆踩踏",
+          "ar": "تبديل خفيف",
+          "hi": "हल्की पेडलिंग",
+          "id": "Kayuh ringan",
+          "th": "ปั่นเบาๆ",
+          "vi": "Đạp nhẹ",
+          "my": "ပေါ့ပေါ့ နင်း",
+          "sw": "Kanyaga kwa wepesi"
+        }
       }
     ],
     "description": "準備1分: サドルに座り直し、ギアを重めに入れ替える。30秒高負荷シッティング+30秒軽く回すを7本。クールダウン1分: 脚の力を抜いて流し、仕上げのクールダウンへ。",
     "estimatedKcalMin": 60,
-    "estimatedKcalMax": 80
+    "estimatedKcalMax": 80,
+    "names": {
+      "ja": "土曜午前メイン②: 高負荷シッティング",
+      "en": "Sat AM Main 2: High-Resistance Seated",
+      "de": "Sa Vormittag – Hauptteil 2: Hoher Widerstand im Sitzen",
+      "fr": "Sam. matin – Principal 2 : assis, forte résistance",
+      "es": "Sáb. mañana – Principal 2: sentado, alta resistencia",
+      "pt": "Sáb. manhã – Principal 2: sentado, alta resistência",
+      "it": "Sabato mattina, parte principale 2: pedalata da seduti ad alta resistenza",
+      "ru": "Суббота утром, основная часть 2: езда сидя с высокой нагрузкой",
+      "ko": "토요일 오전 메인 2: 고부하 시팅",
+      "zh-Hans": "周六上午主训练2：高阻力坐姿骑行",
+      "zh-Hant": "週六上午主訓練②：高阻力坐姿騎乘",
+      "ar": "تمرين صباح السبت الرئيسي 2: تبديل جالساً بمقاومة عالية",
+      "hi": "शनिवार सुबह मेन 2: हाई-रेज़िस्टेंस सीटेड राइड",
+      "id": "Latihan Utama Sabtu Pagi 2: Kayuh Duduk Beban Tinggi",
+      "th": "ช่วงหลัก 2 เช้าวันเสาร์: นั่งปั่นแรงต้านสูง",
+      "vi": "Phần chính 2 sáng thứ Bảy: Ngồi đạp kháng lực cao",
+      "my": "စနေ နံနက် အဓိက 2: ခုခံအားမြင့် ထိုင်နင်း",
+      "sw": "Sehemu Kuu 2 Jumamosi Asubuhi: Kukanyaga Ukikaa kwa Mzigo Mkubwa"
+    },
+    "descriptions": {
+      "ja": "準備1分: サドルに座り直し、ギアを重めに入れ替える。30秒高負荷シッティング+30秒軽く回すを7本。クールダウン1分: 脚の力を抜いて流し、仕上げのクールダウンへ。",
+      "en": "Prep (1 min): sit back down on the saddle and shift to a heavier gear. 7 reps of 30s high-resistance seated pedaling + 30s easy spin. Cooldown (1 min): relax your legs and spin easy before the final cooldown."
+    }
   }
 }

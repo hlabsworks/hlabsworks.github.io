@@ -37,12 +37,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-morning-ful
 
 深呼吸30秒→6種目\(各40秒\+休憩10秒\)→深呼吸30秒\(合計6分\)。起き抜けは体が硬いので、ゆっくり小さな動きから始めてください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 6 分 |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -61,18 +67,26 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-morning-ful
 | 13 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
 | 14 | 休憩 | 終わりの深呼吸 | 30 秒 | ゆっくり呼吸して、体の感覚を確かめる |
 
+</div>
+
 ### 3. HIIT脂肪燃焼 20分
 
 このメニューだけのページ: [HIIT脂肪燃焼 20分](/apps/intervalian/menus/hiit-20min/)
 
 ウォームアップ1分→6種目\(各40秒\+休憩20秒\)を3周→クールダウン1分\(合計20分\)。ジャンプが難しければ跳ばずに行ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 20 分 |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -115,18 +129,26 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-morning-ful
 | 37 | 休憩 | 休憩 | 20 秒 | 呼吸を整える |
 | 38 | 休憩 | クールダウン | 1 分 | 歩いて呼吸を整え、軽く体を伸ばす |
 
+</div>
+
 ### 5. 肩こり・首ストレッチ 8分
 
 このメニューだけのページ: [肩こり・首ストレッチ 8分](/apps/intervalian/menus/neck-shoulder-stretch/)
 
 深呼吸40秒→8種目\(各40秒\+休憩10秒\)→深呼吸40秒\(合計8分\)。反動をつけず、痛みのない範囲でゆっくり行ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 8 分 |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -148,6 +170,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-morning-ful
 | 16 | アクション | 深呼吸 | 40 秒 | 鼻から吸って、口からゆっくり吐く |
 | 17 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
 | 18 | 休憩 | 終わりの深呼吸 | 40 秒 | 肩の力を抜いて、ゆっくり呼吸する |
+
+</div>
 
 ## Intervalian でこのルーティンを使う
 
@@ -172,9 +196,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 - [正月リセットHIIT 15分](/apps/intervalian/menus/newyear-reset-hiit-15/)（15 分）
 - [タバタ式ベーシック](/apps/intervalian/menus/tabata-basic/)（4 分 10 秒）
-- [EMOM 10分](/apps/intervalian/menus/emom-10/)（10 分）
-- [全身宅トレ 30分](/apps/intervalian/menus/fullbody-30/)（30 分）
-- [脂肪燃焼タバタ 2ラウンド\(12分\)](/apps/intervalian/menus/fatburn-tabata-2r/)（11 分 40 秒）
+- [タバタ式バーピー 4分](/apps/intervalian/menus/tabata-burpee-4/)（4 分 10 秒）
+- [飛ばないHIIT 10分\(マンション向け\)](/apps/intervalian/menus/no-jump-hiit-10/)（10 分）
+- [初心者HIIT 4分](/apps/intervalian/menus/beginner-hiit-4/)（4 分 10 秒）
 
 ### やり方ページ
 

@@ -26,6 +26,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-pomodoro-4.js
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | 準備 | 1 分 |
@@ -33,11 +35,17 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-pomodoro-4.js
 | セット間休憩 | 5 分（最後のセットのあとには入りません） |
 | 合計 | 116 分 |
 
+</div>
+
 ### ステップ（1 セット分）
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
 | 1 | アクション | 集中して取り組む | 25 分 | 1 つの課題だけ。通知は切り、席を立たない |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

@@ -23,7 +23,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで脚を天井に伸ばし、上体を丸めてつま先にタッチする",
-        "illustrationId": "crunch-supine"
+        "illustrationId": "crunch-supine",
+        "names": {
+          "ja": "トゥタッチクランチ",
+          "en": "Toe-touch crunches",
+          "de": "Crunch mit Zehenberührung",
+          "fr": "Crunch toucher d'orteils",
+          "es": "Crunch tocando los pies",
+          "pt": "Crunch tocando os pés",
+          "it": "Crunch con tocco delle punte",
+          "ru": "Скручивания с касанием носков",
+          "ko": "토 터치 크런치",
+          "zh-Hans": "触脚尖卷腹",
+          "zh-Hant": "觸腳尖捲腹",
+          "ar": "كرانش لمس أصابع القدم",
+          "hi": "टो टच क्रंच",
+          "id": "Toe touch crunch",
+          "th": "ครันช์แตะปลายเท้า",
+          "vi": "Crunch chạm mũi chân",
+          "my": "ခြေချောင်းထိ Crunch",
+          "sw": "Crunch za kugusa vidole vya miguu"
+        }
       },
       {
         "id": "cat-thu-m2-s2-solo",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-thu-m2-s3-solo",
@@ -42,7 +82,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで膝を胸に引き寄せ、骨盤を丸めて下腹部を収縮させる",
-        "illustrationId": "reverse-crunch-supine"
+        "illustrationId": "reverse-crunch-supine",
+        "names": {
+          "ja": "リバースクランチ",
+          "en": "Reverse crunches",
+          "de": "Reverse Crunch",
+          "fr": "Crunch inversé",
+          "es": "Crunch inverso",
+          "pt": "Crunch reverso",
+          "it": "Crunch inverso",
+          "ru": "Обратные скручивания",
+          "ko": "리버스 크런치",
+          "zh-Hans": "反向卷腹",
+          "zh-Hant": "反向捲腹",
+          "ar": "كرانش عكسي",
+          "hi": "रिवर्स क्रंच",
+          "id": "Reverse crunch",
+          "th": "รีเวิร์สครันช์",
+          "vi": "Crunch ngược",
+          "my": "ပြောင်းပြန် Crunch",
+          "sw": "Crunch za kinyume"
+        }
       },
       {
         "id": "cat-thu-m2-s4-solo",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-thu-m2-s5-solo",
@@ -61,7 +141,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで自転車を漕ぐように肘とひざを交互にタッチさせ、腹斜筋を意識する",
-        "illustrationId": "bicycle-crunch-supine"
+        "illustrationId": "bicycle-crunch-supine",
+        "names": {
+          "ja": "バイシクルクランチ",
+          "en": "Bicycle crunches",
+          "de": "Fahrrad-Crunch",
+          "fr": "Crunch vélo",
+          "es": "Crunch bicicleta",
+          "pt": "Crunch bicicleta",
+          "it": "Crunch bicicletta",
+          "ru": "Скручивания «велосипед»",
+          "ko": "바이시클 크런치",
+          "zh-Hans": "自行车卷腹",
+          "zh-Hant": "腳踏車捲腹",
+          "ar": "كرانش الدراجة",
+          "hi": "बाइसिकल क्रंच",
+          "id": "Bicycle crunch",
+          "th": "ครันช์จักรยาน",
+          "vi": "Crunch đạp xe",
+          "my": "စက်ဘီး Crunch",
+          "sw": "Crunch za baiskeli"
+        }
       },
       {
         "id": "cat-thu-m2-s6-solo",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-thu-m2-s1-r2-solo",
@@ -80,7 +200,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで脚を天井に伸ばし、上体を丸めてつま先にタッチする",
-        "illustrationId": "crunch-supine"
+        "illustrationId": "crunch-supine",
+        "names": {
+          "ja": "トゥタッチクランチ",
+          "en": "Toe-touch crunches",
+          "de": "Crunch mit Zehenberührung",
+          "fr": "Crunch toucher d'orteils",
+          "es": "Crunch tocando los pies",
+          "pt": "Crunch tocando os pés",
+          "it": "Crunch con tocco delle punte",
+          "ru": "Скручивания с касанием носков",
+          "ko": "토 터치 크런치",
+          "zh-Hans": "触脚尖卷腹",
+          "zh-Hant": "觸腳尖捲腹",
+          "ar": "كرانش لمس أصابع القدم",
+          "hi": "टो टच क्रंच",
+          "id": "Toe touch crunch",
+          "th": "ครันช์แตะปลายเท้า",
+          "vi": "Crunch chạm mũi chân",
+          "my": "ခြေချောင်းထိ Crunch",
+          "sw": "Crunch za kugusa vidole vya miguu"
+        }
       },
       {
         "id": "cat-thu-m2-s2-r2-solo",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-thu-m2-s3-r2-solo",
@@ -99,7 +259,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで膝を胸に引き寄せ、骨盤を丸めて下腹部を収縮させる",
-        "illustrationId": "reverse-crunch-supine"
+        "illustrationId": "reverse-crunch-supine",
+        "names": {
+          "ja": "リバースクランチ",
+          "en": "Reverse crunches",
+          "de": "Reverse Crunch",
+          "fr": "Crunch inversé",
+          "es": "Crunch inverso",
+          "pt": "Crunch reverso",
+          "it": "Crunch inverso",
+          "ru": "Обратные скручивания",
+          "ko": "리버스 크런치",
+          "zh-Hans": "反向卷腹",
+          "zh-Hant": "反向捲腹",
+          "ar": "كرانش عكسي",
+          "hi": "रिवर्स क्रंच",
+          "id": "Reverse crunch",
+          "th": "รีเวิร์สครันช์",
+          "vi": "Crunch ngược",
+          "my": "ပြောင်းပြန် Crunch",
+          "sw": "Crunch za kinyume"
+        }
       },
       {
         "id": "cat-thu-m2-s4-r2-solo",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-thu-m2-s5-r2-solo",
@@ -118,7 +318,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで自転車を漕ぐように肘とひざを交互にタッチさせ、腹斜筋を意識する",
-        "illustrationId": "bicycle-crunch-supine"
+        "illustrationId": "bicycle-crunch-supine",
+        "names": {
+          "ja": "バイシクルクランチ",
+          "en": "Bicycle crunches",
+          "de": "Fahrrad-Crunch",
+          "fr": "Crunch vélo",
+          "es": "Crunch bicicleta",
+          "pt": "Crunch bicicleta",
+          "it": "Crunch bicicletta",
+          "ru": "Скручивания «велосипед»",
+          "ko": "바이시클 크런치",
+          "zh-Hans": "自行车卷腹",
+          "zh-Hant": "腳踏車捲腹",
+          "ar": "كرانش الدراجة",
+          "hi": "बाइसिकल क्रंच",
+          "id": "Bicycle crunch",
+          "th": "ครันช์จักรยาน",
+          "vi": "Crunch đạp xe",
+          "my": "စက်ဘီး Crunch",
+          "sw": "Crunch za baiskeli"
+        }
       },
       {
         "id": "cat-thu-m2-s6-r2-solo",
@@ -127,7 +347,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-thu-m2-s1-r3-solo",
@@ -137,11 +377,55 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで脚を天井に伸ばし、上体を丸めてつま先にタッチする",
-        "illustrationId": "crunch-supine"
+        "illustrationId": "crunch-supine",
+        "names": {
+          "ja": "トゥタッチクランチ",
+          "en": "Toe-touch crunches",
+          "de": "Crunch mit Zehenberührung",
+          "fr": "Crunch toucher d'orteils",
+          "es": "Crunch tocando los pies",
+          "pt": "Crunch tocando os pés",
+          "it": "Crunch con tocco delle punte",
+          "ru": "Скручивания с касанием носков",
+          "ko": "토 터치 크런치",
+          "zh-Hans": "触脚尖卷腹",
+          "zh-Hant": "觸腳尖捲腹",
+          "ar": "كرانش لمس أصابع القدم",
+          "hi": "टो टच क्रंच",
+          "id": "Toe touch crunch",
+          "th": "ครันช์แตะปลายเท้า",
+          "vi": "Crunch chạm mũi chân",
+          "my": "ခြေချောင်းထိ Crunch",
+          "sw": "Crunch za kugusa vidole vya miguu"
+        }
       }
     ],
     "description": "準備1分: 仰向けで骨盤の位置を確認し、下腹部に軽く力を入れる準備をする。トゥタッチクランチ→リバースクランチ→バイシクルクランチを30秒+休憩30秒で2周、仕上げにトゥタッチクランチをもう1本追加。クールダウン1分: 腰を伸ばして呼吸を整える。",
     "estimatedKcalMin": 46,
-    "estimatedKcalMax": 72
+    "estimatedKcalMax": 72,
+    "names": {
+      "ja": "木曜メイン②: 下腹部",
+      "en": "Thu Main 2: Lower Abs",
+      "de": "Do – Hauptteil 2: Unterbauch",
+      "fr": "Jeu. – Principal 2 : bas des abdos",
+      "es": "Jue. – Principal 2: abdomen inferior",
+      "pt": "Qui. – Principal 2: abdômen inferior",
+      "it": "Giovedì, parte principale 2: addominali bassi",
+      "ru": "Четверг, основная часть 2: нижний пресс",
+      "ko": "목요일 메인 2: 하복부",
+      "zh-Hans": "周四主训练2：下腹部",
+      "zh-Hant": "週四主訓練②：下腹部",
+      "ar": "تمرين الخميس الرئيسي 2: أسفل البطن",
+      "hi": "गुरुवार मेन 2: निचला पेट",
+      "id": "Latihan Utama Kamis 2: Perut Bawah",
+      "th": "ช่วงหลัก 2 วันพฤหัสบดี: ท้องน้อย",
+      "vi": "Phần chính 2 thứ Năm: Bụng dưới",
+      "my": "ကြာသပတေး အဓိက 2: ဝမ်းဗိုက်အောက်ပိုင်း",
+      "sw": "Sehemu Kuu 2 Alhamisi: Tumbo la Chini"
+    },
+    "descriptions": {
+      "ja": "準備1分: 仰向けで骨盤の位置を確認し、下腹部に軽く力を入れる準備をする。トゥタッチクランチ→リバースクランチ→バイシクルクランチを30秒+休憩30秒で2周、仕上げにトゥタッチクランチをもう1本追加。クールダウン1分: 腰を伸ばして呼吸を整える。",
+      "en": "Prep (1 min): lie on your back, check your pelvic position and get ready to lightly engage your lower abs. Toe-touch crunches → reverse crunches → bicycle crunches, 30s + 30s rest, 2 rounds, then finish with one extra set of toe-touch crunches. Cooldown (1 min): stretch your lower back and settle your breathing."
+    }
   }
 }

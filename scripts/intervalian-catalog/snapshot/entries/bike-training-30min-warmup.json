@@ -23,7 +23,27 @@
         "durationSeconds": 60,
         "type": 1,
         "description": "一番軽いギアでゆっくり回し、脚と心拍を目覚めさせる",
-        "illustrationId": "cycling-riding"
+        "illustrationId": "cycling-riding",
+        "names": {
+          "ja": "ゆるゆるペダリング",
+          "en": "Easy spin",
+          "de": "Ganz locker treten",
+          "fr": "Pédalage tout en douceur",
+          "es": "Pedaleo muy suave",
+          "pt": "Pedalada bem leve",
+          "it": "Pedalata sciolta",
+          "ru": "Расслабленное педалирование",
+          "ko": "느긋한 페달링",
+          "zh-Hans": "悠闲踩踏",
+          "zh-Hant": "放鬆慢踩",
+          "ar": "تبديل مسترخٍ",
+          "hi": "हल्की-हल्की पेडलिंग",
+          "id": "Kayuh santai",
+          "th": "ปั่นสบายๆ",
+          "vi": "Đạp thong thả",
+          "my": "သက်သောင့်သက်သာ နင်း",
+          "sw": "Kukanyaga taratibu"
+        }
       },
       {
         "id": "cat-bike-m0-solo-s2",
@@ -33,7 +53,27 @@
         "durationSeconds": 60,
         "type": 1,
         "description": "ギアは軽いまま回転数を上げる(目安90rpm)。上体はリラックス",
-        "illustrationId": "cycling-riding"
+        "illustrationId": "cycling-riding",
+        "names": {
+          "ja": "ケイデンスアップ",
+          "en": "Cadence build",
+          "de": "Trittfrequenz steigern",
+          "fr": "Augmentez la cadence",
+          "es": "Aumenta la cadencia",
+          "pt": "Aumente a cadência",
+          "it": "Aumenta la cadenza",
+          "ru": "Повышение каденса",
+          "ko": "케이던스 업",
+          "zh-Hans": "提高踏频",
+          "zh-Hant": "提高迴轉速",
+          "ar": "زيادة وتيرة التبديل",
+          "hi": "केडेंस बढ़ाना",
+          "id": "Naikkan kadens",
+          "th": "เพิ่มรอบขา",
+          "vi": "Tăng nhịp đạp",
+          "my": "နင်းနှုန်း မြှင့်",
+          "sw": "Ongeza kasi ya kukanyaga"
+        }
       },
       {
         "id": "cat-bike-m0-solo-s3",
@@ -43,7 +83,27 @@
         "durationSeconds": 60,
         "type": 1,
         "description": "1〜2段重くして、呼吸が少し弾む強度で巡航",
-        "illustrationId": "cycling-riding"
+        "illustrationId": "cycling-riding",
+        "names": {
+          "ja": "ギアを上げて巡航",
+          "en": "Shift up and cruise",
+          "de": "Hochschalten und Tempo halten",
+          "fr": "Montez un rapport et gardez l'allure",
+          "es": "Sube de marcha y mantén el ritmo",
+          "pt": "Suba a marcha e mantenha o ritmo",
+          "it": "Aumenta il rapporto e mantieni l'andatura",
+          "ru": "Повысьте передачу и держите темп",
+          "ko": "기어 올려 순항",
+          "zh-Hans": "升档巡航",
+          "zh-Hant": "升檔巡航",
+          "ar": "ارفع الترس وحافظ على السرعة",
+          "hi": "गियर बढ़ाकर क्रूज़",
+          "id": "Naikkan gigi dan melaju stabil",
+          "th": "เพิ่มเกียร์แล้วปั่นครูซ",
+          "vi": "Tăng số và đạp đều",
+          "my": "ဂီယာမြှင့်ပြီး ပုံမှန်နှုန်း စီး",
+          "sw": "Pandisha gia na uende mwendo thabiti"
+        }
       },
       {
         "id": "cat-bike-m0-solo-s4",
@@ -53,7 +113,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "軽いギアで30秒だけ高回転(100rpm前後)。お尻が跳ねない範囲で",
-        "illustrationId": "cycling-riding"
+        "illustrationId": "cycling-riding",
+        "names": {
+          "ja": "高回転ドリル",
+          "en": "High-cadence drill",
+          "de": "Drill mit hoher Trittfrequenz",
+          "fr": "Exercice à haute cadence",
+          "es": "Ejercicio de alta cadencia",
+          "pt": "Exercício de alta cadência",
+          "it": "Drill ad alta cadenza",
+          "ru": "Упражнение на высокий каденс",
+          "ko": "고회전 드릴",
+          "zh-Hans": "高踏频练习",
+          "zh-Hant": "高迴轉練習",
+          "ar": "تدريب الوتيرة العالية",
+          "hi": "हाई-केडेंस ड्रिल",
+          "id": "Drill kadens tinggi",
+          "th": "ฝึกปั่นรอบขาสูง",
+          "vi": "Bài tập nhịp đạp cao",
+          "my": "နင်းနှုန်းမြန် လေ့ကျင့်ခန်း",
+          "sw": "Zoezi la kukanyaga kwa kasi ya juu"
+        }
       },
       {
         "id": "cat-bike-m0-solo-s5",
@@ -62,7 +142,27 @@
         "name": "流し",
         "durationSeconds": 30,
         "type": 2,
-        "description": "軽く回して呼吸を整える"
+        "description": "軽く回して呼吸を整える",
+        "names": {
+          "ja": "流し",
+          "en": "Strides",
+          "de": "Steigerungen",
+          "fr": "Lignes droites",
+          "es": "Progresiones",
+          "pt": "Tiros leves",
+          "it": "Allunghi",
+          "ru": "Ускорения",
+          "ko": "스트라이드",
+          "zh-Hans": "加速跑",
+          "zh-Hant": "加速跑",
+          "ar": "انطلاقات خفيفة",
+          "hi": "स्ट्राइड्स",
+          "id": "Strides",
+          "th": "วิ่งเร่ง",
+          "vi": "Chạy tăng tốc",
+          "my": "အရှိန်တင် ပြေး",
+          "sw": "Hatua za kasi"
+        }
       },
       {
         "id": "cat-bike-m0-solo-s6",
@@ -72,11 +172,55 @@
         "durationSeconds": 60,
         "type": 1,
         "description": "メイン①に向けて8割程度まで強度を上げて準備完了",
-        "illustrationId": "cycling-riding"
+        "illustrationId": "cycling-riding",
+        "names": {
+          "ja": "ビルドアップ",
+          "en": "Build-up",
+          "de": "Tempo steigern",
+          "fr": "Montée en intensité",
+          "es": "Aumento progresivo",
+          "pt": "Aumento progressivo",
+          "it": "Progressione",
+          "ru": "Постепенное ускорение",
+          "ko": "빌드업",
+          "zh-Hans": "渐进加速",
+          "zh-Hant": "漸進加速",
+          "ar": "زيادة تدريجية",
+          "hi": "बिल्ड-अप",
+          "id": "Peningkatan bertahap",
+          "th": "ค่อยๆ เพิ่มความหนัก",
+          "vi": "Tăng dần cường độ",
+          "my": "တဖြည်းဖြည်း အရှိန်မြှင့်",
+          "sw": "Ongeza nguvu hatua kwa hatua"
+        }
       }
     ],
     "description": "すべて自転車に乗ったまま行うウォームアップ。軽いギアから段階的に上げ、最後にメイン①へつなげる。",
     "estimatedKcalMin": 25,
-    "estimatedKcalMax": 35
+    "estimatedKcalMax": 35,
+    "names": {
+      "ja": "自転車ウォームアップ: 乗車のまま6分",
+      "en": "Bike Warm-up: On-the-Bike 6 min",
+      "de": "Rad-Aufwärmen: 6 Min. im Sattel",
+      "fr": "Échauffement vélo : 6 min en selle",
+      "es": "Calentamiento en bici: 6 min sin bajarse",
+      "pt": "Aquecimento na bike: 6 min sem descer",
+      "it": "Bici, riscaldamento: 6 min in sella",
+      "ru": "Велосипед, разминка: 6 мин в седле",
+      "ko": "자전거 워밍업: 탄 채로 6분",
+      "zh-Hans": "骑行热身：不下车6分钟",
+      "zh-Hant": "自行車熱身：騎乘中6分鐘",
+      "ar": "إحماء الدراجة: 6 دقائق أثناء الركوب",
+      "hi": "साइकिल वार्म-अप: साइकिल पर ही 6 मिनट",
+      "id": "Pemanasan Sepeda: 6 menit di atas sepeda",
+      "th": "วอร์มอัพจักรยาน: 6 นาทีบนจักรยาน",
+      "vi": "Khởi động xe đạp: 6 phút trên xe",
+      "my": "စက်ဘီး အပူပေး: စက်ဘီးပေါ်တွင် 6 မိနစ်",
+      "sw": "Kuamsha Mwili kwa Baiskeli: Dakika 6 Ukiwa Juu ya Baiskeli"
+    },
+    "descriptions": {
+      "ja": "すべて自転車に乗ったまま行うウォームアップ。軽いギアから段階的に上げ、最後にメイン①へつなげる。",
+      "en": "A warm-up done entirely on the bike. Build gradually from your lightest gear and finish ready for Main 1."
+    }
   }
 }

@@ -22,18 +22,20 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/wed-back.json"
 
 ## 含まれるメニュー（実行する順）
 
-1. 準備運動（背中・体幹の動的モビリティ）（6 分 30 秒）
-2. メインブロック①（背面強化）（9 分 40 秒）
-3. メインブロック②（体幹側面）（8 分 30 秒）
-4. ストレッチ（背中ケアストレッチ）（8 分 40 秒）
+1. 水曜ウォームアップ\: 背中・体幹の動的モビリティ（6 分 30 秒）
+2. 水曜メイン①\: 背面強化（9 分 40 秒）
+3. 水曜メイン②\: 体幹側面（8 分 30 秒）
+4. 水曜クールダウン\: 背中ケアストレッチ（8 分 40 秒）
 
 ## 時間配分
 
-### 1. 準備運動（背中・体幹の動的モビリティ）
+### 1. 水曜ウォームアップ\: 背中・体幹の動的モビリティ
 
 カタログでは『水曜ウォームアップ\: 背中・体幹の動的モビリティ（7分）』として、単体のメニューでも公開しています。
 
 背中・胸椎・股関節を30秒ずつ動かして温める動的ウォームアップ。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -41,7 +43,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/wed-back.json"
 | セット数 | 1 |
 | 合計 | 6 分 30 秒（約 7 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -57,11 +63,15 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/wed-back.json"
 | 10 | 休憩 | 休憩 | 30 秒 | 軽く体を揺すりながら次の動きに備える |
 | 11 | アクション | ヒップサークル（腰を回す） | 30 秒 | 骨盤を大きく回し、股関節まわりをほぐす |
 
-### 2. メインブロック①（背面強化）
+</div>
+
+### 2. 水曜メイン①\: 背面強化
 
 カタログでは『水曜メイン①\: 背面強化（10分）』として、単体のメニューでも公開しています。
 
 準備1分\: うつ伏せで肩甲骨を寄せる感覚を確認する。スーパーマン→リバーススノーエンジェル→プローンコブラ→Yレイズを40秒\+休憩20秒で2周。クールダウン1分\: 背中の力を抜いて息を整え、メイン②へ。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -70,7 +80,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/wed-back.json"
 | クールダウン | 1 分 |
 | 合計 | 9 分 40 秒（約 10 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -90,11 +104,15 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/wed-back.json"
 | 14 | 休憩 | 休憩 | 20 秒 | 呼吸を整え、次のセットに備える |
 | 15 | アクション | Yレイズ | 40 秒 | うつ伏せで腕をYの字に上げ、僧帽筋下部を意識して肩甲骨を寄せる |
 
-### 3. メインブロック②（体幹側面）
+</div>
+
+### 3. 水曜メイン②\: 体幹側面
 
 カタログでは『水曜メイン②\: 体幹側面（9分）』として、単体のメニューでも公開しています。
 
 準備1分\: サイドプランクの姿勢を軽く確認する。サイドプランク右→サイドプランク左→レッグレイズを30秒\+休憩30秒で2周、仕上げにサイドプランク右をもう1本追加。クールダウン1分\: 体側を伸ばして呼吸を整える。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -103,7 +121,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/wed-back.json"
 | クールダウン | 1 分 |
 | 合計 | 8 分 30 秒（約 9 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -121,11 +143,15 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/wed-back.json"
 | 12 | 休憩 | 休憩 | 30 秒 | 力を抜いて次の種目に備える |
 | 13 | アクション | サイドプランク右 | 30 秒 | 右肘と足の側面で体を支え、体幹側面を締めて一直線を保つ |
 
-### 4. ストレッチ（背中ケアストレッチ）
+</div>
+
+### 4. 水曜クールダウン\: 背中ケアストレッチ
 
 カタログでは『水曜クールダウン\: 背中ケアストレッチ（9分）』として、単体のメニューでも公開しています。
 
 背面種目とサイドプランクで疲労した脊柱起立筋・広背筋・僧帽筋を、40秒\+休憩20秒のペースでケアするクールダウンストレッチ。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -133,7 +159,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/wed-back.json"
 | セット数 | 1 |
 | 合計 | 8 分 40 秒（約 9 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -152,6 +182,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/wed-back.json"
 | 13 | アクション | 僧帽筋ストレッチ（首を横に倒す・右） | 40 秒 | 頭を右に軽く倒し、左の僧帽筋上部を伸ばす |
 | 14 | 休憩 | 休憩 | 20 秒 | 深呼吸をして体の力を抜く |
 | 15 | アクション | 僧帽筋ストレッチ（首を横に倒す・左） | 40 秒 | 頭を左に軽く倒し、右の僧帽筋上部を伸ばす |
+
+</div>
 
 ## Intervalian でこのルーティンを使う
 
@@ -176,9 +208,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 - [初心者サーキット 10分](/apps/intervalian/menus/beginner-circuit-10/)（10 分）
 - [コア10分](/apps/intervalian/menus/core-10/)（10 分）
-- [脚トレ サーキット 12分](/apps/intervalian/menus/legs-circuit-12/)（12 分）
-- [上半身サーキット 12分](/apps/intervalian/menus/upper-body-circuit-12/)（12 分）
-- [腹筋集中 8分](/apps/intervalian/menus/abs-8/)（8 分）
+- [プランク 1分×3セット](/apps/intervalian/menus/plank-1min-3/)（4 分 10 秒）
+- [EMOM 腕立て 10分](/apps/intervalian/menus/emom-pushups-10/)（10 分 10 秒）
+- [EMOM 懸垂 10分](/apps/intervalian/menus/emom-pullups-10/)（10 分 10 秒）
 
 ### やり方ページ
 

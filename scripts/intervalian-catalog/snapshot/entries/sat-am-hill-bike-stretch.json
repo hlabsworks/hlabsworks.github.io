@@ -23,7 +23,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "立ったまま右足首を持ち、かかとをお尻に近づけて太もも前面を伸ばす",
-        "illustrationId": "quad-stretch-standing"
+        "illustrationId": "quad-stretch-standing",
+        "names": {
+          "ja": "大腿四頭筋ストレッチ（右脚・立位で足首を持つ）",
+          "en": "Quad stretch (right leg, standing, hold the ankle)",
+          "de": "Quadrizepsdehnung (rechtes Bein, im Stehen Knöchel halten)",
+          "fr": "Étirement des quadriceps (jambe droite, debout, tenez la cheville)",
+          "es": "Estiramiento de cuádriceps (pierna derecha, de pie, sujeta el tobillo)",
+          "pt": "Alongamento de quadríceps (perna direita, em pé, segure o tornozelo)",
+          "it": "Stretching quadricipiti (gamba destra, in piedi afferra la caviglia)",
+          "ru": "Растяжка квадрицепса (правая нога, стоя держите лодыжку)",
+          "ko": "대퇴사두근 스트레칭 (오른쪽 다리·서서 발목 잡기)",
+          "zh-Hans": "股四头肌拉伸（右腿·站立握住脚踝）",
+          "zh-Hant": "股四頭肌拉伸（右腿、站姿握住腳踝）",
+          "ar": "تمدد عضلات الفخذ الأمامية (الساق اليمنى، وقوفاً مع إمساك الكاحل)",
+          "hi": "क्वाड्रिसेप्स स्ट्रेच (दायाँ पैर, खड़े होकर टखना पकड़ो)",
+          "id": "Peregangan paha depan (kaki kanan, berdiri sambil pegang pergelangan kaki)",
+          "th": "ยืดต้นขาด้านหน้า (ขาขวา ยืนจับข้อเท้า)",
+          "vi": "Giãn cơ đùi trước (chân phải, đứng nắm cổ chân)",
+          "my": "ပေါင်ရှေ့ ဆွဲဆန့် (ညာခြေ၊ ရပ်ပြီး ခြေကျင်းဝတ် ကိုင်)",
+          "sw": "Kunyoosha paja la mbele (mguu wa kulia, simama ukishika kifundo)"
+        }
       },
       {
         "id": "cat-satam-m3-s2-solo",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-satam-m3-s3-solo",
@@ -42,7 +82,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "片脚立ちで足首を持ち、かかとをお尻に近づけて太もも前面を伸ばす（左脚）",
-        "illustrationId": "quad-stretch-standing"
+        "illustrationId": "quad-stretch-standing",
+        "names": {
+          "ja": "大腿四頭筋ストレッチ（左脚）",
+          "en": "Quad stretch (left leg)",
+          "de": "Quadrizepsdehnung (linkes Bein)",
+          "fr": "Étirement des quadriceps (jambe gauche)",
+          "es": "Estiramiento de cuádriceps (pierna izquierda)",
+          "pt": "Alongamento de quadríceps (perna esquerda)",
+          "it": "Stretching quadricipiti (gamba sinistra)",
+          "ru": "Растяжка квадрицепса (левая нога)",
+          "ko": "대퇴사두근 스트레칭 (왼쪽 다리)",
+          "zh-Hans": "股四头肌拉伸（左腿）",
+          "zh-Hant": "股四頭肌拉伸（左腿）",
+          "ar": "تمدد عضلات الفخذ الأمامية (الساق اليسرى)",
+          "hi": "क्वाड्रिसेप्स स्ट्रेच (बायाँ पैर)",
+          "id": "Peregangan paha depan (kaki kiri)",
+          "th": "ยืดต้นขาด้านหน้า (ขาซ้าย)",
+          "vi": "Giãn cơ đùi trước (chân trái)",
+          "my": "ပေါင်ရှေ့ ဆွဲဆန့် (ဘယ်ခြေ)",
+          "sw": "Kunyoosha paja la mbele (mguu wa kushoto)"
+        }
       },
       {
         "id": "cat-satam-m3-s4-solo",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-satam-m3-s5-solo",
@@ -61,7 +141,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "座って右脚を組み、上体を前に倒してお尻を伸ばす",
-        "illustrationId": "glute-stretch-figure4"
+        "illustrationId": "glute-stretch-figure4",
+        "names": {
+          "ja": "臀筋ストレッチ（座位で片脚を組んで前屈・右）",
+          "en": "Glute stretch (seated, cross one leg and fold forward, right)",
+          "de": "Gesäßdehnung (im Sitzen, Bein überschlagen, vorbeugen, rechts)",
+          "fr": "Étirement des fessiers (assis, jambe croisée, penchez-vous, droite)",
+          "es": "Estiramiento de glúteos (sentado, pierna cruzada, inclínate, derecha)",
+          "pt": "Alongamento de glúteos (sentado, perna cruzada, incline-se, direita)",
+          "it": "Stretching glutei (seduto, gamba incrociata e busto avanti, destra)",
+          "ru": "Растяжка ягодиц (сидя, нога на ногу, наклон вперёд, правая)",
+          "ko": "둔근 스트레칭 (앉아서 한쪽 다리 꼬고 전굴·오른쪽)",
+          "zh-Hans": "臀肌拉伸（坐姿单腿交叉前屈·右）",
+          "zh-Hant": "臀肌拉伸（坐姿單腿交疊前屈、右）",
+          "ar": "تمدد الأرداف (جالساً، ضع ساقاً فوق الأخرى وانحنِ، اليمنى)",
+          "hi": "ग्लूट स्ट्रेच (बैठकर एक पैर दूसरे पर रखकर आगे झुको, दायाँ)",
+          "id": "Peregangan glute (duduk, silangkan satu kaki, membungkuk, kanan)",
+          "th": "ยืดก้น (นั่งไขว้ขาแล้วก้มตัว ข้างขวา)",
+          "vi": "Giãn cơ mông (ngồi vắt chân, cúi người, phải)",
+          "my": "တင်ပါး ဆွဲဆန့် (ထိုင်ပြီး ခြေချိတ် ရှေ့ကုန်း၊ ညာ)",
+          "sw": "Kunyoosha matako (kaa, pandisha mguu, inama mbele, kulia)"
+        }
       },
       {
         "id": "cat-satam-m3-s6-solo",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-satam-m3-s7-solo",
@@ -80,7 +200,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "座って左脚を組み、上体を前に倒してお尻を伸ばす",
-        "illustrationId": "glute-stretch-figure4"
+        "illustrationId": "glute-stretch-figure4",
+        "names": {
+          "ja": "臀筋ストレッチ（座位で片脚を組んで前屈・左）",
+          "en": "Glute stretch (seated, cross one leg and fold forward, left)",
+          "de": "Gesäßdehnung (im Sitzen, Bein überschlagen, vorbeugen, links)",
+          "fr": "Étirement des fessiers (assis, jambe croisée, penchez-vous, gauche)",
+          "es": "Estiramiento de glúteos (sentado, pierna cruzada, inclínate, izquierda)",
+          "pt": "Alongamento de glúteos (sentado, perna cruzada, incline-se, esquerda)",
+          "it": "Stretching glutei (seduto, gamba incrociata e busto avanti, sinistra)",
+          "ru": "Растяжка ягодиц (сидя, нога на ногу, наклон вперёд, левая)",
+          "ko": "둔근 스트레칭 (앉아서 한쪽 다리 꼬고 전굴·왼쪽)",
+          "zh-Hans": "臀肌拉伸（坐姿单腿交叉前屈·左）",
+          "zh-Hant": "臀肌拉伸（坐姿單腿交疊前屈、左）",
+          "ar": "تمدد الأرداف (جالساً، ضع ساقاً فوق الأخرى وانحنِ، اليسرى)",
+          "hi": "ग्लूट स्ट्रेच (बैठकर एक पैर दूसरे पर रखकर आगे झुको, बायाँ)",
+          "id": "Peregangan glute (duduk, silangkan satu kaki, membungkuk, kiri)",
+          "th": "ยืดก้น (นั่งไขว้ขาแล้วก้มตัว ข้างซ้าย)",
+          "vi": "Giãn cơ mông (ngồi vắt chân, cúi người, trái)",
+          "my": "တင်ပါး ဆွဲဆန့် (ထိုင်ပြီး ခြေချိတ် ရှေ့ကုန်း၊ ဘယ်)",
+          "sw": "Kunyoosha matako (kaa, pandisha mguu, inama mbele, kushoto)"
+        }
       },
       {
         "id": "cat-satam-m3-s8-solo",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-satam-m3-s9-solo",
@@ -99,7 +259,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "壁に手をつき、後ろに引いた右脚のかかとを床につけたままふくらはぎを伸ばす",
-        "illustrationId": "calf-stretch-wall"
+        "illustrationId": "calf-stretch-wall",
+        "names": {
+          "ja": "カーフストレッチ（右脚・壁に手をつき伸ばす）",
+          "en": "Calf stretch (right leg, hands on the wall)",
+          "de": "Wadendehnung (rechtes Bein, Hände an der Wand)",
+          "fr": "Étirement des mollets (jambe droite, mains au mur)",
+          "es": "Estiramiento de pantorrillas (pierna derecha, manos en la pared)",
+          "pt": "Alongamento de panturrilhas (perna direita, mãos na parede)",
+          "it": "Stretching polpaccio (gamba destra, mani al muro)",
+          "ru": "Растяжка икры (правая нога, руки на стене)",
+          "ko": "종아리 스트레칭 (오른쪽 다리·벽에 손 짚고 늘리기)",
+          "zh-Hans": "小腿拉伸（右腿·手扶墙伸展）",
+          "zh-Hant": "小腿拉伸（右腿、手扶牆伸展）",
+          "ar": "تمدد عضلة الساق (الساق اليمنى، اليدان على الحائط)",
+          "hi": "काफ स्ट्रेच (दायाँ पैर, दीवार पर हाथ रखकर)",
+          "id": "Peregangan betis (kaki kanan, tangan di dinding)",
+          "th": "ยืดน่อง (ขาขวา ใช้มือยันกำแพง)",
+          "vi": "Giãn bắp chân (chân phải, chống tay vào tường)",
+          "my": "ခြေသလုံး ဆွဲဆန့် (ညာခြေ၊ နံရံကို လက်ထောက်)",
+          "sw": "Kunyoosha ndama (mguu wa kulia, mikono ukutani)"
+        }
       },
       {
         "id": "cat-satam-m3-s10-solo",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-satam-m3-s11-solo",
@@ -118,7 +318,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "壁に手をつき、後ろに引いた左脚のかかとを床につけたままふくらはぎを伸ばす",
-        "illustrationId": "calf-stretch-wall"
+        "illustrationId": "calf-stretch-wall",
+        "names": {
+          "ja": "カーフストレッチ（左脚）",
+          "en": "Calf stretch (left leg)",
+          "de": "Wadendehnung (linkes Bein)",
+          "fr": "Étirement des mollets (jambe gauche)",
+          "es": "Estiramiento de pantorrillas (pierna izquierda)",
+          "pt": "Alongamento de panturrilhas (perna esquerda)",
+          "it": "Stretching polpaccio (gamba sinistra)",
+          "ru": "Растяжка икры (левая нога)",
+          "ko": "종아리 스트레칭 (왼쪽 다리)",
+          "zh-Hans": "小腿拉伸（左腿）",
+          "zh-Hant": "小腿拉伸（左腿）",
+          "ar": "تمدد عضلة الساق (الساق اليسرى)",
+          "hi": "काफ स्ट्रेच (बायाँ पैर)",
+          "id": "Peregangan betis (kaki kiri)",
+          "th": "ยืดน่อง (ขาซ้าย)",
+          "vi": "Giãn bắp chân (chân trái)",
+          "my": "ခြေသလုံး ဆွဲဆန့် (ဘယ်ခြေ)",
+          "sw": "Kunyoosha ndama (mguu wa kushoto)"
+        }
       },
       {
         "id": "cat-satam-m3-s12-solo",
@@ -127,7 +347,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-satam-m3-s13-solo",
@@ -137,7 +377,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "右脚を前に伸ばして座り、股関節から上体を前屈させて太もも裏を伸ばす",
-        "illustrationId": "hamstring-fold-standing"
+        "illustrationId": "hamstring-fold-standing",
+        "names": {
+          "ja": "ハムストリングストレッチ（右脚・前屈）",
+          "en": "Hamstring stretch (right leg, forward fold)",
+          "de": "Beinbeuger-Dehnung (rechtes Bein, Vorbeuge)",
+          "fr": "Étirement des ischio-jambiers (jambe droite, flexion avant)",
+          "es": "Estiramiento de isquiotibiales (pierna derecha, flexión hacia adelante)",
+          "pt": "Alongamento de isquiotibiais (perna direita, flexão para frente)",
+          "it": "Stretching ischiocrurali (gamba destra, piegamento in avanti)",
+          "ru": "Растяжка задней поверхности бедра (правая нога, наклон вперёд)",
+          "ko": "햄스트링 스트레칭 (오른쪽 다리·전굴)",
+          "zh-Hans": "腘绳肌拉伸（右腿·前屈）",
+          "zh-Hant": "腿後肌拉伸（右腿、前屈）",
+          "ar": "تمدد عضلات الفخذ الخلفية (الساق اليمنى، انحناء للأمام)",
+          "hi": "हैमस्ट्रिंग स्ट्रेच (दायाँ पैर, आगे झुककर)",
+          "id": "Peregangan hamstring (kaki kanan, membungkuk ke depan)",
+          "th": "ยืดต้นขาด้านหลัง (ขาขวา ก้มตัว)",
+          "vi": "Giãn cơ đùi sau (chân phải, cúi người)",
+          "my": "ပေါင်နောက် ဆွဲဆန့် (ညာခြေ၊ ရှေ့ကုန်း)",
+          "sw": "Kunyoosha paja la nyuma (mguu wa kulia, inama mbele)"
+        }
       },
       {
         "id": "cat-satam-m3-s14-solo",
@@ -146,7 +406,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-satam-m3-s15-solo",
@@ -156,11 +436,55 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "脚を前に伸ばし、股関節から上体を倒して太もも裏を伸ばす（左脚）",
-        "illustrationId": "hamstring-fold-standing"
+        "illustrationId": "hamstring-fold-standing",
+        "names": {
+          "ja": "ハムストリングストレッチ（左脚）",
+          "en": "Hamstring stretch (left leg)",
+          "de": "Beinbeuger-Dehnung (linkes Bein)",
+          "fr": "Étirement des ischio-jambiers (jambe gauche)",
+          "es": "Estiramiento de isquiotibiales (pierna izquierda)",
+          "pt": "Alongamento de isquiotibiais (perna esquerda)",
+          "it": "Stretching ischiocrurali (gamba sinistra)",
+          "ru": "Растяжка задней поверхности бедра (левая нога)",
+          "ko": "햄스트링 스트레칭 (왼쪽 다리)",
+          "zh-Hans": "腘绳肌拉伸（左腿）",
+          "zh-Hant": "腿後肌拉伸（左腿）",
+          "ar": "تمدد عضلات الفخذ الخلفية (الساق اليسرى)",
+          "hi": "हैमस्ट्रिंग स्ट्रेच (बायाँ पैर)",
+          "id": "Peregangan hamstring (kaki kiri)",
+          "th": "ยืดต้นขาด้านหลัง (ขาซ้าย)",
+          "vi": "Giãn cơ đùi sau (chân trái)",
+          "my": "ပေါင်နောက် ဆွဲဆန့် (ဘယ်ခြေ)",
+          "sw": "Kunyoosha paja la nyuma (mguu wa kushoto)"
+        }
       }
     ],
     "description": "坂道ダッシュと高負荷シッティングで使った太もも・お尻・カーフ・ハムストリングを、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",
     "estimatedKcalMin": 32,
-    "estimatedKcalMax": 48
+    "estimatedKcalMax": 48,
+    "names": {
+      "ja": "土曜午前クールダウン: 下肢ケアストレッチ",
+      "en": "Sat AM Cooldown: Leg-Recovery Stretch",
+      "de": "Sa Vormittag – Abkühlen: Regenerationsdehnung für die Beine",
+      "fr": "Sam. matin – Retour au calme : étirements de récupération des jambes",
+      "es": "Sáb. mañana – Enfriamiento: estiramientos de recuperación de piernas",
+      "pt": "Sáb. manhã – Desaquecimento: alongamento de recuperação de pernas",
+      "it": "Sabato mattina, defaticamento: stretching di recupero gambe",
+      "ru": "Суббота утром, заминка: восстановительная растяжка ног",
+      "ko": "토요일 오전 쿨다운: 하체 케어 스트레칭",
+      "zh-Hans": "周六上午放松：下肢舒缓拉伸",
+      "zh-Hant": "週六上午放鬆：下肢保養拉伸",
+      "ar": "تهدئة صباح السبت: تمدد العناية بالساقين",
+      "hi": "शनिवार सुबह कूल-डाउन: पैर केयर स्ट्रेच",
+      "id": "Pendinginan Sabtu Pagi: Peregangan Perawatan Kaki",
+      "th": "คูลดาวน์เช้าวันเสาร์: ยืดดูแลขา",
+      "vi": "Thả lỏng sáng thứ Bảy: Giãn cơ chăm sóc chân",
+      "my": "စနေ နံနက် အအေးခံ: ခြေထောက် ဂရုစိုက် ဆွဲဆန့်",
+      "sw": "Kupoa Jumamosi Asubuhi: Kunyoosha kwa Kutunza Miguu"
+    },
+    "descriptions": {
+      "ja": "坂道ダッシュと高負荷シッティングで使った太もも・お尻・カーフ・ハムストリングを、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",
+      "en": "Cooldown stretch that cares for the thighs, glutes, calves and hamstrings used in the hill sprints and high-resistance seated pedaling at a pace of 40s + 20s rest."
+    }
   }
 }

@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/running-drills-15.j
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 15 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -54,6 +60,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/running-drills-15.j
 | 18 | アクション | 流し | 30 秒 | 8割の速さで気持ちよく走る。力まない |
 | 19 | 休憩 | 休憩 | 30 秒 | 歩いて戻り、呼吸を整える |
 | 20 | 休憩 | クールダウン | 3 分 | 歩くかゆっくり走って呼吸を整える |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 
@@ -81,7 +89,10 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 ### 同じ種類のメニュー
 
 - [ゴルフ素振り 10分](/apps/intervalian/menus/golf-swing-10/)（10 分）
+- [ボクシング 2分×4ラウンド](/apps/intervalian/menus/boxing-2min-rounds-4/)（11 分 30 秒）
+- [ボクシング 3分×3ラウンド](/apps/intervalian/menus/boxing-rounds-3/)（11 分 30 秒）
 - [ボクシング 3分×6ラウンド](/apps/intervalian/menus/boxing-rounds-6/)（24 分 30 秒）
+- [ボクシング 3分×12ラウンド](/apps/intervalian/menus/boxing-rounds-12/)（47 分 30 秒）
 
 ### やり方ページ
 

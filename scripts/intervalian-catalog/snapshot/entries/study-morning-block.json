@@ -24,7 +24,27 @@
         "menuId": "cat-studyblk-m3",
         "setsOverride": null
       }
-    ]
+    ],
+    "names": {
+      "ja": "学習ブロック: 暗記→演習→暗記",
+      "en": "Study Block: Vocabulary → Math → History",
+      "de": "Lernblock: Auswendiglernen → Üben → Auswendiglernen",
+      "fr": "Bloc d'étude : mémorisation → exercices → mémorisation",
+      "es": "Bloque de estudio: memorizar → practicar → memorizar",
+      "pt": "Bloco de estudo: memorizar → praticar → memorizar",
+      "it": "Blocco di studio: memorizzazione → esercizi → memorizzazione",
+      "ru": "Учебный блок: заучивание → практика → заучивание",
+      "ko": "학습 블록: 암기→문제 풀이→암기",
+      "zh-Hans": "学习模块：背诵→练习→背诵",
+      "zh-Hant": "學習時段：背誦→練習→背誦",
+      "ar": "فترة الدراسة: حفظ ← تمارين ← حفظ",
+      "hi": "स्टडी ब्लॉक: याद करना → अभ्यास → याद करना",
+      "id": "Blok Belajar: Hafalan → Latihan → Hafalan",
+      "th": "ช่วงเรียน: ท่องจำ→ฝึกทำโจทย์→ท่องจำ",
+      "vi": "Khối học: Ghi nhớ→Luyện bài→Ghi nhớ",
+      "my": "လေ့လာချိန်: အလွတ်ကျက်→လေ့ကျင့်→အလွတ်ကျက်",
+      "sw": "Kipindi cha Kusoma: Kukariri→Mazoezi→Kukariri"
+    }
   },
   "menus": [
     {
@@ -50,7 +70,27 @@
           "durationSeconds": 300,
           "type": 1,
           "description": "20 語を目安に、発音と意味をセットで",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "新しい単語を声に出して読む",
+            "en": "Read new words aloud",
+            "de": "Neue Wörter laut lesen",
+            "fr": "Lisez les nouveaux mots à voix haute",
+            "es": "Lee las palabras nuevas en voz alta",
+            "pt": "Leia as palavras novas em voz alta",
+            "it": "Leggi ad alta voce le parole nuove",
+            "ru": "Читайте новые слова вслух",
+            "ko": "새 단어를 소리 내어 읽기",
+            "zh-Hans": "大声朗读新单词",
+            "zh-Hant": "大聲朗讀新單字",
+            "ar": "اقرأ الكلمات الجديدة بصوت عالٍ",
+            "hi": "नए शब्द ज़ोर से पढ़ो",
+            "id": "Baca kata baru dengan suara keras",
+            "th": "อ่านคำศัพท์ใหม่ออกเสียง",
+            "vi": "Đọc to từ mới",
+            "my": "စကားလုံးအသစ်များကို အသံထွက်ဖတ်",
+            "sw": "Soma maneno mapya kwa sauti"
+          }
         },
         {
           "id": "cat-studyblk-m1-s2",
@@ -60,7 +100,27 @@
           "durationSeconds": 300,
           "type": 1,
           "description": "言えなかった単語に印を付ける",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "意味を隠してテスト",
+            "en": "Hide the meanings and test",
+            "de": "Bedeutung verdecken und testen",
+            "fr": "Cachez le sens et testez-vous",
+            "es": "Tapa el significado y ponte a prueba",
+            "pt": "Esconda o significado e teste-se",
+            "it": "Copri i significati e verifica",
+            "ru": "Закройте значения и проверьте себя",
+            "ko": "뜻을 가리고 테스트",
+            "zh-Hans": "遮住释义自测",
+            "zh-Hant": "遮住意思自我測驗",
+            "ar": "أخفِ المعاني واختبر نفسك",
+            "hi": "अर्थ छिपाकर टेस्ट करो",
+            "id": "Tutup artinya lalu uji diri",
+            "th": "ปิดความหมายแล้วทดสอบ",
+            "vi": "Che nghĩa và tự kiểm tra",
+            "my": "အဓိပ္ပာယ်ကို ဖုံးပြီး စစ်ဆေး",
+            "sw": "Ficha maana na ujipime"
+          }
         },
         {
           "id": "cat-studyblk-m1-s3",
@@ -69,7 +129,27 @@
           "name": "休憩",
           "durationSeconds": 120,
           "type": 2,
-          "description": "立って肩を回す"
+          "description": "立って肩を回す",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-studyblk-m1-s4",
@@ -79,7 +159,27 @@
           "durationSeconds": 300,
           "type": 1,
           "description": "つづりと例文を 1 つずつ書く",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "印の単語を書いて覚える",
+            "en": "Write the marked words",
+            "de": "Markierte Wörter schreiben und lernen",
+            "fr": "Écrivez les mots marqués pour les retenir",
+            "es": "Escribe las palabras marcadas para memorizarlas",
+            "pt": "Escreva as palavras marcadas para memorizar",
+            "it": "Scrivi e memorizza le parole segnate",
+            "ru": "Выпишите и запомните отмеченные слова",
+            "ko": "표시한 단어 쓰면서 외우기",
+            "zh-Hans": "抄写记忆标记的单词",
+            "zh-Hant": "書寫背誦標記的單字",
+            "ar": "اكتب الكلمات المعلّمة واحفظها",
+            "hi": "चिह्नित शब्द लिखकर याद करो",
+            "id": "Tulis dan hafalkan kata yang ditandai",
+            "th": "เขียนคำที่ทำเครื่องหมายไว้เพื่อจำ",
+            "vi": "Viết để nhớ các từ đã đánh dấu",
+            "my": "မှတ်ထားသော စကားလုံးများကို ရေးပြီး ကျက်",
+            "sw": "Andika maneno yaliyowekewa alama ili uyakumbuke"
+          }
         },
         {
           "id": "cat-studyblk-m1-s5",
@@ -89,7 +189,27 @@
           "durationSeconds": 300,
           "type": 1,
           "description": "印の単語だけ。言えたら印を消す",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "もう一度テスト",
+            "en": "Test again",
+            "de": "Noch einmal testen",
+            "fr": "Testez-vous à nouveau",
+            "es": "Ponte a prueba otra vez",
+            "pt": "Teste-se de novo",
+            "it": "Verifica di nuovo",
+            "ru": "Проверьте себя ещё раз",
+            "ko": "다시 한번 테스트",
+            "zh-Hans": "再测一次",
+            "zh-Hant": "再測驗一次",
+            "ar": "اختبر نفسك مرة أخرى",
+            "hi": "फिर से टेस्ट करो",
+            "id": "Uji sekali lagi",
+            "th": "ทดสอบอีกครั้ง",
+            "vi": "Kiểm tra lại lần nữa",
+            "my": "ထပ်မံ စစ်ဆေး",
+            "sw": "Jipime tena"
+          }
         },
         {
           "id": "cat-studyblk-m1-s6",
@@ -98,7 +218,27 @@
           "name": "休憩",
           "durationSeconds": 120,
           "type": 2,
-          "description": "水を一口"
+          "description": "水を一口",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-studyblk-m1-s7",
@@ -108,10 +248,54 @@
           "durationSeconds": 300,
           "type": 1,
           "description": "残った単語で自分の例文を作る",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "例文を作って声に出す",
+            "en": "Make your own sentences aloud",
+            "de": "Eigene Beispielsätze bilden und laut sprechen",
+            "fr": "Créez des phrases et dites-les à voix haute",
+            "es": "Crea frases de ejemplo y dilas en voz alta",
+            "pt": "Crie frases de exemplo e diga em voz alta",
+            "it": "Crea frasi di esempio e dille ad alta voce",
+            "ru": "Составьте примеры и произнесите вслух",
+            "ko": "예문을 만들어 소리 내어 말하기",
+            "zh-Hans": "造例句并大声说出",
+            "zh-Hant": "造句並大聲唸出",
+            "ar": "كوّن جملاً وانطقها بصوت عالٍ",
+            "hi": "वाक्य बनाकर ज़ोर से बोलो",
+            "id": "Buat contoh kalimat dan ucapkan",
+            "th": "แต่งประโยคตัวอย่างแล้วพูดออกเสียง",
+            "vi": "Đặt câu ví dụ và đọc to",
+            "my": "ဥပမာဝါကျ ဖွဲ့ပြီး အသံထွက်ပြော",
+            "sw": "Tunga sentensi za mfano na uzisome kwa sauti"
+          }
         }
       ],
-      "description": "準備1分→音読5分→テスト5分→休憩→書き取り5分→再テスト5分→休憩→例文作り5分。覚える語は20語程度に絞ると回しやすくなります。"
+      "description": "準備1分→音読5分→テスト5分→休憩→書き取り5分→再テスト5分→休憩→例文作り5分。覚える語は20語程度に絞ると回しやすくなります。",
+      "names": {
+        "ja": "語学: 単語暗記サイクル",
+        "en": "Language: Vocabulary Cycle",
+        "de": "Sprachen: Vokabel-Zyklus",
+        "fr": "Langues : cycle de vocabulaire",
+        "es": "Idiomas: ciclo de vocabulario",
+        "pt": "Idiomas: ciclo de vocabulário",
+        "it": "Lingue: ciclo di memorizzazione vocaboli",
+        "ru": "Язык: цикл заучивания слов",
+        "ko": "어학: 단어 암기 사이클",
+        "zh-Hans": "语言：单词记忆循环",
+        "zh-Hant": "語言：單字背誦循環",
+        "ar": "اللغات: دورة حفظ الكلمات",
+        "hi": "भाषा: शब्द याद करने का चक्र",
+        "id": "Bahasa: Siklus Hafalan Kosakata",
+        "th": "ภาษา: รอบท่องคำศัพท์",
+        "vi": "Ngôn ngữ: Chu trình học từ vựng",
+        "my": "ဘာသာစကား: စကားလုံး ကျက်မှတ် စက်ဝိုင်း",
+        "sw": "Lugha: Mzunguko wa Kukariri Maneno"
+      },
+      "descriptions": {
+        "ja": "準備1分→音読5分→テスト5分→休憩→書き取り5分→再テスト5分→休憩→例文作り5分。覚える語は20語程度に絞ると回しやすくなります。",
+        "en": "One minute to prepare, then read aloud (5 min), test (5), break, write (5), retest (5), break, and sentence-making (5). Keep it to about 20 words so every pass stays quick."
+      }
     },
     {
       "id": "cat-studyblk-m2",
@@ -136,7 +320,27 @@
           "durationSeconds": 300,
           "type": 1,
           "description": "答えを見ながら、なぜその式になるかを追う",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "例題を読んで解き方をつかむ",
+            "en": "Read the worked example",
+            "de": "Beispielaufgabe lesen und Lösungsweg verstehen",
+            "fr": "Lisez l'exemple et comprenez la méthode",
+            "es": "Lee el ejemplo y entiende el método",
+            "pt": "Leia o exemplo e entenda o método",
+            "it": "Leggi l'esempio e capisci il metodo",
+            "ru": "Прочитайте пример и поймите метод решения",
+            "ko": "예제를 읽고 풀이법 파악하기",
+            "zh-Hans": "阅读例题，掌握解法",
+            "zh-Hant": "閱讀例題掌握解法",
+            "ar": "اقرأ المثال وافهم طريقة الحل",
+            "hi": "उदाहरण पढ़कर हल का तरीका समझो",
+            "id": "Baca contoh soal dan pahami caranya",
+            "th": "อ่านโจทย์ตัวอย่างและจับวิธีทำ",
+            "vi": "Đọc bài mẫu và nắm cách giải",
+            "my": "ဥပမာပုစ္ဆာ ဖတ်ပြီး တွက်နည်း နားလည်အောင်လုပ်",
+            "sw": "Soma mfano na uelewe njia ya kutatua"
+          }
         },
         {
           "id": "cat-studyblk-m2-s2",
@@ -146,7 +350,27 @@
           "durationSeconds": 900,
           "type": 1,
           "description": "ヒントなしで。詰まっても 3 分は粘る",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "自力で解く",
+            "en": "Solve on your own",
+            "de": "Selbstständig lösen",
+            "fr": "Résolvez seul",
+            "es": "Resuelve por tu cuenta",
+            "pt": "Resolva por conta própria",
+            "it": "Risolvi da solo",
+            "ru": "Решите самостоятельно",
+            "ko": "스스로 풀기",
+            "zh-Hans": "独立解题",
+            "zh-Hant": "自己解題",
+            "ar": "حل بنفسك",
+            "hi": "खुद हल करो",
+            "id": "Kerjakan sendiri",
+            "th": "ทำโจทย์ด้วยตัวเอง",
+            "vi": "Tự giải",
+            "my": "ကိုယ်တိုင် တွက်",
+            "sw": "Tatua mwenyewe"
+          }
         },
         {
           "id": "cat-studyblk-m2-s3",
@@ -155,7 +379,27 @@
           "name": "休憩",
           "durationSeconds": 180,
           "type": 2,
-          "description": "席を離れて水を一口"
+          "description": "席を離れて水を一口",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-studyblk-m2-s4",
@@ -165,7 +409,27 @@
           "durationSeconds": 600,
           "type": 1,
           "description": "間違えた問題は解答を閉じてもう一度",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "解答を確認して解き直す",
+            "en": "Check answers and redo",
+            "de": "Lösung prüfen und neu rechnen",
+            "fr": "Vérifiez la solution et refaites",
+            "es": "Revisa la solución y rehaz el ejercicio",
+            "pt": "Confira a solução e refaça",
+            "it": "Controlla le soluzioni e rifai",
+            "ru": "Сверьтесь с ответами и решите заново",
+            "ko": "해답 확인 후 다시 풀기",
+            "zh-Hans": "核对答案并重做",
+            "zh-Hant": "核對解答並重新解題",
+            "ar": "راجع الإجابات وأعد الحل",
+            "hi": "उत्तर जाँचकर दोबारा हल करो",
+            "id": "Cek jawaban lalu kerjakan ulang",
+            "th": "ตรวจคำตอบแล้วทำใหม่",
+            "vi": "Xem đáp án và giải lại",
+            "my": "အဖြေစစ်ပြီး ပြန်တွက်",
+            "sw": "Angalia majibu na utatue tena"
+          }
         },
         {
           "id": "cat-studyblk-m2-s5",
@@ -175,7 +439,27 @@
           "durationSeconds": 660,
           "type": 1,
           "description": "同じ型の別問題で定着を確かめる",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "類題にチャレンジ",
+            "en": "Try similar problems",
+            "de": "Ähnliche Aufgaben versuchen",
+            "fr": "Essayez des exercices similaires",
+            "es": "Prueba ejercicios similares",
+            "pt": "Tente exercícios parecidos",
+            "it": "Prova con problemi simili",
+            "ru": "Попробуйте похожие задачи",
+            "ko": "유사 문제에 도전",
+            "zh-Hans": "挑战同类题",
+            "zh-Hant": "挑戰類似題",
+            "ar": "جرّب مسائل مشابهة",
+            "hi": "मिलते-जुलते सवाल हल करो",
+            "id": "Coba soal serupa",
+            "th": "ลองทำโจทย์ที่คล้ายกัน",
+            "vi": "Thử bài tương tự",
+            "my": "အလားတူ ပုစ္ဆာများ စမ်းတွက်",
+            "sw": "Jaribu maswali yanayofanana"
+          }
         },
         {
           "id": "cat-studyblk-m2-s6",
@@ -184,7 +468,27 @@
           "name": "休憩",
           "durationSeconds": 120,
           "type": 2,
-          "description": "目を閉じて深呼吸"
+          "description": "目を閉じて深呼吸",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-studyblk-m2-s7",
@@ -194,10 +498,54 @@
           "durationSeconds": 180,
           "type": 1,
           "description": "つまずいた所と次に解く問題を書く",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "振り返りメモ",
+            "en": "Review notes",
+            "de": "Rückblick-Notizen",
+            "fr": "Notes de bilan",
+            "es": "Notas de reflexión",
+            "pt": "Notas de reflexão",
+            "it": "Appunti di riflessione",
+            "ru": "Заметки по итогам",
+            "ko": "돌아보기 메모",
+            "zh-Hans": "回顾笔记",
+            "zh-Hant": "回顧筆記",
+            "ar": "ملاحظات المراجعة",
+            "hi": "समीक्षा नोट्स",
+            "id": "Catatan refleksi",
+            "th": "จดบันทึกทบทวน",
+            "vi": "Ghi chú nhìn lại",
+            "my": "ပြန်လည်သုံးသပ် မှတ်စု",
+            "sw": "Maandishi ya tafakari"
+          }
         }
       ],
-      "description": "準備1分→例題5分→自力15分→休憩→解き直し10分→類題11分→休憩→振り返り3分。自力パートは解答を見ずに粘ると定着しやすくなります。"
+      "description": "準備1分→例題5分→自力15分→休憩→解き直し10分→類題11分→休憩→振り返り3分。自力パートは解答を見ずに粘ると定着しやすくなります。",
+      "names": {
+        "ja": "数学: 例題→自力→解き直し",
+        "en": "Math: Worked Example → Solo → Redo",
+        "de": "Mathe: Beispiel → Selbst lösen → Nacharbeiten",
+        "fr": "Maths : exemple → seul → correction",
+        "es": "Matemáticas: ejemplo → por tu cuenta → rehacer",
+        "pt": "Matemática: exemplo → sozinho → refazer",
+        "it": "Matematica: esempio → da solo → ripasso",
+        "ru": "Математика: пример → самостоятельно → повторное решение",
+        "ko": "수학: 예제→스스로 풀기→다시 풀기",
+        "zh-Hans": "数学：例题→独立解题→重做",
+        "zh-Hant": "數學：例題→自己解→重解",
+        "ar": "الرياضيات: مثال ← حل ذاتي ← إعادة الحل",
+        "hi": "गणित: उदाहरण → खुद हल → दोबारा हल",
+        "id": "Matematika: Contoh Soal → Mandiri → Ulangi",
+        "th": "คณิตศาสตร์: ตัวอย่าง→ทำเอง→แก้ใหม่",
+        "vi": "Toán: Bài mẫu→Tự giải→Giải lại",
+        "my": "သင်္ချာ: ဥပမာပုစ္ဆာ→ကိုယ်တိုင်တွက်→ပြန်တွက်",
+        "sw": "Hisabati: Mfano→Fanya Mwenyewe→Rudia"
+      },
+      "descriptions": {
+        "ja": "準備1分→例題5分→自力15分→休憩→解き直し10分→類題11分→休憩→振り返り3分。自力パートは解答を見ずに粘ると定着しやすくなります。",
+        "en": "One minute to prepare, then example (5 min), solo solving (15), break, redo (10), similar problems (11), break, and review notes (3). Resist peeking at the answers during the solo block; struggling is what makes it stick."
+      }
     },
     {
       "id": "cat-studyblk-m3",
@@ -222,7 +570,27 @@
           "durationSeconds": 480,
           "type": 1,
           "description": "出来事の順番と理由をつなげて読む",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "年表・用語を読む",
+            "en": "Read the timeline and terms",
+            "de": "Zeittafel und Begriffe lesen",
+            "fr": "Lisez la chronologie et les termes",
+            "es": "Lee la cronología y los términos",
+            "pt": "Leia a linha do tempo e os termos",
+            "it": "Leggi cronologia e termini",
+            "ru": "Читайте хронологию и термины",
+            "ko": "연표·용어 읽기",
+            "zh-Hans": "阅读年表和术语",
+            "zh-Hant": "閱讀年表與用語",
+            "ar": "اقرأ التسلسل الزمني والمصطلحات",
+            "hi": "समयरेखा और शब्दावली पढ़ो",
+            "id": "Baca linimasa dan istilah",
+            "th": "อ่านลำดับเหตุการณ์และคำศัพท์เฉพาะ",
+            "vi": "Đọc niên biểu và thuật ngữ",
+            "my": "ခုနှစ်ဇယားနှင့် ဝေါဟာရများ ဖတ်",
+            "sw": "Soma mfuatano wa matukio na istilahi"
+          }
         },
         {
           "id": "cat-studyblk-m3-s2",
@@ -232,7 +600,27 @@
           "durationSeconds": 420,
           "type": 1,
           "description": "見ずに思い出せるだけ書く。順番も",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "隠して書き出す",
+            "en": "Hide it and write it out",
+            "de": "Verdecken und aufschreiben",
+            "fr": "Cachez et écrivez de mémoire",
+            "es": "Tapa y escribe de memoria",
+            "pt": "Esconda e escreva de memória",
+            "it": "Copri e scrivi a memoria",
+            "ru": "Закройте и запишите по памяти",
+            "ko": "가리고 써 보기",
+            "zh-Hans": "遮住后默写",
+            "zh-Hant": "遮住後寫出來",
+            "ar": "أخفِ النص واكتبه",
+            "hi": "छिपाकर लिखो",
+            "id": "Tutup lalu tuliskan",
+            "th": "ปิดแล้วเขียนออกมา",
+            "vi": "Che lại và viết ra",
+            "my": "ဖုံးပြီး ချရေး",
+            "sw": "Ficha na uandike"
+          }
         },
         {
           "id": "cat-studyblk-m3-s3",
@@ -241,7 +629,27 @@
           "name": "休憩",
           "durationSeconds": 180,
           "type": 2,
-          "description": "席を離れて体を伸ばす"
+          "description": "席を離れて体を伸ばす",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-studyblk-m3-s4",
@@ -251,7 +659,27 @@
           "durationSeconds": 300,
           "type": 1,
           "description": "抜けた所・順番の違いに印を付ける",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "答え合わせ",
+            "en": "Check your answers",
+            "de": "Antworten prüfen",
+            "fr": "Vérifiez vos réponses",
+            "es": "Comprueba tus respuestas",
+            "pt": "Confira suas respostas",
+            "it": "Controlla le risposte",
+            "ru": "Сверьте ответы",
+            "ko": "답 맞춰 보기",
+            "zh-Hans": "核对答案",
+            "zh-Hant": "核對答案",
+            "ar": "تحقق من إجاباتك",
+            "hi": "उत्तर मिलाओ",
+            "id": "Cocokkan jawaban",
+            "th": "ตรวจคำตอบ",
+            "vi": "Đối chiếu đáp án",
+            "my": "အဖြေ တိုက်စစ်",
+            "sw": "Linganisha majibu"
+          }
         },
         {
           "id": "cat-studyblk-m3-s5",
@@ -261,7 +689,27 @@
           "durationSeconds": 300,
           "type": 1,
           "description": "語呂やストーリーで覚え直す",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "印の所だけ読み直す",
+            "en": "Reread only the marked parts",
+            "de": "Nur markierte Stellen nochmals lesen",
+            "fr": "Relisez seulement les passages marqués",
+            "es": "Relee solo las partes marcadas",
+            "pt": "Releia só as partes marcadas",
+            "it": "Rileggi solo le parti segnate",
+            "ru": "Перечитайте только отмеченное",
+            "ko": "표시한 부분만 다시 읽기",
+            "zh-Hans": "只重读标记部分",
+            "zh-Hant": "只重讀標記處",
+            "ar": "أعد قراءة الأجزاء المعلّمة فقط",
+            "hi": "सिर्फ़ चिह्नित हिस्से दोबारा पढ़ो",
+            "id": "Baca ulang bagian yang ditandai saja",
+            "th": "อ่านซ้ำเฉพาะจุดที่ทำเครื่องหมาย",
+            "vi": "Chỉ đọc lại chỗ đã đánh dấu",
+            "my": "မှတ်ထားသည့်နေရာများသာ ပြန်ဖတ်",
+            "sw": "Soma tena sehemu zenye alama tu"
+          }
         },
         {
           "id": "cat-studyblk-m3-s6",
@@ -270,7 +718,27 @@
           "name": "休憩",
           "durationSeconds": 120,
           "type": 2,
-          "description": "目を閉じて深呼吸"
+          "description": "目を閉じて深呼吸",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-studyblk-m3-s7",
@@ -280,7 +748,27 @@
           "durationSeconds": 420,
           "type": 1,
           "description": "最初から全部。前回より増えたか確認",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "もう一度書き出す",
+            "en": "Write it out again",
+            "de": "Noch einmal aufschreiben",
+            "fr": "Écrivez encore une fois",
+            "es": "Escríbelo otra vez",
+            "pt": "Escreva mais uma vez",
+            "it": "Scrivi di nuovo a memoria",
+            "ru": "Запишите по памяти ещё раз",
+            "ko": "다시 한번 써 보기",
+            "zh-Hans": "再默写一次",
+            "zh-Hant": "再寫一次",
+            "ar": "اكتبه مرة أخرى",
+            "hi": "फिर से लिखो",
+            "id": "Tuliskan sekali lagi",
+            "th": "เขียนออกมาอีกครั้ง",
+            "vi": "Viết ra lần nữa",
+            "my": "ထပ်မံ ချရေး",
+            "sw": "Andika tena"
+          }
         },
         {
           "id": "cat-studyblk-m3-s8",
@@ -290,10 +778,54 @@
           "durationSeconds": 120,
           "type": 1,
           "description": "まだ抜ける所を明日の課題にメモ",
-          "illustrationId": null
+          "illustrationId": null,
+          "names": {
+            "ja": "最終確認",
+            "en": "Final check",
+            "de": "Letzte Kontrolle",
+            "fr": "Vérification finale",
+            "es": "Revisión final",
+            "pt": "Verificação final",
+            "it": "Controllo finale",
+            "ru": "Финальная проверка",
+            "ko": "최종 확인",
+            "zh-Hans": "最终确认",
+            "zh-Hant": "最後確認",
+            "ar": "المراجعة النهائية",
+            "hi": "अंतिम जाँच",
+            "id": "Pengecekan akhir",
+            "th": "ตรวจครั้งสุดท้าย",
+            "vi": "Kiểm tra lần cuối",
+            "my": "နောက်ဆုံး စစ်ဆေး",
+            "sw": "Ukaguzi wa mwisho"
+          }
         }
       ],
-      "description": "準備1分→読む8分→書き出し7分→休憩→答え合わせ5分→読み直し5分→休憩→再度書き出し7分→最終確認2分。見直すより思い出す作業を中心にすると定着します。"
+      "description": "準備1分→読む8分→書き出し7分→休憩→答え合わせ5分→読み直し5分→休憩→再度書き出し7分→最終確認2分。見直すより思い出す作業を中心にすると定着します。",
+      "names": {
+        "ja": "歴史・暗記: 読む→隠す→書く",
+        "en": "History & Memorization: Read → Hide → Write",
+        "de": "Geschichte & Auswendiglernen: Lesen → Verdecken → Schreiben",
+        "fr": "Histoire et mémorisation : lire → cacher → écrire",
+        "es": "Historia y memorización: leer → tapar → escribir",
+        "pt": "História e memorização: ler → esconder → escrever",
+        "it": "Storia e memorizzazione: leggi → copri → scrivi",
+        "ru": "История и заучивание: читать → закрыть → записать",
+        "ko": "역사·암기: 읽기→가리기→쓰기",
+        "zh-Hans": "历史与背诵：读→遮→写",
+        "zh-Hant": "歷史與背誦：讀→遮→寫",
+        "ar": "التاريخ والحفظ: اقرأ ← أخفِ ← اكتب",
+        "hi": "इतिहास और याद करना: पढ़ो → छिपाओ → लिखो",
+        "id": "Sejarah & Hafalan: Baca → Tutup → Tulis",
+        "th": "ประวัติศาสตร์และท่องจำ: อ่าน→ปิด→เขียน",
+        "vi": "Lịch sử & ghi nhớ: Đọc→Che→Viết",
+        "my": "သမိုင်းနှင့် အလွတ်ကျက်: ဖတ်→ဖုံး→ရေး",
+        "sw": "Historia na Kukariri: Soma→Ficha→Andika"
+      },
+      "descriptions": {
+        "ja": "準備1分→読む8分→書き出し7分→休憩→答え合わせ5分→読み直し5分→休憩→再度書き出し7分→最終確認2分。見直すより思い出す作業を中心にすると定着します。",
+        "en": "One minute to prepare, then read (8 min), write from memory (7), break, check (5), reread (5), break, write again (7), and final check (2). Recalling beats rereading, so spend your effort on the writing passes."
+      }
     }
   ]
 }

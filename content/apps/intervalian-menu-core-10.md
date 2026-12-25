@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/core-10.json"
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 2 |
 | 合計 | 10 分 |
 
+</div>
+
 ### ステップ（1 セット分）
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -44,6 +50,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/core-10.json"
 | 8 | 休憩 | 休憩 | 20 秒 | 呼吸を整える |
 | 9 | アクション | バードドッグ | 40 秒 | 四つ這いで対角の腕と脚をまっすぐ伸ばす |
 | 10 | 休憩 | 休憩 | 20 秒 | 呼吸を整える |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 
@@ -66,11 +74,11 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 ### 同じ種類のメニュー
 
+- [プランク 1分×3セット](/apps/intervalian/menus/plank-1min-3/)（4 分 10 秒）
+- [EMOM 腕立て 10分](/apps/intervalian/menus/emom-pushups-10/)（10 分 10 秒）
+- [EMOM 懸垂 10分](/apps/intervalian/menus/emom-pullups-10/)（10 分 10 秒）
 - [脚トレ サーキット 12分](/apps/intervalian/menus/legs-circuit-12/)（12 分）
 - [上半身サーキット 12分](/apps/intervalian/menus/upper-body-circuit-12/)（12 分）
-- [腹筋集中 8分](/apps/intervalian/menus/abs-8/)（8 分）
-- [お尻トレ 10分](/apps/intervalian/menus/glutes-10/)（10 分）
-- [二の腕・肩 8分](/apps/intervalian/menus/arms-shoulders-8/)（8 分）
 
 ### やり方ページ
 

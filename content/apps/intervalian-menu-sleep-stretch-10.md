@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sleep-stretch-10.js
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 10 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -51,6 +57,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sleep-stretch-10.js
 | 15 | アクション | 足首回し | 50 秒 | 足首をゆっくり回す。左右とも行う |
 | 16 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
 | 17 | 休憩 | 深呼吸 | 2 分 | 目を閉じて、ゆっくり長く息を吐く |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 
@@ -80,6 +88,7 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [椅子ヨガ・デスクストレッチ 5分](/apps/intervalian/menus/chair-yoga-5/)（5 分）
 - [肩こり・首ストレッチ 8分](/apps/intervalian/menus/neck-shoulder-stretch/)（8 分）
 - [朝のモビリティ 6分](/apps/intervalian/menus/morning-mobility-6/)（6 分）
+- [30秒ストレッチ 全身 10分](/apps/intervalian/menus/stretch-30s-fullbody-10/)（10 分）
 
 ### やり方ページ
 

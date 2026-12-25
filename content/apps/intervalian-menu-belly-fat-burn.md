@@ -22,18 +22,20 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/belly-fat-burn.json
 
 ## 含まれるメニュー（実行する順）
 
-1. 準備運動（全身ダイナミックモビリティ）（6 分 30 秒）
-2. メインブロック①（全身脂肪燃焼HIIT）（9 分 40 秒）
-3. メインブロック②（腹筋・体幹）（8 分 30 秒）
-4. ストレッチ（背中・腰・体幹ほぐし）（6 分 40 秒）
+1. お腹まわりウォームアップ\: 全身ダイナミックモビリティ（6 分 30 秒）
+2. お腹まわりメイン①\: 全身脂肪燃焼HIIT（9 分 40 秒）
+3. お腹まわりメイン②\: 腹筋・体幹（8 分 30 秒）
+4. お腹まわりクールダウン\: 背中・腰・体幹ほぐし（6 分 40 秒）
 
 ## 時間配分
 
-### 1. 準備運動（全身ダイナミックモビリティ）
+### 1. お腹まわりウォームアップ\: 全身ダイナミックモビリティ
 
 カタログでは『お腹まわりウォームアップ\: 全身ダイナミックモビリティ（7分）』として、単体のメニューでも公開しています。
 
 足踏みや股関節・背骨の動きで心拍を上げ、体幹まわりを動かす動的ウォームアップ。30秒\+休憩30秒。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -41,7 +43,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/belly-fat-burn.json
 | セット数 | 1 |
 | 合計 | 6 分 30 秒（約 7 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -57,11 +63,15 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/belly-fat-burn.json
 | 10 | 休憩 | 休憩 | 30 秒 | 軽く体を揺すりながら次の動きに備える |
 | 11 | アクション | 胸椎ひねり（左） | 30 秒 | 四つ這いから左腕を天井へ開き、胸ごと上体をひねる |
 
-### 2. メインブロック①（全身脂肪燃焼HIIT）
+</div>
+
+### 2. お腹まわりメイン①\: 全身脂肪燃焼HIIT
 
 カタログでは『お腹まわりメイン①\: 全身脂肪燃焼HIIT（10分）』として、単体のメニューでも公開しています。
 
 準備1分\: 軽く足踏みしながら心拍を上げ、着地の姿勢を確認する。マウンテンクライマー→ジャンピングスクワット→ハイニー→スケーターホップを40秒\+休憩20秒で2周。ジャンプが難しいときは低衝撃アレンジで。手首がつらいときはマウンテンクライマーを椅子やソファの座面に手をついて行う。クールダウン1分\: 呼吸を整えて心拍を落ち着け、メイン②へ。痛みや体調不良を感じたらすぐに中止してください。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -70,7 +80,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/belly-fat-burn.json
 | クールダウン | 1 分 |
 | 合計 | 9 分 40 秒（約 10 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -90,11 +104,15 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/belly-fat-burn.json
 | 14 | 休憩 | 休憩 | 20 秒 | 呼吸を整え、次のセットに備える |
 | 15 | アクション | スケーターホップ | 40 秒 | 横へのステップでもOK。横に跳び、片脚で着地して反対へ |
 
-### 3. メインブロック②（腹筋・体幹）
+</div>
+
+### 3. お腹まわりメイン②\: 腹筋・体幹
 
 カタログでは『お腹まわりメイン②\: 腹筋・体幹（9分）』として、単体のメニューでも公開しています。
 
 準備1分\: 床に仰向けになり、お腹に意識を向ける。クランチ→バイシクルクランチ→レッグレイズ→ロシアンツイスト→フォアアームプランク→サイドプランク\(左右\)を30秒\+休憩30秒で1周。クールダウン1分\: 腰を伸ばして呼吸を整える。痛みや体調不良を感じたらすぐに中止してください。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -103,7 +121,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/belly-fat-burn.json
 | クールダウン | 1 分 |
 | 合計 | 8 分 30 秒（約 9 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -121,11 +143,15 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/belly-fat-burn.json
 | 12 | 休憩 | 休憩 | 30 秒 | 力を抜いて次の種目に備える |
 | 13 | アクション | サイドプランク（左） | 30 秒 | きついときは膝をつく。左手を肩の真下につき体を一直線に |
 
-### 4. ストレッチ（背中・腰・体幹ほぐし）
+</div>
+
+### 4. お腹まわりクールダウン\: 背中・腰・体幹ほぐし
 
 カタログでは『お腹まわりクールダウン\: 背中・腰・体幹ほぐし（7分）』として、単体のメニューでも公開しています。
 
 腹筋と体幹で疲れたお腹・腰まわりを、40秒\+休憩20秒のペースでゆるめるクールダウンストレッチ。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -133,7 +159,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/belly-fat-burn.json
 | セット数 | 1 |
 | 合計 | 6 分 40 秒（約 7 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -148,6 +178,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/belly-fat-burn.json
 | 9 | アクション | 膝抱えストレッチ | 40 秒 | 両膝を抱えて胸に引き寄せ、腰をゆるめる |
 | 10 | 休憩 | 休憩 | 20 秒 | 深呼吸をして体の力を抜く |
 | 11 | アクション | 深呼吸（仰向けで脱力） | 40 秒 | 全身の力を抜き、鼻から吸って口からゆっくり吐く |
+
+</div>
 
 ## Intervalian でこのルーティンを使う
 
@@ -172,9 +204,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 - [正月リセットHIIT 15分](/apps/intervalian/menus/newyear-reset-hiit-15/)（15 分）
 - [タバタ式ベーシック](/apps/intervalian/menus/tabata-basic/)（4 分 10 秒）
+- [タバタ式バーピー 4分](/apps/intervalian/menus/tabata-burpee-4/)（4 分 10 秒）
 - [HIIT脂肪燃焼 20分](/apps/intervalian/menus/hiit-20min/)（20 分）
-- [EMOM 10分](/apps/intervalian/menus/emom-10/)（10 分）
-- [全身宅トレ 30分](/apps/intervalian/menus/fullbody-30/)（30 分）
+- [飛ばないHIIT 10分\(マンション向け\)](/apps/intervalian/menus/no-jump-hiit-10/)（10 分）
 
 ### やり方ページ
 

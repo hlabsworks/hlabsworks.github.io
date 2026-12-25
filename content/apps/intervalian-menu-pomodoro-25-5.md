@@ -27,17 +27,25 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/pomodoro-25-5.json"
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 30 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
 | 1 | アクション | 集中 | 25 分 | 通知を切り、1つの課題に絞って取り組む |
 | 2 | 休憩 | 休憩 | 5 分 | 画面から目を離して、席を立つ。水を一口 |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

@@ -30,7 +30,27 @@
         "menuId": "cat-belly-m3",
         "setsOverride": null
       }
-    ]
+    ],
+    "names": {
+      "ja": "脂肪燃焼HIIT＋お腹まわり集中",
+      "en": "Fat-Burn HIIT + Abs & Core Focus",
+      "de": "Fettverbrennungs-HIIT + Bauch-Fokus",
+      "fr": "HIIT brûle-graisse + focus abdos",
+      "es": "HIIT quema grasa + enfoque abdominal",
+      "pt": "HIIT queima de gordura + foco em abdômen",
+      "it": "HIIT brucia grassi + focus addome",
+      "ru": "HIIT жиросжигание + фокус на живот",
+      "ko": "지방연소 HIIT + 복부 집중",
+      "zh-Hans": "HIIT 燃脂＋腹部集中",
+      "zh-Hant": "燃脂 HIIT＋腹部周圍集中",
+      "ar": "HIIT حرق الدهون + تركيز منطقة البطن",
+      "hi": "फैट बर्न HIIT + पेट फोकस",
+      "id": "HIIT Pembakar Lemak + Fokus Area Perut",
+      "th": "HIIT เผาผลาญไขมัน + เน้นหน้าท้อง",
+      "vi": "HIIT đốt mỡ + tập trung vùng bụng",
+      "my": "HIIT အဆီလောင်ကျွမ်း + ဝမ်းဗိုက် အာရုံစိုက်",
+      "sw": "HIIT ya Kuchoma Mafuta + Mkazo wa Tumbo"
+    }
   },
   "menus": [
     {
@@ -56,7 +76,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "腿を軽く上げて足踏みし、腕を大きく振って全身を温める",
-          "illustrationId": "high-knees-run"
+          "illustrationId": "high-knees-run",
+          "names": {
+            "ja": "その場足踏み（腕を振って心拍を上げる）",
+            "en": "Marching in place (swing the arms to raise your heart rate)",
+            "de": "Auf der Stelle marschieren (Arme schwingen, Puls steigern)",
+            "fr": "Marcher sur place (balancez les bras, faites monter le pouls)",
+            "es": "Marchar en el sitio (balancea los brazos y sube el pulso)",
+            "pt": "Marchar no lugar (balance os braços e eleve os batimentos)",
+            "it": "Marciare sul posto (muovi le braccia, alza i battiti)",
+            "ru": "Ходьба на месте (работайте руками, поднимите пульс)",
+            "ko": "제자리 걷기 (팔 흔들며 심박수 올리기)",
+            "zh-Hans": "原地踏步（摆臂提升心率）",
+            "zh-Hant": "原地踏步（擺動手臂提高心率）",
+            "ar": "المشي في المكان (حرّك ذراعيك لرفع النبض)",
+            "hi": "जगह पर कदम (हाथ हिलाकर हृदय गति बढ़ाओ)",
+            "id": "Berjalan di tempat (ayun lengan, naikkan detak jantung)",
+            "th": "เดินอยู่กับที่ (แกว่งแขน เร่งชีพจร)",
+            "vi": "Giậm chân tại chỗ (vung tay, tăng nhịp tim)",
+            "my": "နေရာတွင် လမ်းလျှောက် (လက်လွှဲပြီး နှလုံးခုန်နှုန်း မြှင့်)",
+            "sw": "Kutembea mahali (punga mikono, pandisha mapigo ya moyo)"
+          }
         },
         {
           "id": "cat-belly-m0-s2",
@@ -65,7 +105,27 @@
           "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
-          "description": "軽く体を揺すりながら次の動きに備える"
+          "description": "軽く体を揺すりながら次の動きに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m0-s3",
@@ -75,7 +135,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "骨盤で大きな円を描くように回し、股関節まわりをほぐす",
-          "illustrationId": "hip-circle-standing"
+          "illustrationId": "hip-circle-standing",
+          "names": {
+            "ja": "ヒップサークル（腰を回す）",
+            "en": "Hip circles (rotate the hips)",
+            "de": "Hüftkreisen (Hüfte kreisen lassen)",
+            "fr": "Cercles de hanches (tournez le bassin)",
+            "es": "Círculos de cadera (gira la cadera)",
+            "pt": "Círculos de quadril (gire o quadril)",
+            "it": "Cerchi con le anche (ruota il bacino)",
+            "ru": "Вращение тазом (круги бёдрами)",
+            "ko": "힙 서클 (허리 돌리기)",
+            "zh-Hans": "髋部绕环（转动腰胯）",
+            "zh-Hant": "髖部繞環（轉動腰部）",
+            "ar": "دوائر الورك (أدر خصرك)",
+            "hi": "हिप सर्कल (कमर घुमाओ)",
+            "id": "Putaran pinggul (putar pinggang)",
+            "th": "หมุนสะโพก (หมุนเอว)",
+            "vi": "Xoay hông (xoay eo)",
+            "my": "တင်ပါး လှည့် (ခါး လှည့်)",
+            "sw": "Kuzungusha nyonga (zungusha kiuno)"
+          }
         },
         {
           "id": "cat-belly-m0-s4",
@@ -84,7 +164,27 @@
           "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
-          "description": "軽く体を揺すりながら次の動きに備える"
+          "description": "軽く体を揺すりながら次の動きに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m0-s5",
@@ -94,7 +194,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "足を肩幅に開き、背すじを伸ばして股関節から腰を落とす",
-          "illustrationId": "squat-bodyweight"
+          "illustrationId": "squat-bodyweight",
+          "names": {
+            "ja": "スクワット（ゆっくり）",
+            "en": "Squats (slow)",
+            "de": "Kniebeuge (langsam)",
+            "fr": "Squat (lent)",
+            "es": "Sentadilla (despacio)",
+            "pt": "Agachamento (devagar)",
+            "it": "Squat (lento)",
+            "ru": "Приседание (медленно)",
+            "ko": "스쿼트 (천천히)",
+            "zh-Hans": "深蹲（慢速）",
+            "zh-Hant": "深蹲（慢速）",
+            "ar": "قرفصاء (ببطء)",
+            "hi": "स्क्वैट (धीरे)",
+            "id": "Squat (perlahan)",
+            "th": "สควอท (ช้าๆ)",
+            "vi": "Squat (chậm rãi)",
+            "my": "ထိုင်ထ (ဖြည်းဖြည်း)",
+            "sw": "Squat (polepole)"
+          }
         },
         {
           "id": "cat-belly-m0-s6",
@@ -103,7 +223,27 @@
           "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
-          "description": "軽く体を揺すりながら次の動きに備える"
+          "description": "軽く体を揺すりながら次の動きに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m0-s7",
@@ -113,7 +253,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "四つ這いで息を吐いて背中を丸め、吸いながら反らす",
-          "illustrationId": "cat-cow-quadruped"
+          "illustrationId": "cat-cow-quadruped",
+          "names": {
+            "ja": "キャット&カウ（背骨を丸めて反らす）",
+            "en": "Cat-cow (round and arch the spine)",
+            "de": "Katze-Kuh (Wirbelsäule runden und strecken)",
+            "fr": "Chat-vache (arrondir et creuser le dos)",
+            "es": "Gato-vaca (redondea y arquea la espalda)",
+            "pt": "Gato-vaca (arredonde e arqueie as costas)",
+            "it": "Gatto-mucca (incurva e inarca la schiena)",
+            "ru": "Кошка-корова (округлить и прогнуть спину)",
+            "ko": "고양이-소 (등을 말았다 젖히기)",
+            "zh-Hans": "猫牛式（拱背再反弓）",
+            "zh-Hant": "貓牛式（脊椎拱起再下凹）",
+            "ar": "القطة والبقرة (قوّس العمود الفقري ثم اعكسه)",
+            "hi": "कैट-काउ (रीढ़ को गोल करो और मोड़ो)",
+            "id": "Kucing-sapi (bulatkan lalu lengkungkan tulang belakang)",
+            "th": "ท่าแมว-วัว (โก่งและแอ่นหลัง)",
+            "vi": "Tư thế mèo-bò (cong rồi ưỡn lưng)",
+            "my": "ကြောင်-နွား ပုံစံ (ကျောကုန်းလိုက် ကော့လိုက်)",
+            "sw": "Mkao wa paka-ng'ombe (kunja na nyoosha mgongo)"
+          }
         },
         {
           "id": "cat-belly-m0-s8",
@@ -122,7 +282,27 @@
           "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
-          "description": "軽く体を揺すりながら次の動きに備える"
+          "description": "軽く体を揺すりながら次の動きに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m0-s9",
@@ -132,7 +312,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "四つ這いから右腕を天井へ開き、胸ごと上体をひねる",
-          "illustrationId": "thoracic-rotation-quadruped"
+          "illustrationId": "thoracic-rotation-quadruped",
+          "names": {
+            "ja": "胸椎ひねり（右）",
+            "en": "Thoracic twist (right)",
+            "de": "Brustwirbelsäule drehen (rechts)",
+            "fr": "Torsion thoracique (droite)",
+            "es": "Giro torácico (derecha)",
+            "pt": "Torção torácica (direita)",
+            "it": "Torsione toracica (destra)",
+            "ru": "Поворот грудного отдела (вправо)",
+            "ko": "흉추 비틀기 (오른쪽)",
+            "zh-Hans": "胸椎扭转（右）",
+            "zh-Hant": "胸椎扭轉（右）",
+            "ar": "التواء الفقرات الصدرية (يميناً)",
+            "hi": "ऊपरी पीठ मोड़ना (दाएँ)",
+            "id": "Putar punggung atas (kanan)",
+            "th": "บิดกระดูกสันหลังช่วงอก (ขวา)",
+            "vi": "Xoay cột sống ngực (phải)",
+            "my": "ရင်ဘတ်ပိုင်း ကျောရိုး လှည့် (ညာ)",
+            "sw": "Kugeuza uti wa kifua (kulia)"
+          }
         },
         {
           "id": "cat-belly-m0-s10",
@@ -141,7 +341,27 @@
           "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
-          "description": "軽く体を揺すりながら次の動きに備える"
+          "description": "軽く体を揺すりながら次の動きに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m0-s11",
@@ -151,12 +371,56 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "四つ這いから左腕を天井へ開き、胸ごと上体をひねる",
-          "illustrationId": "thoracic-rotation-quadruped"
+          "illustrationId": "thoracic-rotation-quadruped",
+          "names": {
+            "ja": "胸椎ひねり（左）",
+            "en": "Thoracic twist (left)",
+            "de": "Brustwirbelsäule drehen (links)",
+            "fr": "Torsion thoracique (gauche)",
+            "es": "Giro torácico (izquierda)",
+            "pt": "Torção torácica (esquerda)",
+            "it": "Torsione toracica (sinistra)",
+            "ru": "Поворот грудного отдела (влево)",
+            "ko": "흉추 비틀기 (왼쪽)",
+            "zh-Hans": "胸椎扭转（左）",
+            "zh-Hant": "胸椎扭轉（左）",
+            "ar": "التواء الفقرات الصدرية (يساراً)",
+            "hi": "ऊपरी पीठ मोड़ना (बाएँ)",
+            "id": "Putar punggung atas (kiri)",
+            "th": "บิดกระดูกสันหลังช่วงอก (ซ้าย)",
+            "vi": "Xoay cột sống ngực (trái)",
+            "my": "ရင်ဘတ်ပိုင်း ကျောရိုး လှည့် (ဘယ်)",
+            "sw": "Kugeuza uti wa kifua (kushoto)"
+          }
         }
       ],
       "description": "足踏みや股関節・背骨の動きで心拍を上げ、体幹まわりを動かす動的ウォームアップ。30秒+休憩30秒。",
       "estimatedKcalMin": 12,
-      "estimatedKcalMax": 24
+      "estimatedKcalMax": 24,
+      "names": {
+        "ja": "お腹まわりウォームアップ: 全身ダイナミックモビリティ",
+        "en": "Belly-Area Warm-up: Full-Body Dynamic Mobility",
+        "de": "Bauch – Aufwärmen: Dynamische Ganzkörper-Mobilität",
+        "fr": "Abdos – Échauffement : mobilité dynamique du corps entier",
+        "es": "Abdomen – Calentamiento: movilidad dinámica de cuerpo completo",
+        "pt": "Abdômen – Aquecimento: mobilidade dinâmica de corpo inteiro",
+        "it": "Zona addome, riscaldamento: mobilità dinamica corpo intero",
+        "ru": "Зона живота, разминка: динамическая мобильность всего тела",
+        "ko": "복부 워밍업: 전신 다이내믹 모빌리티",
+        "zh-Hans": "腹部热身：全身动态活动",
+        "zh-Hant": "腹部周圍熱身：全身動態活動度",
+        "ar": "إحماء منطقة البطن: حركة ديناميكية للجسم كاملاً",
+        "hi": "पेट का हिस्सा वार्म-अप: पूरे शरीर की डायनेमिक मोबिलिटी",
+        "id": "Pemanasan Area Perut: Mobilitas Dinamis Seluruh Tubuh",
+        "th": "วอร์มอัพหน้าท้อง: ขยับร่างกายทั้งตัว",
+        "vi": "Khởi động vùng bụng: Vận động linh hoạt toàn thân",
+        "my": "ဝမ်းဗိုက် အပူပေး: တစ်ကိုယ်လုံး တက်ကြွ လှုပ်ရှားမှု",
+        "sw": "Kuamsha Mwili Tumbo: Uhamaji wa Mwili Mzima"
+      },
+      "descriptions": {
+        "ja": "足踏みや股関節・背骨の動きで心拍を上げ、体幹まわりを動かす動的ウォームアップ。30秒+休憩30秒。",
+        "en": "Dynamic warm-up that raises your heart rate and moves the core area with marching in place and hip and spine movements. 30s + 30s rest."
+      }
     },
     {
       "id": "cat-belly-m1",
@@ -181,7 +445,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "ゆっくりでもOK。プランクから膝を交互に胸へ、腰は落とさない",
-          "illustrationId": "mountain-climber-plank"
+          "illustrationId": "mountain-climber-plank",
+          "names": {
+            "ja": "マウンテンクライマー",
+            "en": "Mountain climbers",
+            "de": "Bergsteiger",
+            "fr": "Mountain climbers",
+            "es": "Escaladores",
+            "pt": "Escaladores",
+            "it": "Mountain climber",
+            "ru": "Скалолаз",
+            "ko": "마운틴 클라이머",
+            "zh-Hans": "登山跑",
+            "zh-Hant": "登山跑",
+            "ar": "متسلق الجبال",
+            "hi": "माउंटेन क्लाइंबर",
+            "id": "Mountain climber",
+            "th": "เมาน์เทนไคลม์เบอร์",
+            "vi": "Leo núi tại chỗ",
+            "my": "Mountain climber",
+            "sw": "Mountain climber"
+          }
         },
         {
           "id": "cat-belly-m1-s2",
@@ -190,7 +474,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "呼吸を整え、次のセットに備える"
+          "description": "呼吸を整え、次のセットに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m1-s3",
@@ -200,7 +504,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "ジャンプなしでもOK。底から跳び、膝を曲げて静かに着地",
-          "illustrationId": "squat-jump"
+          "illustrationId": "squat-jump",
+          "names": {
+            "ja": "ジャンピングスクワット",
+            "en": "Jump squats",
+            "de": "Sprungkniebeugen",
+            "fr": "Squats sautés",
+            "es": "Sentadillas con salto",
+            "pt": "Agachamentos com salto",
+            "it": "Squat con salto",
+            "ru": "Приседания с прыжком",
+            "ko": "점프 스쿼트",
+            "zh-Hans": "跳跃深蹲",
+            "zh-Hant": "跳躍深蹲",
+            "ar": "قرفصاء مع القفز",
+            "hi": "जंप स्क्वैट",
+            "id": "Squat lompat",
+            "th": "จัมพ์สควอท",
+            "vi": "Squat bật nhảy",
+            "my": "ခုန် ထိုင်ထ",
+            "sw": "Squat za kuruka"
+          }
         },
         {
           "id": "cat-belly-m1-s4",
@@ -209,7 +533,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "呼吸を整え、次のセットに備える"
+          "description": "呼吸を整え、次のセットに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m1-s5",
@@ -219,7 +563,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "跳ばない足踏みでもOK。腿を上げ、膝と反対の肘を近づける",
-          "illustrationId": "high-knees-run"
+          "illustrationId": "high-knees-run",
+          "names": {
+            "ja": "ハイニー（反対の肘へ）",
+            "en": "High knees (to opposite elbow)",
+            "de": "Kniehebelauf (zum gegenüberliegenden Ellbogen)",
+            "fr": "Montées de genoux rapides (vers le coude opposé)",
+            "es": "Rodillas altas (al codo contrario)",
+            "pt": "Joelhos altos (ao cotovelo oposto)",
+            "it": "Ginocchia alte (verso il gomito opposto)",
+            "ru": "Высокий подъём колен (к противоположному локтю)",
+            "ko": "하이니 (반대쪽 팔꿈치로)",
+            "zh-Hans": "高抬腿跑（触对侧手肘）",
+            "zh-Hant": "高抬腿跑（膝蓋碰對側手肘）",
+            "ar": "الجري برفع الركبتين (نحو المرفق المعاكس)",
+            "hi": "हाई नीज़ (विपरीत कोहनी की ओर)",
+            "id": "High knees (ke siku berlawanan)",
+            "th": "วิ่งยกเข่าสูง (แตะศอกตรงข้าม)",
+            "vi": "Chạy nâng cao gối (chạm khuỷu tay đối diện)",
+            "my": "ဒူးမြှောက် ပြေး (ဆန့်ကျင်ဘက် တံတောင်ဆီသို့)",
+            "sw": "Kukimbia magoti juu (kwa kiwiko cha upande wa pili)"
+          }
         },
         {
           "id": "cat-belly-m1-s6",
@@ -228,7 +592,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "呼吸を整え、次のセットに備える"
+          "description": "呼吸を整え、次のセットに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m1-s7",
@@ -238,7 +622,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "横へのステップでもOK。横に跳び、片脚で着地して反対へ",
-          "illustrationId": "skater-hop"
+          "illustrationId": "skater-hop",
+          "names": {
+            "ja": "スケーターホップ",
+            "en": "Skater hops",
+            "de": "Skater-Sprünge",
+            "fr": "Sauts de patineur",
+            "es": "Saltos de patinador",
+            "pt": "Saltos de patinador",
+            "it": "Salti dello skater",
+            "ru": "Прыжки конькобежца",
+            "ko": "스케이터 홉",
+            "zh-Hans": "滑冰者跳",
+            "zh-Hant": "滑冰跳",
+            "ar": "قفزات المتزلج",
+            "hi": "स्केटर हॉप",
+            "id": "Skater hop",
+            "th": "กระโดดสเก็ตเตอร์",
+            "vi": "Nhảy kiểu trượt băng",
+            "my": "Skater hop",
+            "sw": "Skater hop"
+          }
         },
         {
           "id": "cat-belly-m1-s8",
@@ -247,7 +651,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "呼吸を整え、次のセットに備える"
+          "description": "呼吸を整え、次のセットに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m1-s1-r2",
@@ -257,7 +681,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "ゆっくりでもOK。プランクから膝を交互に胸へ、腰は落とさない",
-          "illustrationId": "mountain-climber-plank"
+          "illustrationId": "mountain-climber-plank",
+          "names": {
+            "ja": "マウンテンクライマー",
+            "en": "Mountain climbers",
+            "de": "Bergsteiger",
+            "fr": "Mountain climbers",
+            "es": "Escaladores",
+            "pt": "Escaladores",
+            "it": "Mountain climber",
+            "ru": "Скалолаз",
+            "ko": "마운틴 클라이머",
+            "zh-Hans": "登山跑",
+            "zh-Hant": "登山跑",
+            "ar": "متسلق الجبال",
+            "hi": "माउंटेन क्लाइंबर",
+            "id": "Mountain climber",
+            "th": "เมาน์เทนไคลม์เบอร์",
+            "vi": "Leo núi tại chỗ",
+            "my": "Mountain climber",
+            "sw": "Mountain climber"
+          }
         },
         {
           "id": "cat-belly-m1-s2-r2",
@@ -266,7 +710,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "呼吸を整え、次のセットに備える"
+          "description": "呼吸を整え、次のセットに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m1-s3-r2",
@@ -276,7 +740,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "ジャンプなしでもOK。底から跳び、膝を曲げて静かに着地",
-          "illustrationId": "squat-jump"
+          "illustrationId": "squat-jump",
+          "names": {
+            "ja": "ジャンピングスクワット",
+            "en": "Jump squats",
+            "de": "Sprungkniebeugen",
+            "fr": "Squats sautés",
+            "es": "Sentadillas con salto",
+            "pt": "Agachamentos com salto",
+            "it": "Squat con salto",
+            "ru": "Приседания с прыжком",
+            "ko": "점프 스쿼트",
+            "zh-Hans": "跳跃深蹲",
+            "zh-Hant": "跳躍深蹲",
+            "ar": "قرفصاء مع القفز",
+            "hi": "जंप स्क्वैट",
+            "id": "Squat lompat",
+            "th": "จัมพ์สควอท",
+            "vi": "Squat bật nhảy",
+            "my": "ခုန် ထိုင်ထ",
+            "sw": "Squat za kuruka"
+          }
         },
         {
           "id": "cat-belly-m1-s4-r2",
@@ -285,7 +769,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "呼吸を整え、次のセットに備える"
+          "description": "呼吸を整え、次のセットに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m1-s5-r2",
@@ -295,7 +799,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "跳ばない足踏みでもOK。腿を上げ、膝と反対の肘を近づける",
-          "illustrationId": "high-knees-run"
+          "illustrationId": "high-knees-run",
+          "names": {
+            "ja": "ハイニー（反対の肘へ）",
+            "en": "High knees (to opposite elbow)",
+            "de": "Kniehebelauf (zum gegenüberliegenden Ellbogen)",
+            "fr": "Montées de genoux rapides (vers le coude opposé)",
+            "es": "Rodillas altas (al codo contrario)",
+            "pt": "Joelhos altos (ao cotovelo oposto)",
+            "it": "Ginocchia alte (verso il gomito opposto)",
+            "ru": "Высокий подъём колен (к противоположному локтю)",
+            "ko": "하이니 (반대쪽 팔꿈치로)",
+            "zh-Hans": "高抬腿跑（触对侧手肘）",
+            "zh-Hant": "高抬腿跑（膝蓋碰對側手肘）",
+            "ar": "الجري برفع الركبتين (نحو المرفق المعاكس)",
+            "hi": "हाई नीज़ (विपरीत कोहनी की ओर)",
+            "id": "High knees (ke siku berlawanan)",
+            "th": "วิ่งยกเข่าสูง (แตะศอกตรงข้าม)",
+            "vi": "Chạy nâng cao gối (chạm khuỷu tay đối diện)",
+            "my": "ဒူးမြှောက် ပြေး (ဆန့်ကျင်ဘက် တံတောင်ဆီသို့)",
+            "sw": "Kukimbia magoti juu (kwa kiwiko cha upande wa pili)"
+          }
         },
         {
           "id": "cat-belly-m1-s6-r2",
@@ -304,7 +828,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "呼吸を整え、次のセットに備える"
+          "description": "呼吸を整え、次のセットに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m1-s7-r2",
@@ -314,12 +858,56 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "横へのステップでもOK。横に跳び、片脚で着地して反対へ",
-          "illustrationId": "skater-hop"
+          "illustrationId": "skater-hop",
+          "names": {
+            "ja": "スケーターホップ",
+            "en": "Skater hops",
+            "de": "Skater-Sprünge",
+            "fr": "Sauts de patineur",
+            "es": "Saltos de patinador",
+            "pt": "Saltos de patinador",
+            "it": "Salti dello skater",
+            "ru": "Прыжки конькобежца",
+            "ko": "스케이터 홉",
+            "zh-Hans": "滑冰者跳",
+            "zh-Hant": "滑冰跳",
+            "ar": "قفزات المتزلج",
+            "hi": "स्केटर हॉप",
+            "id": "Skater hop",
+            "th": "กระโดดสเก็ตเตอร์",
+            "vi": "Nhảy kiểu trượt băng",
+            "my": "Skater hop",
+            "sw": "Skater hop"
+          }
         }
       ],
       "description": "準備1分: 軽く足踏みしながら心拍を上げ、着地の姿勢を確認する。マウンテンクライマー→ジャンピングスクワット→ハイニー→スケーターホップを40秒+休憩20秒で2周。ジャンプが難しいときは低衝撃アレンジで。手首がつらいときはマウンテンクライマーを椅子やソファの座面に手をついて行う。クールダウン1分: 呼吸を整えて心拍を落ち着け、メイン②へ。痛みや体調不良を感じたらすぐに中止してください。",
       "estimatedKcalMin": 80,
-      "estimatedKcalMax": 120
+      "estimatedKcalMax": 120,
+      "names": {
+        "ja": "お腹まわりメイン①: 全身脂肪燃焼HIIT",
+        "en": "Belly-Area Main 1: Fat-Burning HIIT",
+        "de": "Bauch – Hauptteil 1: Ganzkörper-Fettverbrennungs-HIIT",
+        "fr": "Abdos – Principal 1 : HIIT brûle-graisse corps entier",
+        "es": "Abdomen – Principal 1: HIIT quema grasa de cuerpo completo",
+        "pt": "Abdômen – Principal 1: HIIT queima de gordura de corpo inteiro",
+        "it": "Zona addome, parte principale 1: HIIT brucia grassi corpo intero",
+        "ru": "Зона живота, основная часть 1: HIIT жиросжигание для всего тела",
+        "ko": "복부 메인 1: 전신 지방연소 HIIT",
+        "zh-Hans": "腹部主训练1：全身 HIIT 燃脂",
+        "zh-Hant": "腹部周圍主訓練①：全身燃脂 HIIT",
+        "ar": "تمرين منطقة البطن الرئيسي 1: HIIT حرق الدهون للجسم كاملاً",
+        "hi": "पेट का हिस्सा मेन 1: पूरा शरीर फैट बर्न HIIT",
+        "id": "Latihan Utama Area Perut 1: HIIT Pembakar Lemak Seluruh Tubuh",
+        "th": "ช่วงหลัก 1 หน้าท้อง: HIIT เผาผลาญไขมันทั้งตัว",
+        "vi": "Phần chính 1 vùng bụng: HIIT đốt mỡ toàn thân",
+        "my": "ဝမ်းဗိုက် အဓိက 1: တစ်ကိုယ်လုံး အဆီလောင်ကျွမ်း HIIT",
+        "sw": "Sehemu Kuu 1 Tumbo: HIIT ya Kuchoma Mafuta Mwili Mzima"
+      },
+      "descriptions": {
+        "ja": "準備1分: 軽く足踏みしながら心拍を上げ、着地の姿勢を確認する。マウンテンクライマー→ジャンピングスクワット→ハイニー→スケーターホップを40秒+休憩20秒で2周。ジャンプが難しいときは低衝撃アレンジで。手首がつらいときはマウンテンクライマーを椅子やソファの座面に手をついて行う。クールダウン1分: 呼吸を整えて心拍を落ち着け、メイン②へ。痛みや体調不良を感じたらすぐに中止してください。",
+        "en": "Prep (1 min): march lightly in place to raise your heart rate and check your landing form. Mountain climbers → jump squats → high knees → skater hops, 40s + 20s rest, 2 rounds. If jumping is difficult, use low-impact variations. If your wrists are uncomfortable, do mountain climbers with your hands on the seat of a chair or sofa. Cooldown (1 min): settle your breathing and bring your heart rate down before Main 2. Stop immediately if you feel pain or unwell."
+      }
     },
     {
       "id": "cat-belly-m2",
@@ -344,7 +932,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "息を吐きながら肩甲骨が浮くまで上体を丸める。首は手で引かない",
-          "illustrationId": "crunch-supine"
+          "illustrationId": "crunch-supine",
+          "names": {
+            "ja": "クランチ",
+            "en": "Crunches",
+            "de": "Crunch",
+            "fr": "Crunch",
+            "es": "Crunch",
+            "pt": "Crunch",
+            "it": "Crunch",
+            "ru": "Скручивание",
+            "ko": "크런치",
+            "zh-Hans": "卷腹",
+            "zh-Hant": "捲腹",
+            "ar": "كرانش",
+            "hi": "क्रंच",
+            "id": "Crunch",
+            "th": "ครันช์",
+            "vi": "Crunch",
+            "my": "Crunch",
+            "sw": "Crunch"
+          }
         },
         {
           "id": "cat-belly-m2-s2",
@@ -353,7 +961,27 @@
           "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
-          "description": "力を抜いて次の種目に備える"
+          "description": "力を抜いて次の種目に備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m2-s3",
@@ -363,7 +991,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "腰が浮くなら小さく。脚をこぎ、反対の肘と膝を近づける",
-          "illustrationId": "bicycle-crunch-supine"
+          "illustrationId": "bicycle-crunch-supine",
+          "names": {
+            "ja": "バイシクルクランチ",
+            "en": "Bicycle crunches",
+            "de": "Fahrrad-Crunch",
+            "fr": "Crunch vélo",
+            "es": "Crunch bicicleta",
+            "pt": "Crunch bicicleta",
+            "it": "Crunch bicicletta",
+            "ru": "Скручивания «велосипед»",
+            "ko": "바이시클 크런치",
+            "zh-Hans": "自行车卷腹",
+            "zh-Hant": "腳踏車捲腹",
+            "ar": "كرانش الدراجة",
+            "hi": "बाइसिकल क्रंच",
+            "id": "Bicycle crunch",
+            "th": "ครันช์จักรยาน",
+            "vi": "Crunch đạp xe",
+            "my": "စက်ဘီး Crunch",
+            "sw": "Crunch za baiskeli"
+          }
         },
         {
           "id": "cat-belly-m2-s4",
@@ -372,7 +1020,27 @@
           "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
-          "description": "力を抜いて次の種目に備える"
+          "description": "力を抜いて次の種目に備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m2-s5",
@@ -382,7 +1050,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "腰が反るなら膝を曲げて。脚を上げ、ゆっくり下ろす",
-          "illustrationId": "leg-raise-supine"
+          "illustrationId": "leg-raise-supine",
+          "names": {
+            "ja": "レッグレイズ",
+            "en": "Leg raises",
+            "de": "Beinheben",
+            "fr": "Relevé de jambes",
+            "es": "Elevación de piernas",
+            "pt": "Elevação de pernas",
+            "it": "Sollevamento gambe",
+            "ru": "Подъём ног",
+            "ko": "레그 레이즈",
+            "zh-Hans": "抬腿",
+            "zh-Hant": "抬腿",
+            "ar": "رفع الساقين",
+            "hi": "लेग रेज़",
+            "id": "Angkat kaki",
+            "th": "ยกขา",
+            "vi": "Nâng chân",
+            "my": "ခြေထောက် မြှောက်",
+            "sw": "Kuinua miguu"
+          }
         },
         {
           "id": "cat-belly-m2-s6",
@@ -391,7 +1079,27 @@
           "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
-          "description": "力を抜いて次の種目に備える"
+          "description": "力を抜いて次の種目に備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m2-s7",
@@ -401,7 +1109,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "きついときは足を床に。上体を少し倒して左右にひねる",
-          "illustrationId": "russian-twist-seated"
+          "illustrationId": "russian-twist-seated",
+          "names": {
+            "ja": "ロシアンツイスト",
+            "en": "Russian twists",
+            "de": "Russian Twist",
+            "fr": "Russian twist",
+            "es": "Giro ruso",
+            "pt": "Giro russo",
+            "it": "Russian twist",
+            "ru": "Русский твист",
+            "ko": "러시안 트위스트",
+            "zh-Hans": "俄罗斯转体",
+            "zh-Hant": "俄羅斯轉體",
+            "ar": "الالتواء الروسي",
+            "hi": "रशियन ट्विस्ट",
+            "id": "Russian twist",
+            "th": "รัสเซียนทวิสต์",
+            "vi": "Xoay người kiểu Nga",
+            "my": "Russian twist",
+            "sw": "Russian twist"
+          }
         },
         {
           "id": "cat-belly-m2-s8",
@@ -410,7 +1138,27 @@
           "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
-          "description": "力を抜いて次の種目に備える"
+          "description": "力を抜いて次の種目に備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m2-s9",
@@ -420,7 +1168,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "きついときは膝をつく。肘は肩の真下、頭からかかとまで一直線",
-          "illustrationId": "plank-forearm"
+          "illustrationId": "plank-forearm",
+          "names": {
+            "ja": "フォアアームプランク",
+            "en": "Forearm plank",
+            "de": "Unterarm-Plank",
+            "fr": "Planche sur les avant-bras",
+            "es": "Plancha sobre antebrazos",
+            "pt": "Prancha com antebraços",
+            "it": "Plank sugli avambracci",
+            "ru": "Планка на предплечьях",
+            "ko": "포어암 플랭크",
+            "zh-Hans": "前臂平板支撑",
+            "zh-Hant": "前臂平板支撐",
+            "ar": "بلانك على الساعدين",
+            "hi": "फोरआर्म प्लैंक",
+            "id": "Plank lengan bawah",
+            "th": "แพลงก์ศอก",
+            "vi": "Plank cẳng tay",
+            "my": "လက်ဖျံ Plank",
+            "sw": "Plank ya vigasha"
+          }
         },
         {
           "id": "cat-belly-m2-s10",
@@ -429,7 +1197,27 @@
           "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
-          "description": "力を抜いて次の種目に備える"
+          "description": "力を抜いて次の種目に備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m2-s11",
@@ -439,7 +1227,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "きついときは膝をつく。右手を肩の真下につき体を一直線に",
-          "illustrationId": "side-plank"
+          "illustrationId": "side-plank",
+          "names": {
+            "ja": "サイドプランク（右）",
+            "en": "Side plank (right)",
+            "de": "Seitstütz (rechts)",
+            "fr": "Planche latérale (droite)",
+            "es": "Plancha lateral (derecha)",
+            "pt": "Prancha lateral (direita)",
+            "it": "Plank laterale (destro)",
+            "ru": "Боковая планка (на правом боку)",
+            "ko": "사이드 플랭크 (오른쪽)",
+            "zh-Hans": "侧平板支撑（右）",
+            "zh-Hant": "側平板支撐（右）",
+            "ar": "بلانك جانبي (أيمن)",
+            "hi": "साइड प्लैंक (दायाँ)",
+            "id": "Plank samping (kanan)",
+            "th": "แพลงก์ข้าง (ขวา)",
+            "vi": "Plank nghiêng (phải)",
+            "my": "ဘေး Plank (ညာ)",
+            "sw": "Plank ya upande (kulia)"
+          }
         },
         {
           "id": "cat-belly-m2-s12",
@@ -448,7 +1256,27 @@
           "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
-          "description": "力を抜いて次の種目に備える"
+          "description": "力を抜いて次の種目に備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m2-s13",
@@ -458,12 +1286,56 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "きついときは膝をつく。左手を肩の真下につき体を一直線に",
-          "illustrationId": "side-plank"
+          "illustrationId": "side-plank",
+          "names": {
+            "ja": "サイドプランク（左）",
+            "en": "Side plank (left)",
+            "de": "Seitstütz (links)",
+            "fr": "Planche latérale (gauche)",
+            "es": "Plancha lateral (izquierda)",
+            "pt": "Prancha lateral (esquerda)",
+            "it": "Plank laterale (sinistro)",
+            "ru": "Боковая планка (на левом боку)",
+            "ko": "사이드 플랭크 (왼쪽)",
+            "zh-Hans": "侧平板支撑（左）",
+            "zh-Hant": "側平板支撐（左）",
+            "ar": "بلانك جانبي (أيسر)",
+            "hi": "साइड प्लैंक (बायाँ)",
+            "id": "Plank samping (kiri)",
+            "th": "แพลงก์ข้าง (ซ้าย)",
+            "vi": "Plank nghiêng (trái)",
+            "my": "ဘေး Plank (ဘယ်)",
+            "sw": "Plank ya upande (kushoto)"
+          }
         }
       ],
       "description": "準備1分: 床に仰向けになり、お腹に意識を向ける。クランチ→バイシクルクランチ→レッグレイズ→ロシアンツイスト→フォアアームプランク→サイドプランク(左右)を30秒+休憩30秒で1周。クールダウン1分: 腰を伸ばして呼吸を整える。痛みや体調不良を感じたらすぐに中止してください。",
       "estimatedKcalMin": 40,
-      "estimatedKcalMax": 65
+      "estimatedKcalMax": 65,
+      "names": {
+        "ja": "お腹まわりメイン②: 腹筋・体幹",
+        "en": "Belly-Area Main 2: Abs & Core",
+        "de": "Bauch – Hauptteil 2: Bauch & Rumpf",
+        "fr": "Abdos – Principal 2 : abdos et gainage",
+        "es": "Abdomen – Principal 2: abdomen y core",
+        "pt": "Abdômen – Principal 2: abdômen e core",
+        "it": "Zona addome, parte principale 2: addominali e core",
+        "ru": "Зона живота, основная часть 2: пресс и кор",
+        "ko": "복부 메인 2: 복근·코어",
+        "zh-Hans": "腹部主训练2：腹肌与核心",
+        "zh-Hant": "腹部周圍主訓練②：腹肌與核心",
+        "ar": "تمرين منطقة البطن الرئيسي 2: البطن والجذع",
+        "hi": "पेट का हिस्सा मेन 2: पेट और कोर",
+        "id": "Latihan Utama Area Perut 2: Perut & Core",
+        "th": "ช่วงหลัก 2 หน้าท้อง: หน้าท้องและแกนกลางลำตัว",
+        "vi": "Phần chính 2 vùng bụng: Cơ bụng và cơ lõi",
+        "my": "ဝမ်းဗိုက် အဓိက 2: ဝမ်းဗိုက်နှင့် ကိုယ် အလယ်ပိုင်း",
+        "sw": "Sehemu Kuu 2 Tumbo: Tumbo na Kiini"
+      },
+      "descriptions": {
+        "ja": "準備1分: 床に仰向けになり、お腹に意識を向ける。クランチ→バイシクルクランチ→レッグレイズ→ロシアンツイスト→フォアアームプランク→サイドプランク(左右)を30秒+休憩30秒で1周。クールダウン1分: 腰を伸ばして呼吸を整える。痛みや体調不良を感じたらすぐに中止してください。",
+        "en": "Prep (1 min): lie on your back on the floor and focus on your abs. Crunches → bicycle crunches → leg raises → Russian twists → forearm plank → side plank (left and right), 30s + 30s rest, 1 round. Cooldown (1 min): stretch your lower back and settle your breathing. Stop immediately if you feel pain or unwell."
+      }
     },
     {
       "id": "cat-belly-m3",
@@ -488,7 +1360,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "腰が痛ければ低めに。胸を起こしてお腹の前側を伸ばす",
-          "illustrationId": "cobra-prone"
+          "illustrationId": "cobra-prone",
+          "names": {
+            "ja": "コブラ（お腹の前側を伸ばす）",
+            "en": "Cobra (stretch the front of the torso)",
+            "de": "Kobra (Bauchvorderseite dehnen)",
+            "fr": "Cobra (étirez l'avant de l'abdomen)",
+            "es": "Cobra (estira la parte frontal del abdomen)",
+            "pt": "Cobra (alongue a frente do abdômen)",
+            "it": "Cobra (allunga la parte anteriore dell'addome)",
+            "ru": "Кобра (растяните переднюю часть живота)",
+            "ko": "코브라 (배 앞쪽 늘리기)",
+            "zh-Hans": "眼镜蛇式（伸展腹部前侧）",
+            "zh-Hant": "眼鏡蛇式（伸展腹部前側）",
+            "ar": "كوبرا (مدد مقدمة البطن)",
+            "hi": "कोबरा (पेट का अगला हिस्सा खींचो)",
+            "id": "Kobra (regangkan bagian depan perut)",
+            "th": "ท่างูเห่า (ยืดหน้าท้อง)",
+            "vi": "Rắn hổ mang (giãn mặt trước bụng)",
+            "my": "မြွေဟောက် ပုံစံ (ဝမ်းဗိုက်ရှေ့ဘက် ဆန့်)",
+            "sw": "Kobra (nyoosha mbele ya tumbo)"
+          }
         },
         {
           "id": "cat-belly-m3-s2",
@@ -497,7 +1389,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "深呼吸をして体の力を抜く"
+          "description": "深呼吸をして体の力を抜く",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m3-s3",
@@ -507,7 +1419,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "正座から上体を倒し、腕を伸ばして背中と腰をゆるめる",
-          "illustrationId": "child-pose"
+          "illustrationId": "child-pose",
+          "names": {
+            "ja": "チャイルドポーズ",
+            "en": "Child's pose",
+            "de": "Kindhaltung",
+            "fr": "Posture de l'enfant",
+            "es": "Postura del niño",
+            "pt": "Postura da criança",
+            "it": "Posizione del bambino",
+            "ru": "Поза ребёнка",
+            "ko": "아기 자세",
+            "zh-Hans": "婴儿式",
+            "zh-Hant": "嬰兒式",
+            "ar": "وضعية الطفل",
+            "hi": "चाइल्ड पोज़",
+            "id": "Pose anak",
+            "th": "ท่าเด็ก",
+            "vi": "Tư thế em bé",
+            "my": "ကလေး ပုံစံ",
+            "sw": "Mkao wa mtoto"
+          }
         },
         {
           "id": "cat-belly-m3-s4",
@@ -516,7 +1448,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "深呼吸をして体の力を抜く"
+          "description": "深呼吸をして体の力を抜く",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m3-s5",
@@ -526,7 +1478,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "両膝を立てて左へ倒し、顔は右へ向けて腰と脇腹を伸ばす",
-          "illustrationId": "supine-twist"
+          "illustrationId": "supine-twist",
+          "names": {
+            "ja": "仰向けツイスト（左へ倒す）",
+            "en": "Lying twist (drop to the left)",
+            "de": "Drehung im Liegen (nach links)",
+            "fr": "Torsion allongée (vers la gauche)",
+            "es": "Giro boca arriba (hacia la izquierda)",
+            "pt": "Torção deitada (para a esquerda)",
+            "it": "Torsione da supini (verso sinistra)",
+            "ru": "Скручивание лёжа (влево)",
+            "ko": "누워서 비틀기 (왼쪽으로 내리기)",
+            "zh-Hans": "仰卧扭转（倒向左侧）",
+            "zh-Hant": "仰臥扭轉（倒向左側）",
+            "ar": "الالتواء مستلقياً (إلى اليسار)",
+            "hi": "लेटकर ट्विस्ट (बाईं ओर गिराओ)",
+            "id": "Putaran telentang (jatuhkan ke kiri)",
+            "th": "นอนหงายบิดตัว (เอนไปทางซ้าย)",
+            "vi": "Nằm ngửa xoay người (ngả sang trái)",
+            "my": "ပက်လက် ကိုယ်လှည့် (ဘယ်ဘက်သို့)",
+            "sw": "Kujigeuza ukilala chali (laza kushoto)"
+          }
         },
         {
           "id": "cat-belly-m3-s6",
@@ -535,7 +1507,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "深呼吸をして体の力を抜く"
+          "description": "深呼吸をして体の力を抜く",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m3-s7",
@@ -545,7 +1537,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "両膝を立てて右へ倒し、顔は左へ向けて腰と脇腹を伸ばす",
-          "illustrationId": "supine-twist"
+          "illustrationId": "supine-twist",
+          "names": {
+            "ja": "仰向けツイスト（右へ倒す）",
+            "en": "Lying twist (drop to the right)",
+            "de": "Drehung im Liegen (nach rechts)",
+            "fr": "Torsion allongée (vers la droite)",
+            "es": "Giro boca arriba (hacia la derecha)",
+            "pt": "Torção deitada (para a direita)",
+            "it": "Torsione da supini (verso destra)",
+            "ru": "Скручивание лёжа (вправо)",
+            "ko": "누워서 비틀기 (오른쪽으로 내리기)",
+            "zh-Hans": "仰卧扭转（倒向右侧）",
+            "zh-Hant": "仰臥扭轉（倒向右側）",
+            "ar": "الالتواء مستلقياً (إلى اليمين)",
+            "hi": "लेटकर ट्विस्ट (दाईं ओर गिराओ)",
+            "id": "Putaran telentang (jatuhkan ke kanan)",
+            "th": "นอนหงายบิดตัว (เอนไปทางขวา)",
+            "vi": "Nằm ngửa xoay người (ngả sang phải)",
+            "my": "ပက်လက် ကိုယ်လှည့် (ညာဘက်သို့)",
+            "sw": "Kujigeuza ukilala chali (laza kulia)"
+          }
         },
         {
           "id": "cat-belly-m3-s8",
@@ -554,7 +1566,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "深呼吸をして体の力を抜く"
+          "description": "深呼吸をして体の力を抜く",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m3-s9",
@@ -564,7 +1596,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "両膝を抱えて胸に引き寄せ、腰をゆるめる",
-          "illustrationId": "knee-hug-supine"
+          "illustrationId": "knee-hug-supine",
+          "names": {
+            "ja": "膝抱えストレッチ",
+            "en": "Knee hug stretch",
+            "de": "Dehnung: Knie zur Brust",
+            "fr": "Étirement genoux à la poitrine",
+            "es": "Estiramiento de rodillas al pecho",
+            "pt": "Alongamento de joelhos ao peito",
+            "it": "Stretching ginocchia al petto",
+            "ru": "Растяжка «колени к груди»",
+            "ko": "무릎 안기 스트레칭",
+            "zh-Hans": "抱膝拉伸",
+            "zh-Hant": "抱膝拉伸",
+            "ar": "تمدد ضم الركبتين",
+            "hi": "घुटने छाती से लगाकर स्ट्रेच",
+            "id": "Peregangan peluk lutut",
+            "th": "ยืดท่ากอดเข่า",
+            "vi": "Giãn cơ ôm gối",
+            "my": "ဒူးပွေ့ ဆွဲဆန့်",
+            "sw": "Kunyoosha kwa kukumbatia magoti"
+          }
         },
         {
           "id": "cat-belly-m3-s10",
@@ -573,7 +1625,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "深呼吸をして体の力を抜く"
+          "description": "深呼吸をして体の力を抜く",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-belly-m3-s11",
@@ -583,12 +1655,56 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "全身の力を抜き、鼻から吸って口からゆっくり吐く",
-          "illustrationId": "corpse-pose-supine"
+          "illustrationId": "corpse-pose-supine",
+          "names": {
+            "ja": "深呼吸（仰向けで脱力）",
+            "en": "Deep breaths (on your back, fully relaxed)",
+            "de": "Tief atmen (Rückenlage, ganz entspannen)",
+            "fr": "Respiration profonde (sur le dos, relâchez tout)",
+            "es": "Respiración profunda (boca arriba, sin tensión)",
+            "pt": "Respiração profunda (deitado, sem tensão)",
+            "it": "Respiro profondo (supini, rilassati)",
+            "ru": "Глубокий вдох (лёжа, расслабьтесь)",
+            "ko": "심호흡 (누워서 힘 빼기)",
+            "zh-Hans": "深呼吸（仰卧放松）",
+            "zh-Hant": "深呼吸（仰臥放鬆全身）",
+            "ar": "تنفس عميق (مستلقياً ومسترخياً)",
+            "hi": "गहरी साँस (लेटकर शरीर ढीला छोड़ो)",
+            "id": "Napas dalam (telentang, lemaskan tubuh)",
+            "th": "หายใจลึกๆ (นอนหงายปล่อยตัว)",
+            "vi": "Hít thở sâu (nằm ngửa thả lỏng)",
+            "my": "အသက်ပြင်းပြင်းရှူ (ပက်လက် ဖြေလျှော့)",
+            "sw": "Kupumua kwa kina (lala chali na ulegee)"
+          }
         }
       ],
       "description": "腹筋と体幹で疲れたお腹・腰まわりを、40秒+休憩20秒のペースでゆるめるクールダウンストレッチ。",
       "estimatedKcalMin": 12,
-      "estimatedKcalMax": 24
+      "estimatedKcalMax": 24,
+      "names": {
+        "ja": "お腹まわりクールダウン: 背中・腰・体幹ほぐし",
+        "en": "Belly-Area Cooldown: Back & Core Release",
+        "de": "Bauch – Abkühlen: Rücken, Lendenbereich & Rumpf lockern",
+        "fr": "Abdos – Retour au calme : relâchement dos, lombaires et tronc",
+        "es": "Abdomen – Enfriamiento: soltar espalda, zona lumbar y core",
+        "pt": "Abdômen – Desaquecimento: soltar costas, lombar e core",
+        "it": "Zona addome, defaticamento: scioglimento di schiena, lombari e core",
+        "ru": "Зона живота, заминка: расслабление спины, поясницы и кора",
+        "ko": "복부 쿨다운: 등·허리·코어 풀기",
+        "zh-Hans": "腹部放松：背部、腰部与核心放松",
+        "zh-Hant": "腹部周圍放鬆：背部、腰部與核心放鬆",
+        "ar": "تهدئة منطقة البطن: إرخاء الظهر والخصر والجذع",
+        "hi": "पेट का हिस्सा कूल-डाउन: पीठ, कमर और कोर को ढीला करना",
+        "id": "Pendinginan Area Perut: Pelemasan Punggung, Pinggang & Core",
+        "th": "คูลดาวน์หน้าท้อง: คลายหลัง เอว และแกนกลางลำตัว",
+        "vi": "Thả lỏng vùng bụng: Thả lỏng lưng, thắt lưng và cơ lõi",
+        "my": "ဝမ်းဗိုက် အအေးခံ: ကျော၊ ခါးနှင့် ကိုယ် အလယ်ပိုင်း ဖြေလျှော့",
+        "sw": "Kupoa Tumbo: Kulegeza Mgongo, Kiuno na Kiini"
+      },
+      "descriptions": {
+        "ja": "腹筋と体幹で疲れたお腹・腰まわりを、40秒+休憩20秒のペースでゆるめるクールダウンストレッチ。",
+        "en": "Cooldown stretch that loosens the abs and lower back area tired from the ab and core exercises at a pace of 40s + 20s rest."
+      }
     }
   ]
 }

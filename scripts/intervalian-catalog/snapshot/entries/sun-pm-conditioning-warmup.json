@@ -23,7 +23,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "首をゆっくり左右に倒し、力を抜いて回す",
-        "illustrationId": "neck-side-stretch"
+        "illustrationId": "neck-side-stretch",
+        "names": {
+          "ja": "首回し（ゆっくり左右に）",
+          "en": "Neck rolls (slowly, left and right)",
+          "de": "Nackenkreisen (langsam nach links und rechts)",
+          "fr": "Rotations du cou (lentement, à gauche et à droite)",
+          "es": "Rotación de cuello (despacio, a ambos lados)",
+          "pt": "Rotação de pescoço (devagar, para os dois lados)",
+          "it": "Rotazione collo (lenta, destra e sinistra)",
+          "ru": "Вращение шеей (медленно в обе стороны)",
+          "ko": "목 돌리기 (천천히 좌우로)",
+          "zh-Hans": "脖子绕环（缓慢左右）",
+          "zh-Hant": "脖子繞環（慢慢左右轉）",
+          "ar": "تدوير الرقبة (ببطء يميناً ويساراً)",
+          "hi": "गर्दन घुमाना (धीरे-धीरे दाएँ-बाएँ)",
+          "id": "Putar leher (perlahan ke kanan dan kiri)",
+          "th": "หมุนคอ (ช้าๆ ซ้ายขวา)",
+          "vi": "Xoay cổ (chậm rãi sang hai bên)",
+          "my": "လည်ပင်း လှည့် (ဖြည်းဖြည်း ဘယ်ညာ)",
+          "sw": "Kuzungusha shingo (polepole kushoto na kulia)"
+        }
       },
       {
         "id": "cat-sunpm-m0-s2-solo",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "軽く体を揺すりながら次の動きに備える"
+        "description": "軽く体を揺すりながら次の動きに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunpm-m0-s3-solo",
@@ -42,7 +82,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "座った姿勢で手首・足首をゆっくり回し、末端の血流を促す",
-        "illustrationId": "wrist-forearm-stretch"
+        "illustrationId": "wrist-forearm-stretch",
+        "names": {
+          "ja": "手首・足首回し（座って軽く回す）",
+          "en": "Wrist & ankle circles (seated, gentle)",
+          "de": "Hand- & Fußgelenke kreisen (locker im Sitzen)",
+          "fr": "Rotations des poignets et chevilles (assis, en douceur)",
+          "es": "Rotación de muñecas y tobillos (sentado, suave)",
+          "pt": "Rotação de punhos e tornozelos (sentado, leve)",
+          "it": "Cerchi con polsi e caviglie (da seduti, leggeri)",
+          "ru": "Вращение запястьями и стопами (сидя, легко)",
+          "ko": "손목·발목 돌리기 (앉아서 가볍게)",
+          "zh-Hans": "手腕与脚踝绕环（坐姿轻转）",
+          "zh-Hant": "手腕與腳踝繞環（坐著輕輕轉動）",
+          "ar": "تدوير المعصمين والكاحلين (برفق جالساً)",
+          "hi": "कलाई और टखने घुमाना (बैठकर हल्के से)",
+          "id": "Putar pergelangan tangan & kaki (duduk, perlahan)",
+          "th": "หมุนข้อมือและข้อเท้า (นั่งหมุนเบาๆ)",
+          "vi": "Xoay cổ tay và cổ chân (ngồi xoay nhẹ)",
+          "my": "လက်ကောက်ဝတ်နှင့် ခြေကျင်းဝတ် လှည့် (ထိုင်ပြီး ပေါ့ပေါ့)",
+          "sw": "Kuzungusha vifundo vya mikono na miguu (ukiwa umekaa, taratibu)"
+        }
       },
       {
         "id": "cat-sunpm-m0-s4-solo",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "軽く体を揺すりながら次の動きに備える"
+        "description": "軽く体を揺すりながら次の動きに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunpm-m0-s5-solo",
@@ -61,7 +141,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "肩をすくめて下げるを繰り返し、肩甲骨まわりをほぐす",
-        "illustrationId": "arm-circles-standing"
+        "illustrationId": "arm-circles-standing",
+        "names": {
+          "ja": "肩甲骨回し（軽く上下に動かす）",
+          "en": "Shoulder blade circles (gently up and down)",
+          "de": "Schulterblattkreisen (leicht auf und ab)",
+          "fr": "Rotations des omoplates (légèrement de haut en bas)",
+          "es": "Rotación de omóplatos (suave, arriba y abajo)",
+          "pt": "Rotação das escápulas (leve, para cima e para baixo)",
+          "it": "Rotazione scapole (leggera, su e giù)",
+          "ru": "Вращение лопатками (легко вверх и вниз)",
+          "ko": "견갑골 돌리기 (가볍게 위아래로)",
+          "zh-Hans": "肩胛骨绕环（轻轻上下活动）",
+          "zh-Hant": "肩胛骨繞環（輕輕上下移動）",
+          "ar": "تدوير لوحي الكتف (حرّكهما برفق للأعلى والأسفل)",
+          "hi": "कंधे की हड्डियाँ घुमाना (हल्के से ऊपर-नीचे)",
+          "id": "Putar tulang belikat (gerakkan ringan naik-turun)",
+          "th": "หมุนสะบัก (ขยับขึ้นลงเบาๆ)",
+          "vi": "Xoay xương bả vai (nhẹ nhàng lên xuống)",
+          "my": "ပခုံးရိုး လှည့် (အပေါ်အောက် ပေါ့ပေါ့ လှုပ်)",
+          "sw": "Kuzungusha mifupa ya mabega (juu na chini taratibu)"
+        }
       },
       {
         "id": "cat-sunpm-m0-s6-solo",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "軽く体を揺すりながら次の動きに備える"
+        "description": "軽く体を揺すりながら次の動きに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunpm-m0-s7-solo",
@@ -80,11 +200,55 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "深呼吸をしながら体を軽く揺らし、リラックスして心拍を落ち着ける",
-        "illustrationId": "corpse-pose-supine"
+        "illustrationId": "corpse-pose-supine",
+        "names": {
+          "ja": "呼吸を整える（深呼吸をしながら軽く体を揺らす）",
+          "en": "Settle your breath (breathe deeply and sway gently)",
+          "de": "Atem beruhigen (tief atmen, Körper leicht wiegen)",
+          "fr": "Calmez la respiration (respirez profondément en vous balançant)",
+          "es": "Calma la respiración (respira profundo y balancea el cuerpo)",
+          "pt": "Acalme a respiração (respire fundo e balance o corpo)",
+          "it": "Regola il respiro (respiri profondi, dondola leggermente)",
+          "ru": "Выровняйте дыхание (глубоко дышите, слегка покачиваясь)",
+          "ko": "호흡 가다듬기 (심호흡하며 몸을 가볍게 흔들기)",
+          "zh-Hans": "调整呼吸（深呼吸并轻晃身体）",
+          "zh-Hant": "調整呼吸（邊深呼吸邊輕搖身體）",
+          "ar": "نظّم تنفسك (تنفس بعمق وهز جسمك برفق)",
+          "hi": "साँस सामान्य करो (गहरी साँस लेते हुए शरीर हल्का हिलाओ)",
+          "id": "Atur napas (napas dalam sambil goyangkan tubuh perlahan)",
+          "th": "ปรับลมหายใจ (หายใจลึกๆ พร้อมโยกตัวเบาๆ)",
+          "vi": "Điều hòa hơi thở (hít thở sâu, đung đưa nhẹ)",
+          "my": "အသက်ရှူ ညှိ (အသက်ပြင်းပြင်းရှူရင်း ကိုယ်ကို ပေါ့ပေါ့ ယိမ်း)",
+          "sw": "Tuliza pumzi (pumua kwa kina ukiyumbisha mwili taratibu)"
+        }
       }
     ],
     "description": "首・手首・足首・肩甲骨を30秒ずつゆっくり動かして関節をゆるめる軽いウォームアップ。",
     "estimatedKcalMin": 8,
-    "estimatedKcalMax": 16
+    "estimatedKcalMax": 16,
+    "names": {
+      "ja": "日曜午後ウォームアップ: 関節ほぐし",
+      "en": "Sun PM Warm-up: Gentle Joint Loosener",
+      "de": "So Nachmittag – Aufwärmen: Gelenke lockern",
+      "fr": "Dim. après-midi – Échauffement : assouplissement des articulations",
+      "es": "Dom. tarde – Calentamiento: soltar las articulaciones",
+      "pt": "Dom. tarde – Aquecimento: soltar as articulações",
+      "it": "Domenica pomeriggio, riscaldamento: scioglimento articolare",
+      "ru": "Воскресенье днём, разминка: мягкая разминка суставов",
+      "ko": "일요일 오후 워밍업: 관절 풀기",
+      "zh-Hans": "周日下午热身：关节放松",
+      "zh-Hant": "週日下午熱身：關節鬆動",
+      "ar": "إحماء بعد ظهر الأحد: تليين المفاصل",
+      "hi": "रविवार दोपहर वार्म-अप: जोड़ों को ढीला करना",
+      "id": "Pemanasan Minggu Sore: Pelemasan Sendi",
+      "th": "วอร์มอัพบ่ายวันอาทิตย์: คลายข้อต่อ",
+      "vi": "Khởi động chiều Chủ nhật: Thả lỏng khớp",
+      "my": "တနင်္ဂနွေ မွန်းလွဲ အပူပေး: အဆစ် ဖြေလျှော့",
+      "sw": "Kuamsha Mwili Jumapili Alasiri: Kulegeza Viungo"
+    },
+    "descriptions": {
+      "ja": "首・手首・足首・肩甲骨を30秒ずつゆっくり動かして関節をゆるめる軽いウォームアップ。",
+      "en": "Light warm-up that loosens the joints by slowly moving the neck, wrists, ankles and shoulder blades for 30 seconds each."
+    }
   }
 }

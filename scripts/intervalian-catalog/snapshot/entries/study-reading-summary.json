@@ -23,7 +23,27 @@
         "durationSeconds": 1200,
         "type": 1,
         "description": "気になった所に付箋だけ。戻らず進む",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "集中して読む",
+          "en": "Read with focus",
+          "de": "Konzentriert lesen",
+          "fr": "Lisez avec concentration",
+          "es": "Lee con concentración",
+          "pt": "Leia com concentração",
+          "it": "Leggi con concentrazione",
+          "ru": "Читайте сосредоточенно",
+          "ko": "집중해서 읽기",
+          "zh-Hans": "专注阅读",
+          "zh-Hant": "專注閱讀",
+          "ar": "اقرأ بتركيز",
+          "hi": "ध्यान से पढ़ो",
+          "id": "Baca dengan fokus",
+          "th": "อ่านอย่างมีสมาธิ",
+          "vi": "Đọc tập trung",
+          "my": "အာရုံစိုက် ဖတ်",
+          "sw": "Soma kwa umakini"
+        }
       },
       {
         "id": "cat-read-m1-s2",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 180,
         "type": 2,
-        "description": "目を休める。遠くを見る"
+        "description": "目を休める。遠くを見る",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-read-m1-s3",
@@ -42,7 +82,27 @@
         "durationSeconds": 900,
         "type": 1,
         "description": "付箋の所と結論を意識して",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "続きを読む",
+          "en": "Keep reading",
+          "de": "Weiterlesen",
+          "fr": "Continuez la lecture",
+          "es": "Sigue leyendo",
+          "pt": "Continue lendo",
+          "it": "Continua a leggere",
+          "ru": "Продолжайте читать",
+          "ko": "이어서 읽기",
+          "zh-Hans": "继续阅读",
+          "zh-Hant": "繼續閱讀",
+          "ar": "تابع القراءة",
+          "hi": "आगे पढ़ो",
+          "id": "Lanjutkan membaca",
+          "th": "อ่านต่อ",
+          "vi": "Đọc tiếp",
+          "my": "ဆက်ဖတ်",
+          "sw": "Endelea kusoma"
+        }
       },
       {
         "id": "cat-read-m1-s4",
@@ -52,9 +112,53 @@
         "durationSeconds": 360,
         "type": 1,
         "description": "3 行で。筆者の主張と自分の気づき",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "要約を書く",
+          "en": "Write a summary",
+          "de": "Zusammenfassung schreiben",
+          "fr": "Rédigez un résumé",
+          "es": "Escribe un resumen",
+          "pt": "Escreva um resumo",
+          "it": "Scrivi un riassunto",
+          "ru": "Напишите краткое содержание",
+          "ko": "요약 쓰기",
+          "zh-Hans": "写总结",
+          "zh-Hant": "撰寫摘要",
+          "ar": "اكتب ملخصاً",
+          "hi": "सारांश लिखो",
+          "id": "Tulis ringkasan",
+          "th": "เขียนสรุป",
+          "vi": "Viết tóm tắt",
+          "my": "အကျဉ်းချုပ် ရေး",
+          "sw": "Andika muhtasari"
+        }
       }
     ],
-    "description": "準備1分→集中読書20分→休憩3分→続き15分→要約6分。読んでいる間は戻らず付箋だけにして、要約で内容を自分の言葉にまとめましょう。"
+    "description": "準備1分→集中読書20分→休憩3分→続き15分→要約6分。読んでいる間は戻らず付箋だけにして、要約で内容を自分の言葉にまとめましょう。",
+    "names": {
+      "ja": "読書: 集中読書と要約",
+      "en": "Reading: Focused Reading & Summary",
+      "de": "Lesen: Konzentriertes Lesen & Zusammenfassung",
+      "fr": "Lecture : lecture concentrée et résumé",
+      "es": "Lectura: lectura concentrada y resumen",
+      "pt": "Leitura: leitura concentrada e resumo",
+      "it": "Lettura: lettura concentrata e riassunto",
+      "ru": "Чтение: сосредоточенное чтение и конспект",
+      "ko": "독서: 집중 독서와 요약",
+      "zh-Hans": "阅读：专注阅读与总结",
+      "zh-Hant": "閱讀：專注閱讀與摘要",
+      "ar": "القراءة: قراءة مركزة وتلخيص",
+      "hi": "पठन: एकाग्र पठन और सारांश",
+      "id": "Membaca: Baca Fokus & Ringkasan",
+      "th": "อ่านหนังสือ: อ่านอย่างมีสมาธิและสรุป",
+      "vi": "Đọc sách: Đọc tập trung & tóm tắt",
+      "my": "စာဖတ်: အာရုံစိုက်ဖတ်ခြင်းနှင့် အကျဉ်းချုပ်",
+      "sw": "Kusoma Vitabu: Kusoma kwa Umakini na Muhtasari"
+    },
+    "descriptions": {
+      "ja": "準備1分→集中読書20分→休憩3分→続き15分→要約6分。読んでいる間は戻らず付箋だけにして、要約で内容を自分の言葉にまとめましょう。",
+      "en": "One minute to prepare, then focused reading (20 min), break (3), more reading (15), and summary (6). Do not go back while reading; flag and move on, then put it in your own words in the summary."
+    }
   }
 }

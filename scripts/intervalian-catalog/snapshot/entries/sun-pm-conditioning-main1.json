@@ -23,7 +23,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "肩を大きく回し、肩甲骨まわりの可動域を広げる",
-        "illustrationId": "arm-circles-standing"
+        "illustrationId": "arm-circles-standing",
+        "names": {
+          "ja": "モビリティストレッチ",
+          "en": "Mobility stretch",
+          "de": "Mobilitätsdehnung",
+          "fr": "Étirements de mobilité",
+          "es": "Estiramientos de movilidad",
+          "pt": "Alongamento de mobilidade",
+          "it": "Stretching di mobilità",
+          "ru": "Растяжка на мобильность",
+          "ko": "모빌리티 스트레칭",
+          "zh-Hans": "灵活性拉伸",
+          "zh-Hant": "活動度拉伸",
+          "ar": "تمدد الحركة",
+          "hi": "मोबिलिटी स्ट्रेच",
+          "id": "Peregangan mobilitas",
+          "th": "ยืดเพิ่มการเคลื่อนไหว",
+          "vi": "Giãn cơ linh hoạt",
+          "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
+          "sw": "Kunyoosha kwa uhamaji"
+        }
       },
       {
         "id": "cat-sunpm-m1-s2-solo",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunpm-m1-s1-r2-solo",
@@ -42,7 +82,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "股関節を前後・左右に大きく動かし、骨盤まわりをほぐす",
-        "illustrationId": "hip-circle-standing"
+        "illustrationId": "hip-circle-standing",
+        "names": {
+          "ja": "モビリティストレッチ",
+          "en": "Mobility stretch",
+          "de": "Mobilitätsdehnung",
+          "fr": "Étirements de mobilité",
+          "es": "Estiramientos de movilidad",
+          "pt": "Alongamento de mobilidade",
+          "it": "Stretching di mobilità",
+          "ru": "Растяжка на мобильность",
+          "ko": "모빌리티 스트레칭",
+          "zh-Hans": "灵活性拉伸",
+          "zh-Hant": "活動度拉伸",
+          "ar": "تمدد الحركة",
+          "hi": "मोबिलिटी स्ट्रेच",
+          "id": "Peregangan mobilitas",
+          "th": "ยืดเพิ่มการเคลื่อนไหว",
+          "vi": "Giãn cơ linh hoạt",
+          "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
+          "sw": "Kunyoosha kwa uhamaji"
+        }
       },
       {
         "id": "cat-sunpm-m1-s2-r2-solo",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunpm-m1-s1-r3-solo",
@@ -61,7 +141,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "四つ這いで背骨を丸める→反らすを繰り返し、背中全体をゆるめる",
-        "illustrationId": "cat-cow-quadruped"
+        "illustrationId": "cat-cow-quadruped",
+        "names": {
+          "ja": "モビリティストレッチ",
+          "en": "Mobility stretch",
+          "de": "Mobilitätsdehnung",
+          "fr": "Étirements de mobilité",
+          "es": "Estiramientos de movilidad",
+          "pt": "Alongamento de mobilidade",
+          "it": "Stretching di mobilità",
+          "ru": "Растяжка на мобильность",
+          "ko": "모빌리티 스트레칭",
+          "zh-Hans": "灵活性拉伸",
+          "zh-Hant": "活動度拉伸",
+          "ar": "تمدد الحركة",
+          "hi": "मोबिलिटी स्ट्रेच",
+          "id": "Peregangan mobilitas",
+          "th": "ยืดเพิ่มการเคลื่อนไหว",
+          "vi": "Giãn cơ linh hoạt",
+          "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
+          "sw": "Kunyoosha kwa uhamaji"
+        }
       },
       {
         "id": "cat-sunpm-m1-s2-r3-solo",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunpm-m1-s1-r4-solo",
@@ -80,7 +200,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "足首・ふくらはぎを大きく動かし、下腿の可動域を広げる",
-        "illustrationId": "calf-stretch-wall"
+        "illustrationId": "calf-stretch-wall",
+        "names": {
+          "ja": "モビリティストレッチ",
+          "en": "Mobility stretch",
+          "de": "Mobilitätsdehnung",
+          "fr": "Étirements de mobilité",
+          "es": "Estiramientos de movilidad",
+          "pt": "Alongamento de mobilidade",
+          "it": "Stretching di mobilità",
+          "ru": "Растяжка на мобильность",
+          "ko": "모빌리티 스트레칭",
+          "zh-Hans": "灵活性拉伸",
+          "zh-Hant": "活動度拉伸",
+          "ar": "تمدد الحركة",
+          "hi": "मोबिलिटी स्ट्रेच",
+          "id": "Peregangan mobilitas",
+          "th": "ยืดเพิ่มการเคลื่อนไหว",
+          "vi": "Giãn cơ linh hoạt",
+          "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
+          "sw": "Kunyoosha kwa uhamaji"
+        }
       },
       {
         "id": "cat-sunpm-m1-s2-r4-solo",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunpm-m1-s1-r5-solo",
@@ -99,7 +259,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "肩を大きく回し、肩甲骨まわりの可動域を広げる",
-        "illustrationId": "arm-circles-standing"
+        "illustrationId": "arm-circles-standing",
+        "names": {
+          "ja": "モビリティストレッチ",
+          "en": "Mobility stretch",
+          "de": "Mobilitätsdehnung",
+          "fr": "Étirements de mobilité",
+          "es": "Estiramientos de movilidad",
+          "pt": "Alongamento de mobilidade",
+          "it": "Stretching di mobilità",
+          "ru": "Растяжка на мобильность",
+          "ko": "모빌리티 스트레칭",
+          "zh-Hans": "灵活性拉伸",
+          "zh-Hant": "活動度拉伸",
+          "ar": "تمدد الحركة",
+          "hi": "मोबिलिटी स्ट्रेच",
+          "id": "Peregangan mobilitas",
+          "th": "ยืดเพิ่มการเคลื่อนไหว",
+          "vi": "Giãn cơ linh hoạt",
+          "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
+          "sw": "Kunyoosha kwa uhamaji"
+        }
       },
       {
         "id": "cat-sunpm-m1-s2-r5-solo",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunpm-m1-s1-r6-solo",
@@ -118,7 +318,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "股関節を前後・左右に大きく動かし、骨盤まわりをほぐす",
-        "illustrationId": "hip-circle-standing"
+        "illustrationId": "hip-circle-standing",
+        "names": {
+          "ja": "モビリティストレッチ",
+          "en": "Mobility stretch",
+          "de": "Mobilitätsdehnung",
+          "fr": "Étirements de mobilité",
+          "es": "Estiramientos de movilidad",
+          "pt": "Alongamento de mobilidade",
+          "it": "Stretching di mobilità",
+          "ru": "Растяжка на мобильность",
+          "ko": "모빌리티 스트레칭",
+          "zh-Hans": "灵活性拉伸",
+          "zh-Hant": "活動度拉伸",
+          "ar": "تمدد الحركة",
+          "hi": "मोबिलिटी स्ट्रेच",
+          "id": "Peregangan mobilitas",
+          "th": "ยืดเพิ่มการเคลื่อนไหว",
+          "vi": "Giãn cơ linh hoạt",
+          "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
+          "sw": "Kunyoosha kwa uhamaji"
+        }
       },
       {
         "id": "cat-sunpm-m1-s2-r6-solo",
@@ -127,7 +347,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunpm-m1-s1-r7-solo",
@@ -137,7 +377,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "四つ這いで背骨を丸める→反らすを繰り返し、背中全体をゆるめる",
-        "illustrationId": "cat-cow-quadruped"
+        "illustrationId": "cat-cow-quadruped",
+        "names": {
+          "ja": "モビリティストレッチ",
+          "en": "Mobility stretch",
+          "de": "Mobilitätsdehnung",
+          "fr": "Étirements de mobilité",
+          "es": "Estiramientos de movilidad",
+          "pt": "Alongamento de mobilidade",
+          "it": "Stretching di mobilità",
+          "ru": "Растяжка на мобильность",
+          "ko": "모빌리티 스트레칭",
+          "zh-Hans": "灵活性拉伸",
+          "zh-Hant": "活動度拉伸",
+          "ar": "تمدد الحركة",
+          "hi": "मोबिलिटी स्ट्रेच",
+          "id": "Peregangan mobilitas",
+          "th": "ยืดเพิ่มการเคลื่อนไหว",
+          "vi": "Giãn cơ linh hoạt",
+          "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
+          "sw": "Kunyoosha kwa uhamaji"
+        }
       },
       {
         "id": "cat-sunpm-m1-s2-r7-solo",
@@ -146,7 +406,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunpm-m1-s1-r8-solo",
@@ -156,11 +436,55 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "足首・ふくらはぎを大きく動かし、下腿の可動域を広げる",
-        "illustrationId": "calf-stretch-wall"
+        "illustrationId": "calf-stretch-wall",
+        "names": {
+          "ja": "モビリティストレッチ",
+          "en": "Mobility stretch",
+          "de": "Mobilitätsdehnung",
+          "fr": "Étirements de mobilité",
+          "es": "Estiramientos de movilidad",
+          "pt": "Alongamento de mobilidade",
+          "it": "Stretching di mobilità",
+          "ru": "Растяжка на мобильность",
+          "ko": "모빌리티 스트레칭",
+          "zh-Hans": "灵活性拉伸",
+          "zh-Hant": "活動度拉伸",
+          "ar": "تمدد الحركة",
+          "hi": "मोबिलिटी स्ट्रेच",
+          "id": "Peregangan mobilitas",
+          "th": "ยืดเพิ่มการเคลื่อนไหว",
+          "vi": "Giãn cơ linh hoạt",
+          "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
+          "sw": "Kunyoosha kwa uhamaji"
+        }
       }
     ],
     "description": "準備1分: 呼吸を整え、動かす関節を確認する。肩→股関節→背骨→足首の順にモビリティストレッチを40秒+休憩20秒で8本。クールダウン1分: 深呼吸をして体を落ち着け、メイン②へ。",
     "estimatedKcalMin": 20,
-    "estimatedKcalMax": 40
+    "estimatedKcalMax": 40,
+    "names": {
+      "ja": "日曜午後メイン①: モビリティストレッチ",
+      "en": "Sun PM Main 1: Mobility Stretch",
+      "de": "So Nachmittag – Hauptteil 1: Mobilitätsdehnung",
+      "fr": "Dim. après-midi – Principal 1 : étirements de mobilité",
+      "es": "Dom. tarde – Principal 1: estiramientos de movilidad",
+      "pt": "Dom. tarde – Principal 1: alongamento de mobilidade",
+      "it": "Domenica pomeriggio, parte principale 1: stretching di mobilità",
+      "ru": "Воскресенье днём, основная часть 1: растяжка на мобильность",
+      "ko": "일요일 오후 메인 1: 모빌리티 스트레칭",
+      "zh-Hans": "周日下午主训练1：灵活性拉伸",
+      "zh-Hant": "週日下午主訓練①：活動度拉伸",
+      "ar": "تمرين بعد ظهر الأحد الرئيسي 1: تمدد الحركة",
+      "hi": "रविवार दोपहर मेन 1: मोबिलिटी स्ट्रेच",
+      "id": "Latihan Utama Minggu Sore 1: Peregangan Mobilitas",
+      "th": "ช่วงหลัก 1 บ่ายวันอาทิตย์: ยืดเพิ่มการเคลื่อนไหว",
+      "vi": "Phần chính 1 chiều Chủ nhật: Giãn cơ linh hoạt",
+      "my": "တနင်္ဂနွေ မွန်းလွဲ အဓိက 1: လှုပ်ရှားမှု ဆွဲဆန့်",
+      "sw": "Sehemu Kuu 1 Jumapili Alasiri: Kunyoosha kwa Uhamaji"
+    },
+    "descriptions": {
+      "ja": "準備1分: 呼吸を整え、動かす関節を確認する。肩→股関節→背骨→足首の順にモビリティストレッチを40秒+休憩20秒で8本。クールダウン1分: 深呼吸をして体を落ち着け、メイン②へ。",
+      "en": "Prep (1 min): settle your breathing and check the joints you will move. 8 mobility stretches in the order shoulders → hips → spine → ankles, 40s + 20s rest. Cooldown (1 min): take deep breaths and let your body settle before Main 2."
+    }
   }
 }

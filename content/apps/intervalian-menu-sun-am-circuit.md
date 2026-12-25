@@ -22,18 +22,20 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-am-circuit.json
 
 ## 含まれるメニュー（実行する順）
 
-1. 準備運動（全身ダイナミックモビリティ）（6 分 30 秒）
-2. メインブロック①（全身サーキット）（9 分 40 秒）
-3. メインブロック②（体幹）（8 分 30 秒）
-4. ストレッチ（全身ケアストレッチ）（8 分 40 秒）
+1. 日曜午前ウォームアップ\: 全身ダイナミックモビリティ（6 分 30 秒）
+2. 日曜午前メイン①\: 全身サーキット（9 分 40 秒）
+3. 日曜午前メイン②\: 体幹（8 分 30 秒）
+4. 日曜午前クールダウン\: 全身ケアストレッチ（8 分 40 秒）
 
 ## 時間配分
 
-### 1. 準備運動（全身ダイナミックモビリティ）
+### 1. 日曜午前ウォームアップ\: 全身ダイナミックモビリティ
 
 カタログでは『日曜午前ウォームアップ\: 全身ダイナミックモビリティ（7分）』として、単体のメニューでも公開しています。
 
 スクワット・ランジなど全身を軽く動かして温める動的ウォームアップ。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -41,7 +43,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-am-circuit.json
 | セット数 | 1 |
 | 合計 | 6 分 30 秒（約 7 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -57,11 +63,15 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-am-circuit.json
 | 10 | 休憩 | 休憩 | 30 秒 | 軽く体を揺すりながら次の動きに備える |
 | 11 | アクション | ヒップサークル（腰を回す） | 30 秒 | 骨盤を大きく回し、股関節まわりをほぐす |
 
-### 2. メインブロック①（全身サーキット）
+</div>
+
+### 2. 日曜午前メイン①\: 全身サーキット
 
 カタログでは『日曜午前メイン①\: 全身サーキット（10分）』として、単体のメニューでも公開しています。
 
 準備1分\: 軽く足踏みしながら心拍を上げ、フォームを確認する。自重スクワット→ノーマルプッシュアップ→フロントランジ→マウンテンクライマーを40秒\+休憩20秒で2周。クールダウン1分\: 呼吸を整えて心拍を落ち着け、メイン②へ。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -70,7 +80,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-am-circuit.json
 | クールダウン | 1 分 |
 | 合計 | 9 分 40 秒（約 10 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -90,11 +104,15 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-am-circuit.json
 | 14 | 休憩 | 休憩 | 20 秒 | 呼吸を整え、次のセットに備える |
 | 15 | アクション | マウンテンクライマー | 40 秒 | プランク姿勢から膝を交互に胸へ引き寄せる。体幹を締めて腰が落ちないようにする |
 
-### 3. メインブロック②（体幹）
+</div>
+
+### 3. 日曜午前メイン②\: 体幹
 
 カタログでは『日曜午前メイン②\: 体幹（9分）』として、単体のメニューでも公開しています。
 
 準備1分\: 仰向けで骨盤の位置を確認し、下腹部に軽く力を入れる準備をする。レッグレイズ→バイシクルクランチ→プランクニーインを30秒\+休憩30秒で2周、仕上げにレッグレイズをもう1本追加。クールダウン1分\: 腰を伸ばして呼吸を整える。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -103,7 +121,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-am-circuit.json
 | クールダウン | 1 分 |
 | 合計 | 8 分 30 秒（約 9 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -121,11 +143,15 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-am-circuit.json
 | 12 | 休憩 | 休憩 | 30 秒 | 力を抜いて次の種目に備える |
 | 13 | アクション | レッグレイズ | 30 秒 | 仰向けで脚を天井方向へ持ち上げ、下腹部を意識してゆっくり下ろす |
 
-### 4. ストレッチ（全身ケアストレッチ）
+</div>
+
+### 4. 日曜午前クールダウン\: 全身ケアストレッチ
 
 カタログでは『日曜午前クールダウン\: 全身ケアストレッチ（9分）』として、単体のメニューでも公開しています。
 
 全身サーキットと体幹種目で疲労した脚・胸・股関節を、40秒\+休憩20秒のペースでケアするクールダウンストレッチ。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -133,7 +159,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-am-circuit.json
 | セット数 | 1 |
 | 合計 | 8 分 40 秒（約 9 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -152,6 +182,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-am-circuit.json
 | 13 | アクション | 腸腰筋ストレッチ（右脚・ランジ姿勢） | 40 秒 | 右脚を前に出したランジ姿勢から骨盤を前に押し出し、股関節前面を伸ばす |
 | 14 | 休憩 | 休憩 | 20 秒 | 深呼吸をして体の力を抜く |
 | 15 | アクション | 腸腰筋ストレッチ（左脚） | 40 秒 | 左脚を前に出したランジ姿勢から骨盤を前に押し出し、股関節前面を伸ばす |
+
+</div>
 
 ## Intervalian でこのルーティンを使う
 
@@ -176,9 +208,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 - [初心者サーキット 10分](/apps/intervalian/menus/beginner-circuit-10/)（10 分）
 - [コア10分](/apps/intervalian/menus/core-10/)（10 分）
-- [脚トレ サーキット 12分](/apps/intervalian/menus/legs-circuit-12/)（12 分）
-- [上半身サーキット 12分](/apps/intervalian/menus/upper-body-circuit-12/)（12 分）
-- [腹筋集中 8分](/apps/intervalian/menus/abs-8/)（8 分）
+- [プランク 1分×3セット](/apps/intervalian/menus/plank-1min-3/)（4 分 10 秒）
+- [EMOM 腕立て 10分](/apps/intervalian/menus/emom-pushups-10/)（10 分 10 秒）
+- [EMOM 懸垂 10分](/apps/intervalian/menus/emom-pullups-10/)（10 分 10 秒）
 
 ### やり方ページ
 

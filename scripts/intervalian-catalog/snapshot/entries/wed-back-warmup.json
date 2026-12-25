@@ -23,7 +23,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "四つ這いで背中を丸める→反らすをゆっくり繰り返し、背骨全体をほぐす",
-        "illustrationId": "cat-cow-quadruped"
+        "illustrationId": "cat-cow-quadruped",
+        "names": {
+          "ja": "キャット&カウ（背骨を丸めて反らす）",
+          "en": "Cat-cow (round and arch the spine)",
+          "de": "Katze-Kuh (Wirbelsäule runden und strecken)",
+          "fr": "Chat-vache (arrondir et creuser le dos)",
+          "es": "Gato-vaca (redondea y arquea la espalda)",
+          "pt": "Gato-vaca (arredonde e arqueie as costas)",
+          "it": "Gatto-mucca (incurva e inarca la schiena)",
+          "ru": "Кошка-корова (округлить и прогнуть спину)",
+          "ko": "고양이-소 (등을 말았다 젖히기)",
+          "zh-Hans": "猫牛式（拱背再反弓）",
+          "zh-Hant": "貓牛式（脊椎拱起再下凹）",
+          "ar": "القطة والبقرة (قوّس العمود الفقري ثم اعكسه)",
+          "hi": "कैट-काउ (रीढ़ को गोल करो और मोड़ो)",
+          "id": "Kucing-sapi (bulatkan lalu lengkungkan tulang belakang)",
+          "th": "ท่าแมว-วัว (โก่งและแอ่นหลัง)",
+          "vi": "Tư thế mèo-bò (cong rồi ưỡn lưng)",
+          "my": "ကြောင်-နွား ပုံစံ (ကျောကုန်းလိုက် ကော့လိုက်)",
+          "sw": "Mkao wa paka-ng'ombe (kunja na nyoosha mgongo)"
+        }
       },
       {
         "id": "cat-wed-m0-s2-solo",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "軽く体を揺すりながら次の動きに備える"
+        "description": "軽く体を揺すりながら次の動きに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-wed-m0-s3-solo",
@@ -42,7 +82,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "肩甲骨を背骨に寄せるように胸を開き、背中の意識を高める",
-        "illustrationId": "y-raise-prone"
+        "illustrationId": "y-raise-prone",
+        "names": {
+          "ja": "肩甲骨引き寄せ（胸を開いて肩甲骨を寄せる）",
+          "en": "Shoulder blade squeeze (open the chest, draw the blades together)",
+          "de": "Schulterblätter zusammenziehen (Brust öffnen)",
+          "fr": "Rapprochez les omoplates (ouvrez la poitrine)",
+          "es": "Junta los omóplatos (abre el pecho)",
+          "pt": "Aperte as escápulas (abra o peito)",
+          "it": "Retrazione scapolare (apri il petto e unisci le scapole)",
+          "ru": "Сведение лопаток (раскройте грудь и сведите лопатки)",
+          "ko": "견갑골 당기기 (가슴 펴고 견갑골 모으기)",
+          "zh-Hans": "肩胛骨后缩（打开胸部，夹紧肩胛骨）",
+          "zh-Hant": "夾緊肩胛骨（打開胸部，肩胛骨靠攏）",
+          "ar": "ضم لوحي الكتف (افتح صدرك وضم اللوحين)",
+          "hi": "कंधे की हड्डियाँ मिलाना (छाती खोलकर)",
+          "id": "Rapatkan tulang belikat (sambil buka dada)",
+          "th": "บีบสะบักเข้าหากัน (เปิดอกและดึงสะบัก)",
+          "vi": "Ép xương bả vai (mở ngực, kéo bả vai lại)",
+          "my": "ပခုံးရိုး စု (ရင်ဘတ် ဖွင့်ပြီး ပခုံးရိုး စု)",
+          "sw": "Bana mifupa ya mabega (fungua kifua na uibane)"
+        }
       },
       {
         "id": "cat-wed-m0-s4-solo",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "軽く体を揺すりながら次の動きに備える"
+        "description": "軽く体を揺すりながら次の動きに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-wed-m0-s5-solo",
@@ -61,7 +141,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "四つ這いで右手を天井に向けて開き、腰は動かさず胸椎から捻る",
-        "illustrationId": "thoracic-rotation-quadruped"
+        "illustrationId": "thoracic-rotation-quadruped",
+        "names": {
+          "ja": "ソラシックローテーション（四つ這いで胸椎を捻る・右）",
+          "en": "Thoracic rotation (on all fours, right)",
+          "de": "Brustwirbelsäulen-Rotation (Vierfüßlerstand, rechts)",
+          "fr": "Rotation thoracique (à quatre pattes, droite)",
+          "es": "Rotación torácica (a cuatro patas, derecha)",
+          "pt": "Rotação torácica (em quatro apoios, direita)",
+          "it": "Rotazione toracica (a quattro zampe, destra)",
+          "ru": "Вращение грудного отдела (на четвереньках, вправо)",
+          "ko": "흉추 회전 (네발 자세로 흉추 비틀기·오른쪽)",
+          "zh-Hans": "胸椎旋转（四足跪姿扭转胸椎·右）",
+          "zh-Hant": "胸椎旋轉（四足跪姿扭轉胸椎、右）",
+          "ar": "تدوير الفقرات الصدرية (على اليدين والركبتين، يميناً)",
+          "hi": "थोरैसिक रोटेशन (हाथ-घुटनों पर ऊपरी पीठ मोड़ो, दाएँ)",
+          "id": "Rotasi toraks (merangkak, putar punggung atas, kanan)",
+          "th": "หมุนกระดูกสันหลังช่วงอก (ท่าคลาน บิดไปทางขวา)",
+          "vi": "Xoay cột sống ngực (chống tay và gối, xoay sang phải)",
+          "my": "ရင်ဘတ်ပိုင်း ကျောရိုး လှည့် (လေးဘက်ထောက်၊ ညာဘက်)",
+          "sw": "Kuzungusha uti wa kifua (kwa mikono na magoti, kulia)"
+        }
       },
       {
         "id": "cat-wed-m0-s6-solo",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "軽く体を揺すりながら次の動きに備える"
+        "description": "軽く体を揺すりながら次の動きに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-wed-m0-s7-solo",
@@ -80,7 +200,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "四つ這いで左手を天井に向けて開き、腰は動かさず胸椎から捻る",
-        "illustrationId": "thoracic-rotation-quadruped"
+        "illustrationId": "thoracic-rotation-quadruped",
+        "names": {
+          "ja": "ソラシックローテーション（四つ這いで胸椎を捻る・左）",
+          "en": "Thoracic rotation (on all fours, left)",
+          "de": "Brustwirbelsäulen-Rotation (Vierfüßlerstand, links)",
+          "fr": "Rotation thoracique (à quatre pattes, gauche)",
+          "es": "Rotación torácica (a cuatro patas, izquierda)",
+          "pt": "Rotação torácica (em quatro apoios, esquerda)",
+          "it": "Rotazione toracica (a quattro zampe, sinistra)",
+          "ru": "Вращение грудного отдела (на четвереньках, влево)",
+          "ko": "흉추 회전 (네발 자세로 흉추 비틀기·왼쪽)",
+          "zh-Hans": "胸椎旋转（四足跪姿扭转胸椎·左）",
+          "zh-Hant": "胸椎旋轉（四足跪姿扭轉胸椎、左）",
+          "ar": "تدوير الفقرات الصدرية (على اليدين والركبتين، يساراً)",
+          "hi": "थोरैसिक रोटेशन (हाथ-घुटनों पर ऊपरी पीठ मोड़ो, बाएँ)",
+          "id": "Rotasi toraks (merangkak, putar punggung atas, kiri)",
+          "th": "หมุนกระดูกสันหลังช่วงอก (ท่าคลาน บิดไปทางซ้าย)",
+          "vi": "Xoay cột sống ngực (chống tay và gối, xoay sang trái)",
+          "my": "ရင်ဘတ်ပိုင်း ကျောရိုး လှည့် (လေးဘက်ထောက်၊ ဘယ်ဘက်)",
+          "sw": "Kuzungusha uti wa kifua (kwa mikono na magoti, kushoto)"
+        }
       },
       {
         "id": "cat-wed-m0-s8-solo",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "軽く体を揺すりながら次の動きに備える"
+        "description": "軽く体を揺すりながら次の動きに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-wed-m0-s9-solo",
@@ -99,7 +259,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "四つ這いから対角の手足を伸ばし、体幹を安定させながらゆっくり戻す",
-        "illustrationId": "bird-dog-quadruped"
+        "illustrationId": "bird-dog-quadruped",
+        "names": {
+          "ja": "バードドッグ（対角の手足を伸ばす・動的）",
+          "en": "Bird dog (extend opposite arm and leg, dynamic)",
+          "de": "Bird Dog (Arm und Bein diagonal strecken, dynamisch)",
+          "fr": "Bird dog (bras et jambe opposés tendus, dynamique)",
+          "es": "Bird dog (extiende brazo y pierna opuestos, dinámico)",
+          "pt": "Bird dog (estenda braço e perna opostos, dinâmico)",
+          "it": "Bird dog (allunga braccio e gamba opposti, dinamico)",
+          "ru": "Птица-собака (вытяните противоположные руку и ногу, динамично)",
+          "ko": "버드독 (대각선 팔다리 뻗기·동적)",
+          "zh-Hans": "鸟狗式（伸展对侧手脚·动态）",
+          "zh-Hant": "鳥狗式（伸展對側手腳、動態）",
+          "ar": "الطائر والكلب (مدد الذراع والساق المتعاكستين، ديناميكي)",
+          "hi": "बर्ड डॉग (विपरीत हाथ-पैर फैलाओ, डायनेमिक)",
+          "id": "Bird dog (rentangkan tangan dan kaki berlawanan, dinamis)",
+          "th": "เบิร์ดด็อก (ยืดแขนขาตรงข้าม แบบเคลื่อนไหว)",
+          "vi": "Bird dog (duỗi tay chân đối diện, động)",
+          "my": "Bird dog (ထောင့်ဖြတ် လက်နှင့်ခြေ ဆန့်၊ တက်ကြွ)",
+          "sw": "Bird dog (nyoosha mkono na mguu wa pande tofauti, kwa mwendo)"
+        }
       },
       {
         "id": "cat-wed-m0-s10-solo",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "軽く体を揺すりながら次の動きに備える"
+        "description": "軽く体を揺すりながら次の動きに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-wed-m0-s11-solo",
@@ -118,11 +318,55 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "骨盤を大きく回し、股関節まわりをほぐす",
-        "illustrationId": "hip-circle-standing"
+        "illustrationId": "hip-circle-standing",
+        "names": {
+          "ja": "ヒップサークル（腰を回す）",
+          "en": "Hip circles (rotate the hips)",
+          "de": "Hüftkreisen (Hüfte kreisen lassen)",
+          "fr": "Cercles de hanches (tournez le bassin)",
+          "es": "Círculos de cadera (gira la cadera)",
+          "pt": "Círculos de quadril (gire o quadril)",
+          "it": "Cerchi con le anche (ruota il bacino)",
+          "ru": "Вращение тазом (круги бёдрами)",
+          "ko": "힙 서클 (허리 돌리기)",
+          "zh-Hans": "髋部绕环（转动腰胯）",
+          "zh-Hant": "髖部繞環（轉動腰部）",
+          "ar": "دوائر الورك (أدر خصرك)",
+          "hi": "हिप सर्कल (कमर घुमाओ)",
+          "id": "Putaran pinggul (putar pinggang)",
+          "th": "หมุนสะโพก (หมุนเอว)",
+          "vi": "Xoay hông (xoay eo)",
+          "my": "တင်ပါး လှည့် (ခါး လှည့်)",
+          "sw": "Kuzungusha nyonga (zungusha kiuno)"
+        }
       }
     ],
     "description": "背中・胸椎・股関節を30秒ずつ動かして温める動的ウォームアップ。",
     "estimatedKcalMin": 12,
-    "estimatedKcalMax": 24
+    "estimatedKcalMax": 24,
+    "names": {
+      "ja": "水曜ウォームアップ: 背中・体幹の動的モビリティ",
+      "en": "Wed Warm-up: Back & Core Dynamic Mobility",
+      "de": "Mi – Aufwärmen: Dynamische Mobilität für Rücken & Rumpf",
+      "fr": "Mer. – Échauffement : mobilité dynamique dos et tronc",
+      "es": "Mié. – Calentamiento: movilidad dinámica de espalda y core",
+      "pt": "Qua. – Aquecimento: mobilidade dinâmica de costas e core",
+      "it": "Mercoledì, riscaldamento: mobilità dinamica di schiena e core",
+      "ru": "Среда, разминка: динамическая мобильность спины и кора",
+      "ko": "수요일 워밍업: 등·코어 동적 모빌리티",
+      "zh-Hans": "周三热身：背部与核心动态活动",
+      "zh-Hant": "週三熱身：背部與核心動態活動度",
+      "ar": "إحماء الأربعاء: حركة ديناميكية للظهر والجذع",
+      "hi": "बुधवार वार्म-अप: पीठ और कोर की डायनेमिक मोबिलिटी",
+      "id": "Pemanasan Rabu: Mobilitas Dinamis Punggung & Core",
+      "th": "วอร์มอัพวันพุธ: ขยับหลังและแกนกลางลำตัว",
+      "vi": "Khởi động thứ Tư: Vận động linh hoạt lưng và cơ lõi",
+      "my": "ဗုဒ္ဓဟူး အပူပေး: ကျောနှင့် ကိုယ် အလယ်ပိုင်း တက်ကြွ လှုပ်ရှားမှု",
+      "sw": "Kuamsha Mwili Jumatano: Uhamaji wa Mgongo na Kiini"
+    },
+    "descriptions": {
+      "ja": "背中・胸椎・股関節を30秒ずつ動かして温める動的ウォームアップ。",
+      "en": "Dynamic warm-up that moves and warms the back, thoracic spine and hips for 30 seconds each."
+    }
   }
 }

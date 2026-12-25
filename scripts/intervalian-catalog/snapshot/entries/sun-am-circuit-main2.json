@@ -23,7 +23,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで脚を天井方向へ持ち上げ、下腹部を意識してゆっくり下ろす",
-        "illustrationId": "leg-raise-supine"
+        "illustrationId": "leg-raise-supine",
+        "names": {
+          "ja": "レッグレイズ",
+          "en": "Leg raises",
+          "de": "Beinheben",
+          "fr": "Relevé de jambes",
+          "es": "Elevación de piernas",
+          "pt": "Elevação de pernas",
+          "it": "Sollevamento gambe",
+          "ru": "Подъём ног",
+          "ko": "레그 레이즈",
+          "zh-Hans": "抬腿",
+          "zh-Hant": "抬腿",
+          "ar": "رفع الساقين",
+          "hi": "लेग रेज़",
+          "id": "Angkat kaki",
+          "th": "ยกขา",
+          "vi": "Nâng chân",
+          "my": "ခြေထောက် မြှောက်",
+          "sw": "Kuinua miguu"
+        }
       },
       {
         "id": "cat-sunam-m2-s2-solo",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunam-m2-s3-solo",
@@ -42,7 +82,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで自転車を漕ぐように肘とひざを交互にタッチさせ、腹斜筋を意識する",
-        "illustrationId": "bicycle-crunch-supine"
+        "illustrationId": "bicycle-crunch-supine",
+        "names": {
+          "ja": "バイシクルクランチ",
+          "en": "Bicycle crunches",
+          "de": "Fahrrad-Crunch",
+          "fr": "Crunch vélo",
+          "es": "Crunch bicicleta",
+          "pt": "Crunch bicicleta",
+          "it": "Crunch bicicletta",
+          "ru": "Скручивания «велосипед»",
+          "ko": "바이시클 크런치",
+          "zh-Hans": "自行车卷腹",
+          "zh-Hant": "腳踏車捲腹",
+          "ar": "كرانش الدراجة",
+          "hi": "बाइसिकल क्रंच",
+          "id": "Bicycle crunch",
+          "th": "ครันช์จักรยาน",
+          "vi": "Crunch đạp xe",
+          "my": "စက်ဘီး Crunch",
+          "sw": "Crunch za baiskeli"
+        }
       },
       {
         "id": "cat-sunam-m2-s4-solo",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunam-m2-s5-solo",
@@ -61,7 +141,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "プランク姿勢から片膝を胸に引き寄せ、体幹を締めたまま戻す",
-        "illustrationId": "mountain-climber-plank"
+        "illustrationId": "mountain-climber-plank",
+        "names": {
+          "ja": "プランクニーイン",
+          "en": "Plank knee-ins",
+          "de": "Plank mit Knieanziehen",
+          "fr": "Planche genou à la poitrine",
+          "es": "Plancha con rodilla al pecho",
+          "pt": "Prancha com joelho ao peito",
+          "it": "Plank con ginocchia al petto",
+          "ru": "Планка с подтягиванием колена",
+          "ko": "플랭크 니인",
+          "zh-Hans": "平板支撑收膝",
+          "zh-Hant": "平板支撐收膝",
+          "ar": "بلانك مع سحب الركبة",
+          "hi": "प्लैंक नी-इन",
+          "id": "Plank tarik lutut",
+          "th": "แพลงก์ดึงเข่าเข้า",
+          "vi": "Plank kéo gối",
+          "my": "Plank ဒူးဆွဲသွင်း",
+          "sw": "Plank ya kuvuta goti"
+        }
       },
       {
         "id": "cat-sunam-m2-s6-solo",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunam-m2-s1-r2-solo",
@@ -80,7 +200,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで脚を天井方向へ持ち上げ、下腹部を意識してゆっくり下ろす",
-        "illustrationId": "leg-raise-supine"
+        "illustrationId": "leg-raise-supine",
+        "names": {
+          "ja": "レッグレイズ",
+          "en": "Leg raises",
+          "de": "Beinheben",
+          "fr": "Relevé de jambes",
+          "es": "Elevación de piernas",
+          "pt": "Elevação de pernas",
+          "it": "Sollevamento gambe",
+          "ru": "Подъём ног",
+          "ko": "레그 레이즈",
+          "zh-Hans": "抬腿",
+          "zh-Hant": "抬腿",
+          "ar": "رفع الساقين",
+          "hi": "लेग रेज़",
+          "id": "Angkat kaki",
+          "th": "ยกขา",
+          "vi": "Nâng chân",
+          "my": "ခြေထောက် မြှောက်",
+          "sw": "Kuinua miguu"
+        }
       },
       {
         "id": "cat-sunam-m2-s2-r2-solo",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunam-m2-s3-r2-solo",
@@ -99,7 +259,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで自転車を漕ぐように肘とひざを交互にタッチさせ、腹斜筋を意識する",
-        "illustrationId": "bicycle-crunch-supine"
+        "illustrationId": "bicycle-crunch-supine",
+        "names": {
+          "ja": "バイシクルクランチ",
+          "en": "Bicycle crunches",
+          "de": "Fahrrad-Crunch",
+          "fr": "Crunch vélo",
+          "es": "Crunch bicicleta",
+          "pt": "Crunch bicicleta",
+          "it": "Crunch bicicletta",
+          "ru": "Скручивания «велосипед»",
+          "ko": "바이시클 크런치",
+          "zh-Hans": "自行车卷腹",
+          "zh-Hant": "腳踏車捲腹",
+          "ar": "كرانش الدراجة",
+          "hi": "बाइसिकल क्रंच",
+          "id": "Bicycle crunch",
+          "th": "ครันช์จักรยาน",
+          "vi": "Crunch đạp xe",
+          "my": "စက်ဘီး Crunch",
+          "sw": "Crunch za baiskeli"
+        }
       },
       {
         "id": "cat-sunam-m2-s4-r2-solo",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunam-m2-s5-r2-solo",
@@ -118,7 +318,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "プランク姿勢から片膝を胸に引き寄せ、体幹を締めたまま戻す",
-        "illustrationId": "mountain-climber-plank"
+        "illustrationId": "mountain-climber-plank",
+        "names": {
+          "ja": "プランクニーイン",
+          "en": "Plank knee-ins",
+          "de": "Plank mit Knieanziehen",
+          "fr": "Planche genou à la poitrine",
+          "es": "Plancha con rodilla al pecho",
+          "pt": "Prancha com joelho ao peito",
+          "it": "Plank con ginocchia al petto",
+          "ru": "Планка с подтягиванием колена",
+          "ko": "플랭크 니인",
+          "zh-Hans": "平板支撑收膝",
+          "zh-Hant": "平板支撐收膝",
+          "ar": "بلانك مع سحب الركبة",
+          "hi": "प्लैंक नी-इन",
+          "id": "Plank tarik lutut",
+          "th": "แพลงก์ดึงเข่าเข้า",
+          "vi": "Plank kéo gối",
+          "my": "Plank ဒူးဆွဲသွင်း",
+          "sw": "Plank ya kuvuta goti"
+        }
       },
       {
         "id": "cat-sunam-m2-s6-r2-solo",
@@ -127,7 +347,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunam-m2-s1-r3-solo",
@@ -137,11 +377,55 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで脚を天井方向へ持ち上げ、下腹部を意識してゆっくり下ろす",
-        "illustrationId": "leg-raise-supine"
+        "illustrationId": "leg-raise-supine",
+        "names": {
+          "ja": "レッグレイズ",
+          "en": "Leg raises",
+          "de": "Beinheben",
+          "fr": "Relevé de jambes",
+          "es": "Elevación de piernas",
+          "pt": "Elevação de pernas",
+          "it": "Sollevamento gambe",
+          "ru": "Подъём ног",
+          "ko": "레그 레이즈",
+          "zh-Hans": "抬腿",
+          "zh-Hant": "抬腿",
+          "ar": "رفع الساقين",
+          "hi": "लेग रेज़",
+          "id": "Angkat kaki",
+          "th": "ยกขา",
+          "vi": "Nâng chân",
+          "my": "ခြေထောက် မြှောက်",
+          "sw": "Kuinua miguu"
+        }
       }
     ],
     "description": "準備1分: 仰向けで骨盤の位置を確認し、下腹部に軽く力を入れる準備をする。レッグレイズ→バイシクルクランチ→プランクニーインを30秒+休憩30秒で2周、仕上げにレッグレイズをもう1本追加。クールダウン1分: 腰を伸ばして呼吸を整える。",
     "estimatedKcalMin": 46,
-    "estimatedKcalMax": 72
+    "estimatedKcalMax": 72,
+    "names": {
+      "ja": "日曜午前メイン②: 体幹",
+      "en": "Sun AM Main 2: Core",
+      "de": "So Vormittag – Hauptteil 2: Rumpf",
+      "fr": "Dim. matin – Principal 2 : gainage",
+      "es": "Dom. mañana – Principal 2: core",
+      "pt": "Dom. manhã – Principal 2: core",
+      "it": "Domenica mattina, parte principale 2: core",
+      "ru": "Воскресенье утром, основная часть 2: кор",
+      "ko": "일요일 오전 메인 2: 코어",
+      "zh-Hans": "周日上午主训练2：核心",
+      "zh-Hant": "週日上午主訓練②：核心",
+      "ar": "تمرين صباح الأحد الرئيسي 2: الجذع",
+      "hi": "रविवार सुबह मेन 2: कोर",
+      "id": "Latihan Utama Minggu Pagi 2: Core",
+      "th": "ช่วงหลัก 2 เช้าวันอาทิตย์: แกนกลางลำตัว",
+      "vi": "Phần chính 2 sáng Chủ nhật: Cơ lõi",
+      "my": "တနင်္ဂနွေ နံနက် အဓိက 2: ကိုယ် အလယ်ပိုင်း",
+      "sw": "Sehemu Kuu 2 Jumapili Asubuhi: Kiini"
+    },
+    "descriptions": {
+      "ja": "準備1分: 仰向けで骨盤の位置を確認し、下腹部に軽く力を入れる準備をする。レッグレイズ→バイシクルクランチ→プランクニーインを30秒+休憩30秒で2周、仕上げにレッグレイズをもう1本追加。クールダウン1分: 腰を伸ばして呼吸を整える。",
+      "en": "Prep (1 min): lie on your back, check your pelvic position and get ready to lightly engage your lower abs. Leg raises → bicycle crunches → plank knee-ins, 30s + 30s rest, 2 rounds, then finish with one extra set of leg raises. Cooldown (1 min): stretch your lower back and settle your breathing."
+    }
   }
 }

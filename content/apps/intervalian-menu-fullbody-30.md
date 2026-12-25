@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fullbody-30.json"
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 30 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -85,6 +91,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fullbody-30.json"
 | 49 | 休憩 | 休憩 | 15 秒 | 呼吸を整える |
 | 50 | 休憩 | クールダウン | 4 分 | 歩いて呼吸を整え、全身を軽く伸ばす |
 
+</div>
+
 ## Intervalian でこのメニューを使う
 
 公開メニューは、アプリから取り込んで使えます。
@@ -114,7 +122,7 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [脂肪燃焼 低衝撃サーキット\(21分\)](/apps/intervalian/menus/fatburn-lowimpact-circuit/)（21 分）
 - [正月リセットHIIT 15分](/apps/intervalian/menus/newyear-reset-hiit-15/)（15 分）
 - [タバタ式ベーシック](/apps/intervalian/menus/tabata-basic/)（4 分 10 秒）
-- [HIIT脂肪燃焼 20分](/apps/intervalian/menus/hiit-20min/)（20 分）
+- [タバタ式バーピー 4分](/apps/intervalian/menus/tabata-burpee-4/)（4 分 10 秒）
 
 ### やり方ページ
 

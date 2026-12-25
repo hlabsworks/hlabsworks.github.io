@@ -37,12 +37,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-run-full.js
 
 ウォームアップ3分→ドリル9本\(各30秒\+休憩30秒\)→クールダウン3分\(合計15分\)。膝上げ、スキップ、バウンディング、流しを2周し、最後に流しをもう1本。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 15 分 |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -67,18 +73,26 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-run-full.js
 | 19 | 休憩 | 休憩 | 30 秒 | 歩いて戻り、呼吸を整える |
 | 20 | 休憩 | クールダウン | 3 分 | 歩くかゆっくり走って呼吸を整える |
 
+</div>
+
 ### 3. インターバル走 30分
 
 このメニューだけのページ: [インターバル走 30分](/apps/intervalian/menus/interval-run-30/)
 
 ウォームアップ5分→\(速く3分\+ゆっくり2分\)×4→クールダウン5分\(合計30分\)。速くは会話が途切れる程度の速さが目安です。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 30 分 |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -93,18 +107,26 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-run-full.js
 | 9 | 休憩 | ゆっくり | 2 分 | ゆっくり走るか歩いて息を整える |
 | 10 | 休憩 | クールダウン | 5 分 | 歩いて呼吸と心拍を落ち着かせる |
 
+</div>
+
 ### 5. 肩こり・首ストレッチ 8分
 
 このメニューだけのページ: [肩こり・首ストレッチ 8分](/apps/intervalian/menus/neck-shoulder-stretch/)
 
 深呼吸40秒→8種目\(各40秒\+休憩10秒\)→深呼吸40秒\(合計8分\)。反動をつけず、痛みのない範囲でゆっくり行ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 8 分 |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -127,6 +149,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-run-full.js
 | 17 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
 | 18 | 休憩 | 終わりの深呼吸 | 40 秒 | 肩の力を抜いて、ゆっくり呼吸する |
 
+</div>
+
 ## Intervalian でこのルーティンを使う
 
 公開ルーティンは、アプリから取り込んで使えます。
@@ -148,7 +172,10 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 ### 同じ種類のメニュー
 
+- [ボクシング 2分×4ラウンド](/apps/intervalian/menus/boxing-2min-rounds-4/)（11 分 30 秒）
+- [ボクシング 3分×3ラウンド](/apps/intervalian/menus/boxing-rounds-3/)（11 分 30 秒）
 - [ボクシング 3分×6ラウンド](/apps/intervalian/menus/boxing-rounds-6/)（24 分 30 秒）
+- [ボクシング 3分×12ラウンド](/apps/intervalian/menus/boxing-rounds-12/)（47 分 30 秒）
 - [ゴルフ素振り 10分](/apps/intervalian/menus/golf-swing-10/)（10 分）
 
 ### やり方ページ

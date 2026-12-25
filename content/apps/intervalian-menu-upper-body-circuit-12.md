@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/upper-body-circuit-
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 2 |
 | 合計 | 12 分 |
 
+</div>
+
 ### ステップ（1 セット分）
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -46,6 +52,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/upper-body-circuit-
 | 10 | 休憩 | 休憩 | 20 秒 | 呼吸を整える |
 | 11 | アクション | プランク | 40 秒 | 肘を肩の下につき、頭からかかとを一直線に |
 | 12 | 休憩 | 休憩 | 20 秒 | 呼吸を整える |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

@@ -26,6 +26,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fatburn-tabata-2r.j
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | 準備 | 1 分 |
@@ -34,7 +36,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fatburn-tabata-2r.j
 | クールダウン | 1 分 |
 | 合計 | 11 分 40 秒（約 12 分） |
 
+</div>
+
 ### ステップ（1 セット分）
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -53,6 +59,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fatburn-tabata-2r.j
 | 13 | アクション | マウンテンクライマー | 20 秒 | 手首がつらければ椅子に手をついて |
 | 14 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
 | 15 | アクション | スケーターホップ | 20 秒 | 跳ばずに横へ足を踏み出すだけでもOK |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 
@@ -78,8 +86,8 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [脂肪燃焼 低衝撃サーキット\(21分\)](/apps/intervalian/menus/fatburn-lowimpact-circuit/)（21 分）
 - [正月リセットHIIT 15分](/apps/intervalian/menus/newyear-reset-hiit-15/)（15 分）
 - [タバタ式ベーシック](/apps/intervalian/menus/tabata-basic/)（4 分 10 秒）
+- [タバタ式バーピー 4分](/apps/intervalian/menus/tabata-burpee-4/)（4 分 10 秒）
 - [HIIT脂肪燃焼 20分](/apps/intervalian/menus/hiit-20min/)（20 分）
-- [EMOM 10分](/apps/intervalian/menus/emom-10/)（10 分）
 
 ### やり方ページ
 

@@ -30,7 +30,27 @@
         "menuId": "cat-bike-m3",
         "setsOverride": null
       }
-    ]
+    ],
+    "names": {
+      "ja": "自転車トレーニング(31分)",
+      "en": "Bike Training (31 min)",
+      "de": "Radtraining (31 Min.)",
+      "fr": "Entraînement vélo (31 min)",
+      "es": "Entrenamiento de bicicleta (31 min)",
+      "pt": "Treino de bicicleta (31 min)",
+      "it": "Allenamento in bici (31 min)",
+      "ru": "Велотренировка (31 мин)",
+      "ko": "자전거 트레이닝 (31분)",
+      "zh-Hans": "骑行训练（31分钟）",
+      "zh-Hant": "自行車訓練（31分鐘）",
+      "ar": "تدريب الدراجة (31 دقيقة)",
+      "hi": "साइकिल ट्रेनिंग (31 मिनट)",
+      "id": "Latihan Sepeda (31 menit)",
+      "th": "ฝึกจักรยาน (31 นาที)",
+      "vi": "Tập xe đạp (31 phút)",
+      "my": "စက်ဘီး လေ့ကျင့်ခန်း (31 မိနစ်)",
+      "sw": "Mazoezi ya Baiskeli (Dakika 31)"
+    }
   },
   "menus": [
     {
@@ -56,7 +76,27 @@
           "durationSeconds": 60,
           "type": 1,
           "description": "一番軽いギアでゆっくり回し、脚と心拍を目覚めさせる",
-          "illustrationId": "cycling-riding"
+          "illustrationId": "cycling-riding",
+          "names": {
+            "ja": "ゆるゆるペダリング",
+            "en": "Easy spin",
+            "de": "Ganz locker treten",
+            "fr": "Pédalage tout en douceur",
+            "es": "Pedaleo muy suave",
+            "pt": "Pedalada bem leve",
+            "it": "Pedalata sciolta",
+            "ru": "Расслабленное педалирование",
+            "ko": "느긋한 페달링",
+            "zh-Hans": "悠闲踩踏",
+            "zh-Hant": "放鬆慢踩",
+            "ar": "تبديل مسترخٍ",
+            "hi": "हल्की-हल्की पेडलिंग",
+            "id": "Kayuh santai",
+            "th": "ปั่นสบายๆ",
+            "vi": "Đạp thong thả",
+            "my": "သက်သောင့်သက်သာ နင်း",
+            "sw": "Kukanyaga taratibu"
+          }
         },
         {
           "id": "cat-bike-m0-s2",
@@ -66,7 +106,27 @@
           "durationSeconds": 60,
           "type": 1,
           "description": "ギアは軽いまま回転数を上げる(目安90rpm)。上体はリラックス",
-          "illustrationId": "cycling-riding"
+          "illustrationId": "cycling-riding",
+          "names": {
+            "ja": "ケイデンスアップ",
+            "en": "Cadence build",
+            "de": "Trittfrequenz steigern",
+            "fr": "Augmentez la cadence",
+            "es": "Aumenta la cadencia",
+            "pt": "Aumente a cadência",
+            "it": "Aumenta la cadenza",
+            "ru": "Повышение каденса",
+            "ko": "케이던스 업",
+            "zh-Hans": "提高踏频",
+            "zh-Hant": "提高迴轉速",
+            "ar": "زيادة وتيرة التبديل",
+            "hi": "केडेंस बढ़ाना",
+            "id": "Naikkan kadens",
+            "th": "เพิ่มรอบขา",
+            "vi": "Tăng nhịp đạp",
+            "my": "နင်းနှုန်း မြှင့်",
+            "sw": "Ongeza kasi ya kukanyaga"
+          }
         },
         {
           "id": "cat-bike-m0-s3",
@@ -76,7 +136,27 @@
           "durationSeconds": 60,
           "type": 1,
           "description": "1〜2段重くして、呼吸が少し弾む強度で巡航",
-          "illustrationId": "cycling-riding"
+          "illustrationId": "cycling-riding",
+          "names": {
+            "ja": "ギアを上げて巡航",
+            "en": "Shift up and cruise",
+            "de": "Hochschalten und Tempo halten",
+            "fr": "Montez un rapport et gardez l'allure",
+            "es": "Sube de marcha y mantén el ritmo",
+            "pt": "Suba a marcha e mantenha o ritmo",
+            "it": "Aumenta il rapporto e mantieni l'andatura",
+            "ru": "Повысьте передачу и держите темп",
+            "ko": "기어 올려 순항",
+            "zh-Hans": "升档巡航",
+            "zh-Hant": "升檔巡航",
+            "ar": "ارفع الترس وحافظ على السرعة",
+            "hi": "गियर बढ़ाकर क्रूज़",
+            "id": "Naikkan gigi dan melaju stabil",
+            "th": "เพิ่มเกียร์แล้วปั่นครูซ",
+            "vi": "Tăng số và đạp đều",
+            "my": "ဂီယာမြှင့်ပြီး ပုံမှန်နှုန်း စီး",
+            "sw": "Pandisha gia na uende mwendo thabiti"
+          }
         },
         {
           "id": "cat-bike-m0-s4",
@@ -86,7 +166,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "軽いギアで30秒だけ高回転(100rpm前後)。お尻が跳ねない範囲で",
-          "illustrationId": "cycling-riding"
+          "illustrationId": "cycling-riding",
+          "names": {
+            "ja": "高回転ドリル",
+            "en": "High-cadence drill",
+            "de": "Drill mit hoher Trittfrequenz",
+            "fr": "Exercice à haute cadence",
+            "es": "Ejercicio de alta cadencia",
+            "pt": "Exercício de alta cadência",
+            "it": "Drill ad alta cadenza",
+            "ru": "Упражнение на высокий каденс",
+            "ko": "고회전 드릴",
+            "zh-Hans": "高踏频练习",
+            "zh-Hant": "高迴轉練習",
+            "ar": "تدريب الوتيرة العالية",
+            "hi": "हाई-केडेंस ड्रिल",
+            "id": "Drill kadens tinggi",
+            "th": "ฝึกปั่นรอบขาสูง",
+            "vi": "Bài tập nhịp đạp cao",
+            "my": "နင်းနှုန်းမြန် လေ့ကျင့်ခန်း",
+            "sw": "Zoezi la kukanyaga kwa kasi ya juu"
+          }
         },
         {
           "id": "cat-bike-m0-s5",
@@ -95,7 +195,27 @@
           "name": "流し",
           "durationSeconds": 30,
           "type": 2,
-          "description": "軽く回して呼吸を整える"
+          "description": "軽く回して呼吸を整える",
+          "names": {
+            "ja": "流し",
+            "en": "Strides",
+            "de": "Steigerungen",
+            "fr": "Lignes droites",
+            "es": "Progresiones",
+            "pt": "Tiros leves",
+            "it": "Allunghi",
+            "ru": "Ускорения",
+            "ko": "스트라이드",
+            "zh-Hans": "加速跑",
+            "zh-Hant": "加速跑",
+            "ar": "انطلاقات خفيفة",
+            "hi": "स्ट्राइड्स",
+            "id": "Strides",
+            "th": "วิ่งเร่ง",
+            "vi": "Chạy tăng tốc",
+            "my": "အရှိန်တင် ပြေး",
+            "sw": "Hatua za kasi"
+          }
         },
         {
           "id": "cat-bike-m0-s6",
@@ -105,12 +225,56 @@
           "durationSeconds": 60,
           "type": 1,
           "description": "メイン①に向けて8割程度まで強度を上げて準備完了",
-          "illustrationId": "cycling-riding"
+          "illustrationId": "cycling-riding",
+          "names": {
+            "ja": "ビルドアップ",
+            "en": "Build-up",
+            "de": "Tempo steigern",
+            "fr": "Montée en intensité",
+            "es": "Aumento progresivo",
+            "pt": "Aumento progressivo",
+            "it": "Progressione",
+            "ru": "Постепенное ускорение",
+            "ko": "빌드업",
+            "zh-Hans": "渐进加速",
+            "zh-Hant": "漸進加速",
+            "ar": "زيادة تدريجية",
+            "hi": "बिल्ड-अप",
+            "id": "Peningkatan bertahap",
+            "th": "ค่อยๆ เพิ่มความหนัก",
+            "vi": "Tăng dần cường độ",
+            "my": "တဖြည်းဖြည်း အရှိန်မြှင့်",
+            "sw": "Ongeza nguvu hatua kwa hatua"
+          }
         }
       ],
       "description": "すべて自転車に乗ったまま行うウォームアップ。軽いギアから段階的に上げ、最後にメイン①へつなげる。",
       "estimatedKcalMin": 25,
-      "estimatedKcalMax": 35
+      "estimatedKcalMax": 35,
+      "names": {
+        "ja": "自転車ウォームアップ: 乗車のまま6分",
+        "en": "Bike Warm-up: On-the-Bike 6 min",
+        "de": "Rad-Aufwärmen: 6 Min. im Sattel",
+        "fr": "Échauffement vélo : 6 min en selle",
+        "es": "Calentamiento en bici: 6 min sin bajarse",
+        "pt": "Aquecimento na bike: 6 min sem descer",
+        "it": "Bici, riscaldamento: 6 min in sella",
+        "ru": "Велосипед, разминка: 6 мин в седле",
+        "ko": "자전거 워밍업: 탄 채로 6분",
+        "zh-Hans": "骑行热身：不下车6分钟",
+        "zh-Hant": "自行車熱身：騎乘中6分鐘",
+        "ar": "إحماء الدراجة: 6 دقائق أثناء الركوب",
+        "hi": "साइकिल वार्म-अप: साइकिल पर ही 6 मिनट",
+        "id": "Pemanasan Sepeda: 6 menit di atas sepeda",
+        "th": "วอร์มอัพจักรยาน: 6 นาทีบนจักรยาน",
+        "vi": "Khởi động xe đạp: 6 phút trên xe",
+        "my": "စက်ဘီး အပူပေး: စက်ဘီးပေါ်တွင် 6 မိနစ်",
+        "sw": "Kuamsha Mwili kwa Baiskeli: Dakika 6 Ukiwa Juu ya Baiskeli"
+      },
+      "descriptions": {
+        "ja": "すべて自転車に乗ったまま行うウォームアップ。軽いギアから段階的に上げ、最後にメイン①へつなげる。",
+        "en": "A warm-up done entirely on the bike. Build gradually from your lightest gear and finish ready for Main 1."
+      }
     },
     {
       "id": "cat-bike-m1",
@@ -135,7 +299,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "重めのギアで全力の8〜9割。サドルに座ったまま上体を安定させて踏む",
-          "illustrationId": "cycling-riding"
+          "illustrationId": "cycling-riding",
+          "names": {
+            "ja": "高強度ペダリング",
+            "en": "High-intensity pedaling",
+            "de": "Intensives Treten",
+            "fr": "Pédalage à haute intensité",
+            "es": "Pedaleo de alta intensidad",
+            "pt": "Pedalada de alta intensidade",
+            "it": "Pedalata ad alta intensità",
+            "ru": "Высокоинтенсивное педалирование",
+            "ko": "고강도 페달링",
+            "zh-Hans": "高强度踩踏",
+            "zh-Hant": "高強度踩踏",
+            "ar": "تبديل عالي الشدة",
+            "hi": "हाई-इंटेंसिटी पेडलिंग",
+            "id": "Kayuh intensitas tinggi",
+            "th": "ปั่นความเข้มข้นสูง",
+            "vi": "Đạp cường độ cao",
+            "my": "ပြင်းအားမြင့် နင်းခြင်း",
+            "sw": "Kukanyaga kwa nguvu ya juu"
+          }
         },
         {
           "id": "cat-bike-m1-s2",
@@ -144,12 +328,56 @@
           "name": "流し(リカバリー)",
           "durationSeconds": 20,
           "type": 2,
-          "description": "軽いギアでゆっくり回し、呼吸を戻して次の1本に備える"
+          "description": "軽いギアでゆっくり回し、呼吸を戻して次の1本に備える",
+          "names": {
+            "ja": "流し(リカバリー)",
+            "en": "Recovery spin",
+            "de": "Locker rollen (Erholung)",
+            "fr": "Pédalage léger (récupération)",
+            "es": "Pedaleo ligero (recuperación)",
+            "pt": "Pedalada solta (recuperação)",
+            "it": "Pedalata sciolta (recupero)",
+            "ru": "Свободное вращение (восстановление)",
+            "ko": "가볍게 페달링 (회복)",
+            "zh-Hans": "轻松骑行（恢复）",
+            "zh-Hant": "輕踩（恢復）",
+            "ar": "تبديل خفيف (استشفاء)",
+            "hi": "हल्की पेडलिंग (रिकवरी)",
+            "id": "Kayuh santai (pemulihan)",
+            "th": "ปั่นผ่อน (ฟื้นตัว)",
+            "vi": "Đạp thả lỏng (hồi phục)",
+            "my": "ဖြေလျှော့ နင်း (ပြန်လည်နားနေ)",
+            "sw": "Kanyaga taratibu (kupumzika)"
+          }
         }
       ],
       "description": "準備1分: 軽いギアで回しながら呼吸を整え、前方の安全を確認。40秒全力+20秒流しを8本。クールダウン1分: ギアを軽くして脚をゆるめ、メイン②へ。",
       "estimatedKcalMin": 100,
-      "estimatedKcalMax": 140
+      "estimatedKcalMax": 140,
+      "names": {
+        "ja": "自転車メイン①: 高強度ペダリング",
+        "en": "Bike Main 1: High-Intensity Pedaling",
+        "de": "Rad-Hauptteil 1: Intensives Treten",
+        "fr": "Vélo, bloc principal 1 : pédalage intensif",
+        "es": "Bici, principal 1: pedaleo de alta intensidad",
+        "pt": "Bike, principal 1: pedalada de alta intensidade",
+        "it": "Bici, parte principale 1: pedalata ad alta intensità",
+        "ru": "Велосипед, основная часть 1: высокоинтенсивное педалирование",
+        "ko": "자전거 메인 1: 고강도 페달링",
+        "zh-Hans": "骑行主训练1：高强度踩踏",
+        "zh-Hant": "自行車主訓練①：高強度踩踏",
+        "ar": "تمرين الدراجة الرئيسي 1: تبديل عالي الشدة",
+        "hi": "साइकिल मेन 1: हाई-इंटेंसिटी पेडलिंग",
+        "id": "Latihan Utama Sepeda 1: Kayuh Intensitas Tinggi",
+        "th": "จักรยานช่วงหลัก 1: ปั่นความเข้มข้นสูง",
+        "vi": "Xe đạp phần chính 1: Đạp cường độ cao",
+        "my": "စက်ဘီး အဓိက 1: ပြင်းအားမြင့် နင်းခြင်း",
+        "sw": "Baiskeli Sehemu Kuu 1: Kukanyaga kwa Nguvu ya Juu"
+      },
+      "descriptions": {
+        "ja": "準備1分: 軽いギアで回しながら呼吸を整え、前方の安全を確認。40秒全力+20秒流しを8本。クールダウン1分: ギアを軽くして脚をゆるめ、メイン②へ。",
+        "en": "Prep (1 min): spin in a light gear, settle breathing, check the road ahead. 8 reps of 40s hard + 20s easy. Cooldown (1 min): shift light and loosen the legs before Main 2."
+      }
     },
     {
       "id": "cat-bike-m2",
@@ -174,7 +402,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "安全な直線・低速で。ハンドルを軽く引き付け、腕ではなく体幹で上体を支える",
-          "illustrationId": "cycling-riding"
+          "illustrationId": "cycling-riding",
+          "names": {
+            "ja": "フロントアップ",
+            "en": "Front lift",
+            "de": "Vorderrad anheben",
+            "fr": "Lever de roue avant",
+            "es": "Levantar la rueda delantera",
+            "pt": "Levantar a roda dianteira",
+            "it": "Sollevamento frontale",
+            "ru": "Подъём перед собой",
+            "ko": "프런트 업",
+            "zh-Hans": "前抬",
+            "zh-Hant": "抬前輪",
+            "ar": "رفع العجلة الأمامية",
+            "hi": "अगला पहिया उठाना",
+            "id": "Angkat roda depan",
+            "th": "ยกล้อหน้า",
+            "vi": "Nhấc bánh trước",
+            "my": "ရှေ့ဘီး မြှောက်",
+            "sw": "Kuinua gurudumu la mbele"
+          }
         },
         {
           "id": "cat-bike-m2-s2",
@@ -183,12 +431,56 @@
           "name": "流し",
           "durationSeconds": 20,
           "type": 2,
-          "description": "軽く回して肩と腕の力を抜く"
+          "description": "軽く回して肩と腕の力を抜く",
+          "names": {
+            "ja": "流し",
+            "en": "Strides",
+            "de": "Steigerungen",
+            "fr": "Lignes droites",
+            "es": "Progresiones",
+            "pt": "Tiros leves",
+            "it": "Allunghi",
+            "ru": "Ускорения",
+            "ko": "스트라이드",
+            "zh-Hans": "加速跑",
+            "zh-Hant": "加速跑",
+            "ar": "انطلاقات خفيفة",
+            "hi": "स्ट्राइड्स",
+            "id": "Strides",
+            "th": "วิ่งเร่ง",
+            "vi": "Chạy tăng tốc",
+            "my": "အရှိန်တင် ပြေး",
+            "sw": "Hatua za kasi"
+          }
         }
       ],
       "description": "準備1分: ギアを軽くし、ハンドル荷重と体幹の意識を確認。40秒+流し20秒を7本。クールダウン1分: 上半身の力を抜いて流し、仕上げのクールダウンへ。",
       "estimatedKcalMin": 60,
-      "estimatedKcalMax": 80
+      "estimatedKcalMax": 80,
+      "names": {
+        "ja": "自転車メイン②: 上半身・体幹強化",
+        "en": "Bike Main 2: Upper Body & Core",
+        "de": "Rad-Hauptteil 2: Oberkörper & Rumpf",
+        "fr": "Vélo, bloc principal 2 : haut du corps et gainage",
+        "es": "Bici, principal 2: tren superior y core",
+        "pt": "Bike, principal 2: membros superiores e core",
+        "it": "Bici, parte principale 2: rinforzo parte superiore e core",
+        "ru": "Велосипед, основная часть 2: укрепление верха тела и кора",
+        "ko": "자전거 메인 2: 상체·코어 강화",
+        "zh-Hans": "骑行主训练2：上肢与核心强化",
+        "zh-Hant": "自行車主訓練②：上半身與核心強化",
+        "ar": "تمرين الدراجة الرئيسي 2: تقوية الجزء العلوي والجذع",
+        "hi": "साइकिल मेन 2: ऊपरी शरीर और कोर की मज़बूती",
+        "id": "Latihan Utama Sepeda 2: Penguatan Tubuh Atas & Core",
+        "th": "จักรยานช่วงหลัก 2: เสริมส่วนบนและแกนกลางลำตัว",
+        "vi": "Xe đạp phần chính 2: Tăng cường thân trên & cơ lõi",
+        "my": "စက်ဘီး အဓိက 2: အပေါ်ပိုင်းနှင့် ကိုယ် အလယ်ပိုင်း အားဖြည့်",
+        "sw": "Baiskeli Sehemu Kuu 2: Kuimarisha Mwili wa Juu na Kiini"
+      },
+      "descriptions": {
+        "ja": "準備1分: ギアを軽くし、ハンドル荷重と体幹の意識を確認。40秒+流し20秒を7本。クールダウン1分: 上半身の力を抜いて流し、仕上げのクールダウンへ。",
+        "en": "Prep (1 min): shift light and check bar pressure and core engagement. 7 reps of 40s work + 20s easy. Cooldown (1 min): relax the upper body and roll into the final cooldown."
+      }
     },
     {
       "id": "cat-bike-m3",
@@ -213,7 +505,27 @@
           "durationSeconds": 90,
           "type": 1,
           "description": "軽いギア・ケイデンス60前後で心拍を落ち着かせる",
-          "illustrationId": "cycling-riding"
+          "illustrationId": "cycling-riding",
+          "names": {
+            "ja": "流しペダリング",
+            "en": "Easy spin-down",
+            "de": "Locker austreten",
+            "fr": "Pédalage de décontraction",
+            "es": "Pedaleo de descarga",
+            "pt": "Pedalada de soltura",
+            "it": "Pedalata di scarico",
+            "ru": "Свободное педалирование",
+            "ko": "가벼운 페달링",
+            "zh-Hans": "放松踩踏",
+            "zh-Hant": "輕鬆緩踩",
+            "ar": "تبديل خفيف للتهدئة",
+            "hi": "हल्की पेडलिंग",
+            "id": "Kayuh santai",
+            "th": "ปั่นผ่อนคลาย",
+            "vi": "Đạp thả lỏng",
+            "my": "ဖြေလျှော့ နင်း",
+            "sw": "Kukanyaga kwa kulegeza"
+          }
         },
         {
           "id": "cat-bike-m3-s2",
@@ -223,7 +535,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "安全な直線で立ちこぎ姿勢になり、右かかとを深く下げてふくらはぎを伸ばす",
-          "illustrationId": "calf-stretch-wall"
+          "illustrationId": "calf-stretch-wall",
+          "names": {
+            "ja": "カーフリリース(右)",
+            "en": "Calf release (right)",
+            "de": "Wade lockern (rechts)",
+            "fr": "Relâchement du mollet (droite)",
+            "es": "Soltar la pantorrilla (derecha)",
+            "pt": "Soltar a panturrilha (direita)",
+            "it": "Rilascio polpaccio (destro)",
+            "ru": "Расслабление икры (правая)",
+            "ko": "종아리 풀기 (오른쪽)",
+            "zh-Hans": "小腿放松（右）",
+            "zh-Hant": "小腿放鬆（右）",
+            "ar": "إرخاء عضلة الساق (اليمنى)",
+            "hi": "काफ रिलीज़ (दायाँ)",
+            "id": "Pelemasan betis (kanan)",
+            "th": "คลายน่อง (ขวา)",
+            "vi": "Thả lỏng bắp chân (phải)",
+            "my": "ခြေသလုံး ဖြေ (ညာ)",
+            "sw": "Legeza ndama (kulia)"
+          }
         },
         {
           "id": "cat-bike-m3-s3",
@@ -233,7 +565,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "左かかとも同様に深く下げて伸ばす",
-          "illustrationId": "calf-stretch-wall"
+          "illustrationId": "calf-stretch-wall",
+          "names": {
+            "ja": "カーフリリース(左)",
+            "en": "Calf release (left)",
+            "de": "Wade lockern (links)",
+            "fr": "Relâchement du mollet (gauche)",
+            "es": "Soltar la pantorrilla (izquierda)",
+            "pt": "Soltar a panturrilha (esquerda)",
+            "it": "Rilascio polpaccio (sinistro)",
+            "ru": "Расслабление икры (левая)",
+            "ko": "종아리 풀기 (왼쪽)",
+            "zh-Hans": "小腿放松（左）",
+            "zh-Hant": "小腿放鬆（左）",
+            "ar": "إرخاء عضلة الساق (اليسرى)",
+            "hi": "काफ रिलीज़ (बायाँ)",
+            "id": "Pelemasan betis (kiri)",
+            "th": "คลายน่อง (ซ้าย)",
+            "vi": "Thả lỏng bắp chân (trái)",
+            "my": "ခြေသလုံး ဖြေ (ဘယ်)",
+            "sw": "Legeza ndama (kushoto)"
+          }
         },
         {
           "id": "cat-bike-m3-s4",
@@ -243,7 +595,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "停車中か安全な場所で片手ずつハンドルを離し、肩を回して首・肩をゆるめる",
-          "illustrationId": "neck-side-stretch"
+          "illustrationId": "neck-side-stretch",
+          "names": {
+            "ja": "肩・首リセット",
+            "en": "Shoulder & neck reset",
+            "de": "Schulter- & Nacken-Reset",
+            "fr": "Réinitialisation épaules et cou",
+            "es": "Reinicio de hombros y cuello",
+            "pt": "Reinício de ombros e pescoço",
+            "it": "Reset spalle e collo",
+            "ru": "Сброс напряжения плеч и шеи",
+            "ko": "어깨·목 리셋",
+            "zh-Hans": "肩颈重置",
+            "zh-Hant": "肩頸重置",
+            "ar": "إعادة ضبط الكتفين والرقبة",
+            "hi": "कंधे और गर्दन रीसेट",
+            "id": "Reset bahu & leher",
+            "th": "รีเซ็ตไหล่และคอ",
+            "vi": "Đặt lại vai và cổ",
+            "my": "ပခုံးနှင့် လည်ပင်း ပြန်ညှိ",
+            "sw": "Kuweka upya mabega na shingo"
+          }
         },
         {
           "id": "cat-bike-m3-s5",
@@ -253,7 +625,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "背中を丸める→軽く反らすを繰り返し、前傾で固まった背面をほぐし骨盤を立て直す",
-          "illustrationId": "cat-cow-quadruped"
+          "illustrationId": "cat-cow-quadruped",
+          "names": {
+            "ja": "背中・骨盤リセット",
+            "en": "Back & pelvis reset",
+            "de": "Rücken- & Becken-Reset",
+            "fr": "Réinitialisation dos et bassin",
+            "es": "Reinicio de espalda y pelvis",
+            "pt": "Reinício de costas e pelve",
+            "it": "Reset schiena e bacino",
+            "ru": "Сброс напряжения спины и таза",
+            "ko": "등·골반 리셋",
+            "zh-Hans": "背部与骨盆重置",
+            "zh-Hant": "背部與骨盆重置",
+            "ar": "إعادة ضبط الظهر والحوض",
+            "hi": "पीठ और पेल्विस रीसेट",
+            "id": "Reset punggung & panggul",
+            "th": "รีเซ็ตหลังและเชิงกราน",
+            "vi": "Đặt lại lưng và xương chậu",
+            "my": "ကျောနှင့် တင်ပါးဆုံ ပြန်ညှိ",
+            "sw": "Kuweka upya mgongo na nyonga"
+          }
         },
         {
           "id": "cat-bike-m3-s6",
@@ -263,12 +655,56 @@
           "durationSeconds": 90,
           "type": 1,
           "description": "呼吸が完全に整うまでゆっくり回して終了",
-          "illustrationId": "cycling-riding"
+          "illustrationId": "cycling-riding",
+          "names": {
+            "ja": "イージースピン",
+            "en": "Final easy spin",
+            "de": "Locker treten",
+            "fr": "Pédalage souple",
+            "es": "Pedaleo suave",
+            "pt": "Pedalada leve",
+            "it": "Pedalata facile",
+            "ru": "Лёгкое вращение педалей",
+            "ko": "이지 스핀",
+            "zh-Hans": "轻松踩踏",
+            "zh-Hant": "輕鬆踩踏",
+            "ar": "تبديل خفيف",
+            "hi": "आसान पेडलिंग",
+            "id": "Kayuh ringan",
+            "th": "ปั่นเบาๆ",
+            "vi": "Đạp nhẹ",
+            "my": "ပေါ့ပေါ့ နင်း",
+            "sw": "Kanyaga kwa wepesi"
+          }
         }
       ],
       "description": "ウォームアップ→メイン①→メイン②で使った脚・ふくらはぎ・肩まわりを、自転車に乗ったままケアするクールダウン。",
       "estimatedKcalMin": 20,
-      "estimatedKcalMax": 30
+      "estimatedKcalMax": 30,
+      "names": {
+        "ja": "自転車クールダウン: 乗車のまま6分",
+        "en": "Bike Cooldown: On-the-Bike 6 min",
+        "de": "Rad-Abkühlen: 6 Min. im Sattel",
+        "fr": "Retour au calme vélo : 6 min en selle",
+        "es": "Enfriamiento en bici: 6 min sin bajarse",
+        "pt": "Desaquecimento na bike: 6 min sem descer",
+        "it": "Bici, defaticamento: 6 min in sella",
+        "ru": "Велосипед, заминка: 6 мин в седле",
+        "ko": "자전거 쿨다운: 탄 채로 6분",
+        "zh-Hans": "骑行放松：不下车6分钟",
+        "zh-Hant": "自行車放鬆：騎乘中6分鐘",
+        "ar": "تهدئة الدراجة: 6 دقائق أثناء الركوب",
+        "hi": "साइकिल कूल-डाउन: साइकिल पर ही 6 मिनट",
+        "id": "Pendinginan Sepeda: 6 menit di atas sepeda",
+        "th": "คูลดาวน์จักรยาน: 6 นาทีบนจักรยาน",
+        "vi": "Thả lỏng xe đạp: 6 phút trên xe",
+        "my": "စက်ဘီး အအေးခံ: စက်ဘီးပေါ်တွင် 6 မိနစ်",
+        "sw": "Kupoa kwa Baiskeli: Dakika 6 Ukiwa Juu ya Baiskeli"
+      },
+      "descriptions": {
+        "ja": "ウォームアップ→メイン①→メイン②で使った脚・ふくらはぎ・肩まわりを、自転車に乗ったままケアするクールダウン。",
+        "en": "An on-the-bike cooldown for the legs, calves and shoulders used through Warm-up, Main 1 and Main 2."
+      }
     }
   ]
 }

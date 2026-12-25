@@ -23,11 +23,55 @@
         "durationSeconds": 1680,
         "type": 1,
         "description": "会話できるペースで歩く、または軽く漕ぐ。疲労を抜くため強度は上げない",
-        "illustrationId": "cycling-riding"
+        "illustrationId": "cycling-riding",
+        "names": {
+          "ja": "軽い散歩・クルージング",
+          "en": "Easy stroll or cruise",
+          "de": "Lockere Spazierfahrt",
+          "fr": "Balade tranquille",
+          "es": "Paseo tranquilo",
+          "pt": "Passeio tranquilo",
+          "it": "Giro leggero e tranquillo",
+          "ru": "Лёгкая прогулка в спокойном темпе",
+          "ko": "가벼운 산책·크루징",
+          "zh-Hans": "轻松漫游巡航",
+          "zh-Hant": "輕鬆散步、悠閒騎行",
+          "ar": "نزهة خفيفة وركوب هادئ",
+          "hi": "हल्की सैर और क्रूज़िंग",
+          "id": "Jalan santai & bersepeda santai",
+          "th": "ปั่นเล่นเบาๆ ครูซสบายๆ",
+          "vi": "Dạo nhẹ, đạp thong thả",
+          "my": "ပေါ့ပေါ့ပါးပါး လျှောက်စီး",
+          "sw": "Matembezi mepesi, mwendo wa taratibu"
+        }
       }
     ],
     "description": "準備1分: 呼吸を整え、歩き出しのペースを確認する。会話ができる強度で28分歩く(または軽く自転車を漕ぐ)。クールダウン1分: ペースを落として呼吸を整え、心拍を落ち着ける。",
     "estimatedKcalMin": 110,
-    "estimatedKcalMax": 140
+    "estimatedKcalMax": 140,
+    "names": {
+      "ja": "リカバリーライド",
+      "en": "Recovery Ride",
+      "de": "Regenerationsfahrt",
+      "fr": "Sortie de récupération",
+      "es": "Salida de recuperación",
+      "pt": "Pedal de recuperação",
+      "it": "Giro di recupero",
+      "ru": "Восстановительный заезд",
+      "ko": "리커버리 라이드",
+      "zh-Hans": "恢复骑行",
+      "zh-Hant": "恢復騎乘",
+      "ar": "ركوب استشفائي",
+      "hi": "रिकवरी राइड",
+      "id": "Bersepeda pemulihan",
+      "th": "ปั่นฟื้นตัว",
+      "vi": "Đạp xe hồi phục",
+      "my": "ပြန်လည်နားနေ စက်ဘီးစီး",
+      "sw": "Kuendesha baiskeli kwa kupumzika"
+    },
+    "descriptions": {
+      "ja": "準備1分: 呼吸を整え、歩き出しのペースを確認する。会話ができる強度で28分歩く(または軽く自転車を漕ぐ)。クールダウン1分: ペースを落として呼吸を整え、心拍を落ち着ける。",
+      "en": "Prep (1 min): settle your breathing and check your starting pace. Walk (or cycle lightly) for 28 minutes at an intensity where you can hold a conversation. Cooldown (1 min): slow down, settle your breathing and bring your heart rate down."
+    }
   }
 }

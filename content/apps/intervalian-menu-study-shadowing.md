@@ -24,13 +24,19 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-shadowing.jso
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | 準備 | 1 分 |
 | セット数 | 1 |
 | 合計 | 20 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -40,6 +46,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-shadowing.jso
 | 4 | アクション | スクリプトなしでシャドーイング | 5 分 | 聞こえたまま。止まらずに続ける |
 | 5 | 休憩 | 休憩 | 1 分 | 水を一口 |
 | 6 | アクション | 録音して聞き比べる | 4 分 | 自分の声と音声の違いを 1 つ直す |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

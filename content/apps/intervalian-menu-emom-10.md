@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/emom-10.json"
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 2 |
 | 合計 | 10 分 |
 
+</div>
+
 ### ステップ（1 セット分）
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -44,6 +50,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/emom-10.json"
 | 8 | 休憩 | 休憩 | 30 秒 | 残りの時間は休んで次に備える |
 | 9 | アクション | バーピー6回 | 30 秒 | 6回を30秒以内に行う。つらければ歩いて |
 | 10 | 休憩 | 休憩 | 30 秒 | 残りの時間は休んで次に備える |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

@@ -23,7 +23,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "安全な直線・低速で。ハンドルを軽く引き付け、腕ではなく体幹で上体を支える",
-        "illustrationId": "cycling-riding"
+        "illustrationId": "cycling-riding",
+        "names": {
+          "ja": "フロントアップ",
+          "en": "Front lift",
+          "de": "Vorderrad anheben",
+          "fr": "Lever de roue avant",
+          "es": "Levantar la rueda delantera",
+          "pt": "Levantar a roda dianteira",
+          "it": "Sollevamento frontale",
+          "ru": "Подъём перед собой",
+          "ko": "프런트 업",
+          "zh-Hans": "前抬",
+          "zh-Hant": "抬前輪",
+          "ar": "رفع العجلة الأمامية",
+          "hi": "अगला पहिया उठाना",
+          "id": "Angkat roda depan",
+          "th": "ยกล้อหน้า",
+          "vi": "Nhấc bánh trước",
+          "my": "ရှေ့ဘီး မြှောက်",
+          "sw": "Kuinua gurudumu la mbele"
+        }
       },
       {
         "id": "cat-bike-m2-solo-s2",
@@ -32,11 +52,55 @@
         "name": "流し",
         "durationSeconds": 20,
         "type": 2,
-        "description": "軽く回して肩と腕の力を抜く"
+        "description": "軽く回して肩と腕の力を抜く",
+        "names": {
+          "ja": "流し",
+          "en": "Strides",
+          "de": "Steigerungen",
+          "fr": "Lignes droites",
+          "es": "Progresiones",
+          "pt": "Tiros leves",
+          "it": "Allunghi",
+          "ru": "Ускорения",
+          "ko": "스트라이드",
+          "zh-Hans": "加速跑",
+          "zh-Hant": "加速跑",
+          "ar": "انطلاقات خفيفة",
+          "hi": "स्ट्राइड्स",
+          "id": "Strides",
+          "th": "วิ่งเร่ง",
+          "vi": "Chạy tăng tốc",
+          "my": "အရှိန်တင် ပြေး",
+          "sw": "Hatua za kasi"
+        }
       }
     ],
     "description": "準備1分: ギアを軽くし、ハンドル荷重と体幹の意識を確認。40秒+流し20秒を7本。クールダウン1分: 上半身の力を抜いて流し、仕上げのクールダウンへ。",
     "estimatedKcalMin": 60,
-    "estimatedKcalMax": 80
+    "estimatedKcalMax": 80,
+    "names": {
+      "ja": "自転車メイン②: 上半身・体幹強化",
+      "en": "Bike Main 2: Upper Body & Core",
+      "de": "Rad-Hauptteil 2: Oberkörper & Rumpf",
+      "fr": "Vélo, bloc principal 2 : haut du corps et gainage",
+      "es": "Bici, principal 2: tren superior y core",
+      "pt": "Bike, principal 2: membros superiores e core",
+      "it": "Bici, parte principale 2: rinforzo parte superiore e core",
+      "ru": "Велосипед, основная часть 2: укрепление верха тела и кора",
+      "ko": "자전거 메인 2: 상체·코어 강화",
+      "zh-Hans": "骑行主训练2：上肢与核心强化",
+      "zh-Hant": "自行車主訓練②：上半身與核心強化",
+      "ar": "تمرين الدراجة الرئيسي 2: تقوية الجزء العلوي والجذع",
+      "hi": "साइकिल मेन 2: ऊपरी शरीर और कोर की मज़बूती",
+      "id": "Latihan Utama Sepeda 2: Penguatan Tubuh Atas & Core",
+      "th": "จักรยานช่วงหลัก 2: เสริมส่วนบนและแกนกลางลำตัว",
+      "vi": "Xe đạp phần chính 2: Tăng cường thân trên & cơ lõi",
+      "my": "စက်ဘီး အဓိက 2: အပေါ်ပိုင်းနှင့် ကိုယ် အလယ်ပိုင်း အားဖြည့်",
+      "sw": "Baiskeli Sehemu Kuu 2: Kuimarisha Mwili wa Juu na Kiini"
+    },
+    "descriptions": {
+      "ja": "準備1分: ギアを軽くし、ハンドル荷重と体幹の意識を確認。40秒+流し20秒を7本。クールダウン1分: 上半身の力を抜いて流し、仕上げのクールダウンへ。",
+      "en": "Prep (1 min): shift light and check bar pressure and core engagement. 7 reps of 40s work + 20s easy. Cooldown (1 min): relax the upper body and roll into the final cooldown."
+    }
   }
 }

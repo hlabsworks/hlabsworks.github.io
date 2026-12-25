@@ -23,7 +23,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "腰が痛ければ低めに。胸を起こしてお腹の前側を伸ばす",
-        "illustrationId": "cobra-prone"
+        "illustrationId": "cobra-prone",
+        "names": {
+          "ja": "コブラ（お腹の前側を伸ばす）",
+          "en": "Cobra (stretch the front of the torso)",
+          "de": "Kobra (Bauchvorderseite dehnen)",
+          "fr": "Cobra (étirez l'avant de l'abdomen)",
+          "es": "Cobra (estira la parte frontal del abdomen)",
+          "pt": "Cobra (alongue a frente do abdômen)",
+          "it": "Cobra (allunga la parte anteriore dell'addome)",
+          "ru": "Кобра (растяните переднюю часть живота)",
+          "ko": "코브라 (배 앞쪽 늘리기)",
+          "zh-Hans": "眼镜蛇式（伸展腹部前侧）",
+          "zh-Hant": "眼鏡蛇式（伸展腹部前側）",
+          "ar": "كوبرا (مدد مقدمة البطن)",
+          "hi": "कोबरा (पेट का अगला हिस्सा खींचो)",
+          "id": "Kobra (regangkan bagian depan perut)",
+          "th": "ท่างูเห่า (ยืดหน้าท้อง)",
+          "vi": "Rắn hổ mang (giãn mặt trước bụng)",
+          "my": "မြွေဟောက် ပုံစံ (ဝမ်းဗိုက်ရှေ့ဘက် ဆန့်)",
+          "sw": "Kobra (nyoosha mbele ya tumbo)"
+        }
       },
       {
         "id": "cat-belly-m3-s2-solo",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-belly-m3-s3-solo",
@@ -42,7 +82,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "正座から上体を倒し、腕を伸ばして背中と腰をゆるめる",
-        "illustrationId": "child-pose"
+        "illustrationId": "child-pose",
+        "names": {
+          "ja": "チャイルドポーズ",
+          "en": "Child's pose",
+          "de": "Kindhaltung",
+          "fr": "Posture de l'enfant",
+          "es": "Postura del niño",
+          "pt": "Postura da criança",
+          "it": "Posizione del bambino",
+          "ru": "Поза ребёнка",
+          "ko": "아기 자세",
+          "zh-Hans": "婴儿式",
+          "zh-Hant": "嬰兒式",
+          "ar": "وضعية الطفل",
+          "hi": "चाइल्ड पोज़",
+          "id": "Pose anak",
+          "th": "ท่าเด็ก",
+          "vi": "Tư thế em bé",
+          "my": "ကလေး ပုံစံ",
+          "sw": "Mkao wa mtoto"
+        }
       },
       {
         "id": "cat-belly-m3-s4-solo",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-belly-m3-s5-solo",
@@ -61,7 +141,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "両膝を立てて左へ倒し、顔は右へ向けて腰と脇腹を伸ばす",
-        "illustrationId": "supine-twist"
+        "illustrationId": "supine-twist",
+        "names": {
+          "ja": "仰向けツイスト（左へ倒す）",
+          "en": "Lying twist (drop to the left)",
+          "de": "Drehung im Liegen (nach links)",
+          "fr": "Torsion allongée (vers la gauche)",
+          "es": "Giro boca arriba (hacia la izquierda)",
+          "pt": "Torção deitada (para a esquerda)",
+          "it": "Torsione da supini (verso sinistra)",
+          "ru": "Скручивание лёжа (влево)",
+          "ko": "누워서 비틀기 (왼쪽으로 내리기)",
+          "zh-Hans": "仰卧扭转（倒向左侧）",
+          "zh-Hant": "仰臥扭轉（倒向左側）",
+          "ar": "الالتواء مستلقياً (إلى اليسار)",
+          "hi": "लेटकर ट्विस्ट (बाईं ओर गिराओ)",
+          "id": "Putaran telentang (jatuhkan ke kiri)",
+          "th": "นอนหงายบิดตัว (เอนไปทางซ้าย)",
+          "vi": "Nằm ngửa xoay người (ngả sang trái)",
+          "my": "ပက်လက် ကိုယ်လှည့် (ဘယ်ဘက်သို့)",
+          "sw": "Kujigeuza ukilala chali (laza kushoto)"
+        }
       },
       {
         "id": "cat-belly-m3-s6-solo",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-belly-m3-s7-solo",
@@ -80,7 +200,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "両膝を立てて右へ倒し、顔は左へ向けて腰と脇腹を伸ばす",
-        "illustrationId": "supine-twist"
+        "illustrationId": "supine-twist",
+        "names": {
+          "ja": "仰向けツイスト（右へ倒す）",
+          "en": "Lying twist (drop to the right)",
+          "de": "Drehung im Liegen (nach rechts)",
+          "fr": "Torsion allongée (vers la droite)",
+          "es": "Giro boca arriba (hacia la derecha)",
+          "pt": "Torção deitada (para a direita)",
+          "it": "Torsione da supini (verso destra)",
+          "ru": "Скручивание лёжа (вправо)",
+          "ko": "누워서 비틀기 (오른쪽으로 내리기)",
+          "zh-Hans": "仰卧扭转（倒向右侧）",
+          "zh-Hant": "仰臥扭轉（倒向右側）",
+          "ar": "الالتواء مستلقياً (إلى اليمين)",
+          "hi": "लेटकर ट्विस्ट (दाईं ओर गिराओ)",
+          "id": "Putaran telentang (jatuhkan ke kanan)",
+          "th": "นอนหงายบิดตัว (เอนไปทางขวา)",
+          "vi": "Nằm ngửa xoay người (ngả sang phải)",
+          "my": "ပက်လက် ကိုယ်လှည့် (ညာဘက်သို့)",
+          "sw": "Kujigeuza ukilala chali (laza kulia)"
+        }
       },
       {
         "id": "cat-belly-m3-s8-solo",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-belly-m3-s9-solo",
@@ -99,7 +259,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "両膝を抱えて胸に引き寄せ、腰をゆるめる",
-        "illustrationId": "knee-hug-supine"
+        "illustrationId": "knee-hug-supine",
+        "names": {
+          "ja": "膝抱えストレッチ",
+          "en": "Knee hug stretch",
+          "de": "Dehnung: Knie zur Brust",
+          "fr": "Étirement genoux à la poitrine",
+          "es": "Estiramiento de rodillas al pecho",
+          "pt": "Alongamento de joelhos ao peito",
+          "it": "Stretching ginocchia al petto",
+          "ru": "Растяжка «колени к груди»",
+          "ko": "무릎 안기 스트레칭",
+          "zh-Hans": "抱膝拉伸",
+          "zh-Hant": "抱膝拉伸",
+          "ar": "تمدد ضم الركبتين",
+          "hi": "घुटने छाती से लगाकर स्ट्रेच",
+          "id": "Peregangan peluk lutut",
+          "th": "ยืดท่ากอดเข่า",
+          "vi": "Giãn cơ ôm gối",
+          "my": "ဒူးပွေ့ ဆွဲဆန့်",
+          "sw": "Kunyoosha kwa kukumbatia magoti"
+        }
       },
       {
         "id": "cat-belly-m3-s10-solo",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-belly-m3-s11-solo",
@@ -118,11 +318,55 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "全身の力を抜き、鼻から吸って口からゆっくり吐く",
-        "illustrationId": "corpse-pose-supine"
+        "illustrationId": "corpse-pose-supine",
+        "names": {
+          "ja": "深呼吸（仰向けで脱力）",
+          "en": "Deep breaths (on your back, fully relaxed)",
+          "de": "Tief atmen (Rückenlage, ganz entspannen)",
+          "fr": "Respiration profonde (sur le dos, relâchez tout)",
+          "es": "Respiración profunda (boca arriba, sin tensión)",
+          "pt": "Respiração profunda (deitado, sem tensão)",
+          "it": "Respiro profondo (supini, rilassati)",
+          "ru": "Глубокий вдох (лёжа, расслабьтесь)",
+          "ko": "심호흡 (누워서 힘 빼기)",
+          "zh-Hans": "深呼吸（仰卧放松）",
+          "zh-Hant": "深呼吸（仰臥放鬆全身）",
+          "ar": "تنفس عميق (مستلقياً ومسترخياً)",
+          "hi": "गहरी साँस (लेटकर शरीर ढीला छोड़ो)",
+          "id": "Napas dalam (telentang, lemaskan tubuh)",
+          "th": "หายใจลึกๆ (นอนหงายปล่อยตัว)",
+          "vi": "Hít thở sâu (nằm ngửa thả lỏng)",
+          "my": "အသက်ပြင်းပြင်းရှူ (ပက်လက် ဖြေလျှော့)",
+          "sw": "Kupumua kwa kina (lala chali na ulegee)"
+        }
       }
     ],
     "description": "腹筋と体幹で疲れたお腹・腰まわりを、40秒+休憩20秒のペースでゆるめるクールダウンストレッチ。",
     "estimatedKcalMin": 12,
-    "estimatedKcalMax": 24
+    "estimatedKcalMax": 24,
+    "names": {
+      "ja": "お腹まわりクールダウン: 背中・腰・体幹ほぐし",
+      "en": "Belly-Area Cooldown: Back & Core Release",
+      "de": "Bauch – Abkühlen: Rücken, Lendenbereich & Rumpf lockern",
+      "fr": "Abdos – Retour au calme : relâchement dos, lombaires et tronc",
+      "es": "Abdomen – Enfriamiento: soltar espalda, zona lumbar y core",
+      "pt": "Abdômen – Desaquecimento: soltar costas, lombar e core",
+      "it": "Zona addome, defaticamento: scioglimento di schiena, lombari e core",
+      "ru": "Зона живота, заминка: расслабление спины, поясницы и кора",
+      "ko": "복부 쿨다운: 등·허리·코어 풀기",
+      "zh-Hans": "腹部放松：背部、腰部与核心放松",
+      "zh-Hant": "腹部周圍放鬆：背部、腰部與核心放鬆",
+      "ar": "تهدئة منطقة البطن: إرخاء الظهر والخصر والجذع",
+      "hi": "पेट का हिस्सा कूल-डाउन: पीठ, कमर और कोर को ढीला करना",
+      "id": "Pendinginan Area Perut: Pelemasan Punggung, Pinggang & Core",
+      "th": "คูลดาวน์หน้าท้อง: คลายหลัง เอว และแกนกลางลำตัว",
+      "vi": "Thả lỏng vùng bụng: Thả lỏng lưng, thắt lưng và cơ lõi",
+      "my": "ဝမ်းဗိုက် အအေးခံ: ကျော၊ ခါးနှင့် ကိုယ် အလယ်ပိုင်း ဖြေလျှော့",
+      "sw": "Kupoa Tumbo: Kulegeza Mgongo, Kiuno na Kiini"
+    },
+    "descriptions": {
+      "ja": "腹筋と体幹で疲れたお腹・腰まわりを、40秒+休憩20秒のペースでゆるめるクールダウンストレッチ。",
+      "en": "Cooldown stretch that loosens the abs and lower back area tired from the ab and core exercises at a pace of 40s + 20s rest."
+    }
   }
 }

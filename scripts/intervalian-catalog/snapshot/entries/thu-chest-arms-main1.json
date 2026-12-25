@@ -23,7 +23,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "手幅は肩幅程度、体を一直線に保ったまま胸を床に近づけて押し上げる",
-        "illustrationId": "push-up-prone"
+        "illustrationId": "push-up-prone",
+        "names": {
+          "ja": "ノーマルプッシュアップ",
+          "en": "Standard push-ups",
+          "de": "Normale Liegestütze",
+          "fr": "Pompes classiques",
+          "es": "Flexiones normales",
+          "pt": "Flexões normais",
+          "it": "Flessioni classiche",
+          "ru": "Обычные отжимания",
+          "ko": "노멀 푸시업",
+          "zh-Hans": "标准俯卧撑",
+          "zh-Hant": "標準俯臥撐",
+          "ar": "تمرين الضغط العادي",
+          "hi": "नॉर्मल पुश-अप",
+          "id": "Push-up biasa",
+          "th": "วิดพื้นปกติ",
+          "vi": "Chống đẩy thường",
+          "my": "ပုံမှန် ဒိုက်ထိုး",
+          "sw": "Push-up za kawaida"
+        }
       },
       {
         "id": "cat-thu-m1-s2-solo",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-thu-m1-s3-solo",
@@ -42,7 +82,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "手幅を肩幅より狭くし、肘を体側に沿わせて三頭筋を強く使う",
-        "illustrationId": "push-up-prone"
+        "illustrationId": "push-up-prone",
+        "names": {
+          "ja": "クローズグリッププッシュアップ",
+          "en": "Close-grip push-ups",
+          "de": "Enge Liegestütze",
+          "fr": "Pompes serrées",
+          "es": "Flexiones cerradas",
+          "pt": "Flexões fechadas",
+          "it": "Flessioni strette",
+          "ru": "Отжимания с узкой постановкой рук",
+          "ko": "클로즈 그립 푸시업",
+          "zh-Hans": "窄距俯卧撑",
+          "zh-Hant": "窄距俯臥撐",
+          "ar": "تمرين الضغط الضيق",
+          "hi": "क्लोज़-ग्रिप पुश-अप",
+          "id": "Push-up rapat",
+          "th": "วิดพื้นมือแคบ",
+          "vi": "Chống đẩy tay hẹp",
+          "my": "လက်ကျဉ်း ဒိုက်ထိုး",
+          "sw": "Push-up za mikono karibu"
+        }
       },
       {
         "id": "cat-thu-m1-s4-solo",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-thu-m1-s5-solo",
@@ -61,7 +141,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "足を台に乗せて上半身を押し上げ、胸上部と肩に負荷を集中させる",
-        "illustrationId": "push-up-prone"
+        "illustrationId": "push-up-prone",
+        "names": {
+          "ja": "デクラインプッシュアップ",
+          "en": "Decline push-ups",
+          "de": "Decline-Liegestütze",
+          "fr": "Pompes déclinées",
+          "es": "Flexiones declinadas",
+          "pt": "Flexões declinadas",
+          "it": "Flessioni declinate",
+          "ru": "Отжимания с ногами на возвышении",
+          "ko": "디클라인 푸시업",
+          "zh-Hans": "下斜俯卧撑",
+          "zh-Hant": "下斜俯臥撐",
+          "ar": "تمرين الضغط المائل للأسفل",
+          "hi": "डिक्लाइन पुश-अप",
+          "id": "Decline push-up",
+          "th": "วิดพื้นยกเท้าสูง",
+          "vi": "Chống đẩy chân cao",
+          "my": "ခြေမြှင့် ဒိုက်ထိုး",
+          "sw": "Push-up za miguu juu"
+        }
       },
       {
         "id": "cat-thu-m1-s6-solo",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-thu-m1-s7-solo",
@@ -80,7 +200,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "膝をついて負荷を落とし、上体を一直線に保って胸を鍛える",
-        "illustrationId": "push-up-prone"
+        "illustrationId": "push-up-prone",
+        "names": {
+          "ja": "ニーリングプッシュアップ",
+          "en": "Knee push-ups",
+          "de": "Liegestütz auf Knien",
+          "fr": "Pompes sur les genoux",
+          "es": "Flexiones de rodillas",
+          "pt": "Flexões de joelhos",
+          "it": "Flessioni sulle ginocchia",
+          "ru": "Отжимания с колен",
+          "ko": "무릎 푸시업",
+          "zh-Hans": "跪姿俯卧撑",
+          "zh-Hant": "跪姿俯臥撐",
+          "ar": "تمرين الضغط على الركبتين",
+          "hi": "घुटनों पर पुश-अप",
+          "id": "Push-up lutut",
+          "th": "วิดพื้นคุกเข่า",
+          "vi": "Chống đẩy quỳ gối",
+          "my": "ဒူးထောက် ဒိုက်ထိုး",
+          "sw": "Push-up za magoti"
+        }
       },
       {
         "id": "cat-thu-m1-s8-solo",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-thu-m1-s1-r2-solo",
@@ -99,7 +259,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "手幅は肩幅程度、体を一直線に保ったまま胸を床に近づけて押し上げる",
-        "illustrationId": "push-up-prone"
+        "illustrationId": "push-up-prone",
+        "names": {
+          "ja": "ノーマルプッシュアップ",
+          "en": "Standard push-ups",
+          "de": "Normale Liegestütze",
+          "fr": "Pompes classiques",
+          "es": "Flexiones normales",
+          "pt": "Flexões normais",
+          "it": "Flessioni classiche",
+          "ru": "Обычные отжимания",
+          "ko": "노멀 푸시업",
+          "zh-Hans": "标准俯卧撑",
+          "zh-Hant": "標準俯臥撐",
+          "ar": "تمرين الضغط العادي",
+          "hi": "नॉर्मल पुश-अप",
+          "id": "Push-up biasa",
+          "th": "วิดพื้นปกติ",
+          "vi": "Chống đẩy thường",
+          "my": "ပုံမှန် ဒိုက်ထိုး",
+          "sw": "Push-up za kawaida"
+        }
       },
       {
         "id": "cat-thu-m1-s2-r2-solo",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-thu-m1-s3-r2-solo",
@@ -118,7 +318,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "手幅を肩幅より狭くし、肘を体側に沿わせて三頭筋を強く使う",
-        "illustrationId": "push-up-prone"
+        "illustrationId": "push-up-prone",
+        "names": {
+          "ja": "クローズグリッププッシュアップ",
+          "en": "Close-grip push-ups",
+          "de": "Enge Liegestütze",
+          "fr": "Pompes serrées",
+          "es": "Flexiones cerradas",
+          "pt": "Flexões fechadas",
+          "it": "Flessioni strette",
+          "ru": "Отжимания с узкой постановкой рук",
+          "ko": "클로즈 그립 푸시업",
+          "zh-Hans": "窄距俯卧撑",
+          "zh-Hant": "窄距俯臥撐",
+          "ar": "تمرين الضغط الضيق",
+          "hi": "क्लोज़-ग्रिप पुश-अप",
+          "id": "Push-up rapat",
+          "th": "วิดพื้นมือแคบ",
+          "vi": "Chống đẩy tay hẹp",
+          "my": "လက်ကျဉ်း ဒိုက်ထိုး",
+          "sw": "Push-up za mikono karibu"
+        }
       },
       {
         "id": "cat-thu-m1-s4-r2-solo",
@@ -127,7 +347,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-thu-m1-s5-r2-solo",
@@ -137,7 +377,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "足を台に乗せて上半身を押し上げ、胸上部と肩に負荷を集中させる",
-        "illustrationId": "push-up-prone"
+        "illustrationId": "push-up-prone",
+        "names": {
+          "ja": "デクラインプッシュアップ",
+          "en": "Decline push-ups",
+          "de": "Decline-Liegestütze",
+          "fr": "Pompes déclinées",
+          "es": "Flexiones declinadas",
+          "pt": "Flexões declinadas",
+          "it": "Flessioni declinate",
+          "ru": "Отжимания с ногами на возвышении",
+          "ko": "디클라인 푸시업",
+          "zh-Hans": "下斜俯卧撑",
+          "zh-Hant": "下斜俯臥撐",
+          "ar": "تمرين الضغط المائل للأسفل",
+          "hi": "डिक्लाइन पुश-अप",
+          "id": "Decline push-up",
+          "th": "วิดพื้นยกเท้าสูง",
+          "vi": "Chống đẩy chân cao",
+          "my": "ခြေမြှင့် ဒိုက်ထိုး",
+          "sw": "Push-up za miguu juu"
+        }
       },
       {
         "id": "cat-thu-m1-s6-r2-solo",
@@ -146,7 +406,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-thu-m1-s7-r2-solo",
@@ -156,11 +436,55 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "膝をついて負荷を落とし、上体を一直線に保って胸を鍛える",
-        "illustrationId": "push-up-prone"
+        "illustrationId": "push-up-prone",
+        "names": {
+          "ja": "ニーリングプッシュアップ",
+          "en": "Knee push-ups",
+          "de": "Liegestütz auf Knien",
+          "fr": "Pompes sur les genoux",
+          "es": "Flexiones de rodillas",
+          "pt": "Flexões de joelhos",
+          "it": "Flessioni sulle ginocchia",
+          "ru": "Отжимания с колен",
+          "ko": "무릎 푸시업",
+          "zh-Hans": "跪姿俯卧撑",
+          "zh-Hant": "跪姿俯臥撐",
+          "ar": "تمرين الضغط على الركبتين",
+          "hi": "घुटनों पर पुश-अप",
+          "id": "Push-up lutut",
+          "th": "วิดพื้นคุกเข่า",
+          "vi": "Chống đẩy quỳ gối",
+          "my": "ဒူးထောက် ဒိုက်ထိုး",
+          "sw": "Push-up za magoti"
+        }
       }
     ],
     "description": "準備1分: 手首・肩を軽く回して押す動作に備える。ノーマル→クローズグリップ→デクライン→ニーリングの4種プッシュアップを40秒+休憩20秒で2周。クールダウン1分: 肩と胸の力を抜いて息を整え、メイン②へ。",
     "estimatedKcalMin": 50,
-    "estimatedKcalMax": 80
+    "estimatedKcalMax": 80,
+    "names": {
+      "ja": "木曜メイン①: プッシュアップ4種",
+      "en": "Thu Main 1: Push-up Variations",
+      "de": "Do – Hauptteil 1: 4 Liegestütz-Varianten",
+      "fr": "Jeu. – Principal 1 : 4 variantes de pompes",
+      "es": "Jue. – Principal 1: 4 tipos de flexiones",
+      "pt": "Qui. – Principal 1: 4 tipos de flexões",
+      "it": "Giovedì, parte principale 1: 4 tipi di flessioni",
+      "ru": "Четверг, основная часть 1: 4 вида отжиманий",
+      "ko": "목요일 메인 1: 푸시업 4종",
+      "zh-Hans": "周四主训练1：4种俯卧撑",
+      "zh-Hant": "週四主訓練①：4種俯臥撐",
+      "ar": "تمرين الخميس الرئيسي 1: 4 أنواع من تمرين الضغط",
+      "hi": "गुरुवार मेन 1: 4 तरह के पुश-अप",
+      "id": "Latihan Utama Kamis 1: 4 Variasi Push-up",
+      "th": "ช่วงหลัก 1 วันพฤหัสบดี: วิดพื้น 4 แบบ",
+      "vi": "Phần chính 1 thứ Năm: 4 kiểu chống đẩy",
+      "my": "ကြာသပတေး အဓိက 1: ဒိုက်ထိုး 4 မျိုး",
+      "sw": "Sehemu Kuu 1 Alhamisi: Aina 4 za Push-up"
+    },
+    "descriptions": {
+      "ja": "準備1分: 手首・肩を軽く回して押す動作に備える。ノーマル→クローズグリップ→デクライン→ニーリングの4種プッシュアップを40秒+休憩20秒で2周。クールダウン1分: 肩と胸の力を抜いて息を整え、メイン②へ。",
+      "en": "Prep (1 min): gently circle your wrists and shoulders to get ready for pushing. 4 types of push-ups: standard → close-grip → decline → knee, 40s + 20s rest, 2 rounds. Cooldown (1 min): relax your shoulders and chest and catch your breath before Main 2."
+    }
   }
 }

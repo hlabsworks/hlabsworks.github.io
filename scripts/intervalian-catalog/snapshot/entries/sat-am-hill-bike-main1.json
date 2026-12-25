@@ -23,7 +23,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "重めのギアで立ちこぎし、坂を駆け上がるイメージで全力に近い強度で踏む",
-        "illustrationId": "cycling-riding"
+        "illustrationId": "cycling-riding",
+        "names": {
+          "ja": "坂道ダッシュ（立ちこぎ）",
+          "en": "Hill dash (out of the saddle)",
+          "de": "Bergsprint (im Stehen)",
+          "fr": "Sprint en côte (en danseuse)",
+          "es": "Sprint en cuesta (de pie)",
+          "pt": "Sprint em subida (em pé)",
+          "it": "Scatti in salita (in piedi sui pedali)",
+          "ru": "Спринты в гору (стоя на педалях)",
+          "ko": "언덕 대시 (서서 페달링)",
+          "zh-Hans": "爬坡冲刺（站立骑行）",
+          "zh-Hant": "坡道衝刺（站立騎乘）",
+          "ar": "انطلاقة صعود التل (تبديل وقوفاً)",
+          "hi": "पहाड़ी स्प्रिंट (खड़े होकर पेडलिंग)",
+          "id": "Sprint tanjakan (kayuh berdiri)",
+          "th": "สปรินต์ขึ้นเนิน (ยืนปั่น)",
+          "vi": "Nước rút lên dốc (đứng đạp)",
+          "my": "တောင်တက် အရှိန်ပြင်း (မတ်တတ် နင်း)",
+          "sw": "Mbio za mlimani (kanyaga ukisimama)"
+        }
       },
       {
         "id": "cat-satam-m1-s2-solo",
@@ -32,11 +52,55 @@
         "name": "下り・流し",
         "durationSeconds": 20,
         "type": 2,
-        "description": "軽いギアに落として呼吸を整え、次のダッシュに備える"
+        "description": "軽いギアに落として呼吸を整え、次のダッシュに備える",
+        "names": {
+          "ja": "下り・流し",
+          "en": "Downhill easy spin",
+          "de": "Bergab, locker rollen",
+          "fr": "Descente, pédalage léger",
+          "es": "Bajada, pedaleo ligero",
+          "pt": "Descida, pedalada solta",
+          "it": "Discesa e pedalata sciolta",
+          "ru": "Спуск и свободное вращение",
+          "ko": "내리막·가볍게 페달링",
+          "zh-Hans": "下坡与轻松骑行",
+          "zh-Hant": "下坡、輕踩",
+          "ar": "نزول وتبديل خفيف",
+          "hi": "ढलान और हल्की पेडलिंग",
+          "id": "Turunan & kayuh santai",
+          "th": "ลงเนิน ปั่นผ่อน",
+          "vi": "Xuống dốc, đạp thả lỏng",
+          "my": "အဆင်း၊ ဖြေလျှော့ နင်း",
+          "sw": "Kushuka, kanyaga taratibu"
+        }
       }
     ],
     "description": "準備1分: 軽いギアで回しながら呼吸を整え、前方の安全を確認する。40秒立ちこぎダッシュ+20秒下り・流しを8本。クールダウン1分: ギアを軽くして脚をゆるめ、メイン②へ。",
     "estimatedKcalMin": 100,
-    "estimatedKcalMax": 140
+    "estimatedKcalMax": 140,
+    "names": {
+      "ja": "土曜午前メイン①: 坂道ダッシュ",
+      "en": "Sat AM Main 1: Hill Dash",
+      "de": "Sa Vormittag – Hauptteil 1: Bergsprints",
+      "fr": "Sam. matin – Principal 1 : sprints en côte",
+      "es": "Sáb. mañana – Principal 1: sprints en cuesta",
+      "pt": "Sáb. manhã – Principal 1: sprints em subida",
+      "it": "Sabato mattina, parte principale 1: scatti in salita",
+      "ru": "Суббота утром, основная часть 1: спринты в гору",
+      "ko": "토요일 오전 메인 1: 언덕 대시",
+      "zh-Hans": "周六上午主训练1：爬坡冲刺",
+      "zh-Hant": "週六上午主訓練①：坡道衝刺",
+      "ar": "تمرين صباح السبت الرئيسي 1: انطلاقة صعود التل",
+      "hi": "शनिवार सुबह मेन 1: पहाड़ी स्प्रिंट",
+      "id": "Latihan Utama Sabtu Pagi 1: Sprint Tanjakan",
+      "th": "ช่วงหลัก 1 เช้าวันเสาร์: สปรินต์ขึ้นเนิน",
+      "vi": "Phần chính 1 sáng thứ Bảy: Nước rút lên dốc",
+      "my": "စနေ နံနက် အဓိက 1: တောင်တက် အရှိန်ပြင်း",
+      "sw": "Sehemu Kuu 1 Jumamosi Asubuhi: Mbio za Mlimani"
+    },
+    "descriptions": {
+      "ja": "準備1分: 軽いギアで回しながら呼吸を整え、前方の安全を確認する。40秒立ちこぎダッシュ+20秒下り・流しを8本。クールダウン1分: ギアを軽くして脚をゆるめ、メイン②へ。",
+      "en": "Prep (1 min): spin in a light gear, settle your breathing and check that the road ahead is safe. 8 reps of 40s out-of-the-saddle dash + 20s downhill easy spin. Cooldown (1 min): shift to a lighter gear and loosen your legs before Main 2."
+    }
   }
 }

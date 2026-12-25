@@ -23,7 +23,27 @@
         "durationSeconds": 600,
         "type": 1,
         "description": "まず一番やりたくないものから",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "宿題その 1",
+          "en": "Homework 1",
+          "de": "Hausaufgabe 1",
+          "fr": "Devoirs 1",
+          "es": "Deberes 1",
+          "pt": "Lição de casa 1",
+          "it": "Compiti 1",
+          "ru": "Домашнее задание 1",
+          "ko": "숙제 1",
+          "zh-Hans": "作业1",
+          "zh-Hant": "作業 1",
+          "ar": "الواجب 1",
+          "hi": "होमवर्क 1",
+          "id": "PR 1",
+          "th": "การบ้าน 1",
+          "vi": "Bài tập về nhà 1",
+          "my": "အိမ်စာ 1",
+          "sw": "Kazi ya nyumbani 1"
+        }
       },
       {
         "id": "cat-kids-m1-s2",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 180,
         "type": 2,
-        "description": "立って体を伸ばす。画面は見ない"
+        "description": "立って体を伸ばす。画面は見ない",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-kids-m1-s3",
@@ -42,7 +82,27 @@
         "durationSeconds": 600,
         "type": 1,
         "description": "終わったら明日の持ち物も確認",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "宿題その 2",
+          "en": "Homework 2",
+          "de": "Hausaufgabe 2",
+          "fr": "Devoirs 2",
+          "es": "Deberes 2",
+          "pt": "Lição de casa 2",
+          "it": "Compiti 2",
+          "ru": "Домашнее задание 2",
+          "ko": "숙제 2",
+          "zh-Hans": "作业2",
+          "zh-Hant": "作業 2",
+          "ar": "الواجب 2",
+          "hi": "होमवर्क 2",
+          "id": "PR 2",
+          "th": "การบ้าน 2",
+          "vi": "Bài tập về nhà 2",
+          "my": "အိမ်စာ 2",
+          "sw": "Kazi ya nyumbani 2"
+        }
       },
       {
         "id": "cat-kids-m1-s4",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 120,
         "type": 2,
-        "description": "水を一口"
+        "description": "水を一口",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-kids-m1-s5",
@@ -61,9 +141,53 @@
         "durationSeconds": 240,
         "type": 1,
         "description": "今日やった所を声に出して 1 回",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "音読・見直し",
+          "en": "Read aloud and check",
+          "de": "Laut lesen und durchsehen",
+          "fr": "Lecture à voix haute et relecture",
+          "es": "Lectura en voz alta y revisión",
+          "pt": "Leitura em voz alta e revisão",
+          "it": "Lettura ad alta voce e revisione",
+          "ru": "Чтение вслух и проверка",
+          "ko": "소리 내어 읽기·검토",
+          "zh-Hans": "朗读与检查",
+          "zh-Hant": "朗讀與檢查",
+          "ar": "القراءة بصوت عالٍ والمراجعة",
+          "hi": "ज़ोर से पढ़ना और जाँच",
+          "id": "Baca nyaring & periksa ulang",
+          "th": "อ่านออกเสียงและตรวจทาน",
+          "vi": "Đọc to và kiểm tra lại",
+          "my": "အသံထွက်ဖတ်၊ ပြန်စစ်",
+          "sw": "Soma kwa sauti na ukague"
+        }
       }
     ],
-    "description": "準備1分→宿題10分→休憩3分→宿題10分→休憩2分→音読・見直し4分。休憩のときは画面を見ず、体を動かすのがコツです。"
+    "description": "準備1分→宿題10分→休憩3分→宿題10分→休憩2分→音読・見直し4分。休憩のときは画面を見ず、体を動かすのがコツです。",
+    "names": {
+      "ja": "子どもの宿題タイム",
+      "en": "Kids' Homework Time",
+      "de": "Hausaufgabenzeit für Kinder",
+      "fr": "Temps des devoirs pour enfants",
+      "es": "Hora de los deberes para niños",
+      "pt": "Hora da lição de casa das crianças",
+      "it": "Ora dei compiti per bambini",
+      "ru": "Время домашних заданий для детей",
+      "ko": "아이 숙제 시간",
+      "zh-Hans": "孩子的作业时间",
+      "zh-Hant": "孩子的作業時間",
+      "ar": "وقت واجبات الأطفال",
+      "hi": "बच्चों का होमवर्क टाइम",
+      "id": "Waktu PR Anak",
+      "th": "เวลาทำการบ้านของเด็ก",
+      "vi": "Giờ làm bài tập của bé",
+      "my": "ကလေး အိမ်စာချိန်",
+      "sw": "Muda wa Kazi ya Nyumbani wa Watoto"
+    },
+    "descriptions": {
+      "ja": "準備1分→宿題10分→休憩3分→宿題10分→休憩2分→音読・見直し4分。休憩のときは画面を見ず、体を動かすのがコツです。",
+      "en": "One minute to prepare, then homework (10 min), break (3), homework (10), break (2), and read-aloud check (4). During breaks, skip screens and move around."
+    }
   }
 }

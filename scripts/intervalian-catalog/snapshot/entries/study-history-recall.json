@@ -23,7 +23,27 @@
         "durationSeconds": 480,
         "type": 1,
         "description": "出来事の順番と理由をつなげて読む",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "年表・用語を読む",
+          "en": "Read the timeline and terms",
+          "de": "Zeittafel und Begriffe lesen",
+          "fr": "Lisez la chronologie et les termes",
+          "es": "Lee la cronología y los términos",
+          "pt": "Leia a linha do tempo e os termos",
+          "it": "Leggi cronologia e termini",
+          "ru": "Читайте хронологию и термины",
+          "ko": "연표·용어 읽기",
+          "zh-Hans": "阅读年表和术语",
+          "zh-Hant": "閱讀年表與用語",
+          "ar": "اقرأ التسلسل الزمني والمصطلحات",
+          "hi": "समयरेखा और शब्दावली पढ़ो",
+          "id": "Baca linimasa dan istilah",
+          "th": "อ่านลำดับเหตุการณ์และคำศัพท์เฉพาะ",
+          "vi": "Đọc niên biểu và thuật ngữ",
+          "my": "ခုနှစ်ဇယားနှင့် ဝေါဟာရများ ဖတ်",
+          "sw": "Soma mfuatano wa matukio na istilahi"
+        }
       },
       {
         "id": "cat-hist-m1-s2",
@@ -33,7 +53,27 @@
         "durationSeconds": 420,
         "type": 1,
         "description": "見ずに思い出せるだけ書く。順番も",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "隠して書き出す",
+          "en": "Hide it and write it out",
+          "de": "Verdecken und aufschreiben",
+          "fr": "Cachez et écrivez de mémoire",
+          "es": "Tapa y escribe de memoria",
+          "pt": "Esconda e escreva de memória",
+          "it": "Copri e scrivi a memoria",
+          "ru": "Закройте и запишите по памяти",
+          "ko": "가리고 써 보기",
+          "zh-Hans": "遮住后默写",
+          "zh-Hant": "遮住後寫出來",
+          "ar": "أخفِ النص واكتبه",
+          "hi": "छिपाकर लिखो",
+          "id": "Tutup lalu tuliskan",
+          "th": "ปิดแล้วเขียนออกมา",
+          "vi": "Che lại và viết ra",
+          "my": "ဖုံးပြီး ချရေး",
+          "sw": "Ficha na uandike"
+        }
       },
       {
         "id": "cat-hist-m1-s3",
@@ -42,7 +82,27 @@
         "name": "休憩",
         "durationSeconds": 180,
         "type": 2,
-        "description": "席を離れて体を伸ばす"
+        "description": "席を離れて体を伸ばす",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-hist-m1-s4",
@@ -52,7 +112,27 @@
         "durationSeconds": 300,
         "type": 1,
         "description": "抜けた所・順番の違いに印を付ける",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "答え合わせ",
+          "en": "Check your answers",
+          "de": "Antworten prüfen",
+          "fr": "Vérifiez vos réponses",
+          "es": "Comprueba tus respuestas",
+          "pt": "Confira suas respostas",
+          "it": "Controlla le risposte",
+          "ru": "Сверьте ответы",
+          "ko": "답 맞춰 보기",
+          "zh-Hans": "核对答案",
+          "zh-Hant": "核對答案",
+          "ar": "تحقق من إجاباتك",
+          "hi": "उत्तर मिलाओ",
+          "id": "Cocokkan jawaban",
+          "th": "ตรวจคำตอบ",
+          "vi": "Đối chiếu đáp án",
+          "my": "အဖြေ တိုက်စစ်",
+          "sw": "Linganisha majibu"
+        }
       },
       {
         "id": "cat-hist-m1-s5",
@@ -62,7 +142,27 @@
         "durationSeconds": 300,
         "type": 1,
         "description": "語呂やストーリーで覚え直す",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "印の所だけ読み直す",
+          "en": "Reread only the marked parts",
+          "de": "Nur markierte Stellen nochmals lesen",
+          "fr": "Relisez seulement les passages marqués",
+          "es": "Relee solo las partes marcadas",
+          "pt": "Releia só as partes marcadas",
+          "it": "Rileggi solo le parti segnate",
+          "ru": "Перечитайте только отмеченное",
+          "ko": "표시한 부분만 다시 읽기",
+          "zh-Hans": "只重读标记部分",
+          "zh-Hant": "只重讀標記處",
+          "ar": "أعد قراءة الأجزاء المعلّمة فقط",
+          "hi": "सिर्फ़ चिह्नित हिस्से दोबारा पढ़ो",
+          "id": "Baca ulang bagian yang ditandai saja",
+          "th": "อ่านซ้ำเฉพาะจุดที่ทำเครื่องหมาย",
+          "vi": "Chỉ đọc lại chỗ đã đánh dấu",
+          "my": "မှတ်ထားသည့်နေရာများသာ ပြန်ဖတ်",
+          "sw": "Soma tena sehemu zenye alama tu"
+        }
       },
       {
         "id": "cat-hist-m1-s6",
@@ -71,7 +171,27 @@
         "name": "休憩",
         "durationSeconds": 120,
         "type": 2,
-        "description": "目を閉じて深呼吸"
+        "description": "目を閉じて深呼吸",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-hist-m1-s7",
@@ -81,7 +201,27 @@
         "durationSeconds": 420,
         "type": 1,
         "description": "最初から全部。前回より増えたか確認",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "もう一度書き出す",
+          "en": "Write it out again",
+          "de": "Noch einmal aufschreiben",
+          "fr": "Écrivez encore une fois",
+          "es": "Escríbelo otra vez",
+          "pt": "Escreva mais uma vez",
+          "it": "Scrivi di nuovo a memoria",
+          "ru": "Запишите по памяти ещё раз",
+          "ko": "다시 한번 써 보기",
+          "zh-Hans": "再默写一次",
+          "zh-Hant": "再寫一次",
+          "ar": "اكتبه مرة أخرى",
+          "hi": "फिर से लिखो",
+          "id": "Tuliskan sekali lagi",
+          "th": "เขียนออกมาอีกครั้ง",
+          "vi": "Viết ra lần nữa",
+          "my": "ထပ်မံ ချရေး",
+          "sw": "Andika tena"
+        }
       },
       {
         "id": "cat-hist-m1-s8",
@@ -91,9 +231,53 @@
         "durationSeconds": 120,
         "type": 1,
         "description": "まだ抜ける所を明日の課題にメモ",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "最終確認",
+          "en": "Final check",
+          "de": "Letzte Kontrolle",
+          "fr": "Vérification finale",
+          "es": "Revisión final",
+          "pt": "Verificação final",
+          "it": "Controllo finale",
+          "ru": "Финальная проверка",
+          "ko": "최종 확인",
+          "zh-Hans": "最终确认",
+          "zh-Hant": "最後確認",
+          "ar": "المراجعة النهائية",
+          "hi": "अंतिम जाँच",
+          "id": "Pengecekan akhir",
+          "th": "ตรวจครั้งสุดท้าย",
+          "vi": "Kiểm tra lần cuối",
+          "my": "နောက်ဆုံး စစ်ဆေး",
+          "sw": "Ukaguzi wa mwisho"
+        }
       }
     ],
-    "description": "準備1分→読む8分→書き出し7分→休憩→答え合わせ5分→読み直し5分→休憩→再度書き出し7分→最終確認2分。見直すより思い出す作業を中心にすると定着します。"
+    "description": "準備1分→読む8分→書き出し7分→休憩→答え合わせ5分→読み直し5分→休憩→再度書き出し7分→最終確認2分。見直すより思い出す作業を中心にすると定着します。",
+    "names": {
+      "ja": "歴史・暗記: 読む→隠す→書く",
+      "en": "History & Memorization: Read → Hide → Write",
+      "de": "Geschichte & Auswendiglernen: Lesen → Verdecken → Schreiben",
+      "fr": "Histoire et mémorisation : lire → cacher → écrire",
+      "es": "Historia y memorización: leer → tapar → escribir",
+      "pt": "História e memorização: ler → esconder → escrever",
+      "it": "Storia e memorizzazione: leggi → copri → scrivi",
+      "ru": "История и заучивание: читать → закрыть → записать",
+      "ko": "역사·암기: 읽기→가리기→쓰기",
+      "zh-Hans": "历史与背诵：读→遮→写",
+      "zh-Hant": "歷史與背誦：讀→遮→寫",
+      "ar": "التاريخ والحفظ: اقرأ ← أخفِ ← اكتب",
+      "hi": "इतिहास और याद करना: पढ़ो → छिपाओ → लिखो",
+      "id": "Sejarah & Hafalan: Baca → Tutup → Tulis",
+      "th": "ประวัติศาสตร์และท่องจำ: อ่าน→ปิด→เขียน",
+      "vi": "Lịch sử & ghi nhớ: Đọc→Che→Viết",
+      "my": "သမိုင်းနှင့် အလွတ်ကျက်: ဖတ်→ဖုံး→ရေး",
+      "sw": "Historia na Kukariri: Soma→Ficha→Andika"
+    },
+    "descriptions": {
+      "ja": "準備1分→読む8分→書き出し7分→休憩→答え合わせ5分→読み直し5分→休憩→再度書き出し7分→最終確認2分。見直すより思い出す作業を中心にすると定着します。",
+      "en": "One minute to prepare, then read (8 min), write from memory (7), break, check (5), reread (5), break, write again (7), and final check (2). Recalling beats rereading, so spend your effort on the writing passes."
+    }
   }
 }

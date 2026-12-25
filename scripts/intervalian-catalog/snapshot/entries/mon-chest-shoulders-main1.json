@@ -23,7 +23,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "手幅を肩幅より広く取り、胸を大きく使って押し上げる。肘は開きすぎない",
-        "illustrationId": "push-up-prone"
+        "illustrationId": "push-up-prone",
+        "names": {
+          "ja": "ワイドプッシュアップ",
+          "en": "Wide push-ups",
+          "de": "Breite Liegestütze",
+          "fr": "Pompes larges",
+          "es": "Flexiones abiertas",
+          "pt": "Flexões abertas",
+          "it": "Flessioni larghe",
+          "ru": "Отжимания с широкой постановкой рук",
+          "ko": "와이드 푸시업",
+          "zh-Hans": "宽距俯卧撑",
+          "zh-Hant": "寬距俯臥撐",
+          "ar": "تمرين الضغط الواسع",
+          "hi": "वाइड पुश-अप",
+          "id": "Push-up lebar",
+          "th": "วิดพื้นมือกว้าง",
+          "vi": "Chống đẩy tay rộng",
+          "my": "လက်ကျယ် ဒိုက်ထိုး",
+          "sw": "Push-up za mikono mipana"
+        }
       },
       {
         "id": "cat-mon-m1-s2-solo",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-mon-m1-s3-solo",
@@ -42,7 +82,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "足を台に乗せて上半身を押し上げ、胸上部と肩に負荷を集中させる",
-        "illustrationId": "push-up-prone"
+        "illustrationId": "push-up-prone",
+        "names": {
+          "ja": "デクラインプッシュアップ",
+          "en": "Decline push-ups",
+          "de": "Decline-Liegestütze",
+          "fr": "Pompes déclinées",
+          "es": "Flexiones declinadas",
+          "pt": "Flexões declinadas",
+          "it": "Flessioni declinate",
+          "ru": "Отжимания с ногами на возвышении",
+          "ko": "디클라인 푸시업",
+          "zh-Hans": "下斜俯卧撑",
+          "zh-Hant": "下斜俯臥撐",
+          "ar": "تمرين الضغط المائل للأسفل",
+          "hi": "डिक्लाइन पुश-अप",
+          "id": "Decline push-up",
+          "th": "วิดพื้นยกเท้าสูง",
+          "vi": "Chống đẩy chân cao",
+          "my": "ခြေမြှင့် ဒိုက်ထိုး",
+          "sw": "Push-up za miguu juu"
+        }
       },
       {
         "id": "cat-mon-m1-s4-solo",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-mon-m1-s5-solo",
@@ -61,7 +141,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "お尻を高く上げた逆V字姿勢から頭を床に近づけ、肩を中心に押し上げる",
-        "illustrationId": "pike-push-up"
+        "illustrationId": "pike-push-up",
+        "names": {
+          "ja": "パイクプッシュアップ",
+          "en": "Pike push-ups",
+          "de": "Pike-Liegestütz",
+          "fr": "Pompes pike",
+          "es": "Flexiones pike",
+          "pt": "Flexões pike",
+          "it": "Flessioni pike",
+          "ru": "Отжимания «пика»",
+          "ko": "파이크 푸시업",
+          "zh-Hans": "派克俯卧撑",
+          "zh-Hant": "派克俯臥撐",
+          "ar": "ضغط البايك",
+          "hi": "पाइक पुश-अप",
+          "id": "Pike push-up",
+          "th": "วิดพื้นไพค์",
+          "vi": "Chống đẩy pike",
+          "my": "Pike push-up",
+          "sw": "Pike push-up"
+        }
       },
       {
         "id": "cat-mon-m1-s6-solo",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-mon-m1-s7-solo",
@@ -80,7 +200,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "手を体の中心でダイヤモンド型に組み、三頭筋を意識して押し上げる",
-        "illustrationId": "push-up-prone"
+        "illustrationId": "push-up-prone",
+        "names": {
+          "ja": "ダイヤモンドプッシュアップ",
+          "en": "Diamond push-ups",
+          "de": "Diamant-Liegestütze",
+          "fr": "Pompes diamant",
+          "es": "Flexiones diamante",
+          "pt": "Flexões diamante",
+          "it": "Flessioni a diamante",
+          "ru": "Алмазные отжимания",
+          "ko": "다이아몬드 푸시업",
+          "zh-Hans": "钻石俯卧撑",
+          "zh-Hant": "鑽石俯臥撐",
+          "ar": "تمرين الضغط الماسي",
+          "hi": "डायमंड पुश-अप",
+          "id": "Diamond push-up",
+          "th": "วิดพื้นไดมอนด์",
+          "vi": "Chống đẩy kim cương",
+          "my": "စိန်ပုံ ဒိုက်ထိုး",
+          "sw": "Push-up za almasi"
+        }
       },
       {
         "id": "cat-mon-m1-s8-solo",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-mon-m1-s1-r2-solo",
@@ -99,7 +259,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "手幅を肩幅より広く取り、胸を大きく使って押し上げる。肘は開きすぎない",
-        "illustrationId": "push-up-prone"
+        "illustrationId": "push-up-prone",
+        "names": {
+          "ja": "ワイドプッシュアップ",
+          "en": "Wide push-ups",
+          "de": "Breite Liegestütze",
+          "fr": "Pompes larges",
+          "es": "Flexiones abiertas",
+          "pt": "Flexões abertas",
+          "it": "Flessioni larghe",
+          "ru": "Отжимания с широкой постановкой рук",
+          "ko": "와이드 푸시업",
+          "zh-Hans": "宽距俯卧撑",
+          "zh-Hant": "寬距俯臥撐",
+          "ar": "تمرين الضغط الواسع",
+          "hi": "वाइड पुश-अप",
+          "id": "Push-up lebar",
+          "th": "วิดพื้นมือกว้าง",
+          "vi": "Chống đẩy tay rộng",
+          "my": "လက်ကျယ် ဒိုက်ထိုး",
+          "sw": "Push-up za mikono mipana"
+        }
       },
       {
         "id": "cat-mon-m1-s2-r2-solo",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-mon-m1-s3-r2-solo",
@@ -118,7 +318,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "足を台に乗せて上半身を押し上げ、胸上部と肩に負荷を集中させる",
-        "illustrationId": "push-up-prone"
+        "illustrationId": "push-up-prone",
+        "names": {
+          "ja": "デクラインプッシュアップ",
+          "en": "Decline push-ups",
+          "de": "Decline-Liegestütze",
+          "fr": "Pompes déclinées",
+          "es": "Flexiones declinadas",
+          "pt": "Flexões declinadas",
+          "it": "Flessioni declinate",
+          "ru": "Отжимания с ногами на возвышении",
+          "ko": "디클라인 푸시업",
+          "zh-Hans": "下斜俯卧撑",
+          "zh-Hant": "下斜俯臥撐",
+          "ar": "تمرين الضغط المائل للأسفل",
+          "hi": "डिक्लाइन पुश-अप",
+          "id": "Decline push-up",
+          "th": "วิดพื้นยกเท้าสูง",
+          "vi": "Chống đẩy chân cao",
+          "my": "ခြေမြှင့် ဒိုက်ထိုး",
+          "sw": "Push-up za miguu juu"
+        }
       },
       {
         "id": "cat-mon-m1-s4-r2-solo",
@@ -127,7 +347,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-mon-m1-s5-r2-solo",
@@ -137,7 +377,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "お尻を高く上げた逆V字姿勢から頭を床に近づけ、肩を中心に押し上げる",
-        "illustrationId": "pike-push-up"
+        "illustrationId": "pike-push-up",
+        "names": {
+          "ja": "パイクプッシュアップ",
+          "en": "Pike push-ups",
+          "de": "Pike-Liegestütz",
+          "fr": "Pompes pike",
+          "es": "Flexiones pike",
+          "pt": "Flexões pike",
+          "it": "Flessioni pike",
+          "ru": "Отжимания «пика»",
+          "ko": "파이크 푸시업",
+          "zh-Hans": "派克俯卧撑",
+          "zh-Hant": "派克俯臥撐",
+          "ar": "ضغط البايك",
+          "hi": "पाइक पुश-अप",
+          "id": "Pike push-up",
+          "th": "วิดพื้นไพค์",
+          "vi": "Chống đẩy pike",
+          "my": "Pike push-up",
+          "sw": "Pike push-up"
+        }
       },
       {
         "id": "cat-mon-m1-s6-r2-solo",
@@ -146,7 +406,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-mon-m1-s7-r2-solo",
@@ -156,11 +436,55 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "手を体の中心でダイヤモンド型に組み、三頭筋を意識して押し上げる",
-        "illustrationId": "push-up-prone"
+        "illustrationId": "push-up-prone",
+        "names": {
+          "ja": "ダイヤモンドプッシュアップ",
+          "en": "Diamond push-ups",
+          "de": "Diamant-Liegestütze",
+          "fr": "Pompes diamant",
+          "es": "Flexiones diamante",
+          "pt": "Flexões diamante",
+          "it": "Flessioni a diamante",
+          "ru": "Алмазные отжимания",
+          "ko": "다이아몬드 푸시업",
+          "zh-Hans": "钻石俯卧撑",
+          "zh-Hant": "鑽石俯臥撐",
+          "ar": "تمرين الضغط الماسي",
+          "hi": "डायमंड पुश-अप",
+          "id": "Diamond push-up",
+          "th": "วิดพื้นไดมอนด์",
+          "vi": "Chống đẩy kim cương",
+          "my": "စိန်ပုံ ဒိုက်ထိုး",
+          "sw": "Push-up za almasi"
+        }
       }
     ],
     "description": "準備1分: 手首・肩を軽く回して押す動作に備える。ワイド→デクライン→パイク→ダイヤモンドの4種プッシュアップを40秒+休憩20秒で2周。クールダウン1分: 肩と胸の力を抜いて息を整え、メイン②へ。",
     "estimatedKcalMin": 50,
-    "estimatedKcalMax": 80
+    "estimatedKcalMax": 80,
+    "names": {
+      "ja": "月曜メイン①: プッシュアップ4種",
+      "en": "Mon Main 1: Push-up Variations",
+      "de": "Mo – Hauptteil 1: 4 Liegestütz-Varianten",
+      "fr": "Lun. – Principal 1 : 4 variantes de pompes",
+      "es": "Lun. – Principal 1: 4 tipos de flexiones",
+      "pt": "Seg. – Principal 1: 4 tipos de flexões",
+      "it": "Lunedì, parte principale 1: 4 tipi di flessioni",
+      "ru": "Понедельник, основная часть 1: 4 вида отжиманий",
+      "ko": "월요일 메인 1: 푸시업 4종",
+      "zh-Hans": "周一主训练1：4种俯卧撑",
+      "zh-Hant": "週一主訓練①：4種俯臥撐",
+      "ar": "تمرين الاثنين الرئيسي 1: 4 أنواع من تمرين الضغط",
+      "hi": "सोमवार मेन 1: 4 तरह के पुश-अप",
+      "id": "Latihan Utama Senin 1: 4 Variasi Push-up",
+      "th": "ช่วงหลัก 1 วันจันทร์: วิดพื้น 4 แบบ",
+      "vi": "Phần chính 1 thứ Hai: 4 kiểu chống đẩy",
+      "my": "တနင်္လာ အဓိက 1: ဒိုက်ထိုး 4 မျိုး",
+      "sw": "Sehemu Kuu 1 Jumatatu: Aina 4 za Push-up"
+    },
+    "descriptions": {
+      "ja": "準備1分: 手首・肩を軽く回して押す動作に備える。ワイド→デクライン→パイク→ダイヤモンドの4種プッシュアップを40秒+休憩20秒で2周。クールダウン1分: 肩と胸の力を抜いて息を整え、メイン②へ。",
+      "en": "Prep (1 min): gently circle your wrists and shoulders to get ready for pushing. 4 types of push-ups: wide → decline → pike → diamond, 40s + 20s rest, 2 rounds. Cooldown (1 min): relax your shoulders and chest and catch your breath before Main 2."
+    }
   }
 }

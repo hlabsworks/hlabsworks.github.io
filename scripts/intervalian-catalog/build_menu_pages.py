@@ -100,6 +100,10 @@ GROUP_ORDER = (
 )
 GROUP_LABELS = {**CATEGORY_LABELS, "cycling": "サイクリング", "other": "その他"}
 
+# 時間配分の表の囲みのクラス。assets/css/extended/apps.css が、狭い画面でも全部の列が収まるようにする。
+TIMING_TABLE_CLASS = "app-timing"
+STEPS_TABLE_CLASS = "app-steps"
+
 # やり方ページの title と同じ(test_build_menu_pages.py が実ページと照合する)。
 GUIDES = {
     "tabata": ("/apps/intervalian/guides/tabata/", "タバタ式トレーニングのやり方とタイマーの設定（20 秒・10 秒 × 8）"),
@@ -113,7 +117,7 @@ GUIDES = {
 # やり方ページと、そのページの本文が扱っている公開メニューの対応表(名前からは推測しない)。
 # build は、メニューのページが作られないか、やり方ページのファイルが無いと失敗する。
 GUIDE_MENUS = {
-    "tabata": ("tabata-basic", "fatburn-tabata-2r"),
+    "tabata": ("tabata-basic", "tabata-burpee-4", "fatburn-tabata-2r"),
     "hiit-40-20": ("fatburn-lowimpact-circuit",),
     "pomodoro": ("pomodoro-25-5", "study-pomodoro-4"),
     "interval-walking": ("interval-walking-30",),
@@ -132,8 +136,9 @@ CAUTION_NOTE = (
     "運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。"
 )
 
-# 名前に合計時間が入っている(「…(12分)」「…30分」「…(2時間)」)。「3分割」は分け方なので数えない。
-_TIME_IN_NAME_RE = re.compile(r"\d\s*(?:分(?!割)|時間)")
+# 名前に合計時間が入っている(「…(12分)」「…30分」「…(2時間)」)。「3分割」は分け方、「3分×6ラウンド」の
+# 「3分」は 1 回の長さで、合計ではないので数えない。
+_TIME_IN_NAME_RE = re.compile(r"\d\s*(?:分(?!割|\s*×)|時間)")
 _PUNCTUATION_RE = re.compile("([" + re.escape(string.punctuation) + "])")
 # 改行とタブ以外の制御文字と、表示の向きを変える文字。
 _CONTROL_RE = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f\u200b\u200e\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
@@ -259,6 +264,13 @@ def _ja_text(obj: dict, key: str, where: str) -> str:
     return _optional_text(_object(value, f"{where}.{key}"), "ja", f"{where}.{key}")
 
 
+def _display_name(obj: dict, where: str) -> str:
+    # アプリの日本語表示に合わせる(names に ja が無いときにアプリが出す en は、日本語のページなので出さない)。
+    name = _text(obj, "name", where)
+    localized = _ja_text(obj, "names", where)
+    return localized if _one_line(localized) else name
+
+
 def parse_menu(raw: object, where: str) -> Menu:
     menu = _object(raw, where)
     segments = []
@@ -272,7 +284,7 @@ def parse_menu(raw: object, where: str) -> Menu:
             _number(segment, "orderIndex", label),
             Segment(
                 kind=SEGMENT_KIND_LABELS[kind],
-                name=_text(segment, "name", label),
+                name=_display_name(segment, label),
                 seconds=_number(segment, "durationSeconds", label),
                 note=_optional_text(segment, "description", label),
             ),
@@ -288,7 +300,7 @@ def parse_menu(raw: object, where: str) -> Menu:
         description = description.replace(caution, "")
 
     return Menu(
-        name=_text(menu, "name", where),
+        name=_display_name(menu, where),
         sets=_number(menu, "sets", where, minimum=1),
         prepare=_number(menu, "prepareSeconds", where),
         rest_between_sets=_number(menu, "restBetweenSetsSeconds", where),
@@ -529,6 +541,11 @@ def _table(header: list[str], rows: list[list[str]]) -> list[str]:
     return lines
 
 
+def _wrapped(css_class: str, table: list[str]) -> list[str]:
+    # 開きタグの後と閉じタグの前の空行で、中身は Markdown の表として解釈される。
+    return [f'<div class="{css_class}">', "", *table, "", "</div>"]
+
+
 def _timing_tables(menu: Menu, heading_level: int) -> list[str]:
     settings = []
     if menu.prepare:
@@ -546,11 +563,11 @@ def _timing_tables(menu: Menu, heading_level: int) -> list[str]:
     ]
     heading = "ステップ（1 セット分）" if menu.sets > 1 else "ステップ"
     return [
-        *_table(["項目", "内容"], settings),
+        *_wrapped(TIMING_TABLE_CLASS, _table(["項目", "内容"], settings)),
         "",
         f"{'#' * heading_level} {heading}",
         "",
-        *_table(["順", "種類", "ステップ名", "時間", "説明"], steps),
+        *_wrapped(STEPS_TABLE_CLASS, _table(["順", "種類", "ステップ名", "時間", "説明"], steps)),
     ]
 
 
@@ -979,6 +996,17 @@ def http_get(url: str) -> bytes:
     return data
 
 
+def _indented(data: bytes, where: str) -> bytes:
+    # 公開中の index.json は字下げの無い 1 行で配信される。写しの差分を行ごとに読めるようにそろえる。
+    document = parse_json(data, where)
+    try:
+        text = json.dumps(document, ensure_ascii=False, indent=2)
+    except RecursionError as error:
+        # 字下げ付きの書き出しは、読み取りより浅い入れ子で失敗する版の Python がある。
+        raise CatalogError(f"{where}: 入れ子が深すぎて字下げできません") from error
+    return (text + "\n").encode("utf-8")
+
+
 def fetch(snapshot_dir: Path, base_url: str, get: Callable[[str], bytes] = http_get) -> list[Item]:
     """日本語の項目を取得し、すべて検証できたときだけ写しを置き換える。"""
     if not base_url.startswith("https://") or not base_url.endswith("/"):
@@ -991,12 +1019,13 @@ def fetch(snapshot_dir: Path, base_url: str, get: Callable[[str], bytes] = http_
         return downloaded[entry_path]
 
     items = read_catalog(parse_json(index_data, "index.json"), download)
+    # 途中で失敗して写しが半端に置き換わらないように、書き始める前にすべてそろえる。
+    files = {name: _indented(data, name) for name, data in {**downloaded, "index.json": index_data}.items()}
 
     entries_dir = snapshot_dir / "entries"
     entries_dir.mkdir(parents=True, exist_ok=True)
-    for entry_path, data in downloaded.items():
-        _write_if_changed(snapshot_dir / entry_path, data)
-    _write_if_changed(snapshot_dir / "index.json", index_data)
+    for name, data in files.items():
+        _write_if_changed(snapshot_dir / name, data)
     for path in sorted(entries_dir.glob("*.json")):
         relative = f"entries/{path.name}"
         # この関数が保存する形の名前だけを消す。

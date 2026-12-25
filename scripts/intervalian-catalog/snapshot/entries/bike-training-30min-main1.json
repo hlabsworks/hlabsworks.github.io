@@ -23,7 +23,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "重めのギアで全力の8〜9割。サドルに座ったまま上体を安定させて踏む",
-        "illustrationId": "cycling-riding"
+        "illustrationId": "cycling-riding",
+        "names": {
+          "ja": "高強度ペダリング",
+          "en": "High-intensity pedaling",
+          "de": "Intensives Treten",
+          "fr": "Pédalage à haute intensité",
+          "es": "Pedaleo de alta intensidad",
+          "pt": "Pedalada de alta intensidade",
+          "it": "Pedalata ad alta intensità",
+          "ru": "Высокоинтенсивное педалирование",
+          "ko": "고강도 페달링",
+          "zh-Hans": "高强度踩踏",
+          "zh-Hant": "高強度踩踏",
+          "ar": "تبديل عالي الشدة",
+          "hi": "हाई-इंटेंसिटी पेडलिंग",
+          "id": "Kayuh intensitas tinggi",
+          "th": "ปั่นความเข้มข้นสูง",
+          "vi": "Đạp cường độ cao",
+          "my": "ပြင်းအားမြင့် နင်းခြင်း",
+          "sw": "Kukanyaga kwa nguvu ya juu"
+        }
       },
       {
         "id": "cat-bike-m1-solo-s2",
@@ -32,11 +52,55 @@
         "name": "流し(リカバリー)",
         "durationSeconds": 20,
         "type": 2,
-        "description": "軽いギアでゆっくり回し、呼吸を戻して次の1本に備える"
+        "description": "軽いギアでゆっくり回し、呼吸を戻して次の1本に備える",
+        "names": {
+          "ja": "流し(リカバリー)",
+          "en": "Recovery spin",
+          "de": "Locker rollen (Erholung)",
+          "fr": "Pédalage léger (récupération)",
+          "es": "Pedaleo ligero (recuperación)",
+          "pt": "Pedalada solta (recuperação)",
+          "it": "Pedalata sciolta (recupero)",
+          "ru": "Свободное вращение (восстановление)",
+          "ko": "가볍게 페달링 (회복)",
+          "zh-Hans": "轻松骑行（恢复）",
+          "zh-Hant": "輕踩（恢復）",
+          "ar": "تبديل خفيف (استشفاء)",
+          "hi": "हल्की पेडलिंग (रिकवरी)",
+          "id": "Kayuh santai (pemulihan)",
+          "th": "ปั่นผ่อน (ฟื้นตัว)",
+          "vi": "Đạp thả lỏng (hồi phục)",
+          "my": "ဖြေလျှော့ နင်း (ပြန်လည်နားနေ)",
+          "sw": "Kanyaga taratibu (kupumzika)"
+        }
       }
     ],
     "description": "準備1分: 軽いギアで回しながら呼吸を整え、前方の安全を確認。40秒全力+20秒流しを8本。クールダウン1分: ギアを軽くして脚をゆるめ、メイン②へ。",
     "estimatedKcalMin": 100,
-    "estimatedKcalMax": 140
+    "estimatedKcalMax": 140,
+    "names": {
+      "ja": "自転車メイン①: 高強度ペダリング",
+      "en": "Bike Main 1: High-Intensity Pedaling",
+      "de": "Rad-Hauptteil 1: Intensives Treten",
+      "fr": "Vélo, bloc principal 1 : pédalage intensif",
+      "es": "Bici, principal 1: pedaleo de alta intensidad",
+      "pt": "Bike, principal 1: pedalada de alta intensidade",
+      "it": "Bici, parte principale 1: pedalata ad alta intensità",
+      "ru": "Велосипед, основная часть 1: высокоинтенсивное педалирование",
+      "ko": "자전거 메인 1: 고강도 페달링",
+      "zh-Hans": "骑行主训练1：高强度踩踏",
+      "zh-Hant": "自行車主訓練①：高強度踩踏",
+      "ar": "تمرين الدراجة الرئيسي 1: تبديل عالي الشدة",
+      "hi": "साइकिल मेन 1: हाई-इंटेंसिटी पेडलिंग",
+      "id": "Latihan Utama Sepeda 1: Kayuh Intensitas Tinggi",
+      "th": "จักรยานช่วงหลัก 1: ปั่นความเข้มข้นสูง",
+      "vi": "Xe đạp phần chính 1: Đạp cường độ cao",
+      "my": "စက်ဘီး အဓိက 1: ပြင်းအားမြင့် နင်းခြင်း",
+      "sw": "Baiskeli Sehemu Kuu 1: Kukanyaga kwa Nguvu ya Juu"
+    },
+    "descriptions": {
+      "ja": "準備1分: 軽いギアで回しながら呼吸を整え、前方の安全を確認。40秒全力+20秒流しを8本。クールダウン1分: ギアを軽くして脚をゆるめ、メイン②へ。",
+      "en": "Prep (1 min): spin in a light gear, settle breathing, check the road ahead. 8 reps of 40s hard + 20s easy. Cooldown (1 min): shift light and loosen the legs before Main 2."
+    }
   }
 }

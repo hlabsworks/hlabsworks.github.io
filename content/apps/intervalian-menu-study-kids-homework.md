@@ -24,13 +24,19 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-kids-homework
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | 準備 | 1 分 |
 | セット数 | 1 |
 | 合計 | 30 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -39,6 +45,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-kids-homework
 | 3 | アクション | 宿題その 2 | 10 分 | 終わったら明日の持ち物も確認 |
 | 4 | 休憩 | 休憩 | 2 分 | 水を一口 |
 | 5 | アクション | 音読・見直し | 4 分 | 今日やった所を声に出して 1 回 |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

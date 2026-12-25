@@ -23,7 +23,27 @@
         "durationSeconds": 20,
         "type": 1,
         "description": "跳ばないスクワットでもOK。全力で",
-        "illustrationId": "squat-jump"
+        "illustrationId": "squat-jump",
+        "names": {
+          "ja": "ジャンピングスクワット",
+          "en": "Jump squats",
+          "de": "Sprungkniebeugen",
+          "fr": "Squats sautés",
+          "es": "Sentadillas con salto",
+          "pt": "Agachamentos com salto",
+          "it": "Squat con salto",
+          "ru": "Приседания с прыжком",
+          "ko": "점프 스쿼트",
+          "zh-Hans": "跳跃深蹲",
+          "zh-Hant": "跳躍深蹲",
+          "ar": "قرفصاء مع القفز",
+          "hi": "जंप स्क्वैट",
+          "id": "Squat lompat",
+          "th": "จัมพ์สควอท",
+          "vi": "Squat bật nhảy",
+          "my": "ခုန် ထိုင်ထ",
+          "sw": "Squat za kuruka"
+        }
       },
       {
         "id": "cat-tabata-m1-s2",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 10,
         "type": 2,
-        "description": "呼吸を整える"
+        "description": "呼吸を整える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-tabata-m1-s3",
@@ -42,7 +82,27 @@
         "durationSeconds": 20,
         "type": 1,
         "description": "その場で走る。つらければ足踏みで",
-        "illustrationId": "high-knees-run"
+        "illustrationId": "high-knees-run",
+        "names": {
+          "ja": "ハイニー",
+          "en": "High knees",
+          "de": "Kniehebelauf",
+          "fr": "Montées de genoux rapides",
+          "es": "Rodillas altas",
+          "pt": "Joelhos altos",
+          "it": "Ginocchia alte",
+          "ru": "Бег с высоким подъёмом колен",
+          "ko": "하이니",
+          "zh-Hans": "高抬腿跑",
+          "zh-Hant": "高抬腿跑",
+          "ar": "الجري برفع الركبتين",
+          "hi": "हाई नीज़",
+          "id": "High knees",
+          "th": "วิ่งยกเข่าสูง",
+          "vi": "Chạy nâng cao gối",
+          "my": "ဒူးမြှောက် ပြေး",
+          "sw": "Kukimbia magoti juu"
+        }
       },
       {
         "id": "cat-tabata-m1-s4",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 10,
         "type": 2,
-        "description": "呼吸を整える"
+        "description": "呼吸を整える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-tabata-m1-s5",
@@ -61,7 +141,27 @@
         "durationSeconds": 20,
         "type": 1,
         "description": "手首がつらければ椅子に手をついて",
-        "illustrationId": "mountain-climber-plank"
+        "illustrationId": "mountain-climber-plank",
+        "names": {
+          "ja": "マウンテンクライマー",
+          "en": "Mountain climbers",
+          "de": "Bergsteiger",
+          "fr": "Mountain climbers",
+          "es": "Escaladores",
+          "pt": "Escaladores",
+          "it": "Mountain climber",
+          "ru": "Скалолаз",
+          "ko": "마운틴 클라이머",
+          "zh-Hans": "登山跑",
+          "zh-Hant": "登山跑",
+          "ar": "متسلق الجبال",
+          "hi": "माउंटेन क्लाइंबर",
+          "id": "Mountain climber",
+          "th": "เมาน์เทนไคลม์เบอร์",
+          "vi": "Leo núi tại chỗ",
+          "my": "Mountain climber",
+          "sw": "Mountain climber"
+        }
       },
       {
         "id": "cat-tabata-m1-s6",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 10,
         "type": 2,
-        "description": "呼吸を整える"
+        "description": "呼吸を整える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-tabata-m1-s7",
@@ -80,7 +200,27 @@
         "durationSeconds": 20,
         "type": 1,
         "description": "跳ばずに横へ足を踏み出すだけでもOK",
-        "illustrationId": "skater-hop"
+        "illustrationId": "skater-hop",
+        "names": {
+          "ja": "スケーターホップ",
+          "en": "Skater hops",
+          "de": "Skater-Sprünge",
+          "fr": "Sauts de patineur",
+          "es": "Saltos de patinador",
+          "pt": "Saltos de patinador",
+          "it": "Salti dello skater",
+          "ru": "Прыжки конькобежца",
+          "ko": "스케이터 홉",
+          "zh-Hans": "滑冰者跳",
+          "zh-Hant": "滑冰跳",
+          "ar": "قفزات المتزلج",
+          "hi": "स्केटर हॉप",
+          "id": "Skater hop",
+          "th": "กระโดดสเก็ตเตอร์",
+          "vi": "Nhảy kiểu trượt băng",
+          "my": "Skater hop",
+          "sw": "Skater hop"
+        }
       },
       {
         "id": "cat-tabata-m1-s8",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 10,
         "type": 2,
-        "description": "呼吸を整える"
+        "description": "呼吸を整える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-tabata-m1-s9",
@@ -99,7 +259,27 @@
         "durationSeconds": 20,
         "type": 1,
         "description": "跳ばないスクワットでもOK。全力で",
-        "illustrationId": "squat-jump"
+        "illustrationId": "squat-jump",
+        "names": {
+          "ja": "ジャンピングスクワット",
+          "en": "Jump squats",
+          "de": "Sprungkniebeugen",
+          "fr": "Squats sautés",
+          "es": "Sentadillas con salto",
+          "pt": "Agachamentos com salto",
+          "it": "Squat con salto",
+          "ru": "Приседания с прыжком",
+          "ko": "점프 스쿼트",
+          "zh-Hans": "跳跃深蹲",
+          "zh-Hant": "跳躍深蹲",
+          "ar": "قرفصاء مع القفز",
+          "hi": "जंप स्क्वैट",
+          "id": "Squat lompat",
+          "th": "จัมพ์สควอท",
+          "vi": "Squat bật nhảy",
+          "my": "ခုန် ထိုင်ထ",
+          "sw": "Squat za kuruka"
+        }
       },
       {
         "id": "cat-tabata-m1-s10",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 10,
         "type": 2,
-        "description": "呼吸を整える"
+        "description": "呼吸を整える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-tabata-m1-s11",
@@ -118,7 +318,27 @@
         "durationSeconds": 20,
         "type": 1,
         "description": "その場で走る。つらければ足踏みで",
-        "illustrationId": "high-knees-run"
+        "illustrationId": "high-knees-run",
+        "names": {
+          "ja": "ハイニー",
+          "en": "High knees",
+          "de": "Kniehebelauf",
+          "fr": "Montées de genoux rapides",
+          "es": "Rodillas altas",
+          "pt": "Joelhos altos",
+          "it": "Ginocchia alte",
+          "ru": "Бег с высоким подъёмом колен",
+          "ko": "하이니",
+          "zh-Hans": "高抬腿跑",
+          "zh-Hant": "高抬腿跑",
+          "ar": "الجري برفع الركبتين",
+          "hi": "हाई नीज़",
+          "id": "High knees",
+          "th": "วิ่งยกเข่าสูง",
+          "vi": "Chạy nâng cao gối",
+          "my": "ဒူးမြှောက် ပြေး",
+          "sw": "Kukimbia magoti juu"
+        }
       },
       {
         "id": "cat-tabata-m1-s12",
@@ -127,7 +347,27 @@
         "name": "休憩",
         "durationSeconds": 10,
         "type": 2,
-        "description": "呼吸を整える"
+        "description": "呼吸を整える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-tabata-m1-s13",
@@ -137,7 +377,27 @@
         "durationSeconds": 20,
         "type": 1,
         "description": "手首がつらければ椅子に手をついて",
-        "illustrationId": "mountain-climber-plank"
+        "illustrationId": "mountain-climber-plank",
+        "names": {
+          "ja": "マウンテンクライマー",
+          "en": "Mountain climbers",
+          "de": "Bergsteiger",
+          "fr": "Mountain climbers",
+          "es": "Escaladores",
+          "pt": "Escaladores",
+          "it": "Mountain climber",
+          "ru": "Скалолаз",
+          "ko": "마운틴 클라이머",
+          "zh-Hans": "登山跑",
+          "zh-Hant": "登山跑",
+          "ar": "متسلق الجبال",
+          "hi": "माउंटेन क्लाइंबर",
+          "id": "Mountain climber",
+          "th": "เมาน์เทนไคลม์เบอร์",
+          "vi": "Leo núi tại chỗ",
+          "my": "Mountain climber",
+          "sw": "Mountain climber"
+        }
       },
       {
         "id": "cat-tabata-m1-s14",
@@ -146,7 +406,27 @@
         "name": "休憩",
         "durationSeconds": 10,
         "type": 2,
-        "description": "呼吸を整える"
+        "description": "呼吸を整える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-tabata-m1-s15",
@@ -156,11 +436,55 @@
         "durationSeconds": 20,
         "type": 1,
         "description": "跳ばずに横へ足を踏み出すだけでもOK",
-        "illustrationId": "skater-hop"
+        "illustrationId": "skater-hop",
+        "names": {
+          "ja": "スケーターホップ",
+          "en": "Skater hops",
+          "de": "Skater-Sprünge",
+          "fr": "Sauts de patineur",
+          "es": "Saltos de patinador",
+          "pt": "Saltos de patinador",
+          "it": "Salti dello skater",
+          "ru": "Прыжки конькобежца",
+          "ko": "스케이터 홉",
+          "zh-Hans": "滑冰者跳",
+          "zh-Hant": "滑冰跳",
+          "ar": "قفزات المتزلج",
+          "hi": "स्केटर हॉप",
+          "id": "Skater hop",
+          "th": "กระโดดสเก็ตเตอร์",
+          "vi": "Nhảy kiểu trượt băng",
+          "my": "Skater hop",
+          "sw": "Skater hop"
+        }
       }
     ],
     "description": "準備1分→(20秒全力+10秒休憩)を8本→ラウンド間休憩2分→もう1ラウンド→クールダウン1分。ジャンプが難しければ跳ばないスクワットや足踏みに置き換えてください。痛みや体調不良を感じたらすぐに中止してください。",
     "estimatedKcalMin": 65,
-    "estimatedKcalMax": 90
+    "estimatedKcalMax": 90,
+    "names": {
+      "ja": "脂肪燃焼タバタ 2ラウンド",
+      "en": "Fat-Burn Tabata, 2 Rounds",
+      "de": "Fettverbrennungs-Tabata, 2 Runden",
+      "fr": "Tabata brûle-graisse, 2 rounds",
+      "es": "Tabata quema grasa, 2 rondas",
+      "pt": "Tabata queima de gordura, 2 rounds",
+      "it": "Tabata brucia grassi, 2 round",
+      "ru": "Табата жиросжигание, 2 раунда",
+      "ko": "지방연소 타바타 2라운드",
+      "zh-Hans": "燃脂 Tabata 2回合",
+      "zh-Hant": "燃脂 Tabata 2回合",
+      "ar": "تاباتا حرق الدهون، جولتان",
+      "hi": "फैट बर्न टबाटा 2 राउंड",
+      "id": "Tabata Pembakar Lemak 2 Ronde",
+      "th": "ทาบาตะเผาผลาญไขมัน 2 รอบ",
+      "vi": "Tabata đốt mỡ 2 hiệp",
+      "my": "Tabata အဆီလောင်ကျွမ်း 2 ချီ",
+      "sw": "Tabata ya Kuchoma Mafuta Raundi 2"
+    },
+    "descriptions": {
+      "ja": "準備1分→(20秒全力+10秒休憩)を8本→ラウンド間休憩2分→もう1ラウンド→クールダウン1分。ジャンプが難しければ跳ばないスクワットや足踏みに置き換えてください。痛みや体調不良を感じたらすぐに中止してください。",
+      "en": "One minute to prepare, then eight rounds of 20 seconds all-out and 10 seconds rest, a 2-minute break, a second round, and a 1-minute cooldown. Swap jumps for squats or marching if needed. Stop right away if you feel pain or unwell."
+    }
   }
 }

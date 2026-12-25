@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/kegel-5.json"
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 5 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -90,6 +96,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/kegel-5.json"
 | 54 | アクション | 締める | 5 秒 | 骨盤底をゆっくり引き上げるように締める |
 | 55 | 休憩 | 緩める | 5 秒 | 力を抜いて呼吸を続ける |
 | 56 | 休憩 | 深呼吸 | 30 秒 | 鼻から吸って口から長く吐く |
+
+</div>
 
 ## 注意書き
 

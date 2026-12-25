@@ -25,17 +25,25 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/tidy-up-15.json"
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 18 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
 | 1 | アクション | 片付け | 15 分 | タイマーが鳴るまで、1か所ずつ片付ける |
 | 2 | 休憩 | 休憩 | 3 分 | 座って水分補給。次に片付ける場所を決める |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

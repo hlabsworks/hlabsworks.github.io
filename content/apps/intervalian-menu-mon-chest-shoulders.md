@@ -22,18 +22,20 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/mon-chest-shoulders
 
 ## 含まれるメニュー（実行する順）
 
-1. 準備運動（肩・胸・股関節の動的モビリティ）（6 分 30 秒）
-2. メインブロック①（プッシュアップ4種）（9 分 40 秒）
-3. メインブロック②（下腹部）（8 分 30 秒）
-4. ストレッチ（筋肉痛ケア・クールダウン）（8 分 40 秒）
+1. 月曜ウォームアップ\: 動的モビリティ（6 分 30 秒）
+2. 月曜メイン①\: プッシュアップ4種（9 分 40 秒）
+3. 月曜メイン②\: 下腹部（8 分 30 秒）
+4. 月曜クールダウン\: 筋肉痛ケアストレッチ（8 分 40 秒）
 
 ## 時間配分
 
-### 1. 準備運動（肩・胸・股関節の動的モビリティ）
+### 1. 月曜ウォームアップ\: 動的モビリティ
 
 カタログでは『月曜ウォームアップ\: 動的モビリティ（7分）』として、単体のメニューでも公開しています。
 
 肩・胸・股関節前面を30秒ずつ動かして温める動的ウォームアップ。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -41,7 +43,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/mon-chest-shoulders
 | セット数 | 1 |
 | 合計 | 6 分 30 秒（約 7 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -57,11 +63,15 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/mon-chest-shoulders
 | 10 | 休憩 | 休憩 | 30 秒 | 軽く体を揺すりながら次の動きに備える |
 | 11 | アクション | ニーリング・ヒップフレクサーストレッチ（動的・左右交互） | 30 秒 | 片膝立ちで骨盤を前に押し出し、股関節前面を動的に伸ばす。左右交互に行う |
 
-### 2. メインブロック①（プッシュアップ4種）
+</div>
+
+### 2. 月曜メイン①\: プッシュアップ4種
 
 カタログでは『月曜メイン①\: プッシュアップ4種（10分）』として、単体のメニューでも公開しています。
 
 準備1分\: 手首・肩を軽く回して押す動作に備える。ワイド→デクライン→パイク→ダイヤモンドの4種プッシュアップを40秒\+休憩20秒で2周。クールダウン1分\: 肩と胸の力を抜いて息を整え、メイン②へ。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -70,7 +80,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/mon-chest-shoulders
 | クールダウン | 1 分 |
 | 合計 | 9 分 40 秒（約 10 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -90,11 +104,15 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/mon-chest-shoulders
 | 14 | 休憩 | 休憩 | 20 秒 | 呼吸を整え、次のセットに備える |
 | 15 | アクション | ダイヤモンドプッシュアップ | 40 秒 | 手を体の中心でダイヤモンド型に組み、三頭筋を意識して押し上げる |
 
-### 3. メインブロック②（下腹部）
+</div>
+
+### 3. 月曜メイン②\: 下腹部
 
 カタログでは『月曜メイン②\: 下腹部（9分）』として、単体のメニューでも公開しています。
 
 準備1分\: 仰向けで骨盤の位置を確認し、下腹部に軽く力を入れる準備をする。リバースクランチ→バイシクルクランチ→プランクニーインを30秒\+休憩30秒で2周、仕上げにリバースクランチをもう1本追加。クールダウン1分\: 腰を伸ばして呼吸を整える。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -103,7 +121,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/mon-chest-shoulders
 | クールダウン | 1 分 |
 | 合計 | 8 分 30 秒（約 9 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -121,11 +143,15 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/mon-chest-shoulders
 | 12 | 休憩 | 休憩 | 30 秒 | 力を抜いて次の種目に備える |
 | 13 | アクション | リバースクランチ | 30 秒 | 仰向けで膝を胸に引き寄せ、骨盤を丸めて下腹部を収縮させる |
 
-### 4. ストレッチ（筋肉痛ケア・クールダウン）
+</div>
+
+### 4. 月曜クールダウン\: 筋肉痛ケアストレッチ
 
 カタログでは『月曜クールダウン\: 筋肉痛ケアストレッチ（9分）』として、単体のメニューでも公開しています。
 
 プッシュアップ・下腹部種目で使った胸・三頭筋・肩・体幹を、40秒\+休憩20秒のペースで一つずつケアするクールダウンストレッチ。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -133,7 +159,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/mon-chest-shoulders
 | セット数 | 1 |
 | 合計 | 8 分 40 秒（約 9 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -152,6 +182,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/mon-chest-shoulders
 | 13 | アクション | キャットストレッチ（呼吸を意識して背中を丸める） | 40 秒 | 四つ這いで背中を丸め、呼吸に合わせてゆっくり伸ばす |
 | 14 | 休憩 | 休憩 | 20 秒 | 深呼吸をして体の力を抜く |
 | 15 | アクション | 仰向けニーハグ（腰・下腹部をリラックス） | 40 秒 | 仰向けで両膝を抱え、腰と下腹部の力を抜く |
+
+</div>
 
 ## Intervalian でこのルーティンを使う
 
@@ -176,9 +208,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 - [初心者サーキット 10分](/apps/intervalian/menus/beginner-circuit-10/)（10 分）
 - [コア10分](/apps/intervalian/menus/core-10/)（10 分）
-- [脚トレ サーキット 12分](/apps/intervalian/menus/legs-circuit-12/)（12 分）
-- [上半身サーキット 12分](/apps/intervalian/menus/upper-body-circuit-12/)（12 分）
-- [腹筋集中 8分](/apps/intervalian/menus/abs-8/)（8 分）
+- [プランク 1分×3セット](/apps/intervalian/menus/plank-1min-3/)（4 分 10 秒）
+- [EMOM 腕立て 10分](/apps/intervalian/menus/emom-pushups-10/)（10 分 10 秒）
+- [EMOM 懸垂 10分](/apps/intervalian/menus/emom-pullups-10/)（10 分 10 秒）
 
 ### やり方ページ
 

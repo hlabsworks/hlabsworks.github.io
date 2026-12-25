@@ -112,3 +112,53 @@
   color: var(--secondary, #6c6c6c);
   margin: 0.4em 0 0;
 }
+
+/* 公開メニューのページ(scripts/intervalian-catalog)とやり方ページの表。テーマの keep-all と min-width の
+ * ままでは日本語が折り返されず、スマホで右の列が画面の外に出る。 */
+.post-content .app-timing table,
+.post-content .app-steps table,
+.post-content .app-table table {
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+
+.post-content.md-content .app-steps table th,
+.post-content.md-content .app-steps table td {
+  min-width: 0;
+  padding: 6px 10px;
+}
+
+/* 項目・順・種類・時間は短いので折り返さず、残りの幅を長い列に回す。 */
+.post-content .app-timing th:nth-child(1),
+.post-content .app-timing td:nth-child(1),
+.post-content .app-steps th:nth-child(1),
+.post-content .app-steps td:nth-child(1),
+.post-content .app-steps th:nth-child(2),
+.post-content .app-steps td:nth-child(2),
+.post-content .app-steps th:nth-child(4),
+.post-content .app-steps td:nth-child(4) {
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .post-content .app-steps table {
+    font-size: 0.85em;
+  }
+
+  .post-content.md-content .app-steps table th,
+  .post-content.md-content .app-steps table td {
+    padding: 6px 4px;
+  }
+}
+
+/* Safari は短い列を 1 文字の幅まで縮めるので、ステップ名と説明の列に最小幅を付ける。幅 360px 未満では
+ * 表が少しだけ横に動くが、縦に 1 文字ずつ並ぶより読みやすいので、そのままにする。 */
+.post-content.md-content .app-steps table th:nth-child(3),
+.post-content.md-content .app-steps table td:nth-child(3) {
+  min-width: 5em;
+}
+
+.post-content.md-content .app-steps table th:nth-child(5),
+.post-content.md-content .app-steps table td:nth-child(5) {
+  min-width: 4em;
+}

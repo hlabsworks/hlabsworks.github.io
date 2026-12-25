@@ -23,7 +23,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "壁やドア枠に右前腕を当て、深呼吸しながら体を前に倒して胸を伸ばす",
-        "illustrationId": "chest-stretch-doorway"
+        "illustrationId": "chest-stretch-doorway",
+        "names": {
+          "ja": "胸のドアフレームストレッチ（右腕・呼吸を意識）",
+          "en": "Doorway chest stretch (right arm, focus on breathing)",
+          "de": "Brustdehnung im Türrahmen (rechter Arm, bewusst atmen)",
+          "fr": "Étirement pectoral au cadre de porte (bras droit, respirez)",
+          "es": "Estiramiento de pecho en el marco de la puerta (brazo derecho, respira)",
+          "pt": "Alongamento do peito no batente da porta (braço direito, respire)",
+          "it": "Stretching petto allo stipite (braccio destro, respira)",
+          "ru": "Растяжка груди в дверном проёме (правая рука, следите за дыханием)",
+          "ko": "문틀 가슴 스트레칭 (오른팔·호흡 의식)",
+          "zh-Hans": "门框胸部拉伸（右臂·注意呼吸）",
+          "zh-Hant": "門框胸部拉伸（右臂、留意呼吸）",
+          "ar": "تمدد الصدر عند إطار الباب (الذراع اليمنى، انتبه للتنفس)",
+          "hi": "डोरफ़्रेम चेस्ट स्ट्रेच (दायाँ हाथ, साँस पर ध्यान)",
+          "id": "Peregangan dada di kusen pintu (lengan kanan, perhatikan napas)",
+          "th": "ยืดอกกับกรอบประตู (แขนขวา ใส่ใจลมหายใจ)",
+          "vi": "Giãn ngực ở khung cửa (tay phải, chú ý hơi thở)",
+          "my": "တံခါးဘောင် ရင်ဘတ် ဆွဲဆန့် (ညာလက်၊ အသက်ရှူ သတိပြု)",
+          "sw": "Kunyoosha kifua kwenye fremu ya mlango (mkono wa kulia, zingatia pumzi)"
+        }
       },
       {
         "id": "cat-thu-m3-s2-solo",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-thu-m3-s3-solo",
@@ -42,7 +82,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "壁やドア枠に左前腕を当て、深呼吸しながら体を前に倒して胸を伸ばす",
-        "illustrationId": "chest-stretch-doorway"
+        "illustrationId": "chest-stretch-doorway",
+        "names": {
+          "ja": "胸のドアフレームストレッチ（左腕・呼吸を意識）",
+          "en": "Doorway chest stretch (left arm, focus on breathing)",
+          "de": "Brustdehnung im Türrahmen (linker Arm, bewusst atmen)",
+          "fr": "Étirement pectoral au cadre de porte (bras gauche, respirez)",
+          "es": "Estiramiento de pecho en el marco de la puerta (brazo izquierdo, respira)",
+          "pt": "Alongamento do peito no batente da porta (braço esquerdo, respire)",
+          "it": "Stretching petto allo stipite (braccio sinistro, respira)",
+          "ru": "Растяжка груди в дверном проёме (левая рука, следите за дыханием)",
+          "ko": "문틀 가슴 스트레칭 (왼팔·호흡 의식)",
+          "zh-Hans": "门框胸部拉伸（左臂·注意呼吸）",
+          "zh-Hant": "門框胸部拉伸（左臂、留意呼吸）",
+          "ar": "تمدد الصدر عند إطار الباب (الذراع اليسرى، انتبه للتنفس)",
+          "hi": "डोरफ़्रेम चेस्ट स्ट्रेच (बायाँ हाथ, साँस पर ध्यान)",
+          "id": "Peregangan dada di kusen pintu (lengan kiri, perhatikan napas)",
+          "th": "ยืดอกกับกรอบประตู (แขนซ้าย ใส่ใจลมหายใจ)",
+          "vi": "Giãn ngực ở khung cửa (tay trái, chú ý hơi thở)",
+          "my": "တံခါးဘောင် ရင်ဘတ် ဆွဲဆန့် (ဘယ်လက်၊ အသက်ရှူ သတိပြု)",
+          "sw": "Kunyoosha kifua kwenye fremu ya mlango (mkono wa kushoto, zingatia pumzi)"
+        }
       },
       {
         "id": "cat-thu-m3-s4-solo",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-thu-m3-s5-solo",
@@ -61,7 +141,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "右腕を頭の後ろに曲げ、左手で肘を軽く押して三頭筋を伸ばす",
-        "illustrationId": "triceps-overhead-stretch"
+        "illustrationId": "triceps-overhead-stretch",
+        "names": {
+          "ja": "三頭筋オーバーヘッドストレッチ（右腕）",
+          "en": "Overhead triceps stretch (right arm)",
+          "de": "Trizepsdehnung über Kopf (rechter Arm)",
+          "fr": "Étirement des triceps au-dessus de la tête (bras droit)",
+          "es": "Estiramiento de tríceps sobre la cabeza (brazo derecho)",
+          "pt": "Alongamento de tríceps acima da cabeça (braço direito)",
+          "it": "Stretching tricipiti sopra la testa (braccio destro)",
+          "ru": "Растяжка трицепса над головой (правая рука)",
+          "ko": "삼두근 오버헤드 스트레칭 (오른팔)",
+          "zh-Hans": "过头肱三头肌拉伸（右臂）",
+          "zh-Hant": "過頭三頭肌拉伸（右臂）",
+          "ar": "تمدد الترايسبس فوق الرأس (الذراع اليمنى)",
+          "hi": "ओवरहेड ट्राइसेप्स स्ट्रेच (दायाँ हाथ)",
+          "id": "Peregangan trisep di atas kepala (lengan kanan)",
+          "th": "ยืดไตรเซ็ปส์เหนือศีรษะ (แขนขวา)",
+          "vi": "Giãn cơ tam đầu qua đầu (tay phải)",
+          "my": "ခေါင်းပေါ် လက်မောင်းနောက် ဆွဲဆန့် (ညာလက်)",
+          "sw": "Kunyoosha triceps juu ya kichwa (mkono wa kulia)"
+        }
       },
       {
         "id": "cat-thu-m3-s6-solo",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-thu-m3-s7-solo",
@@ -80,7 +200,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "左腕を頭の後ろに曲げ、右手で肘を軽く押して三頭筋を伸ばす",
-        "illustrationId": "triceps-overhead-stretch"
+        "illustrationId": "triceps-overhead-stretch",
+        "names": {
+          "ja": "三頭筋オーバーヘッドストレッチ（左腕）",
+          "en": "Overhead triceps stretch (left arm)",
+          "de": "Trizepsdehnung über Kopf (linker Arm)",
+          "fr": "Étirement des triceps au-dessus de la tête (bras gauche)",
+          "es": "Estiramiento de tríceps sobre la cabeza (brazo izquierdo)",
+          "pt": "Alongamento de tríceps acima da cabeça (braço esquerdo)",
+          "it": "Stretching tricipiti sopra la testa (braccio sinistro)",
+          "ru": "Растяжка трицепса над головой (левая рука)",
+          "ko": "삼두근 오버헤드 스트레칭 (왼팔)",
+          "zh-Hans": "过头肱三头肌拉伸（左臂）",
+          "zh-Hant": "過頭三頭肌拉伸（左臂）",
+          "ar": "تمدد الترايسبس فوق الرأس (الذراع اليسرى)",
+          "hi": "ओवरहेड ट्राइसेप्स स्ट्रेच (बायाँ हाथ)",
+          "id": "Peregangan trisep di atas kepala (lengan kiri)",
+          "th": "ยืดไตรเซ็ปส์เหนือศีรษะ (แขนซ้าย)",
+          "vi": "Giãn cơ tam đầu qua đầu (tay trái)",
+          "my": "ခေါင်းပေါ် လက်မောင်းနောက် ဆွဲဆန့် (ဘယ်လက်)",
+          "sw": "Kunyoosha triceps juu ya kichwa (mkono wa kushoto)"
+        }
       },
       {
         "id": "cat-thu-m3-s8-solo",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-thu-m3-s9-solo",
@@ -99,7 +259,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "右腕を伸ばして手のひらを反らし、前腕の筋肉をゆっくり伸ばす",
-        "illustrationId": "wrist-forearm-stretch"
+        "illustrationId": "wrist-forearm-stretch",
+        "names": {
+          "ja": "手首・前腕ストレッチ（右）",
+          "en": "Wrist & forearm stretch (right)",
+          "de": "Handgelenk- & Unterarmdehnung (rechts)",
+          "fr": "Étirement poignet et avant-bras (droite)",
+          "es": "Estiramiento de muñeca y antebrazo (derecha)",
+          "pt": "Alongamento de punho e antebraço (direita)",
+          "it": "Stretching polso e avambraccio (destro)",
+          "ru": "Растяжка запястья и предплечья (правая)",
+          "ko": "손목·전완 스트레칭 (오른쪽)",
+          "zh-Hans": "手腕与前臂拉伸（右）",
+          "zh-Hant": "手腕與前臂拉伸（右）",
+          "ar": "تمدد المعصم والساعد (الأيمن)",
+          "hi": "कलाई और फोरआर्म स्ट्रेच (दायाँ)",
+          "id": "Peregangan pergelangan & lengan bawah (kanan)",
+          "th": "ยืดข้อมือและแขนท่อนล่าง (ขวา)",
+          "vi": "Giãn cổ tay và cẳng tay (phải)",
+          "my": "လက်ကောက်ဝတ်နှင့် လက်ဖျံ ဆွဲဆန့် (ညာ)",
+          "sw": "Kunyoosha kifundo cha mkono na kigasha (kulia)"
+        }
       },
       {
         "id": "cat-thu-m3-s10-solo",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-thu-m3-s11-solo",
@@ -118,7 +318,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "左腕を伸ばして手のひらを反らし、前腕の筋肉をゆっくり伸ばす",
-        "illustrationId": "wrist-forearm-stretch"
+        "illustrationId": "wrist-forearm-stretch",
+        "names": {
+          "ja": "手首・前腕ストレッチ（左）",
+          "en": "Wrist & forearm stretch (left)",
+          "de": "Handgelenk- & Unterarmdehnung (links)",
+          "fr": "Étirement poignet et avant-bras (gauche)",
+          "es": "Estiramiento de muñeca y antebrazo (izquierda)",
+          "pt": "Alongamento de punho e antebraço (esquerda)",
+          "it": "Stretching polso e avambraccio (sinistro)",
+          "ru": "Растяжка запястья и предплечья (левая)",
+          "ko": "손목·전완 스트레칭 (왼쪽)",
+          "zh-Hans": "手腕与前臂拉伸（左）",
+          "zh-Hant": "手腕與前臂拉伸（左）",
+          "ar": "تمدد المعصم والساعد (الأيسر)",
+          "hi": "कलाई और फोरआर्म स्ट्रेच (बायाँ)",
+          "id": "Peregangan pergelangan & lengan bawah (kiri)",
+          "th": "ยืดข้อมือและแขนท่อนล่าง (ซ้าย)",
+          "vi": "Giãn cổ tay và cẳng tay (trái)",
+          "my": "လက်ကောက်ဝတ်နှင့် လက်ဖျံ ဆွဲဆန့် (ဘယ်)",
+          "sw": "Kunyoosha kifundo cha mkono na kigasha (kushoto)"
+        }
       },
       {
         "id": "cat-thu-m3-s12-solo",
@@ -127,7 +347,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-thu-m3-s13-solo",
@@ -137,7 +377,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "右腕を頭上に伸ばして体を左に倒し、腹斜筋を伸ばす",
-        "illustrationId": "side-bend-standing"
+        "illustrationId": "side-bend-standing",
+        "names": {
+          "ja": "腹斜筋ストレッチ（体側を倒す・右）",
+          "en": "Oblique stretch (side bend, right)",
+          "de": "Dehnung der schrägen Bauchmuskeln (zur Seite neigen, rechts)",
+          "fr": "Étirement des obliques (inclinez le buste, droite)",
+          "es": "Estiramiento de oblicuos (inclínate de lado, derecha)",
+          "pt": "Alongamento de oblíquos (incline-se de lado, direita)",
+          "it": "Stretching obliqui (inclinazione laterale, destra)",
+          "ru": "Растяжка косых мышц (наклон вбок, вправо)",
+          "ko": "복사근 스트레칭 (옆으로 기울이기·오른쪽)",
+          "zh-Hans": "腹斜肌拉伸（侧倾·右）",
+          "zh-Hant": "腹斜肌拉伸（身體側彎、右）",
+          "ar": "تمدد عضلات البطن المائلة (مِل جانباً، يميناً)",
+          "hi": "ऑब्लिक स्ट्रेच (बगल में झुको, दाएँ)",
+          "id": "Peregangan oblik (miringkan badan, kanan)",
+          "th": "ยืดกล้ามท้องด้านข้าง (เอียงลำตัวไปทางขวา)",
+          "vi": "Giãn cơ liên sườn (nghiêng người, phải)",
+          "my": "ဝမ်းဗိုက်ဘေး ကြွက်သား ဆွဲဆန့် (ကိုယ်စောင်း၊ ညာ)",
+          "sw": "Kunyoosha misuli ya ubavu (inama kando, kulia)"
+        }
       },
       {
         "id": "cat-thu-m3-s14-solo",
@@ -146,7 +406,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-thu-m3-s15-solo",
@@ -156,11 +436,55 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "左腕を頭上に伸ばして体を右に倒し、腹斜筋を伸ばす",
-        "illustrationId": "side-bend-standing"
+        "illustrationId": "side-bend-standing",
+        "names": {
+          "ja": "腹斜筋ストレッチ（体側を倒す・左）",
+          "en": "Oblique stretch (side bend, left)",
+          "de": "Dehnung der schrägen Bauchmuskeln (zur Seite neigen, links)",
+          "fr": "Étirement des obliques (inclinez le buste, gauche)",
+          "es": "Estiramiento de oblicuos (inclínate de lado, izquierda)",
+          "pt": "Alongamento de oblíquos (incline-se de lado, esquerda)",
+          "it": "Stretching obliqui (inclinazione laterale, sinistra)",
+          "ru": "Растяжка косых мышц (наклон вбок, влево)",
+          "ko": "복사근 스트레칭 (옆으로 기울이기·왼쪽)",
+          "zh-Hans": "腹斜肌拉伸（侧倾·左）",
+          "zh-Hant": "腹斜肌拉伸（身體側彎、左）",
+          "ar": "تمدد عضلات البطن المائلة (مِل جانباً، يساراً)",
+          "hi": "ऑब्लिक स्ट्रेच (बगल में झुको, बाएँ)",
+          "id": "Peregangan oblik (miringkan badan, kiri)",
+          "th": "ยืดกล้ามท้องด้านข้าง (เอียงลำตัวไปทางซ้าย)",
+          "vi": "Giãn cơ liên sườn (nghiêng người, trái)",
+          "my": "ဝမ်းဗိုက်ဘေး ကြွက်သား ဆွဲဆန့် (ကိုယ်စောင်း၊ ဘယ်)",
+          "sw": "Kunyoosha misuli ya ubavu (inama kando, kushoto)"
+        }
       }
     ],
     "description": "プッシュアップとクランチ系種目で疲労した胸・三頭筋・手首・腹斜筋を、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",
     "estimatedKcalMin": 16,
-    "estimatedKcalMax": 32
+    "estimatedKcalMax": 32,
+    "names": {
+      "ja": "木曜クールダウン: 胸・腕ケアストレッチ",
+      "en": "Thu Cooldown: Chest & Arm Recovery Stretch",
+      "de": "Do – Abkühlen: Regenerationsdehnung für Brust & Arme",
+      "fr": "Jeu. – Retour au calme : étirements de récupération pectoraux et bras",
+      "es": "Jue. – Enfriamiento: estiramientos de recuperación de pecho y brazos",
+      "pt": "Qui. – Desaquecimento: alongamento de recuperação de peito e braços",
+      "it": "Giovedì, defaticamento: stretching di recupero petto e braccia",
+      "ru": "Четверг, заминка: восстановительная растяжка груди и рук",
+      "ko": "목요일 쿨다운: 가슴·팔 케어 스트레칭",
+      "zh-Hans": "周四放松：胸部与手臂舒缓拉伸",
+      "zh-Hant": "週四放鬆：胸部與手臂保養拉伸",
+      "ar": "تهدئة الخميس: تمدد العناية بالصدر والذراعين",
+      "hi": "गुरुवार कूल-डाउन: छाती और बाँह केयर स्ट्रेच",
+      "id": "Pendinginan Kamis: Peregangan Perawatan Dada & Lengan",
+      "th": "คูลดาวน์วันพฤหัสบดี: ยืดดูแลอกและแขน",
+      "vi": "Thả lỏng thứ Năm: Giãn cơ chăm sóc ngực và tay",
+      "my": "ကြာသပတေး အအေးခံ: ရင်ဘတ်နှင့် လက်မောင်း ဂရုစိုက် ဆွဲဆန့်",
+      "sw": "Kupoa Alhamisi: Kunyoosha kwa Kutunza Kifua na Mikono"
+    },
+    "descriptions": {
+      "ja": "プッシュアップとクランチ系種目で疲労した胸・三頭筋・手首・腹斜筋を、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",
+      "en": "Cooldown stretch that cares for the chest, triceps, wrists and obliques tired from the push-ups and crunch exercises at a pace of 40s + 20s rest."
+    }
   }
 }

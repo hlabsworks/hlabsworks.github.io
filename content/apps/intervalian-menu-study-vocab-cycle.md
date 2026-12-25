@@ -24,13 +24,19 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-vocab-cycle.j
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | 準備 | 1 分 |
 | セット数 | 1 |
 | 合計 | 30 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -41,6 +47,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-vocab-cycle.j
 | 5 | アクション | もう一度テスト | 5 分 | 印の単語だけ。言えたら印を消す |
 | 6 | 休憩 | 休憩 | 2 分 | 水を一口 |
 | 7 | アクション | 例文を作って声に出す | 5 分 | 残った単語で自分の例文を作る |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

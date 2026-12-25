@@ -25,17 +25,25 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/eye-rest-20-20-20.j
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 20 分 20 秒（約 20 分） |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
 | 1 | アクション | 作業 | 20 分 | いつもの作業を続ける。時間が来たら知らせる |
 | 2 | 休憩 | 遠くを見る | 20 秒 | 遠くを見てください。約6m先を眺める |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

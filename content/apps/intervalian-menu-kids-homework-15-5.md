@@ -25,17 +25,25 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/kids-homework-15-5.
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 20 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
 | 1 | アクション | 集中 | 15 分 | 宿題を1つ決めて取り組む。机の上は宿題だけに |
 | 2 | 休憩 | 休憩 | 5 分 | 席を立って体を動かす。水を一口 |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

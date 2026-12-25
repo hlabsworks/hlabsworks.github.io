@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/speech-1min-9.json"
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 9 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -46,6 +52,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/speech-1min-9.json"
 | 10 | 休憩 | 振り返り | 30 秒 | 言い直したい点を1つだけ決める |
 | 11 | アクション | テーマ：10年後の自分 | 1 分 | どうなっていたいか、そのために何をするか |
 | 12 | 休憩 | 振り返り | 30 秒 | 言い直したい点を1つだけ決める |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

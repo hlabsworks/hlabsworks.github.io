@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/hiit-20min.json"
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 20 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -73,6 +79,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/hiit-20min.json"
 | 37 | 休憩 | 休憩 | 20 秒 | 呼吸を整える |
 | 38 | 休憩 | クールダウン | 1 分 | 歩いて呼吸を整え、軽く体を伸ばす |
 
+</div>
+
 ## Intervalian でこのメニューを使う
 
 公開メニューは、アプリから取り込んで使えます。
@@ -98,11 +106,11 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 ### 同じ種類のメニュー
 
+- [飛ばないHIIT 10分\(マンション向け\)](/apps/intervalian/menus/no-jump-hiit-10/)（10 分）
+- [初心者HIIT 4分](/apps/intervalian/menus/beginner-hiit-4/)（4 分 10 秒）
 - [EMOM 10分](/apps/intervalian/menus/emom-10/)（10 分）
 - [全身宅トレ 30分](/apps/intervalian/menus/fullbody-30/)（30 分）
 - [脂肪燃焼タバタ 2ラウンド\(12分\)](/apps/intervalian/menus/fatburn-tabata-2r/)（11 分 40 秒）
-- [脂肪燃焼 低衝撃サーキット\(21分\)](/apps/intervalian/menus/fatburn-lowimpact-circuit/)（21 分）
-- [正月リセットHIIT 15分](/apps/intervalian/menus/newyear-reset-hiit-15/)（15 分）
 
 ### やり方ページ
 

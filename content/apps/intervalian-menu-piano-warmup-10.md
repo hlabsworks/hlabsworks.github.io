@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/piano-warmup-10.jso
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 10 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -54,6 +60,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/piano-warmup-10.jso
 | 18 | 休憩 | 休憩 | 20 秒 | 手を膝に置いて脱力する |
 | 19 | アクション | 両手アルペジオ | 40 秒 | 両手で分散和音をゆっくり均等な音で弾く |
 | 20 | 休憩 | 休憩 | 20 秒 | 手を膝に置いて脱力する |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

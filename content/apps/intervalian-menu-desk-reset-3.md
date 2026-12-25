@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/desk-reset-3.json"
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 3 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -43,6 +49,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/desk-reset-3.json"
 | 7 | アクション | 腰をひねる | 30 秒 | 座ったまま上体を左右にゆっくりひねる |
 | 8 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
 | 9 | 休憩 | 深呼吸 | 20 秒 | 鼻から吸って口から長く吐く |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

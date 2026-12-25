@@ -23,7 +23,27 @@
         "durationSeconds": 3600,
         "type": 1,
         "description": "時計と鉛筆だけ。本番と同じ順で解く",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "過去問を本番形式で解く",
+          "en": "Sit a past paper under exam conditions",
+          "de": "Altklausur unter Prüfungsbedingungen lösen",
+          "fr": "Faites une annale en conditions d'examen",
+          "es": "Haz un examen anterior en condiciones reales",
+          "pt": "Faça uma prova anterior em condições reais",
+          "it": "Svolgi una prova passata come all'esame",
+          "ru": "Решите прошлый вариант в условиях экзамена",
+          "ko": "기출문제를 실전처럼 풀기",
+          "zh-Hans": "按正式考试形式做真题",
+          "zh-Hant": "以正式考試形式解考古題",
+          "ar": "حل امتحاناً سابقاً بظروف الامتحان",
+          "hi": "परीक्षा की तरह पुराना प्रश्नपत्र हल करो",
+          "id": "Kerjakan soal tahun lalu seperti ujian asli",
+          "th": "ทำข้อสอบเก่าเหมือนสอบจริง",
+          "vi": "Giải đề cũ như thi thật",
+          "my": "မေးခွန်းဟောင်းကို တကယ့်စာမေးပွဲပုံစံ ဖြေ",
+          "sw": "Fanya mtihani wa zamani kama mtihani halisi"
+        }
       },
       {
         "id": "cat-exam-m1-s2",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 300,
         "type": 2,
-        "description": "席を離れて水を一口"
+        "description": "席を離れて水を一口",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-exam-m1-s3",
@@ -42,7 +82,27 @@
         "durationSeconds": 300,
         "type": 1,
         "description": "正誤だけ付けて、分野別の正答数をメモ",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "採点",
+          "en": "Mark it",
+          "de": "Auswertung",
+          "fr": "Correction",
+          "es": "Corrección",
+          "pt": "Correção",
+          "it": "Correzione",
+          "ru": "Проверка работы",
+          "ko": "채점",
+          "zh-Hans": "评分",
+          "zh-Hant": "評分",
+          "ar": "التصحيح",
+          "hi": "अंक देना",
+          "id": "Penilaian",
+          "th": "ให้คะแนน",
+          "vi": "Chấm điểm",
+          "my": "အမှတ်ပေး",
+          "sw": "Sahihisha"
+        }
       },
       {
         "id": "cat-exam-m1-s4",
@@ -52,7 +112,27 @@
         "durationSeconds": 900,
         "type": 1,
         "description": "正解の理由と、選んだ誤答の理由を確認",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "間違えた問題の解説を読む",
+          "en": "Read the explanations for the misses",
+          "de": "Erklärungen zu den Fehlern lesen",
+          "fr": "Lisez les explications de vos erreurs",
+          "es": "Lee las explicaciones de tus errores",
+          "pt": "Leia as explicações dos seus erros",
+          "it": "Leggi le spiegazioni degli errori",
+          "ru": "Прочитайте разбор ошибок",
+          "ko": "틀린 문제의 해설 읽기",
+          "zh-Hans": "阅读错题解析",
+          "zh-Hant": "閱讀錯題解析",
+          "ar": "اقرأ شرح الأسئلة الخاطئة",
+          "hi": "गलत सवालों की व्याख्या पढ़ो",
+          "id": "Baca pembahasan soal yang salah",
+          "th": "อ่านคำอธิบายข้อที่ผิด",
+          "vi": "Đọc lời giải các câu sai",
+          "my": "မှားသော မေးခွန်းများ၏ ရှင်းလင်းချက် ဖတ်",
+          "sw": "Soma maelezo ya maswali uliyokosea"
+        }
       },
       {
         "id": "cat-exam-m1-s5",
@@ -62,9 +142,53 @@
         "durationSeconds": 240,
         "type": 1,
         "description": "落とした分野と次に復習する範囲を書く",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "弱点メモ",
+          "en": "Weak-spot notes",
+          "de": "Schwachstellen notieren",
+          "fr": "Notez vos points faibles",
+          "es": "Anota tus puntos débiles",
+          "pt": "Anote seus pontos fracos",
+          "it": "Appunti sui punti deboli",
+          "ru": "Заметки о слабых местах",
+          "ko": "약점 메모",
+          "zh-Hans": "薄弱点笔记",
+          "zh-Hant": "弱點筆記",
+          "ar": "ملاحظات نقاط الضعف",
+          "hi": "कमज़ोरियों के नोट्स",
+          "id": "Catatan kelemahan",
+          "th": "จดจุดอ่อน",
+          "vi": "Ghi chú điểm yếu",
+          "my": "အားနည်းချက် မှတ်စု",
+          "sw": "Andika udhaifu wako"
+        }
       }
     ],
-    "description": "準備1分→過去問60分→休憩5分→採点5分→解説読み15分→弱点メモ4分。演習中は参考書やスマホを閉じ、本番と同じ条件で時間配分を練習しましょう。"
+    "description": "準備1分→過去問60分→休憩5分→採点5分→解説読み15分→弱点メモ4分。演習中は参考書やスマホを閉じ、本番と同じ条件で時間配分を練習しましょう。",
+    "names": {
+      "ja": "資格試験: 過去問演習+復習",
+      "en": "Exam Prep: Past Paper + Review",
+      "de": "Prüfungsvorbereitung: Altklausur + Wiederholung",
+      "fr": "Préparation d'examen : annales + révision",
+      "es": "Preparación de examen: examen anterior + repaso",
+      "pt": "Preparação para exame: prova anterior + revisão",
+      "it": "Esame di abilitazione: prove passate + ripasso",
+      "ru": "Квалификационный экзамен: прошлые варианты + повторение",
+      "ko": "자격시험: 기출문제 풀이+복습",
+      "zh-Hans": "资格考试：真题演练+复习",
+      "zh-Hant": "證照考試：考古題練習＋複習",
+      "ar": "امتحان الشهادة: امتحانات سابقة + مراجعة",
+      "hi": "सर्टिफ़िकेशन परीक्षा: पुराने प्रश्नपत्र + रिवीज़न",
+      "id": "Ujian Sertifikasi: Soal Tahun Lalu + Ulasan",
+      "th": "สอบใบรับรอง: ทำข้อสอบเก่า+ทบทวน",
+      "vi": "Thi chứng chỉ: Giải đề cũ + ôn lại",
+      "my": "လက်မှတ်စာမေးပွဲ: မေးခွန်းဟောင်း လေ့ကျင့်+ပြန်လေ့လာ",
+      "sw": "Mtihani wa Cheti: Maswali ya Zamani + Mapitio"
+    },
+    "descriptions": {
+      "ja": "準備1分→過去問60分→休憩5分→採点5分→解説読み15分→弱点メモ4分。演習中は参考書やスマホを閉じ、本番と同じ条件で時間配分を練習しましょう。",
+      "en": "One minute to prepare, then past paper (60 min), break (5), marking (5), explanations (15), and weak-spot notes (4). Put away books and your phone during the paper so you practice real pacing."
+    }
   }
 }

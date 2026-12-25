@@ -23,7 +23,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "プランク姿勢から膝を交互に胸へ引き寄せる。体幹を締めて腰が落ちないようにする",
-        "illustrationId": "mountain-climber-plank"
+        "illustrationId": "mountain-climber-plank",
+        "names": {
+          "ja": "マウンテンクライマー",
+          "en": "Mountain climbers",
+          "de": "Bergsteiger",
+          "fr": "Mountain climbers",
+          "es": "Escaladores",
+          "pt": "Escaladores",
+          "it": "Mountain climber",
+          "ru": "Скалолаз",
+          "ko": "마운틴 클라이머",
+          "zh-Hans": "登山跑",
+          "zh-Hant": "登山跑",
+          "ar": "متسلق الجبال",
+          "hi": "माउंटेन क्लाइंबर",
+          "id": "Mountain climber",
+          "th": "เมาน์เทนไคลม์เบอร์",
+          "vi": "Leo núi tại chỗ",
+          "my": "Mountain climber",
+          "sw": "Mountain climber"
+        }
       },
       {
         "id": "cat-fri-m1-s2-solo",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fri-m1-s3-solo",
@@ -42,7 +82,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "しゃがむ→キック→ジャンプの複合動作。体幹を締めて一連の流れをスムーズに",
-        "illustrationId": "plank-to-stand"
+        "illustrationId": "plank-to-stand",
+        "names": {
+          "ja": "バーピー",
+          "en": "Burpees",
+          "de": "Burpees",
+          "fr": "Burpees",
+          "es": "Burpees",
+          "pt": "Burpees",
+          "it": "Burpee",
+          "ru": "Бёрпи",
+          "ko": "버피",
+          "zh-Hans": "波比跳",
+          "zh-Hant": "波比跳",
+          "ar": "بيربي",
+          "hi": "बर्पी",
+          "id": "Burpee",
+          "th": "เบอร์พี",
+          "vi": "Burpee",
+          "my": "Burpee",
+          "sw": "Burpee"
+        }
       },
       {
         "id": "cat-fri-m1-s4-solo",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fri-m1-s5-solo",
@@ -61,7 +141,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "腿を高く上げながらその場で走る。体幹を締めてリズムよく",
-        "illustrationId": "high-knees-run"
+        "illustrationId": "high-knees-run",
+        "names": {
+          "ja": "ハイニー",
+          "en": "High knees",
+          "de": "Kniehebelauf",
+          "fr": "Montées de genoux rapides",
+          "es": "Rodillas altas",
+          "pt": "Joelhos altos",
+          "it": "Ginocchia alte",
+          "ru": "Бег с высоким подъёмом колен",
+          "ko": "하이니",
+          "zh-Hans": "高抬腿跑",
+          "zh-Hant": "高抬腿跑",
+          "ar": "الجري برفع الركبتين",
+          "hi": "हाई नीज़",
+          "id": "High knees",
+          "th": "วิ่งยกเข่าสูง",
+          "vi": "Chạy nâng cao gối",
+          "my": "ဒူးမြှောက် ပြေး",
+          "sw": "Kukimbia magoti juu"
+        }
       },
       {
         "id": "cat-fri-m1-s6-solo",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fri-m1-s7-solo",
@@ -80,7 +200,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "横に大きくジャンプして片脚で着地し、バランスを取る。反対側も交互に行う",
-        "illustrationId": "skater-hop"
+        "illustrationId": "skater-hop",
+        "names": {
+          "ja": "スケーターホップ",
+          "en": "Skater hops",
+          "de": "Skater-Sprünge",
+          "fr": "Sauts de patineur",
+          "es": "Saltos de patinador",
+          "pt": "Saltos de patinador",
+          "it": "Salti dello skater",
+          "ru": "Прыжки конькобежца",
+          "ko": "스케이터 홉",
+          "zh-Hans": "滑冰者跳",
+          "zh-Hant": "滑冰跳",
+          "ar": "قفزات المتزلج",
+          "hi": "स्केटर हॉप",
+          "id": "Skater hop",
+          "th": "กระโดดสเก็ตเตอร์",
+          "vi": "Nhảy kiểu trượt băng",
+          "my": "Skater hop",
+          "sw": "Skater hop"
+        }
       },
       {
         "id": "cat-fri-m1-s8-solo",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fri-m1-s1-r2-solo",
@@ -99,7 +259,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "プランク姿勢から膝を交互に胸へ引き寄せる。体幹を締めて腰が落ちないようにする",
-        "illustrationId": "mountain-climber-plank"
+        "illustrationId": "mountain-climber-plank",
+        "names": {
+          "ja": "マウンテンクライマー",
+          "en": "Mountain climbers",
+          "de": "Bergsteiger",
+          "fr": "Mountain climbers",
+          "es": "Escaladores",
+          "pt": "Escaladores",
+          "it": "Mountain climber",
+          "ru": "Скалолаз",
+          "ko": "마운틴 클라이머",
+          "zh-Hans": "登山跑",
+          "zh-Hant": "登山跑",
+          "ar": "متسلق الجبال",
+          "hi": "माउंटेन क्लाइंबर",
+          "id": "Mountain climber",
+          "th": "เมาน์เทนไคลม์เบอร์",
+          "vi": "Leo núi tại chỗ",
+          "my": "Mountain climber",
+          "sw": "Mountain climber"
+        }
       },
       {
         "id": "cat-fri-m1-s2-r2-solo",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fri-m1-s3-r2-solo",
@@ -118,7 +318,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "しゃがむ→キック→ジャンプの複合動作。体幹を締めて一連の流れをスムーズに",
-        "illustrationId": "plank-to-stand"
+        "illustrationId": "plank-to-stand",
+        "names": {
+          "ja": "バーピー",
+          "en": "Burpees",
+          "de": "Burpees",
+          "fr": "Burpees",
+          "es": "Burpees",
+          "pt": "Burpees",
+          "it": "Burpee",
+          "ru": "Бёрпи",
+          "ko": "버피",
+          "zh-Hans": "波比跳",
+          "zh-Hant": "波比跳",
+          "ar": "بيربي",
+          "hi": "बर्पी",
+          "id": "Burpee",
+          "th": "เบอร์พี",
+          "vi": "Burpee",
+          "my": "Burpee",
+          "sw": "Burpee"
+        }
       },
       {
         "id": "cat-fri-m1-s4-r2-solo",
@@ -127,7 +347,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fri-m1-s5-r2-solo",
@@ -137,7 +377,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "腿を高く上げながらその場で走る。体幹を締めてリズムよく",
-        "illustrationId": "high-knees-run"
+        "illustrationId": "high-knees-run",
+        "names": {
+          "ja": "ハイニー",
+          "en": "High knees",
+          "de": "Kniehebelauf",
+          "fr": "Montées de genoux rapides",
+          "es": "Rodillas altas",
+          "pt": "Joelhos altos",
+          "it": "Ginocchia alte",
+          "ru": "Бег с высоким подъёмом колен",
+          "ko": "하이니",
+          "zh-Hans": "高抬腿跑",
+          "zh-Hant": "高抬腿跑",
+          "ar": "الجري برفع الركبتين",
+          "hi": "हाई नीज़",
+          "id": "High knees",
+          "th": "วิ่งยกเข่าสูง",
+          "vi": "Chạy nâng cao gối",
+          "my": "ဒူးမြှောက် ပြေး",
+          "sw": "Kukimbia magoti juu"
+        }
       },
       {
         "id": "cat-fri-m1-s6-r2-solo",
@@ -146,7 +406,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-fri-m1-s7-r2-solo",
@@ -156,11 +436,55 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "横に大きくジャンプして片脚で着地し、バランスを取る。反対側も交互に行う",
-        "illustrationId": "skater-hop"
+        "illustrationId": "skater-hop",
+        "names": {
+          "ja": "スケーターホップ",
+          "en": "Skater hops",
+          "de": "Skater-Sprünge",
+          "fr": "Sauts de patineur",
+          "es": "Saltos de patinador",
+          "pt": "Saltos de patinador",
+          "it": "Salti dello skater",
+          "ru": "Прыжки конькобежца",
+          "ko": "스케이터 홉",
+          "zh-Hans": "滑冰者跳",
+          "zh-Hant": "滑冰跳",
+          "ar": "قفزات المتزلج",
+          "hi": "स्केटर हॉप",
+          "id": "Skater hop",
+          "th": "กระโดดสเก็ตเตอร์",
+          "vi": "Nhảy kiểu trượt băng",
+          "my": "Skater hop",
+          "sw": "Skater hop"
+        }
       }
     ],
     "description": "準備1分: 軽く足踏みしながら心拍を上げ、着地の姿勢を確認する。マウンテンクライマー→バーピー→ハイニー→スケーターホップを40秒+休憩20秒で2周。クールダウン1分: 呼吸を整えて心拍を落ち着け、メイン②へ。",
     "estimatedKcalMin": 80,
-    "estimatedKcalMax": 120
+    "estimatedKcalMax": 120,
+    "names": {
+      "ja": "金曜メイン①: 全身HIIT",
+      "en": "Fri Main 1: Full-Body HIIT",
+      "de": "Fr – Hauptteil 1: Ganzkörper-HIIT",
+      "fr": "Ven. – Principal 1 : HIIT corps entier",
+      "es": "Vie. – Principal 1: HIIT de cuerpo completo",
+      "pt": "Sex. – Principal 1: HIIT de corpo inteiro",
+      "it": "Venerdì, parte principale 1: HIIT corpo intero",
+      "ru": "Пятница, основная часть 1: HIIT для всего тела",
+      "ko": "금요일 메인 1: 전신 HIIT",
+      "zh-Hans": "周五主训练1：全身 HIIT",
+      "zh-Hant": "週五主訓練①：全身 HIIT",
+      "ar": "تمرين الجمعة الرئيسي 1: HIIT للجسم كاملاً",
+      "hi": "शुक्रवार मेन 1: पूरा शरीर HIIT",
+      "id": "Latihan Utama Jumat 1: HIIT Seluruh Tubuh",
+      "th": "ช่วงหลัก 1 วันศุกร์: HIIT ทั้งตัว",
+      "vi": "Phần chính 1 thứ Sáu: HIIT toàn thân",
+      "my": "သောကြာ အဓိက 1: တစ်ကိုယ်လုံး HIIT",
+      "sw": "Sehemu Kuu 1 Ijumaa: HIIT ya Mwili Mzima"
+    },
+    "descriptions": {
+      "ja": "準備1分: 軽く足踏みしながら心拍を上げ、着地の姿勢を確認する。マウンテンクライマー→バーピー→ハイニー→スケーターホップを40秒+休憩20秒で2周。クールダウン1分: 呼吸を整えて心拍を落ち着け、メイン②へ。",
+      "en": "Prep (1 min): march lightly in place to raise your heart rate and check your landing form. Mountain climbers → burpees → high knees → skater hops, 40s + 20s rest, 2 rounds. Cooldown (1 min): settle your breathing and bring your heart rate down before Main 2."
+    }
   }
 }

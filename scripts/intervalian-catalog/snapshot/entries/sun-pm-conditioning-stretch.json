@@ -23,7 +23,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "仰向けで両膝を揃えて右に倒し、背骨をゆるめる",
-        "illustrationId": "supine-twist"
+        "illustrationId": "supine-twist",
+        "names": {
+          "ja": "仰向け脊柱ひねり（膝を倒してリラックス・右）",
+          "en": "Lying spinal twist (drop the knees and relax, right)",
+          "de": "Wirbelsäulendrehung im Liegen (Knie ablegen, entspannen, rechts)",
+          "fr": "Torsion allongée (laissez tomber les genoux, relâchez, droite)",
+          "es": "Giro espinal boca arriba (deja caer las rodillas y relaja, derecha)",
+          "pt": "Torção deitada (solte os joelhos para o lado e relaxe, direita)",
+          "it": "Torsione spinale da supini (lascia cadere le ginocchia, destra)",
+          "ru": "Скручивание лёжа (опустите колени и расслабьтесь, вправо)",
+          "ko": "누워서 척추 비틀기 (무릎 내리고 릴랙스·오른쪽)",
+          "zh-Hans": "仰卧脊柱扭转（倒膝放松·右）",
+          "zh-Hant": "仰臥脊椎扭轉（膝蓋倒向一側放鬆、右）",
+          "ar": "التواء العمود الفقري مستلقياً (أنزل الركبتين واسترخِ، يميناً)",
+          "hi": "लेटकर रीढ़ मोड़ना (घुटने गिराकर रिलैक्स, दाएँ)",
+          "id": "Putaran tulang belakang telentang (jatuhkan lutut, rileks, kanan)",
+          "th": "นอนหงายบิดกระดูกสันหลัง (เอนเข่าผ่อนคลาย ขวา)",
+          "vi": "Nằm ngửa xoay cột sống (ngả gối thư giãn, phải)",
+          "my": "ပက်လက် ကျောရိုး လှည့် (ဒူးချပြီး ဖြေလျှော့၊ ညာ)",
+          "sw": "Kugeuza uti wa mgongo ukilala chali (laza magoti, kulia)"
+        }
       },
       {
         "id": "cat-sunpm-m3-s2-solo",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunpm-m3-s3-solo",
@@ -42,7 +82,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "仰向けで両膝を揃えて左に倒し、背骨をゆるめる",
-        "illustrationId": "supine-twist"
+        "illustrationId": "supine-twist",
+        "names": {
+          "ja": "仰向け脊柱ひねり（膝を倒してリラックス・左）",
+          "en": "Lying spinal twist (drop the knees and relax, left)",
+          "de": "Wirbelsäulendrehung im Liegen (Knie ablegen, entspannen, links)",
+          "fr": "Torsion allongée (laissez tomber les genoux, relâchez, gauche)",
+          "es": "Giro espinal boca arriba (deja caer las rodillas y relaja, izquierda)",
+          "pt": "Torção deitada (solte os joelhos para o lado e relaxe, esquerda)",
+          "it": "Torsione spinale da supini (lascia cadere le ginocchia, sinistra)",
+          "ru": "Скручивание лёжа (опустите колени и расслабьтесь, влево)",
+          "ko": "누워서 척추 비틀기 (무릎 내리고 릴랙스·왼쪽)",
+          "zh-Hans": "仰卧脊柱扭转（倒膝放松·左）",
+          "zh-Hant": "仰臥脊椎扭轉（膝蓋倒向一側放鬆、左）",
+          "ar": "التواء العمود الفقري مستلقياً (أنزل الركبتين واسترخِ، يساراً)",
+          "hi": "लेटकर रीढ़ मोड़ना (घुटने गिराकर रिलैक्स, बाएँ)",
+          "id": "Putaran tulang belakang telentang (jatuhkan lutut, rileks, kiri)",
+          "th": "นอนหงายบิดกระดูกสันหลัง (เอนเข่าผ่อนคลาย ซ้าย)",
+          "vi": "Nằm ngửa xoay cột sống (ngả gối thư giãn, trái)",
+          "my": "ပက်လက် ကျောရိုး လှည့် (ဒူးချပြီး ဖြေလျှော့၊ ဘယ်)",
+          "sw": "Kugeuza uti wa mgongo ukilala chali (laza magoti, kushoto)"
+        }
       },
       {
         "id": "cat-sunpm-m3-s4-solo",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunpm-m3-s5-solo",
@@ -61,7 +141,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "壁に脚を上げて仰向けになり、脚の疲れを抜く",
-        "illustrationId": "legs-up-wall"
+        "illustrationId": "legs-up-wall",
+        "names": {
+          "ja": "レッグスアップウォール（壁に脚を上げてリラックス）",
+          "en": "Legs up the wall (relax)",
+          "de": "Beine an der Wand (Beine hochlegen und entspannen)",
+          "fr": "Jambes au mur (levez les jambes et relâchez)",
+          "es": "Piernas en la pared (súbelas y relájate)",
+          "pt": "Pernas na parede (eleve-as e relaxe)",
+          "it": "Gambe al muro (solleva le gambe e rilassati)",
+          "ru": "Ноги на стене (поднимите ноги и расслабьтесь)",
+          "ko": "벽에 다리 올리기 (다리 올리고 릴랙스)",
+          "zh-Hans": "靠墙抬腿（双腿上墙放松）",
+          "zh-Hant": "靠牆抬腿（雙腿靠牆抬高放鬆）",
+          "ar": "رفع الساقين على الحائط (استرخِ)",
+          "hi": "लेग्स अप द वॉल (दीवार पर पैर उठाकर रिलैक्स)",
+          "id": "Kaki di dinding (angkat kaki ke dinding dan rileks)",
+          "th": "ยกขาพิงกำแพง (ผ่อนคลาย)",
+          "vi": "Gác chân lên tường (thư giãn)",
+          "my": "နံရံပေါ် ခြေထောက်တင် (ဖြေလျှော့)",
+          "sw": "Miguu juu ya ukuta (tulia)"
+        }
       },
       {
         "id": "cat-sunpm-m3-s6-solo",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunpm-m3-s7-solo",
@@ -80,7 +200,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "仰向けで両膝を抱え、足裏を持って股関節を開く",
-        "illustrationId": "glute-stretch-figure4"
+        "illustrationId": "glute-stretch-figure4",
+        "names": {
+          "ja": "ハッピーベイビーポーズ（仰向けで股関節を開いてリラックス）",
+          "en": "Happy baby pose (on your back, open the hips and relax)",
+          "de": "Happy Baby (Rückenlage, Hüfte öffnen und entspannen)",
+          "fr": "Posture du bébé heureux (sur le dos, ouvrez les hanches et relâchez)",
+          "es": "Postura del bebé feliz (boca arriba, abre la cadera y relájate)",
+          "pt": "Postura do bebê feliz (deitado, abra o quadril e relaxe)",
+          "it": "Happy baby (supini, apri le anche e rilassati)",
+          "ru": "Поза счастливого ребёнка (лёжа, раскройте бёдра и расслабьтесь)",
+          "ko": "해피 베이비 자세 (누워서 고관절 열고 릴랙스)",
+          "zh-Hans": "快乐婴儿式（仰卧打开髋部放松）",
+          "zh-Hant": "快樂嬰兒式（仰臥打開髖關節放鬆）",
+          "ar": "وضعية الطفل السعيد (مستلقياً، افتح الورك واسترخِ)",
+          "hi": "हैप्पी बेबी पोज़ (लेटकर कूल्हे खोलो और रिलैक्स)",
+          "id": "Pose bayi bahagia (telentang, buka pinggul, rileks)",
+          "th": "ท่าแฮปปี้เบบี้ (นอนหงายเปิดสะโพก ผ่อนคลาย)",
+          "vi": "Tư thế em bé hạnh phúc (nằm ngửa mở hông, thư giãn)",
+          "my": "ပျော်ရွှင်သော ကလေး ပုံစံ (ပက်လက် တင်ပါးဖွင့်ပြီး ဖြေလျှော့)",
+          "sw": "Mkao wa mtoto mwenye furaha (lala chali, fungua nyonga, tulia)"
+        }
       },
       {
         "id": "cat-sunpm-m3-s8-solo",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunpm-m3-s9-solo",
@@ -99,7 +259,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "仰向けで両膝を抱え、腰とお尻の力を抜く",
-        "illustrationId": "knee-hug-supine"
+        "illustrationId": "knee-hug-supine",
+        "names": {
+          "ja": "仰向けニーハグ（腰・お尻をリラックス）",
+          "en": "Lying knee hug (relax lower back and glutes)",
+          "de": "Knie zur Brust im Liegen (unteren Rücken und Gesäß entspannen)",
+          "fr": "Genoux à la poitrine, allongé (relâchez le bas du dos et les fessiers)",
+          "es": "Rodillas al pecho, boca arriba (relaja la zona lumbar y los glúteos)",
+          "pt": "Joelhos ao peito, deitado (relaxe a lombar e os glúteos)",
+          "it": "Ginocchia al petto da supini (rilassa lombari e glutei)",
+          "ru": "Колени к груди лёжа (расслабьте поясницу и ягодицы)",
+          "ko": "누워서 무릎 안기 (허리·엉덩이 릴랙스)",
+          "zh-Hans": "仰卧抱膝（放松腰部与臀部）",
+          "zh-Hant": "仰臥抱膝（放鬆腰部與臀部）",
+          "ar": "ضم الركبتين مستلقياً (أرخِ أسفل الظهر والأرداف)",
+          "hi": "लेटकर घुटने छाती से लगाना (कमर और कूल्हे ढीले छोड़ो)",
+          "id": "Peluk lutut telentang (rilekskan pinggang dan bokong)",
+          "th": "นอนหงายกอดเข่า (ผ่อนคลายเอวและก้น)",
+          "vi": "Nằm ngửa ôm gối (thư giãn thắt lưng và mông)",
+          "my": "ပက်လက် ဒူးပွေ့ (ခါးနှင့် တင်ပါး ဖြေလျှော့)",
+          "sw": "Kukumbatia magoti ukilala chali (legeza kiuno na matako)"
+        }
       },
       {
         "id": "cat-sunpm-m3-s10-solo",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunpm-m3-s11-solo",
@@ -118,7 +318,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "仰向けで足裏を合わせ、膝を開いて深呼吸する",
-        "illustrationId": "glute-stretch-figure4"
+        "illustrationId": "glute-stretch-figure4",
+        "names": {
+          "ja": "リクライニングバタフライ（仰向けで股関節を開き呼吸を深める）",
+          "en": "Reclined butterfly (on your back, open the hips, breathe deeply)",
+          "de": "Liegender Schmetterling (Hüfte öffnen, tiefer atmen)",
+          "fr": "Papillon allongé (ouvrez les hanches, respirez plus profondément)",
+          "es": "Mariposa reclinada (boca arriba, abre la cadera y respira más profundo)",
+          "pt": "Borboleta reclinada (deitado, abra o quadril e respire mais fundo)",
+          "it": "Farfalla reclinata (supini, apri le anche, respiro profondo)",
+          "ru": "Бабочка лёжа (раскройте бёдра и дышите глубже)",
+          "ko": "누운 나비 자세 (고관절 열고 깊게 호흡)",
+          "zh-Hans": "仰卧蝴蝶式（打开髋部，加深呼吸）",
+          "zh-Hant": "仰臥蝴蝶式（仰臥打開髖關節，加深呼吸）",
+          "ar": "الفراشة المستلقية (افتح الورك وعمّق تنفسك)",
+          "hi": "रिक्लाइनिंग बटरफ्लाई (लेटकर कूल्हे खोलो, साँस गहरी करो)",
+          "id": "Kupu-kupu telentang (buka pinggul, perdalam napas)",
+          "th": "ท่าผีเสื้อนอนหงาย (เปิดสะโพก หายใจลึกขึ้น)",
+          "vi": "Tư thế bướm nằm (nằm ngửa mở hông, thở sâu hơn)",
+          "my": "ပက်လက် လိပ်ပြာ ပုံစံ (တင်ပါးဖွင့်ပြီး အသက်ပြင်းပြင်းရှူ)",
+          "sw": "Kipepeo cha kulala chali (fungua nyonga, pumua kwa kina)"
+        }
       },
       {
         "id": "cat-sunpm-m3-s12-solo",
@@ -127,7 +347,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunpm-m3-s13-solo",
@@ -137,7 +377,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "仰向けで手足を投げ出し、全身の力を抜いて深呼吸する",
-        "illustrationId": "corpse-pose-supine"
+        "illustrationId": "corpse-pose-supine",
+        "names": {
+          "ja": "コープスポーズ（仰向けで全身の力を抜き深呼吸）",
+          "en": "Corpse pose (on your back, let go and breathe deeply)",
+          "de": "Totenstellung (Rückenlage, alles loslassen, tief atmen)",
+          "fr": "Posture du cadavre (sur le dos, relâchez tout le corps, respirez profondément)",
+          "es": "Postura del cadáver (boca arriba, suelta todo el cuerpo, respira profundo)",
+          "pt": "Postura do cadáver (deitado, solte o corpo todo, respire fundo)",
+          "it": "Posizione del cadavere (supini, rilassa tutto il corpo e respira)",
+          "ru": "Шавасана (лёжа, расслабьте всё тело и дышите глубоко)",
+          "ko": "송장 자세 (누워서 온몸의 힘 빼고 심호흡)",
+          "zh-Hans": "摊尸式（仰卧全身放松，深呼吸）",
+          "zh-Hant": "攤屍式（仰臥放鬆全身，深呼吸）",
+          "ar": "وضعية الجثة (استلقِ وأرخِ جسمك كاملاً وتنفس بعمق)",
+          "hi": "शवासन (लेटकर पूरा शरीर ढीला छोड़ो, गहरी साँस लो)",
+          "id": "Pose mayat (telentang, lemaskan seluruh tubuh, napas dalam)",
+          "th": "ท่าศพ (นอนหงายผ่อนคลายทั้งตัว หายใจลึกๆ)",
+          "vi": "Tư thế xác chết (nằm ngửa thả lỏng toàn thân, thở sâu)",
+          "my": "Savasana (ပက်လက် တစ်ကိုယ်လုံး ဖြေလျှော့ပြီး အသက်ပြင်းပြင်းရှူ)",
+          "sw": "Savasana (lala chali, legeza mwili wote, pumua kwa kina)"
+        }
       },
       {
         "id": "cat-sunpm-m3-s14-solo",
@@ -146,7 +406,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "深呼吸をして体の力を抜く"
+        "description": "深呼吸をして体の力を抜く",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunpm-m3-s15-solo",
@@ -156,11 +436,55 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "仰向けで手足を投げ出したまま、呼吸を整えて仕上げのリラックスをする",
-        "illustrationId": "corpse-pose-supine"
+        "illustrationId": "corpse-pose-supine",
+        "names": {
+          "ja": "コープスポーズ（呼吸を整えながら仕上げのリラックス）",
+          "en": "Corpse pose (settle your breath for a final relaxation)",
+          "de": "Totenstellung (Atem beruhigen, zum Abschluss entspannen)",
+          "fr": "Posture du cadavre (calmez la respiration, relaxation finale)",
+          "es": "Postura del cadáver (calma la respiración, relajación final)",
+          "pt": "Postura do cadáver (acalme a respiração, relaxamento final)",
+          "it": "Posizione del cadavere (regola il respiro, rilassamento finale)",
+          "ru": "Шавасана (выровняйте дыхание, финальное расслабление)",
+          "ko": "송장 자세 (호흡 가다듬으며 마무리 릴랙스)",
+          "zh-Hans": "摊尸式（调整呼吸，收尾放松）",
+          "zh-Hant": "攤屍式（調整呼吸，收尾放鬆）",
+          "ar": "وضعية الجثة (نظّم تنفسك، استرخاء ختامي)",
+          "hi": "शवासन (साँस सामान्य करते हुए अंतिम रिलैक्स)",
+          "id": "Pose mayat (atur napas, relaksasi penutup)",
+          "th": "ท่าศพ (ปรับลมหายใจ ผ่อนคลายปิดท้าย)",
+          "vi": "Tư thế xác chết (điều hòa hơi thở, thư giãn kết thúc)",
+          "my": "Savasana (အသက်ရှူ ညှိရင်း အဆုံးသတ် ဖြေလျှော့)",
+          "sw": "Savasana (tuliza pumzi, utulivu wa kumalizia)"
+        }
       }
     ],
     "description": "モビリティストレッチとコアスタビリティの後、仰向けの姿勢で全身をゆるめる仕上げのディープリラックスストレッチ。",
     "estimatedKcalMin": 16,
-    "estimatedKcalMax": 32
+    "estimatedKcalMax": 32,
+    "names": {
+      "ja": "日曜午後クールダウン: 仕上げのディープリラックス",
+      "en": "Sun PM Cooldown: Deep Relaxation Finisher",
+      "de": "So Nachmittag – Abkühlen: Tiefenentspannung zum Abschluss",
+      "fr": "Dim. après-midi – Retour au calme : relaxation profonde finale",
+      "es": "Dom. tarde – Enfriamiento: relajación profunda final",
+      "pt": "Dom. tarde – Desaquecimento: relaxamento profundo final",
+      "it": "Domenica pomeriggio, defaticamento: rilassamento profondo finale",
+      "ru": "Воскресенье днём, заминка: глубокое расслабление в завершение",
+      "ko": "일요일 오후 쿨다운: 마무리 딥 릴랙스",
+      "zh-Hans": "周日下午放松：收尾深度放松",
+      "zh-Hant": "週日下午放鬆：收尾深度放鬆",
+      "ar": "تهدئة بعد ظهر الأحد: استرخاء عميق ختامي",
+      "hi": "रविवार दोपहर कूल-डाउन: अंतिम गहरा रिलैक्स",
+      "id": "Pendinginan Minggu Sore: Relaksasi Dalam Penutup",
+      "th": "คูลดาวน์บ่ายวันอาทิตย์: ผ่อนคลายลึกปิดท้าย",
+      "vi": "Thả lỏng chiều Chủ nhật: Thư giãn sâu kết thúc",
+      "my": "တနင်္ဂနွေ မွန်းလွဲ အအေးခံ: အဆုံးသတ် နက်ရှိုင်းစွာ ဖြေလျှော့",
+      "sw": "Kupoa Jumapili Alasiri: Utulivu wa Kina wa Kumalizia"
+    },
+    "descriptions": {
+      "ja": "モビリティストレッチとコアスタビリティの後、仰向けの姿勢で全身をゆるめる仕上げのディープリラックスストレッチ。",
+      "en": "Finishing deep relaxation stretch, done lying on your back to loosen the whole body after the mobility stretches and core stability work."
+    }
   }
 }

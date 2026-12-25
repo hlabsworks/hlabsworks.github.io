@@ -3,7 +3,7 @@
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
 title: "Intervalian の公開メニュー一覧（時間配分とタイマー設定）"
 url: /apps/intervalian/menus/
-summary: "インターバルタイマー Intervalian の公開カタログから、日本語のメニュー 51 件とルーティン 17 件を紹介する一覧。合計時間とレベル、各ステップの時間配分を確認できます。"
+summary: "インターバルタイマー Intervalian の公開カタログから、日本語のメニュー 61 件とルーティン 17 件を紹介する一覧。合計時間とレベル、各ステップの時間配分を確認できます。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: true
@@ -15,7 +15,7 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/index.json"
 
 > このページは、Intervalian の開発元である H Labs Works が書いています。
 
-Intervalian の公開カタログから、日本語のメニュー 51 件とルーティン 17 件を紹介します。名前を選ぶと、時間配分と取り込み方を見られます。ルーティンに含まれるメニューの時間配分は、各ルーティンのページにも載せています。
+Intervalian の公開カタログから、日本語のメニュー 61 件とルーティン 17 件を紹介します。名前を選ぶと、時間配分と取り込み方を見られます。ルーティンに含まれるメニューの時間配分は、各ルーティンのページにも載せています。
 
 タイマーの設定のしかたは、[やり方ページの一覧](/apps/intervalian/guides/) にまとめています。
 
@@ -23,7 +23,10 @@ Intervalian の公開カタログから、日本語のメニュー 51 件とル�
 
 - [正月リセットHIIT 15分](/apps/intervalian/menus/newyear-reset-hiit-15/)（15 分・中級）— その場ジョグ、スクワット、腕立て伏せ、マウンテンクライマー、ランジ、プランクの6種目を2周する15分HIIT。
 - [タバタ式ベーシック](/apps/intervalian/menus/tabata-basic/)（4 分 10 秒・上級）— 準備10秒のあと、全力20秒と休憩10秒を8本。
+- [タバタ式バーピー 4分](/apps/intervalian/menus/tabata-burpee-4/)（4 分 10 秒・上級）— バーピーだけを全力20秒\+休憩10秒で8本くり返すタバタ式の4分。
 - [HIIT脂肪燃焼 20分](/apps/intervalian/menus/hiit-20min/)（20 分・中級）— ウォームアップ1分のあと、6種目\(各40秒\+休憩20秒\)を3周してクールダウン1分。
+- [飛ばないHIIT 10分\(マンション向け\)](/apps/intervalian/menus/no-jump-hiit-10/)（10 分・中級）— ジャンプのない5種目を、30秒\+休憩30秒で2周する10分のHIIT。
+- [初心者HIIT 4分](/apps/intervalian/menus/beginner-hiit-4/)（4 分 10 秒・初級）— HIITをはじめて試す人向けの4分メニュー。
 - [EMOM 10分](/apps/intervalian/menus/emom-10/)（10 分・中級）— 毎分のはじめに種目をこなし、残りは休むEMOM形式を、30秒の動作と30秒の休憩で近似した10分。
 - [全身宅トレ 30分](/apps/intervalian/menus/fullbody-30/)（30 分・中級）— ウォームアップのあと、スクワット、膝つきプッシュアップ、グルートブリッジ、ステップタッチ、ランジ…
 - [脂肪燃焼タバタ 2ラウンド\(12分\)](/apps/intervalian/menus/fatburn-tabata-2r/)（11 分 40 秒）— 20秒全力\+10秒休憩を8本、これを2ラウンド行う脂肪燃焼タバタ。
@@ -33,6 +36,9 @@ Intervalian の公開カタログから、日本語のメニュー 51 件とル�
 
 - [初心者サーキット 10分](/apps/intervalian/menus/beginner-circuit-10/)（10 分・初級）— その場足踏みから首回しまで、30秒動いて30秒休む。
 - [コア10分](/apps/intervalian/menus/core-10/)（10 分・中級）— プランク、デッドバグ、サイドプランク左右、バードドッグの5種目を40秒\+休憩20秒で2周する10分。
+- [プランク 1分×3セット](/apps/intervalian/menus/plank-1min-3/)（4 分 10 秒・中級）— 1分のプランクを、30秒の休憩をはさんで3セット。
+- [EMOM 腕立て 10分](/apps/intervalian/menus/emom-pushups-10/)（10 分 10 秒・中級）— 1分ごとに腕立て伏せ10回、残りの時間は休むEMOM形式の10分。
+- [EMOM 懸垂 10分](/apps/intervalian/menus/emom-pullups-10/)（10 分 10 秒・上級）— 1分ごとに懸垂5回、残りの時間は休むEMOM形式の10分。
 - [脚トレ サーキット 12分](/apps/intervalian/menus/legs-circuit-12/)（12 分・中級）— スクワット、ランジ右・左、カーフレイズ、グルートブリッジ、壁座りの6種目を40秒\+休憩20秒で2周する12分。
 - [上半身サーキット 12分](/apps/intervalian/menus/upper-body-circuit-12/)（12 分・中級）— 腕立て伏せ、椅子ディップス、パイクプッシュアップ、スーパーマン、肩タップ、プランクの6種目を40秒\+休憩20秒で2周する12分。
 - [腹筋集中 8分](/apps/intervalian/menus/abs-8/)（8 分・中級）— クランチ、レッグレイズ、ロシアンツイスト、プランクの4種目を2周する8分の腹筋メニュー。
@@ -53,6 +59,7 @@ Intervalian の公開カタログから、日本語のメニュー 51 件とル�
 
 - [肩こり・首ストレッチ 8分](/apps/intervalian/menus/neck-shoulder-stretch/)（8 分・初級）— 首を右へ・左へ、肩をすくめて落とす、胸を開くなど8種目を40秒ずつ。
 - [朝のモビリティ 6分](/apps/intervalian/menus/morning-mobility-6/)（6 分・初級）— 猫と牛のポーズ、股関節回し、足首回しなど6種目を40秒ずつ。
+- [30秒ストレッチ 全身 10分](/apps/intervalian/menus/stretch-30s-fullbody-10/)（10 分・初級）— 首から脚、お尻まで、全身を30秒ずつ伸ばす10分のストレッチ。
 - [睡眠前ストレッチ 10分](/apps/intervalian/menus/sleep-stretch-10/)（10 分・初級）— 首回しから足首回しまで8種目を50秒ずつ行い、最後に深呼吸2分。
 - [椅子ヨガ・デスクストレッチ 5分](/apps/intervalian/menus/chair-yoga-5/)（5 分・初級）— 座って背伸び、首回し、肩回し、体側伸ばし、座って前屈、深呼吸の6種目を40秒ずつ。
 
@@ -91,7 +98,10 @@ Intervalian の公開カタログから、日本語のメニュー 51 件とル�
 
 ## スポーツ
 
+- [ボクシング 2分×4ラウンド](/apps/intervalian/menus/boxing-2min-rounds-4/)（11 分 30 秒・初級）— 2分×4ラウンドのボクシング練習。
+- [ボクシング 3分×3ラウンド](/apps/intervalian/menus/boxing-rounds-3/)（11 分 30 秒・中級）— 3分×3ラウンドのボクシング練習。
 - [ボクシング 3分×6ラウンド](/apps/intervalian/menus/boxing-rounds-6/)（24 分 30 秒・中級）— 3分×6ラウンドのボクシング練習。
+- [ボクシング 3分×12ラウンド](/apps/intervalian/menus/boxing-rounds-12/)（47 分 30 秒・上級）— 3分×12ラウンドのボクシング練習。
 - [ランニング ドリル 15分](/apps/intervalian/menus/running-drills-15/)（15 分・中級）— ウォームアップのあと、膝上げ、スキップ、バウンディング、流しのドリルを9本\(各30秒\+休憩30秒\)行ってクールダウンする15分。
 - [ゴルフ素振り 10分](/apps/intervalian/menus/golf-swing-10/)（10 分・初級）— ハーフスイング、フルスイング、フォーム確認、片手スイングを2周する10分の素振りメニュー。
 

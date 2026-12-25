@@ -23,7 +23,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "プランク姿勢で腰を左右にひねり、脇腹を意識して床に近づける",
-        "illustrationId": "side-plank"
+        "illustrationId": "side-plank",
+        "names": {
+          "ja": "プランクツイスト",
+          "en": "Plank twists",
+          "de": "Plank mit Drehung",
+          "fr": "Planche avec rotation",
+          "es": "Plancha con giro",
+          "pt": "Prancha com giro",
+          "it": "Plank con torsione",
+          "ru": "Планка с поворотом",
+          "ko": "플랭크 트위스트",
+          "zh-Hans": "平板支撑转体",
+          "zh-Hant": "平板支撐扭轉",
+          "ar": "بلانك مع الالتواء",
+          "hi": "प्लैंक ट्विस्ट",
+          "id": "Plank twist",
+          "th": "แพลงก์บิดตัว",
+          "vi": "Plank xoay người",
+          "my": "Plank ကိုယ်လှည့်",
+          "sw": "Plank ya kujigeuza"
+        }
       },
       {
         "id": "cat-tue-m2-s2-solo",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-tue-m2-s3-solo",
@@ -42,7 +82,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで脚を天井方向へ持ち上げ、下腹部を意識してゆっくり下ろす",
-        "illustrationId": "leg-raise-supine"
+        "illustrationId": "leg-raise-supine",
+        "names": {
+          "ja": "レッグレイズ",
+          "en": "Leg raises",
+          "de": "Beinheben",
+          "fr": "Relevé de jambes",
+          "es": "Elevación de piernas",
+          "pt": "Elevação de pernas",
+          "it": "Sollevamento gambe",
+          "ru": "Подъём ног",
+          "ko": "레그 레이즈",
+          "zh-Hans": "抬腿",
+          "zh-Hant": "抬腿",
+          "ar": "رفع الساقين",
+          "hi": "लेग रेज़",
+          "id": "Angkat kaki",
+          "th": "ยกขา",
+          "vi": "Nâng chân",
+          "my": "ခြေထောက် မြှောက်",
+          "sw": "Kuinua miguu"
+        }
       },
       {
         "id": "cat-tue-m2-s4-solo",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-tue-m2-s5-solo",
@@ -61,7 +141,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "座った姿勢で上体を後傾させ、膝を胸に引き寄せて下腹部を収縮させる",
-        "illustrationId": "knee-hug-supine"
+        "illustrationId": "knee-hug-supine",
+        "names": {
+          "ja": "ニートゥーチェスト",
+          "en": "Knees to chest",
+          "de": "Knie zur Brust",
+          "fr": "Genoux vers la poitrine",
+          "es": "Rodillas hacia el pecho",
+          "pt": "Joelhos em direção ao peito",
+          "it": "Ginocchia al petto",
+          "ru": "Подтягивание коленей к груди",
+          "ko": "니 투 체스트",
+          "zh-Hans": "收膝至胸",
+          "zh-Hant": "膝蓋靠胸",
+          "ar": "الركبة إلى الصدر",
+          "hi": "घुटने छाती तक",
+          "id": "Lutut ke dada",
+          "th": "ดึงเข่าเข้าอก",
+          "vi": "Kéo gối vào ngực",
+          "my": "ဒူးကို ရင်ဘတ်ဆီ ဆွဲ",
+          "sw": "Kuvuta magoti kifuani"
+        }
       },
       {
         "id": "cat-tue-m2-s6-solo",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-tue-m2-s1-r2-solo",
@@ -80,7 +200,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "プランク姿勢で腰を左右にひねり、脇腹を意識して床に近づける",
-        "illustrationId": "side-plank"
+        "illustrationId": "side-plank",
+        "names": {
+          "ja": "プランクツイスト",
+          "en": "Plank twists",
+          "de": "Plank mit Drehung",
+          "fr": "Planche avec rotation",
+          "es": "Plancha con giro",
+          "pt": "Prancha com giro",
+          "it": "Plank con torsione",
+          "ru": "Планка с поворотом",
+          "ko": "플랭크 트위스트",
+          "zh-Hans": "平板支撑转体",
+          "zh-Hant": "平板支撐扭轉",
+          "ar": "بلانك مع الالتواء",
+          "hi": "प्लैंक ट्विस्ट",
+          "id": "Plank twist",
+          "th": "แพลงก์บิดตัว",
+          "vi": "Plank xoay người",
+          "my": "Plank ကိုယ်လှည့်",
+          "sw": "Plank ya kujigeuza"
+        }
       },
       {
         "id": "cat-tue-m2-s2-r2-solo",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-tue-m2-s3-r2-solo",
@@ -99,7 +259,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで脚を天井方向へ持ち上げ、下腹部を意識してゆっくり下ろす",
-        "illustrationId": "leg-raise-supine"
+        "illustrationId": "leg-raise-supine",
+        "names": {
+          "ja": "レッグレイズ",
+          "en": "Leg raises",
+          "de": "Beinheben",
+          "fr": "Relevé de jambes",
+          "es": "Elevación de piernas",
+          "pt": "Elevação de pernas",
+          "it": "Sollevamento gambe",
+          "ru": "Подъём ног",
+          "ko": "레그 레이즈",
+          "zh-Hans": "抬腿",
+          "zh-Hant": "抬腿",
+          "ar": "رفع الساقين",
+          "hi": "लेग रेज़",
+          "id": "Angkat kaki",
+          "th": "ยกขา",
+          "vi": "Nâng chân",
+          "my": "ခြေထောက် မြှောက်",
+          "sw": "Kuinua miguu"
+        }
       },
       {
         "id": "cat-tue-m2-s4-r2-solo",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-tue-m2-s5-r2-solo",
@@ -118,7 +318,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "座った姿勢で上体を後傾させ、膝を胸に引き寄せて下腹部を収縮させる",
-        "illustrationId": "knee-hug-supine"
+        "illustrationId": "knee-hug-supine",
+        "names": {
+          "ja": "ニートゥーチェスト",
+          "en": "Knees to chest",
+          "de": "Knie zur Brust",
+          "fr": "Genoux vers la poitrine",
+          "es": "Rodillas hacia el pecho",
+          "pt": "Joelhos em direção ao peito",
+          "it": "Ginocchia al petto",
+          "ru": "Подтягивание коленей к груди",
+          "ko": "니 투 체스트",
+          "zh-Hans": "收膝至胸",
+          "zh-Hant": "膝蓋靠胸",
+          "ar": "الركبة إلى الصدر",
+          "hi": "घुटने छाती तक",
+          "id": "Lutut ke dada",
+          "th": "ดึงเข่าเข้าอก",
+          "vi": "Kéo gối vào ngực",
+          "my": "ဒူးကို ရင်ဘတ်ဆီ ဆွဲ",
+          "sw": "Kuvuta magoti kifuani"
+        }
       },
       {
         "id": "cat-tue-m2-s6-r2-solo",
@@ -127,7 +347,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-tue-m2-s1-r3-solo",
@@ -137,11 +377,55 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "プランク姿勢で腰を左右にひねり、脇腹を意識して床に近づける",
-        "illustrationId": "side-plank"
+        "illustrationId": "side-plank",
+        "names": {
+          "ja": "プランクツイスト",
+          "en": "Plank twists",
+          "de": "Plank mit Drehung",
+          "fr": "Planche avec rotation",
+          "es": "Plancha con giro",
+          "pt": "Prancha com giro",
+          "it": "Plank con torsione",
+          "ru": "Планка с поворотом",
+          "ko": "플랭크 트위스트",
+          "zh-Hans": "平板支撑转体",
+          "zh-Hant": "平板支撐扭轉",
+          "ar": "بلانك مع الالتواء",
+          "hi": "प्लैंक ट्विस्ट",
+          "id": "Plank twist",
+          "th": "แพลงก์บิดตัว",
+          "vi": "Plank xoay người",
+          "my": "Plank ကိုယ်လှည့်",
+          "sw": "Plank ya kujigeuza"
+        }
       }
     ],
     "description": "準備1分: プランク姿勢を軽く確認し、体幹に意識を向ける。プランクツイスト→レッグレイズ→ニートゥーチェストを30秒+休憩30秒で2周、仕上げにプランクツイストをもう1本追加。クールダウン1分: 腰を伸ばして呼吸を整える。",
     "estimatedKcalMin": 46,
-    "estimatedKcalMax": 72
+    "estimatedKcalMax": 72,
+    "names": {
+      "ja": "火曜メイン②: 体幹",
+      "en": "Tue Main 2: Core",
+      "de": "Di – Hauptteil 2: Rumpf",
+      "fr": "Mar. – Principal 2 : gainage",
+      "es": "Mar. – Principal 2: core",
+      "pt": "Ter. – Principal 2: core",
+      "it": "Martedì, parte principale 2: core",
+      "ru": "Вторник, основная часть 2: кор",
+      "ko": "화요일 메인 2: 코어",
+      "zh-Hans": "周二主训练2：核心",
+      "zh-Hant": "週二主訓練②：核心",
+      "ar": "تمرين الثلاثاء الرئيسي 2: الجذع",
+      "hi": "मंगलवार मेन 2: कोर",
+      "id": "Latihan Utama Selasa 2: Core",
+      "th": "ช่วงหลัก 2 วันอังคาร: แกนกลางลำตัว",
+      "vi": "Phần chính 2 thứ Ba: Cơ lõi",
+      "my": "အင်္ဂါ အဓိက 2: ကိုယ် အလယ်ပိုင်း",
+      "sw": "Sehemu Kuu 2 Jumanne: Kiini"
+    },
+    "descriptions": {
+      "ja": "準備1分: プランク姿勢を軽く確認し、体幹に意識を向ける。プランクツイスト→レッグレイズ→ニートゥーチェストを30秒+休憩30秒で2周、仕上げにプランクツイストをもう1本追加。クールダウン1分: 腰を伸ばして呼吸を整える。",
+      "en": "Prep (1 min): briefly check your plank position and focus on your core. Plank twists → leg raises → knees to chest, 30s + 30s rest, 2 rounds, then finish with one extra set of plank twists. Cooldown (1 min): stretch your lower back and settle your breathing."
+    }
   }
 }

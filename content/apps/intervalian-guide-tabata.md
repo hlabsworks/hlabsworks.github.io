@@ -28,12 +28,16 @@ ShowShareButtons: false
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 時間・回数 |
 |---|---|
 | 運動 | 20 秒 |
 | 休憩 | 10 秒 |
 | 回数 | 8 回 |
 | 合計 | 3 分 50 秒（最後の運動のあとの休憩を数えない場合） |
+
+</div>
 
 ## 種目の組み方の例
 
@@ -77,7 +81,7 @@ ShowShareButtons: false
 - これを 2 ラウンド行い、ラウンドの間に 2 分休む（アプリの画面では「セット数」が 2、「セット間休憩」が 2 分）
 - 最初に 60 秒の準備、最後に 60 秒のクールダウンが入り、合計は 11 分 40 秒
 
-このやり方に合う公開メニューの時間配分は、[タバタ式ベーシック](/apps/intervalian/menus/tabata-basic/) と [脂肪燃焼タバタ 2ラウンド](/apps/intervalian/menus/fatburn-tabata-2r/) のページで確かめられます。
+このやり方に合う公開メニューの時間配分は、[タバタ式ベーシック](/apps/intervalian/menus/tabata-basic/)、[タバタ式バーピー 4分](/apps/intervalian/menus/tabata-burpee-4/)、[脂肪燃焼タバタ 2ラウンド](/apps/intervalian/menus/fatburn-tabata-2r/) のページで確かめられます。
 
 ほかの公開メニューの時間配分は、[公開メニューの一覧](/apps/intervalian/menus/) にまとめています。
 

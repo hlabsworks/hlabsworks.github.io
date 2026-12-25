@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/toothbrush-2.json"
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 2 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -38,6 +44,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/toothbrush-2.json"
 | 2 | アクション | 左上 | 30 秒 | 左上の歯を外側、かみ合わせ、内側の順に |
 | 3 | アクション | 右下 | 30 秒 | 右下の歯を外側、かみ合わせ、内側の順に |
 | 4 | アクション | 左下 | 30 秒 | 左下の歯を外側、かみ合わせ、内側の順に |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

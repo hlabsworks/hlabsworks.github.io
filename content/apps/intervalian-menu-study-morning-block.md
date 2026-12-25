@@ -34,13 +34,19 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-morning-block
 
 準備1分→音読5分→テスト5分→休憩→書き取り5分→再テスト5分→休憩→例文作り5分。覚える語は20語程度に絞ると回しやすくなります。
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | 準備 | 1 分 |
 | セット数 | 1 |
 | 合計 | 30 分 |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -52,11 +58,15 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-morning-block
 | 6 | 休憩 | 休憩 | 2 分 | 水を一口 |
 | 7 | アクション | 例文を作って声に出す | 5 分 | 残った単語で自分の例文を作る |
 
+</div>
+
 ### 2. 数学\: 例題→自力→解き直し
 
 このメニューだけのページ: [数学\: 例題→自力→解き直し\(50分\)](/apps/intervalian/menus/study-math-practice/)
 
 準備1分→例題5分→自力15分→休憩→解き直し10分→類題11分→休憩→振り返り3分。自力パートは解答を見ずに粘ると定着しやすくなります。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -64,7 +74,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-morning-block
 | セット数 | 1 |
 | 合計 | 50 分 |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -76,11 +90,15 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-morning-block
 | 6 | 休憩 | 休憩 | 2 分 | 目を閉じて深呼吸 |
 | 7 | アクション | 振り返りメモ | 3 分 | つまずいた所と次に解く問題を書く |
 
+</div>
+
 ### 3. 歴史・暗記\: 読む→隠す→書く
 
 このメニューだけのページ: [歴史・暗記\: 読む→隠す→書く\(40分\)](/apps/intervalian/menus/study-history-recall/)
 
 準備1分→読む8分→書き出し7分→休憩→答え合わせ5分→読み直し5分→休憩→再度書き出し7分→最終確認2分。見直すより思い出す作業を中心にすると定着します。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -88,7 +106,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-morning-block
 | セット数 | 1 |
 | 合計 | 40 分 |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -100,6 +122,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-morning-block
 | 6 | 休憩 | 休憩 | 2 分 | 目を閉じて深呼吸 |
 | 7 | アクション | もう一度書き出す | 7 分 | 最初から全部。前回より増えたか確認 |
 | 8 | アクション | 最終確認 | 2 分 | まだ抜ける所を明日の課題にメモ |
+
+</div>
 
 ## Intervalian でこのルーティンを使う
 

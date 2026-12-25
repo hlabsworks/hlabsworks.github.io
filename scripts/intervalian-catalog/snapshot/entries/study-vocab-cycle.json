@@ -23,7 +23,27 @@
         "durationSeconds": 300,
         "type": 1,
         "description": "20 語を目安に、発音と意味をセットで",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "新しい単語を声に出して読む",
+          "en": "Read new words aloud",
+          "de": "Neue Wörter laut lesen",
+          "fr": "Lisez les nouveaux mots à voix haute",
+          "es": "Lee las palabras nuevas en voz alta",
+          "pt": "Leia as palavras novas em voz alta",
+          "it": "Leggi ad alta voce le parole nuove",
+          "ru": "Читайте новые слова вслух",
+          "ko": "새 단어를 소리 내어 읽기",
+          "zh-Hans": "大声朗读新单词",
+          "zh-Hant": "大聲朗讀新單字",
+          "ar": "اقرأ الكلمات الجديدة بصوت عالٍ",
+          "hi": "नए शब्द ज़ोर से पढ़ो",
+          "id": "Baca kata baru dengan suara keras",
+          "th": "อ่านคำศัพท์ใหม่ออกเสียง",
+          "vi": "Đọc to từ mới",
+          "my": "စကားလုံးအသစ်များကို အသံထွက်ဖတ်",
+          "sw": "Soma maneno mapya kwa sauti"
+        }
       },
       {
         "id": "cat-vocab-m1-s2",
@@ -33,7 +53,27 @@
         "durationSeconds": 300,
         "type": 1,
         "description": "言えなかった単語に印を付ける",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "意味を隠してテスト",
+          "en": "Hide the meanings and test",
+          "de": "Bedeutung verdecken und testen",
+          "fr": "Cachez le sens et testez-vous",
+          "es": "Tapa el significado y ponte a prueba",
+          "pt": "Esconda o significado e teste-se",
+          "it": "Copri i significati e verifica",
+          "ru": "Закройте значения и проверьте себя",
+          "ko": "뜻을 가리고 테스트",
+          "zh-Hans": "遮住释义自测",
+          "zh-Hant": "遮住意思自我測驗",
+          "ar": "أخفِ المعاني واختبر نفسك",
+          "hi": "अर्थ छिपाकर टेस्ट करो",
+          "id": "Tutup artinya lalu uji diri",
+          "th": "ปิดความหมายแล้วทดสอบ",
+          "vi": "Che nghĩa và tự kiểm tra",
+          "my": "အဓိပ္ပာယ်ကို ဖုံးပြီး စစ်ဆေး",
+          "sw": "Ficha maana na ujipime"
+        }
       },
       {
         "id": "cat-vocab-m1-s3",
@@ -42,7 +82,27 @@
         "name": "休憩",
         "durationSeconds": 120,
         "type": 2,
-        "description": "立って肩を回す"
+        "description": "立って肩を回す",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-vocab-m1-s4",
@@ -52,7 +112,27 @@
         "durationSeconds": 300,
         "type": 1,
         "description": "つづりと例文を 1 つずつ書く",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "印の単語を書いて覚える",
+          "en": "Write the marked words",
+          "de": "Markierte Wörter schreiben und lernen",
+          "fr": "Écrivez les mots marqués pour les retenir",
+          "es": "Escribe las palabras marcadas para memorizarlas",
+          "pt": "Escreva as palavras marcadas para memorizar",
+          "it": "Scrivi e memorizza le parole segnate",
+          "ru": "Выпишите и запомните отмеченные слова",
+          "ko": "표시한 단어 쓰면서 외우기",
+          "zh-Hans": "抄写记忆标记的单词",
+          "zh-Hant": "書寫背誦標記的單字",
+          "ar": "اكتب الكلمات المعلّمة واحفظها",
+          "hi": "चिह्नित शब्द लिखकर याद करो",
+          "id": "Tulis dan hafalkan kata yang ditandai",
+          "th": "เขียนคำที่ทำเครื่องหมายไว้เพื่อจำ",
+          "vi": "Viết để nhớ các từ đã đánh dấu",
+          "my": "မှတ်ထားသော စကားလုံးများကို ရေးပြီး ကျက်",
+          "sw": "Andika maneno yaliyowekewa alama ili uyakumbuke"
+        }
       },
       {
         "id": "cat-vocab-m1-s5",
@@ -62,7 +142,27 @@
         "durationSeconds": 300,
         "type": 1,
         "description": "印の単語だけ。言えたら印を消す",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "もう一度テスト",
+          "en": "Test again",
+          "de": "Noch einmal testen",
+          "fr": "Testez-vous à nouveau",
+          "es": "Ponte a prueba otra vez",
+          "pt": "Teste-se de novo",
+          "it": "Verifica di nuovo",
+          "ru": "Проверьте себя ещё раз",
+          "ko": "다시 한번 테스트",
+          "zh-Hans": "再测一次",
+          "zh-Hant": "再測驗一次",
+          "ar": "اختبر نفسك مرة أخرى",
+          "hi": "फिर से टेस्ट करो",
+          "id": "Uji sekali lagi",
+          "th": "ทดสอบอีกครั้ง",
+          "vi": "Kiểm tra lại lần nữa",
+          "my": "ထပ်မံ စစ်ဆေး",
+          "sw": "Jipime tena"
+        }
       },
       {
         "id": "cat-vocab-m1-s6",
@@ -71,7 +171,27 @@
         "name": "休憩",
         "durationSeconds": 120,
         "type": 2,
-        "description": "水を一口"
+        "description": "水を一口",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-vocab-m1-s7",
@@ -81,9 +201,53 @@
         "durationSeconds": 300,
         "type": 1,
         "description": "残った単語で自分の例文を作る",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "例文を作って声に出す",
+          "en": "Make your own sentences aloud",
+          "de": "Eigene Beispielsätze bilden und laut sprechen",
+          "fr": "Créez des phrases et dites-les à voix haute",
+          "es": "Crea frases de ejemplo y dilas en voz alta",
+          "pt": "Crie frases de exemplo e diga em voz alta",
+          "it": "Crea frasi di esempio e dille ad alta voce",
+          "ru": "Составьте примеры и произнесите вслух",
+          "ko": "예문을 만들어 소리 내어 말하기",
+          "zh-Hans": "造例句并大声说出",
+          "zh-Hant": "造句並大聲唸出",
+          "ar": "كوّن جملاً وانطقها بصوت عالٍ",
+          "hi": "वाक्य बनाकर ज़ोर से बोलो",
+          "id": "Buat contoh kalimat dan ucapkan",
+          "th": "แต่งประโยคตัวอย่างแล้วพูดออกเสียง",
+          "vi": "Đặt câu ví dụ và đọc to",
+          "my": "ဥပမာဝါကျ ဖွဲ့ပြီး အသံထွက်ပြော",
+          "sw": "Tunga sentensi za mfano na uzisome kwa sauti"
+        }
       }
     ],
-    "description": "準備1分→音読5分→テスト5分→休憩→書き取り5分→再テスト5分→休憩→例文作り5分。覚える語は20語程度に絞ると回しやすくなります。"
+    "description": "準備1分→音読5分→テスト5分→休憩→書き取り5分→再テスト5分→休憩→例文作り5分。覚える語は20語程度に絞ると回しやすくなります。",
+    "names": {
+      "ja": "語学: 単語暗記サイクル",
+      "en": "Language: Vocabulary Cycle",
+      "de": "Sprachen: Vokabel-Zyklus",
+      "fr": "Langues : cycle de vocabulaire",
+      "es": "Idiomas: ciclo de vocabulario",
+      "pt": "Idiomas: ciclo de vocabulário",
+      "it": "Lingue: ciclo di memorizzazione vocaboli",
+      "ru": "Язык: цикл заучивания слов",
+      "ko": "어학: 단어 암기 사이클",
+      "zh-Hans": "语言：单词记忆循环",
+      "zh-Hant": "語言：單字背誦循環",
+      "ar": "اللغات: دورة حفظ الكلمات",
+      "hi": "भाषा: शब्द याद करने का चक्र",
+      "id": "Bahasa: Siklus Hafalan Kosakata",
+      "th": "ภาษา: รอบท่องคำศัพท์",
+      "vi": "Ngôn ngữ: Chu trình học từ vựng",
+      "my": "ဘာသာစကား: စကားလုံး ကျက်မှတ် စက်ဝိုင်း",
+      "sw": "Lugha: Mzunguko wa Kukariri Maneno"
+    },
+    "descriptions": {
+      "ja": "準備1分→音読5分→テスト5分→休憩→書き取り5分→再テスト5分→休憩→例文作り5分。覚える語は20語程度に絞ると回しやすくなります。",
+      "en": "One minute to prepare, then read aloud (5 min), test (5), break, write (5), retest (5), break, and sentence-making (5). Keep it to about 20 words so every pass stays quick."
+    }
   }
 }

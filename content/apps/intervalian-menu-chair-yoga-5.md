@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/chair-yoga-5.json"
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 5 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -46,6 +52,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/chair-yoga-5.json"
 | 10 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
 | 11 | アクション | 深呼吸 | 40 秒 | 鼻から吸って、口からゆっくり吐く |
 | 12 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 
@@ -70,6 +78,7 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 - [肩こり・首ストレッチ 8分](/apps/intervalian/menus/neck-shoulder-stretch/)（8 分）
 - [朝のモビリティ 6分](/apps/intervalian/menus/morning-mobility-6/)（6 分）
+- [30秒ストレッチ 全身 10分](/apps/intervalian/menus/stretch-30s-fullbody-10/)（10 分）
 - [睡眠前ストレッチ 10分](/apps/intervalian/menus/sleep-stretch-10/)（10 分）
 
 ### やり方ページ

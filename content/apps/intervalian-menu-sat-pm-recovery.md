@@ -24,6 +24,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sat-pm-recovery.jso
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | 準備 | 1 分 |
@@ -31,11 +33,17 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sat-pm-recovery.jso
 | クールダウン | 1 分 |
 | 合計 | 30 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
 | 1 | アクション | 軽い散歩・クルージング | 28 分 | 会話できるペースで歩く、または軽く漕ぐ。疲労を抜くため強度は上げない |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

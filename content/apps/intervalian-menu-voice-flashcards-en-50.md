@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/voice-flashcards-en
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 10 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -184,6 +190,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/voice-flashcards-en
 | 148 | アクション | world | 5 秒 |  |
 | 149 | アクション | 考える | 3 秒 |  |
 | 150 | アクション | 世界 | 4 秒 |  |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

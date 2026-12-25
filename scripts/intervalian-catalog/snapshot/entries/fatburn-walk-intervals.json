@@ -23,7 +23,27 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "会話できるペースで心拍を少し上げる",
-        "illustrationId": "high-knees-run"
+        "illustrationId": "high-knees-run",
+        "names": {
+          "ja": "ゆっくり歩く(ウォームアップ)",
+          "en": "Easy walk (warm-up)",
+          "de": "Langsam gehen (Aufwärmen)",
+          "fr": "Marche lente (échauffement)",
+          "es": "Caminata lenta (calentamiento)",
+          "pt": "Caminhada lenta (aquecimento)",
+          "it": "Camminata lenta (riscaldamento)",
+          "ru": "Медленная ходьба (разминка)",
+          "ko": "천천히 걷기 (워밍업)",
+          "zh-Hans": "慢走（热身）",
+          "zh-Hant": "慢走（熱身）",
+          "ar": "المشي ببطء (إحماء)",
+          "hi": "धीरे चलना (वार्म-अप)",
+          "id": "Jalan perlahan (pemanasan)",
+          "th": "เดินช้าๆ (วอร์มอัพ)",
+          "vi": "Đi bộ chậm rãi (khởi động)",
+          "my": "ဖြည်းဖြည်း လမ်းလျှောက် (အပူပေး)",
+          "sw": "Kutembea polepole (kuamsha mwili)"
+        }
       },
       {
         "id": "cat-walk-m1-s2",
@@ -33,7 +53,27 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
-        "illustrationId": "high-knees-run"
+        "illustrationId": "high-knees-run",
+        "names": {
+          "ja": "早歩き",
+          "en": "Brisk walk",
+          "de": "Zügig gehen",
+          "fr": "Marche rapide",
+          "es": "Caminata rápida",
+          "pt": "Caminhada rápida",
+          "it": "Camminata veloce",
+          "ru": "Быстрая ходьба",
+          "ko": "빠르게 걷기",
+          "zh-Hans": "快走",
+          "zh-Hant": "快走",
+          "ar": "المشي السريع",
+          "hi": "तेज़ चलना",
+          "id": "Jalan cepat",
+          "th": "เดินเร็ว",
+          "vi": "Đi nhanh",
+          "my": "မြန်မြန် လမ်းလျှောက်",
+          "sw": "Kutembea haraka"
+        }
       },
       {
         "id": "cat-walk-m1-s3",
@@ -42,7 +82,27 @@
         "name": "ゆっくり歩く",
         "durationSeconds": 120,
         "type": 2,
-        "description": "ペースを落として呼吸を整える"
+        "description": "ペースを落として呼吸を整える",
+        "names": {
+          "ja": "ゆっくり歩く",
+          "en": "Easy walk",
+          "de": "Langsam gehen",
+          "fr": "Marche lente",
+          "es": "Caminata lenta",
+          "pt": "Caminhada lenta",
+          "it": "Camminata lenta",
+          "ru": "Медленная ходьба",
+          "ko": "천천히 걷기",
+          "zh-Hans": "慢走",
+          "zh-Hant": "慢走",
+          "ar": "المشي ببطء",
+          "hi": "धीरे चलना",
+          "id": "Jalan perlahan",
+          "th": "เดินช้าๆ",
+          "vi": "Đi bộ chậm rãi",
+          "my": "ဖြည်းဖြည်း လမ်းလျှောက်",
+          "sw": "Kutembea polepole"
+        }
       },
       {
         "id": "cat-walk-m1-s4",
@@ -52,7 +112,27 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
-        "illustrationId": "high-knees-run"
+        "illustrationId": "high-knees-run",
+        "names": {
+          "ja": "早歩き",
+          "en": "Brisk walk",
+          "de": "Zügig gehen",
+          "fr": "Marche rapide",
+          "es": "Caminata rápida",
+          "pt": "Caminhada rápida",
+          "it": "Camminata veloce",
+          "ru": "Быстрая ходьба",
+          "ko": "빠르게 걷기",
+          "zh-Hans": "快走",
+          "zh-Hant": "快走",
+          "ar": "المشي السريع",
+          "hi": "तेज़ चलना",
+          "id": "Jalan cepat",
+          "th": "เดินเร็ว",
+          "vi": "Đi nhanh",
+          "my": "မြန်မြန် လမ်းလျှောက်",
+          "sw": "Kutembea haraka"
+        }
       },
       {
         "id": "cat-walk-m1-s5",
@@ -61,7 +141,27 @@
         "name": "ゆっくり歩く",
         "durationSeconds": 120,
         "type": 2,
-        "description": "ペースを落として呼吸を整える"
+        "description": "ペースを落として呼吸を整える",
+        "names": {
+          "ja": "ゆっくり歩く",
+          "en": "Easy walk",
+          "de": "Langsam gehen",
+          "fr": "Marche lente",
+          "es": "Caminata lenta",
+          "pt": "Caminhada lenta",
+          "it": "Camminata lenta",
+          "ru": "Медленная ходьба",
+          "ko": "천천히 걷기",
+          "zh-Hans": "慢走",
+          "zh-Hant": "慢走",
+          "ar": "المشي ببطء",
+          "hi": "धीरे चलना",
+          "id": "Jalan perlahan",
+          "th": "เดินช้าๆ",
+          "vi": "Đi bộ chậm rãi",
+          "my": "ဖြည်းဖြည်း လမ်းလျှောက်",
+          "sw": "Kutembea polepole"
+        }
       },
       {
         "id": "cat-walk-m1-s6",
@@ -71,7 +171,27 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
-        "illustrationId": "high-knees-run"
+        "illustrationId": "high-knees-run",
+        "names": {
+          "ja": "早歩き",
+          "en": "Brisk walk",
+          "de": "Zügig gehen",
+          "fr": "Marche rapide",
+          "es": "Caminata rápida",
+          "pt": "Caminhada rápida",
+          "it": "Camminata veloce",
+          "ru": "Быстрая ходьба",
+          "ko": "빠르게 걷기",
+          "zh-Hans": "快走",
+          "zh-Hant": "快走",
+          "ar": "المشي السريع",
+          "hi": "तेज़ चलना",
+          "id": "Jalan cepat",
+          "th": "เดินเร็ว",
+          "vi": "Đi nhanh",
+          "my": "မြန်မြန် လမ်းလျှောက်",
+          "sw": "Kutembea haraka"
+        }
       },
       {
         "id": "cat-walk-m1-s7",
@@ -80,7 +200,27 @@
         "name": "ゆっくり歩く",
         "durationSeconds": 120,
         "type": 2,
-        "description": "ペースを落として呼吸を整える"
+        "description": "ペースを落として呼吸を整える",
+        "names": {
+          "ja": "ゆっくり歩く",
+          "en": "Easy walk",
+          "de": "Langsam gehen",
+          "fr": "Marche lente",
+          "es": "Caminata lenta",
+          "pt": "Caminhada lenta",
+          "it": "Camminata lenta",
+          "ru": "Медленная ходьба",
+          "ko": "천천히 걷기",
+          "zh-Hans": "慢走",
+          "zh-Hant": "慢走",
+          "ar": "المشي ببطء",
+          "hi": "धीरे चलना",
+          "id": "Jalan perlahan",
+          "th": "เดินช้าๆ",
+          "vi": "Đi bộ chậm rãi",
+          "my": "ဖြည်းဖြည်း လမ်းလျှောက်",
+          "sw": "Kutembea polepole"
+        }
       },
       {
         "id": "cat-walk-m1-s8",
@@ -90,7 +230,27 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
-        "illustrationId": "high-knees-run"
+        "illustrationId": "high-knees-run",
+        "names": {
+          "ja": "早歩き",
+          "en": "Brisk walk",
+          "de": "Zügig gehen",
+          "fr": "Marche rapide",
+          "es": "Caminata rápida",
+          "pt": "Caminhada rápida",
+          "it": "Camminata veloce",
+          "ru": "Быстрая ходьба",
+          "ko": "빠르게 걷기",
+          "zh-Hans": "快走",
+          "zh-Hant": "快走",
+          "ar": "المشي السريع",
+          "hi": "तेज़ चलना",
+          "id": "Jalan cepat",
+          "th": "เดินเร็ว",
+          "vi": "Đi nhanh",
+          "my": "မြန်မြန် လမ်းလျှောက်",
+          "sw": "Kutembea haraka"
+        }
       },
       {
         "id": "cat-walk-m1-s9",
@@ -99,7 +259,27 @@
         "name": "ゆっくり歩く",
         "durationSeconds": 120,
         "type": 2,
-        "description": "ペースを落として呼吸を整える"
+        "description": "ペースを落として呼吸を整える",
+        "names": {
+          "ja": "ゆっくり歩く",
+          "en": "Easy walk",
+          "de": "Langsam gehen",
+          "fr": "Marche lente",
+          "es": "Caminata lenta",
+          "pt": "Caminhada lenta",
+          "it": "Camminata lenta",
+          "ru": "Медленная ходьба",
+          "ko": "천천히 걷기",
+          "zh-Hans": "慢走",
+          "zh-Hant": "慢走",
+          "ar": "المشي ببطء",
+          "hi": "धीरे चलना",
+          "id": "Jalan perlahan",
+          "th": "เดินช้าๆ",
+          "vi": "Đi bộ chậm rãi",
+          "my": "ဖြည်းဖြည်း လမ်းလျှောက်",
+          "sw": "Kutembea polepole"
+        }
       },
       {
         "id": "cat-walk-m1-s10",
@@ -109,7 +289,27 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
-        "illustrationId": "high-knees-run"
+        "illustrationId": "high-knees-run",
+        "names": {
+          "ja": "早歩き",
+          "en": "Brisk walk",
+          "de": "Zügig gehen",
+          "fr": "Marche rapide",
+          "es": "Caminata rápida",
+          "pt": "Caminhada rápida",
+          "it": "Camminata veloce",
+          "ru": "Быстрая ходьба",
+          "ko": "빠르게 걷기",
+          "zh-Hans": "快走",
+          "zh-Hant": "快走",
+          "ar": "المشي السريع",
+          "hi": "तेज़ चलना",
+          "id": "Jalan cepat",
+          "th": "เดินเร็ว",
+          "vi": "Đi nhanh",
+          "my": "မြန်မြန် လမ်းလျှောက်",
+          "sw": "Kutembea haraka"
+        }
       },
       {
         "id": "cat-walk-m1-s11",
@@ -118,7 +318,27 @@
         "name": "ゆっくり歩く",
         "durationSeconds": 120,
         "type": 2,
-        "description": "ペースを落として呼吸を整える"
+        "description": "ペースを落として呼吸を整える",
+        "names": {
+          "ja": "ゆっくり歩く",
+          "en": "Easy walk",
+          "de": "Langsam gehen",
+          "fr": "Marche lente",
+          "es": "Caminata lenta",
+          "pt": "Caminhada lenta",
+          "it": "Camminata lenta",
+          "ru": "Медленная ходьба",
+          "ko": "천천히 걷기",
+          "zh-Hans": "慢走",
+          "zh-Hant": "慢走",
+          "ar": "المشي ببطء",
+          "hi": "धीरे चलना",
+          "id": "Jalan perlahan",
+          "th": "เดินช้าๆ",
+          "vi": "Đi bộ chậm rãi",
+          "my": "ဖြည်းဖြည်း လမ်းလျှောက်",
+          "sw": "Kutembea polepole"
+        }
       },
       {
         "id": "cat-walk-m1-s12",
@@ -128,11 +348,55 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
-        "illustrationId": "high-knees-run"
+        "illustrationId": "high-knees-run",
+        "names": {
+          "ja": "早歩き",
+          "en": "Brisk walk",
+          "de": "Zügig gehen",
+          "fr": "Marche rapide",
+          "es": "Caminata rápida",
+          "pt": "Caminhada rápida",
+          "it": "Camminata veloce",
+          "ru": "Быстрая ходьба",
+          "ko": "빠르게 걷기",
+          "zh-Hans": "快走",
+          "zh-Hant": "快走",
+          "ar": "المشي السريع",
+          "hi": "तेज़ चलना",
+          "id": "Jalan cepat",
+          "th": "เดินเร็ว",
+          "vi": "Đi nhanh",
+          "my": "မြန်မြန် လမ်းလျှောက်",
+          "sw": "Kutembea haraka"
+        }
       }
     ],
     "description": "準備1分→ウォームアップ3分→(早歩き3分+ゆっくり2分)を繰り返し、最後は早歩きで終了→クールダウン3分。早歩きは話せるが歌えないくらいの強さが目安です。",
     "estimatedKcalMin": 110,
-    "estimatedKcalMax": 155
+    "estimatedKcalMax": 155,
+    "names": {
+      "ja": "脂肪燃焼ウォーキング インターバル",
+      "en": "Fat-Burn Walking Intervals",
+      "de": "Fettverbrennung: Intervall-Gehen",
+      "fr": "Marche par intervalles brûle-graisse",
+      "es": "Caminata por intervalos quema grasa",
+      "pt": "Caminhada intervalada queima de gordura",
+      "it": "Camminata a intervalli brucia grassi",
+      "ru": "Интервальная ходьба для жиросжигания",
+      "ko": "지방연소 인터벌 워킹",
+      "zh-Hans": "燃脂间歇步行",
+      "zh-Hant": "燃脂間歇步行",
+      "ar": "المشي المتقطع لحرق الدهون",
+      "hi": "फैट बर्न इंटरवल वॉकिंग",
+      "id": "Jalan Interval Pembakar Lemak",
+      "th": "เดินอินเทอร์วัลเผาผลาญไขมัน",
+      "vi": "Đi bộ ngắt quãng đốt mỡ",
+      "my": "အဆီလောင်ကျွမ်း ကြားဖြတ်လမ်းလျှောက်",
+      "sw": "Kutembea kwa Vipindi Kuchoma Mafuta"
+    },
+    "descriptions": {
+      "ja": "準備1分→ウォームアップ3分→(早歩き3分+ゆっくり2分)を繰り返し、最後は早歩きで終了→クールダウン3分。早歩きは話せるが歌えないくらいの強さが目安です。",
+      "en": "One minute to prepare, a 3-minute easy warm-up, then 3 minutes brisk and 2 minutes easy, repeated, ending on a brisk block, and a 3-minute cooldown. Brisk means you can talk but not sing."
+    }
   }
 }

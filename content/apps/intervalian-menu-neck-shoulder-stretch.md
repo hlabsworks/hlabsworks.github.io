@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/neck-shoulder-stret
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 8 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -52,6 +58,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/neck-shoulder-stret
 | 16 | アクション | 深呼吸 | 40 秒 | 鼻から吸って、口からゆっくり吐く |
 | 17 | 休憩 | 休憩 | 10 秒 | 呼吸を整える |
 | 18 | 休憩 | 終わりの深呼吸 | 40 秒 | 肩の力を抜いて、ゆっくり呼吸する |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 
@@ -80,6 +88,7 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 ### 同じ種類のメニュー
 
 - [朝のモビリティ 6分](/apps/intervalian/menus/morning-mobility-6/)（6 分）
+- [30秒ストレッチ 全身 10分](/apps/intervalian/menus/stretch-30s-fullbody-10/)（10 分）
 - [睡眠前ストレッチ 10分](/apps/intervalian/menus/sleep-stretch-10/)（10 分）
 - [椅子ヨガ・デスクストレッチ 5分](/apps/intervalian/menus/chair-yoga-5/)（5 分）
 

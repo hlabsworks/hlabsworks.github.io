@@ -25,17 +25,25 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/exam-final-60-10.js
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 70 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
 | 1 | アクション | 集中 | 60 分 | 過去問を本番と同じ条件で解く。時間を守る |
 | 2 | 休憩 | 休憩 | 10 分 | 答え合わせはしない。画面から離れて目を休める |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

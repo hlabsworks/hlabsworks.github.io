@@ -23,7 +23,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "跳ばない・静かに。お尻を引いて膝を曲げる",
-        "illustrationId": "squat-bodyweight"
+        "illustrationId": "squat-bodyweight",
+        "names": {
+          "ja": "スクワット",
+          "en": "Squats",
+          "de": "Kniebeuge",
+          "fr": "Squat",
+          "es": "Sentadilla",
+          "pt": "Agachamento",
+          "it": "Squat",
+          "ru": "Приседание",
+          "ko": "스쿼트",
+          "zh-Hans": "深蹲",
+          "zh-Hant": "深蹲",
+          "ar": "قرفصاء",
+          "hi": "स्क्वैट",
+          "id": "Squat",
+          "th": "สควอท",
+          "vi": "Squat",
+          "my": "ထိုင်ထ",
+          "sw": "Squat"
+        }
       },
       {
         "id": "cat-circuit-m1-s2",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整える"
+        "description": "呼吸を整える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-circuit-m1-s3",
@@ -42,7 +82,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "前に踏み出し、静かに戻る。左右交互に",
-        "illustrationId": "lunge-forward"
+        "illustrationId": "lunge-forward",
+        "names": {
+          "ja": "フロントランジ",
+          "en": "Forward lunges",
+          "de": "Ausfallschritte nach vorn",
+          "fr": "Fentes avant",
+          "es": "Zancadas frontales",
+          "pt": "Afundos frontais",
+          "it": "Affondo frontale",
+          "ru": "Выпад вперёд",
+          "ko": "프런트 런지",
+          "zh-Hans": "前弓步",
+          "zh-Hant": "前弓步",
+          "ar": "اندفاع أمامي",
+          "hi": "फ्रंट लंज",
+          "id": "Lunge depan",
+          "th": "ลันจ์หน้า",
+          "vi": "Lunge trước",
+          "my": "ရှေ့ ခြေလှမ်းကျယ်",
+          "sw": "Lunge za mbele"
+        }
       },
       {
         "id": "cat-circuit-m1-s4",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整える"
+        "description": "呼吸を整える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-circuit-m1-s5",
@@ -61,7 +141,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "音を立てず、ゆっくり膝を胸へ",
-        "illustrationId": "mountain-climber-plank"
+        "illustrationId": "mountain-climber-plank",
+        "names": {
+          "ja": "マウンテンクライマー(ゆっくり)",
+          "en": "Mountain climbers (slow)",
+          "de": "Bergsteiger (langsam)",
+          "fr": "Mountain climbers (lents)",
+          "es": "Escaladores (lento)",
+          "pt": "Escaladores (devagar)",
+          "it": "Mountain climber (lento)",
+          "ru": "Скалолаз (медленно)",
+          "ko": "마운틴 클라이머 (천천히)",
+          "zh-Hans": "登山跑（慢速）",
+          "zh-Hant": "登山跑（慢速）",
+          "ar": "متسلق الجبال (ببطء)",
+          "hi": "माउंटेन क्लाइंबर (धीरे)",
+          "id": "Mountain climber (perlahan)",
+          "th": "เมาน์เทนไคลม์เบอร์ (ช้าๆ)",
+          "vi": "Leo núi tại chỗ (chậm rãi)",
+          "my": "Mountain climber (ဖြည်းဖြည်း)",
+          "sw": "Mountain climber (polepole)"
+        }
       },
       {
         "id": "cat-circuit-m1-s6",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整える"
+        "description": "呼吸を整える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-circuit-m1-s7",
@@ -80,7 +200,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "プランクから静かに立ち上がり、繰り返す",
-        "illustrationId": "plank-to-stand"
+        "illustrationId": "plank-to-stand",
+        "names": {
+          "ja": "プランク→立ち上がり",
+          "en": "Plank to stand",
+          "de": "Plank → Aufstehen",
+          "fr": "Planche → debout",
+          "es": "Plancha → de pie",
+          "pt": "Prancha → em pé",
+          "it": "Plank → in piedi",
+          "ru": "Планка → встать",
+          "ko": "플랭크→일어서기",
+          "zh-Hans": "平板支撑→站起",
+          "zh-Hant": "平板支撐→站起",
+          "ar": "بلانك ← وقوف",
+          "hi": "प्लैंक → खड़े होना",
+          "id": "Plank → berdiri",
+          "th": "แพลงก์→ลุกขึ้นยืน",
+          "vi": "Plank→đứng dậy",
+          "my": "Plank→မတ်တတ်ရပ်",
+          "sw": "Plank→simama"
+        }
       },
       {
         "id": "cat-circuit-m1-s8",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整える"
+        "description": "呼吸を整える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-circuit-m1-s9",
@@ -99,7 +259,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "跳ばずに膝を高く。腕もしっかり振る",
-        "illustrationId": "high-knees-run"
+        "illustrationId": "high-knees-run",
+        "names": {
+          "ja": "その場足踏み(膝高く)",
+          "en": "High marching in place",
+          "de": "Auf der Stelle marschieren (Knie hoch)",
+          "fr": "Marcher sur place (genoux hauts)",
+          "es": "Marchar en el sitio (rodillas altas)",
+          "pt": "Marchar no lugar (joelhos altos)",
+          "it": "Marciare sul posto (ginocchia alte)",
+          "ru": "Ходьба на месте (колени высоко)",
+          "ko": "제자리 걷기 (무릎 높이)",
+          "zh-Hans": "原地踏步（抬高膝盖）",
+          "zh-Hant": "原地踏步（膝蓋抬高）",
+          "ar": "المشي في المكان (ركبتان عاليتان)",
+          "hi": "जगह पर कदम (घुटने ऊँचे)",
+          "id": "Berjalan di tempat (lutut tinggi)",
+          "th": "เดินอยู่กับที่ (ยกเข่าสูง)",
+          "vi": "Giậm chân tại chỗ (nâng cao gối)",
+          "my": "နေရာတွင် လမ်းလျှောက် (ဒူး မြင့်မြင့်)",
+          "sw": "Kutembea mahali (magoti juu)"
+        }
       },
       {
         "id": "cat-circuit-m1-s10",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整える"
+        "description": "呼吸を整える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-circuit-m1-s11",
@@ -118,11 +318,55 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "仰向けでお尻を持ち上げ、ゆっくり下ろす",
-        "illustrationId": "glute-bridge-supine"
+        "illustrationId": "glute-bridge-supine",
+        "names": {
+          "ja": "ヒップリフト",
+          "en": "Glute bridges",
+          "de": "Gesäßbrücke",
+          "fr": "Pont fessier",
+          "es": "Puente de glúteos",
+          "pt": "Ponte de glúteos",
+          "it": "Ponte glutei",
+          "ru": "Ягодичный мост",
+          "ko": "힙 리프트",
+          "zh-Hans": "臀桥",
+          "zh-Hant": "抬臀",
+          "ar": "رفع الورك",
+          "hi": "हिप लिफ्ट",
+          "id": "Angkat pinggul",
+          "th": "สะพานก้น",
+          "vi": "Cầu mông",
+          "my": "တင်ပါး တံတား",
+          "sw": "Daraja la matako"
+        }
       }
     ],
     "description": "準備1分→6種目(各40秒、間に休憩20秒)を3周(周回間休憩1分)→クールダウン1分。跳ばず静かに行える種目だけで構成しています。痛みや体調不良を感じたらすぐに中止してください。",
     "estimatedKcalMin": 95,
-    "estimatedKcalMax": 135
+    "estimatedKcalMax": 135,
+    "names": {
+      "ja": "脂肪燃焼 低衝撃サーキット",
+      "en": "Fat-Burn Low-Impact Circuit",
+      "de": "Fettverbrennung: Low-Impact-Zirkel",
+      "fr": "Circuit brûle-graisse à faible impact",
+      "es": "Circuito quema grasa de bajo impacto",
+      "pt": "Circuito queima de gordura de baixo impacto",
+      "it": "Circuito brucia grassi a basso impatto",
+      "ru": "Низкоударный круг для жиросжигания",
+      "ko": "지방연소 저충격 서킷",
+      "zh-Hans": "燃脂低冲击循环训练",
+      "zh-Hant": "燃脂低衝擊循環訓練",
+      "ar": "دائرة حرق الدهون منخفضة التأثير",
+      "hi": "फैट बर्न लो-इम्पैक्ट सर्किट",
+      "id": "Sirkuit Pembakar Lemak Low-Impact",
+      "th": "เซอร์กิตแรงกระแทกต่ำเผาผลาญไขมัน",
+      "vi": "Vòng tập đốt mỡ ít va chạm",
+      "my": "အဆီလောင်ကျွမ်း ဆောင့်အားနည်း စက်ဝိုင်း",
+      "sw": "Mzunguko wa Kuchoma Mafuta wa Mshtuko Mdogo"
+    },
+    "descriptions": {
+      "ja": "準備1分→6種目(各40秒、間に休憩20秒)を3周(周回間休憩1分)→クールダウン1分。跳ばず静かに行える種目だけで構成しています。痛みや体調不良を感じたらすぐに中止してください。",
+      "en": "One minute to prepare, then six moves (40 seconds each, 20-second rests) for three rounds with a 1-minute break between rounds, and a 1-minute cooldown. Every move is jump-free and quiet. Stop right away if you feel pain or unwell."
+    }
   }
 }

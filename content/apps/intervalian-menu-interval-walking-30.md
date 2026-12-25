@@ -27,17 +27,25 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/interval-walking-30
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 5 |
 | 合計 | 30 分 |
 
+</div>
+
 ### ステップ（1 セット分）
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
 | 1 | アクション | 速歩 | 3 分 | 息が弾むが会話はできる程度の速さで歩く |
 | 2 | 休憩 | ゆっくり | 3 分 | ゆっくり歩いて呼吸を整える |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

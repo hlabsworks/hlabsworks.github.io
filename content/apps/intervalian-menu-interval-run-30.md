@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/interval-run-30.jso
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 30 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -44,6 +50,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/interval-run-30.jso
 | 8 | アクション | 速く | 3 分 | 会話が途切れる程度の速さで走る |
 | 9 | 休憩 | ゆっくり | 2 分 | ゆっくり走るか歩いて息を整える |
 | 10 | 休憩 | クールダウン | 5 分 | 歩いて呼吸と心拍を落ち着かせる |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

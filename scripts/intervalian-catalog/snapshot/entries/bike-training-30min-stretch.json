@@ -23,7 +23,27 @@
         "durationSeconds": 90,
         "type": 1,
         "description": "軽いギア・ケイデンス60前後で心拍を落ち着かせる",
-        "illustrationId": "cycling-riding"
+        "illustrationId": "cycling-riding",
+        "names": {
+          "ja": "流しペダリング",
+          "en": "Easy spin-down",
+          "de": "Locker austreten",
+          "fr": "Pédalage de décontraction",
+          "es": "Pedaleo de descarga",
+          "pt": "Pedalada de soltura",
+          "it": "Pedalata di scarico",
+          "ru": "Свободное педалирование",
+          "ko": "가벼운 페달링",
+          "zh-Hans": "放松踩踏",
+          "zh-Hant": "輕鬆緩踩",
+          "ar": "تبديل خفيف للتهدئة",
+          "hi": "हल्की पेडलिंग",
+          "id": "Kayuh santai",
+          "th": "ปั่นผ่อนคลาย",
+          "vi": "Đạp thả lỏng",
+          "my": "ဖြေလျှော့ နင်း",
+          "sw": "Kukanyaga kwa kulegeza"
+        }
       },
       {
         "id": "cat-bike-m3-solo-s2",
@@ -33,7 +53,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "安全な直線で立ちこぎ姿勢になり、右かかとを深く下げてふくらはぎを伸ばす",
-        "illustrationId": "calf-stretch-wall"
+        "illustrationId": "calf-stretch-wall",
+        "names": {
+          "ja": "カーフリリース(右)",
+          "en": "Calf release (right)",
+          "de": "Wade lockern (rechts)",
+          "fr": "Relâchement du mollet (droite)",
+          "es": "Soltar la pantorrilla (derecha)",
+          "pt": "Soltar a panturrilha (direita)",
+          "it": "Rilascio polpaccio (destro)",
+          "ru": "Расслабление икры (правая)",
+          "ko": "종아리 풀기 (오른쪽)",
+          "zh-Hans": "小腿放松（右）",
+          "zh-Hant": "小腿放鬆（右）",
+          "ar": "إرخاء عضلة الساق (اليمنى)",
+          "hi": "काफ रिलीज़ (दायाँ)",
+          "id": "Pelemasan betis (kanan)",
+          "th": "คลายน่อง (ขวา)",
+          "vi": "Thả lỏng bắp chân (phải)",
+          "my": "ခြေသလုံး ဖြေ (ညာ)",
+          "sw": "Legeza ndama (kulia)"
+        }
       },
       {
         "id": "cat-bike-m3-solo-s3",
@@ -43,7 +83,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "左かかとも同様に深く下げて伸ばす",
-        "illustrationId": "calf-stretch-wall"
+        "illustrationId": "calf-stretch-wall",
+        "names": {
+          "ja": "カーフリリース(左)",
+          "en": "Calf release (left)",
+          "de": "Wade lockern (links)",
+          "fr": "Relâchement du mollet (gauche)",
+          "es": "Soltar la pantorrilla (izquierda)",
+          "pt": "Soltar a panturrilha (esquerda)",
+          "it": "Rilascio polpaccio (sinistro)",
+          "ru": "Расслабление икры (левая)",
+          "ko": "종아리 풀기 (왼쪽)",
+          "zh-Hans": "小腿放松（左）",
+          "zh-Hant": "小腿放鬆（左）",
+          "ar": "إرخاء عضلة الساق (اليسرى)",
+          "hi": "काफ रिलीज़ (बायाँ)",
+          "id": "Pelemasan betis (kiri)",
+          "th": "คลายน่อง (ซ้าย)",
+          "vi": "Thả lỏng bắp chân (trái)",
+          "my": "ခြေသလုံး ဖြေ (ဘယ်)",
+          "sw": "Legeza ndama (kushoto)"
+        }
       },
       {
         "id": "cat-bike-m3-solo-s4",
@@ -53,7 +113,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "停車中か安全な場所で片手ずつハンドルを離し、肩を回して首・肩をゆるめる",
-        "illustrationId": "neck-side-stretch"
+        "illustrationId": "neck-side-stretch",
+        "names": {
+          "ja": "肩・首リセット",
+          "en": "Shoulder & neck reset",
+          "de": "Schulter- & Nacken-Reset",
+          "fr": "Réinitialisation épaules et cou",
+          "es": "Reinicio de hombros y cuello",
+          "pt": "Reinício de ombros e pescoço",
+          "it": "Reset spalle e collo",
+          "ru": "Сброс напряжения плеч и шеи",
+          "ko": "어깨·목 리셋",
+          "zh-Hans": "肩颈重置",
+          "zh-Hant": "肩頸重置",
+          "ar": "إعادة ضبط الكتفين والرقبة",
+          "hi": "कंधे और गर्दन रीसेट",
+          "id": "Reset bahu & leher",
+          "th": "รีเซ็ตไหล่และคอ",
+          "vi": "Đặt lại vai và cổ",
+          "my": "ပခုံးနှင့် လည်ပင်း ပြန်ညှိ",
+          "sw": "Kuweka upya mabega na shingo"
+        }
       },
       {
         "id": "cat-bike-m3-solo-s5",
@@ -63,7 +143,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "背中を丸める→軽く反らすを繰り返し、前傾で固まった背面をほぐし骨盤を立て直す",
-        "illustrationId": "cat-cow-quadruped"
+        "illustrationId": "cat-cow-quadruped",
+        "names": {
+          "ja": "背中・骨盤リセット",
+          "en": "Back & pelvis reset",
+          "de": "Rücken- & Becken-Reset",
+          "fr": "Réinitialisation dos et bassin",
+          "es": "Reinicio de espalda y pelvis",
+          "pt": "Reinício de costas e pelve",
+          "it": "Reset schiena e bacino",
+          "ru": "Сброс напряжения спины и таза",
+          "ko": "등·골반 리셋",
+          "zh-Hans": "背部与骨盆重置",
+          "zh-Hant": "背部與骨盆重置",
+          "ar": "إعادة ضبط الظهر والحوض",
+          "hi": "पीठ और पेल्विस रीसेट",
+          "id": "Reset punggung & panggul",
+          "th": "รีเซ็ตหลังและเชิงกราน",
+          "vi": "Đặt lại lưng và xương chậu",
+          "my": "ကျောနှင့် တင်ပါးဆုံ ပြန်ညှိ",
+          "sw": "Kuweka upya mgongo na nyonga"
+        }
       },
       {
         "id": "cat-bike-m3-solo-s6",
@@ -73,11 +173,55 @@
         "durationSeconds": 90,
         "type": 1,
         "description": "呼吸が完全に整うまでゆっくり回して終了",
-        "illustrationId": "cycling-riding"
+        "illustrationId": "cycling-riding",
+        "names": {
+          "ja": "イージースピン",
+          "en": "Final easy spin",
+          "de": "Locker treten",
+          "fr": "Pédalage souple",
+          "es": "Pedaleo suave",
+          "pt": "Pedalada leve",
+          "it": "Pedalata facile",
+          "ru": "Лёгкое вращение педалей",
+          "ko": "이지 스핀",
+          "zh-Hans": "轻松踩踏",
+          "zh-Hant": "輕鬆踩踏",
+          "ar": "تبديل خفيف",
+          "hi": "आसान पेडलिंग",
+          "id": "Kayuh ringan",
+          "th": "ปั่นเบาๆ",
+          "vi": "Đạp nhẹ",
+          "my": "ပေါ့ပေါ့ နင်း",
+          "sw": "Kanyaga kwa wepesi"
+        }
       }
     ],
     "description": "ウォームアップ→メイン①→メイン②で使った脚・ふくらはぎ・肩まわりを、自転車に乗ったままケアするクールダウン。",
     "estimatedKcalMin": 20,
-    "estimatedKcalMax": 30
+    "estimatedKcalMax": 30,
+    "names": {
+      "ja": "自転車クールダウン: 乗車のまま6分",
+      "en": "Bike Cooldown: On-the-Bike 6 min",
+      "de": "Rad-Abkühlen: 6 Min. im Sattel",
+      "fr": "Retour au calme vélo : 6 min en selle",
+      "es": "Enfriamiento en bici: 6 min sin bajarse",
+      "pt": "Desaquecimento na bike: 6 min sem descer",
+      "it": "Bici, defaticamento: 6 min in sella",
+      "ru": "Велосипед, заминка: 6 мин в седле",
+      "ko": "자전거 쿨다운: 탄 채로 6분",
+      "zh-Hans": "骑行放松：不下车6分钟",
+      "zh-Hant": "自行車放鬆：騎乘中6分鐘",
+      "ar": "تهدئة الدراجة: 6 دقائق أثناء الركوب",
+      "hi": "साइकिल कूल-डाउन: साइकिल पर ही 6 मिनट",
+      "id": "Pendinginan Sepeda: 6 menit di atas sepeda",
+      "th": "คูลดาวน์จักรยาน: 6 นาทีบนจักรยาน",
+      "vi": "Thả lỏng xe đạp: 6 phút trên xe",
+      "my": "စက်ဘီး အအေးခံ: စက်ဘီးပေါ်တွင် 6 မိနစ်",
+      "sw": "Kupoa kwa Baiskeli: Dakika 6 Ukiwa Juu ya Baiskeli"
+    },
+    "descriptions": {
+      "ja": "ウォームアップ→メイン①→メイン②で使った脚・ふくらはぎ・肩まわりを、自転車に乗ったままケアするクールダウン。",
+      "en": "An on-the-bike cooldown for the legs, calves and shoulders used through Warm-up, Main 1 and Main 2."
+    }
   }
 }

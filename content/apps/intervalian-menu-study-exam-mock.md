@@ -24,13 +24,19 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-exam-mock.jso
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | 準備 | 1 分 |
 | セット数 | 1 |
 | 合計 | 90 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -39,6 +45,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-exam-mock.jso
 | 3 | アクション | 採点 | 5 分 | 正誤だけ付けて、分野別の正答数をメモ |
 | 4 | アクション | 間違えた問題の解説を読む | 15 分 | 正解の理由と、選んだ誤答の理由を確認 |
 | 5 | アクション | 弱点メモ | 4 分 | 落とした分野と次に復習する範囲を書く |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

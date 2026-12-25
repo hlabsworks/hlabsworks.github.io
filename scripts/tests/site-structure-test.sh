@@ -1108,7 +1108,7 @@ if printf '%s' "$GUIDE_APPS_RSS" | /usr/bin/grep -qF '/apps/intervalian/guides/'
 echo "# アプリ(Intervalian)の公開メニューのページと QR の着地ページ: 件数・開発元の明記・ストアのリンク・内部リンク・検索の除外"
 # content/apps/intervalian-menus.md と intervalian-menu-*.md は scripts/intervalian-catalog の写しから
 # 生成する(docs/site-structure-runbook.md §4)。content/apps/intervalian-import.md は手書き。
-python3 - "$DEST" "$SITE/scripts/intervalian-catalog/snapshot/index.json" <<'PYEOF' > "$T/menupages.out" 2>"$T/menupages.err"
+python3 - "$DEST" "$SITE/scripts/intervalian-catalog/snapshot/index.json" $GUIDE_SLUGS <<'PYEOF' > "$T/menupages.out" 2>"$T/menupages.err"
 import json
 import pathlib
 import re
@@ -1133,6 +1133,9 @@ REFERRER = "referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_c
 # --minify後は属性値の引用符が省略されうる(href=/apps/...)ため両対応する。
 MENU_HREF = re.compile(r'href=["\']?/apps/intervalian/menus/([a-z0-9-]+)/["\']?[ >]')
 LIST_HREF = re.compile(r'href=["\']?/apps/intervalian/menus/["\']?[ >]')
+# 表の囲み(assets/css/extended/apps.css)の中は、Markdown のまま文字として出ず <table> になる。
+WRAPPER = re.compile(r'<div class=["\']?app-(?:timing|steps|table)["\']?>')
+WRAPPED_TABLE = re.compile(WRAPPER.pattern + r'\s*<table[ >].*?</table>\s*</div>', re.S)
 
 
 def check_page(path, campaign):
@@ -1166,6 +1169,16 @@ for item_id in built:
     body = check_page(app / f"menus/{item_id}/index.html", "intervalian_menus")
     if not LIST_HREF.search(body):
         problems.append(f"menus/{item_id}: 一覧ページへのリンクが無い")
+    wrappers = len(WRAPPER.findall(body))
+    if not wrappers or not wrappers == len(WRAPPED_TABLE.findall(body)) == len(re.findall(r"<table[ >]", body)):
+        problems.append(f"menus/{item_id}: 表が app-timing / app-steps の囲みの中の <table> になっていない")
+
+# 手書きのやり方ページの表も、同じ囲みで狭い画面に収める(slug は引数の 3 つ目以降)。
+for slug in sys.argv[3:]:
+    html = (app / f"guides/{slug}/index.html").read_text(encoding="utf-8")
+    body = html.split("post-content", 1)[-1].split("</article>", 1)[0]
+    if not len(WRAPPER.findall(body)) == len(WRAPPED_TABLE.findall(body)) == len(re.findall(r"<table[ >]", body)):
+        problems.append(f"apps/intervalian/guides/{slug}: 表が app-timing / app-table の囲みの中の <table> になっていない")
 
 import_body = check_page(app / "import/index.html", "intervalian_qr")
 for wording in ("「メニューを読み込む」", "「QR を読み取る」"):

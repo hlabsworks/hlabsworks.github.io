@@ -23,7 +23,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "右肘と足の側面で体を支え、体幹側面を締めて一直線を保つ",
-        "illustrationId": "side-plank"
+        "illustrationId": "side-plank",
+        "names": {
+          "ja": "サイドプランク右",
+          "en": "Side plank (right)",
+          "de": "Seitstütz rechts",
+          "fr": "Planche latérale droite",
+          "es": "Plancha lateral derecha",
+          "pt": "Prancha lateral direita",
+          "it": "Plank laterale destro",
+          "ru": "Боковая планка на правом боку",
+          "ko": "사이드 플랭크 오른쪽",
+          "zh-Hans": "右侧平板支撑",
+          "zh-Hant": "右側平板支撐",
+          "ar": "بلانك جانبي أيمن",
+          "hi": "साइड प्लैंक दायाँ",
+          "id": "Plank samping kanan",
+          "th": "แพลงก์ข้างขวา",
+          "vi": "Plank nghiêng phải",
+          "my": "ညာ ဘေး Plank",
+          "sw": "Plank ya kulia"
+        }
       },
       {
         "id": "cat-wed-m2-s2-solo",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-wed-m2-s3-solo",
@@ -42,7 +82,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "左肘と足の側面で体を支え、体幹側面を締めて一直線を保つ",
-        "illustrationId": "side-plank"
+        "illustrationId": "side-plank",
+        "names": {
+          "ja": "サイドプランク左",
+          "en": "Side plank (left)",
+          "de": "Seitstütz links",
+          "fr": "Planche latérale gauche",
+          "es": "Plancha lateral izquierda",
+          "pt": "Prancha lateral esquerda",
+          "it": "Plank laterale sinistro",
+          "ru": "Боковая планка на левом боку",
+          "ko": "사이드 플랭크 왼쪽",
+          "zh-Hans": "左侧平板支撑",
+          "zh-Hant": "左側平板支撐",
+          "ar": "بلانك جانبي أيسر",
+          "hi": "साइड प्लैंक बायाँ",
+          "id": "Plank samping kiri",
+          "th": "แพลงก์ข้างซ้าย",
+          "vi": "Plank nghiêng trái",
+          "my": "ဘယ် ဘေး Plank",
+          "sw": "Plank ya kushoto"
+        }
       },
       {
         "id": "cat-wed-m2-s4-solo",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-wed-m2-s5-solo",
@@ -61,7 +141,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで脚を天井方向へ持ち上げ、下腹部を意識してゆっくり下ろす",
-        "illustrationId": "leg-raise-supine"
+        "illustrationId": "leg-raise-supine",
+        "names": {
+          "ja": "レッグレイズ",
+          "en": "Leg raises",
+          "de": "Beinheben",
+          "fr": "Relevé de jambes",
+          "es": "Elevación de piernas",
+          "pt": "Elevação de pernas",
+          "it": "Sollevamento gambe",
+          "ru": "Подъём ног",
+          "ko": "레그 레이즈",
+          "zh-Hans": "抬腿",
+          "zh-Hant": "抬腿",
+          "ar": "رفع الساقين",
+          "hi": "लेग रेज़",
+          "id": "Angkat kaki",
+          "th": "ยกขา",
+          "vi": "Nâng chân",
+          "my": "ခြေထောက် မြှောက်",
+          "sw": "Kuinua miguu"
+        }
       },
       {
         "id": "cat-wed-m2-s6-solo",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-wed-m2-s1-r2-solo",
@@ -80,7 +200,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "右肘と足の側面で体を支え、体幹側面を締めて一直線を保つ",
-        "illustrationId": "side-plank"
+        "illustrationId": "side-plank",
+        "names": {
+          "ja": "サイドプランク右",
+          "en": "Side plank (right)",
+          "de": "Seitstütz rechts",
+          "fr": "Planche latérale droite",
+          "es": "Plancha lateral derecha",
+          "pt": "Prancha lateral direita",
+          "it": "Plank laterale destro",
+          "ru": "Боковая планка на правом боку",
+          "ko": "사이드 플랭크 오른쪽",
+          "zh-Hans": "右侧平板支撑",
+          "zh-Hant": "右側平板支撐",
+          "ar": "بلانك جانبي أيمن",
+          "hi": "साइड प्लैंक दायाँ",
+          "id": "Plank samping kanan",
+          "th": "แพลงก์ข้างขวา",
+          "vi": "Plank nghiêng phải",
+          "my": "ညာ ဘေး Plank",
+          "sw": "Plank ya kulia"
+        }
       },
       {
         "id": "cat-wed-m2-s2-r2-solo",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-wed-m2-s3-r2-solo",
@@ -99,7 +259,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "左肘と足の側面で体を支え、体幹側面を締めて一直線を保つ",
-        "illustrationId": "side-plank"
+        "illustrationId": "side-plank",
+        "names": {
+          "ja": "サイドプランク左",
+          "en": "Side plank (left)",
+          "de": "Seitstütz links",
+          "fr": "Planche latérale gauche",
+          "es": "Plancha lateral izquierda",
+          "pt": "Prancha lateral esquerda",
+          "it": "Plank laterale sinistro",
+          "ru": "Боковая планка на левом боку",
+          "ko": "사이드 플랭크 왼쪽",
+          "zh-Hans": "左侧平板支撑",
+          "zh-Hant": "左側平板支撐",
+          "ar": "بلانك جانبي أيسر",
+          "hi": "साइड प्लैंक बायाँ",
+          "id": "Plank samping kiri",
+          "th": "แพลงก์ข้างซ้าย",
+          "vi": "Plank nghiêng trái",
+          "my": "ဘယ် ဘေး Plank",
+          "sw": "Plank ya kushoto"
+        }
       },
       {
         "id": "cat-wed-m2-s4-r2-solo",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-wed-m2-s5-r2-solo",
@@ -118,7 +318,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで脚を天井方向へ持ち上げ、下腹部を意識してゆっくり下ろす",
-        "illustrationId": "leg-raise-supine"
+        "illustrationId": "leg-raise-supine",
+        "names": {
+          "ja": "レッグレイズ",
+          "en": "Leg raises",
+          "de": "Beinheben",
+          "fr": "Relevé de jambes",
+          "es": "Elevación de piernas",
+          "pt": "Elevação de pernas",
+          "it": "Sollevamento gambe",
+          "ru": "Подъём ног",
+          "ko": "레그 레이즈",
+          "zh-Hans": "抬腿",
+          "zh-Hant": "抬腿",
+          "ar": "رفع الساقين",
+          "hi": "लेग रेज़",
+          "id": "Angkat kaki",
+          "th": "ยกขา",
+          "vi": "Nâng chân",
+          "my": "ခြေထောက် မြှောက်",
+          "sw": "Kuinua miguu"
+        }
       },
       {
         "id": "cat-wed-m2-s6-r2-solo",
@@ -127,7 +347,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-wed-m2-s1-r3-solo",
@@ -137,11 +377,55 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "右肘と足の側面で体を支え、体幹側面を締めて一直線を保つ",
-        "illustrationId": "side-plank"
+        "illustrationId": "side-plank",
+        "names": {
+          "ja": "サイドプランク右",
+          "en": "Side plank (right)",
+          "de": "Seitstütz rechts",
+          "fr": "Planche latérale droite",
+          "es": "Plancha lateral derecha",
+          "pt": "Prancha lateral direita",
+          "it": "Plank laterale destro",
+          "ru": "Боковая планка на правом боку",
+          "ko": "사이드 플랭크 오른쪽",
+          "zh-Hans": "右侧平板支撑",
+          "zh-Hant": "右側平板支撐",
+          "ar": "بلانك جانبي أيمن",
+          "hi": "साइड प्लैंक दायाँ",
+          "id": "Plank samping kanan",
+          "th": "แพลงก์ข้างขวา",
+          "vi": "Plank nghiêng phải",
+          "my": "ညာ ဘေး Plank",
+          "sw": "Plank ya kulia"
+        }
       }
     ],
     "description": "準備1分: サイドプランクの姿勢を軽く確認する。サイドプランク右→サイドプランク左→レッグレイズを30秒+休憩30秒で2周、仕上げにサイドプランク右をもう1本追加。クールダウン1分: 体側を伸ばして呼吸を整える。",
     "estimatedKcalMin": 46,
-    "estimatedKcalMax": 72
+    "estimatedKcalMax": 72,
+    "names": {
+      "ja": "水曜メイン②: 体幹側面",
+      "en": "Wed Main 2: Lateral Core",
+      "de": "Mi – Hauptteil 2: Seitlicher Rumpf",
+      "fr": "Mer. – Principal 2 : gainage latéral",
+      "es": "Mié. – Principal 2: core lateral",
+      "pt": "Qua. – Principal 2: core lateral",
+      "it": "Mercoledì, parte principale 2: core laterale",
+      "ru": "Среда, основная часть 2: боковые мышцы кора",
+      "ko": "수요일 메인 2: 코어 측면",
+      "zh-Hans": "周三主训练2：侧面核心",
+      "zh-Hant": "週三主訓練②：核心側面",
+      "ar": "تمرين الأربعاء الرئيسي 2: جانبا الجذع",
+      "hi": "बुधवार मेन 2: साइड कोर",
+      "id": "Latihan Utama Rabu 2: Core Samping",
+      "th": "ช่วงหลัก 2 วันพุธ: แกนกลางลำตัวด้านข้าง",
+      "vi": "Phần chính 2 thứ Tư: Cơ lõi hai bên",
+      "my": "ဗုဒ္ဓဟူး အဓိက 2: ကိုယ် အလယ်ပိုင်း ဘေးဘက်",
+      "sw": "Sehemu Kuu 2 Jumatano: Kiini cha Ubavuni"
+    },
+    "descriptions": {
+      "ja": "準備1分: サイドプランクの姿勢を軽く確認する。サイドプランク右→サイドプランク左→レッグレイズを30秒+休憩30秒で2周、仕上げにサイドプランク右をもう1本追加。クールダウン1分: 体側を伸ばして呼吸を整える。",
+      "en": "Prep (1 min): briefly check your side plank position. Side plank (right) → side plank (left) → leg raises, 30s + 30s rest, 2 rounds, then finish with one extra set of side plank (right). Cooldown (1 min): stretch the sides of your body and settle your breathing."
+    }
   }
 }

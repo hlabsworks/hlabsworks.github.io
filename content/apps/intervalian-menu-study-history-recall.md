@@ -24,13 +24,19 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-history-recal
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | 準備 | 1 分 |
 | セット数 | 1 |
 | 合計 | 40 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -42,6 +48,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-history-recal
 | 6 | 休憩 | 休憩 | 2 分 | 目を閉じて深呼吸 |
 | 7 | アクション | もう一度書き出す | 7 分 | 最初から全部。前回より増えたか確認 |
 | 8 | アクション | 最終確認 | 2 分 | まだ抜ける所を明日の課題にメモ |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

@@ -23,7 +23,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "息を吐きながら肩甲骨が浮くまで上体を丸める。首は手で引かない",
-        "illustrationId": "crunch-supine"
+        "illustrationId": "crunch-supine",
+        "names": {
+          "ja": "クランチ",
+          "en": "Crunches",
+          "de": "Crunch",
+          "fr": "Crunch",
+          "es": "Crunch",
+          "pt": "Crunch",
+          "it": "Crunch",
+          "ru": "Скручивание",
+          "ko": "크런치",
+          "zh-Hans": "卷腹",
+          "zh-Hant": "捲腹",
+          "ar": "كرانش",
+          "hi": "क्रंच",
+          "id": "Crunch",
+          "th": "ครันช์",
+          "vi": "Crunch",
+          "my": "Crunch",
+          "sw": "Crunch"
+        }
       },
       {
         "id": "cat-belly-m2-s2-solo",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-belly-m2-s3-solo",
@@ -42,7 +82,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "腰が浮くなら小さく。脚をこぎ、反対の肘と膝を近づける",
-        "illustrationId": "bicycle-crunch-supine"
+        "illustrationId": "bicycle-crunch-supine",
+        "names": {
+          "ja": "バイシクルクランチ",
+          "en": "Bicycle crunches",
+          "de": "Fahrrad-Crunch",
+          "fr": "Crunch vélo",
+          "es": "Crunch bicicleta",
+          "pt": "Crunch bicicleta",
+          "it": "Crunch bicicletta",
+          "ru": "Скручивания «велосипед»",
+          "ko": "바이시클 크런치",
+          "zh-Hans": "自行车卷腹",
+          "zh-Hant": "腳踏車捲腹",
+          "ar": "كرانش الدراجة",
+          "hi": "बाइसिकल क्रंच",
+          "id": "Bicycle crunch",
+          "th": "ครันช์จักรยาน",
+          "vi": "Crunch đạp xe",
+          "my": "စက်ဘီး Crunch",
+          "sw": "Crunch za baiskeli"
+        }
       },
       {
         "id": "cat-belly-m2-s4-solo",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-belly-m2-s5-solo",
@@ -61,7 +141,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "腰が反るなら膝を曲げて。脚を上げ、ゆっくり下ろす",
-        "illustrationId": "leg-raise-supine"
+        "illustrationId": "leg-raise-supine",
+        "names": {
+          "ja": "レッグレイズ",
+          "en": "Leg raises",
+          "de": "Beinheben",
+          "fr": "Relevé de jambes",
+          "es": "Elevación de piernas",
+          "pt": "Elevação de pernas",
+          "it": "Sollevamento gambe",
+          "ru": "Подъём ног",
+          "ko": "레그 레이즈",
+          "zh-Hans": "抬腿",
+          "zh-Hant": "抬腿",
+          "ar": "رفع الساقين",
+          "hi": "लेग रेज़",
+          "id": "Angkat kaki",
+          "th": "ยกขา",
+          "vi": "Nâng chân",
+          "my": "ခြေထောက် မြှောက်",
+          "sw": "Kuinua miguu"
+        }
       },
       {
         "id": "cat-belly-m2-s6-solo",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-belly-m2-s7-solo",
@@ -80,7 +200,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "きついときは足を床に。上体を少し倒して左右にひねる",
-        "illustrationId": "russian-twist-seated"
+        "illustrationId": "russian-twist-seated",
+        "names": {
+          "ja": "ロシアンツイスト",
+          "en": "Russian twists",
+          "de": "Russian Twist",
+          "fr": "Russian twist",
+          "es": "Giro ruso",
+          "pt": "Giro russo",
+          "it": "Russian twist",
+          "ru": "Русский твист",
+          "ko": "러시안 트위스트",
+          "zh-Hans": "俄罗斯转体",
+          "zh-Hant": "俄羅斯轉體",
+          "ar": "الالتواء الروسي",
+          "hi": "रशियन ट्विस्ट",
+          "id": "Russian twist",
+          "th": "รัสเซียนทวิสต์",
+          "vi": "Xoay người kiểu Nga",
+          "my": "Russian twist",
+          "sw": "Russian twist"
+        }
       },
       {
         "id": "cat-belly-m2-s8-solo",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-belly-m2-s9-solo",
@@ -99,7 +259,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "きついときは膝をつく。肘は肩の真下、頭からかかとまで一直線",
-        "illustrationId": "plank-forearm"
+        "illustrationId": "plank-forearm",
+        "names": {
+          "ja": "フォアアームプランク",
+          "en": "Forearm plank",
+          "de": "Unterarm-Plank",
+          "fr": "Planche sur les avant-bras",
+          "es": "Plancha sobre antebrazos",
+          "pt": "Prancha com antebraços",
+          "it": "Plank sugli avambracci",
+          "ru": "Планка на предплечьях",
+          "ko": "포어암 플랭크",
+          "zh-Hans": "前臂平板支撑",
+          "zh-Hant": "前臂平板支撐",
+          "ar": "بلانك على الساعدين",
+          "hi": "फोरआर्म प्लैंक",
+          "id": "Plank lengan bawah",
+          "th": "แพลงก์ศอก",
+          "vi": "Plank cẳng tay",
+          "my": "လက်ဖျံ Plank",
+          "sw": "Plank ya vigasha"
+        }
       },
       {
         "id": "cat-belly-m2-s10-solo",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-belly-m2-s11-solo",
@@ -118,7 +318,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "きついときは膝をつく。右手を肩の真下につき体を一直線に",
-        "illustrationId": "side-plank"
+        "illustrationId": "side-plank",
+        "names": {
+          "ja": "サイドプランク（右）",
+          "en": "Side plank (right)",
+          "de": "Seitstütz (rechts)",
+          "fr": "Planche latérale (droite)",
+          "es": "Plancha lateral (derecha)",
+          "pt": "Prancha lateral (direita)",
+          "it": "Plank laterale (destro)",
+          "ru": "Боковая планка (на правом боку)",
+          "ko": "사이드 플랭크 (오른쪽)",
+          "zh-Hans": "侧平板支撑（右）",
+          "zh-Hant": "側平板支撐（右）",
+          "ar": "بلانك جانبي (أيمن)",
+          "hi": "साइड प्लैंक (दायाँ)",
+          "id": "Plank samping (kanan)",
+          "th": "แพลงก์ข้าง (ขวา)",
+          "vi": "Plank nghiêng (phải)",
+          "my": "ဘေး Plank (ညာ)",
+          "sw": "Plank ya upande (kulia)"
+        }
       },
       {
         "id": "cat-belly-m2-s12-solo",
@@ -127,7 +347,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-belly-m2-s13-solo",
@@ -137,11 +377,55 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "きついときは膝をつく。左手を肩の真下につき体を一直線に",
-        "illustrationId": "side-plank"
+        "illustrationId": "side-plank",
+        "names": {
+          "ja": "サイドプランク（左）",
+          "en": "Side plank (left)",
+          "de": "Seitstütz (links)",
+          "fr": "Planche latérale (gauche)",
+          "es": "Plancha lateral (izquierda)",
+          "pt": "Prancha lateral (esquerda)",
+          "it": "Plank laterale (sinistro)",
+          "ru": "Боковая планка (на левом боку)",
+          "ko": "사이드 플랭크 (왼쪽)",
+          "zh-Hans": "侧平板支撑（左）",
+          "zh-Hant": "側平板支撐（左）",
+          "ar": "بلانك جانبي (أيسر)",
+          "hi": "साइड प्लैंक (बायाँ)",
+          "id": "Plank samping (kiri)",
+          "th": "แพลงก์ข้าง (ซ้าย)",
+          "vi": "Plank nghiêng (trái)",
+          "my": "ဘေး Plank (ဘယ်)",
+          "sw": "Plank ya upande (kushoto)"
+        }
       }
     ],
     "description": "準備1分: 床に仰向けになり、お腹に意識を向ける。クランチ→バイシクルクランチ→レッグレイズ→ロシアンツイスト→フォアアームプランク→サイドプランク(左右)を30秒+休憩30秒で1周。クールダウン1分: 腰を伸ばして呼吸を整える。痛みや体調不良を感じたらすぐに中止してください。",
     "estimatedKcalMin": 40,
-    "estimatedKcalMax": 65
+    "estimatedKcalMax": 65,
+    "names": {
+      "ja": "お腹まわりメイン②: 腹筋・体幹",
+      "en": "Belly-Area Main 2: Abs & Core",
+      "de": "Bauch – Hauptteil 2: Bauch & Rumpf",
+      "fr": "Abdos – Principal 2 : abdos et gainage",
+      "es": "Abdomen – Principal 2: abdomen y core",
+      "pt": "Abdômen – Principal 2: abdômen e core",
+      "it": "Zona addome, parte principale 2: addominali e core",
+      "ru": "Зона живота, основная часть 2: пресс и кор",
+      "ko": "복부 메인 2: 복근·코어",
+      "zh-Hans": "腹部主训练2：腹肌与核心",
+      "zh-Hant": "腹部周圍主訓練②：腹肌與核心",
+      "ar": "تمرين منطقة البطن الرئيسي 2: البطن والجذع",
+      "hi": "पेट का हिस्सा मेन 2: पेट और कोर",
+      "id": "Latihan Utama Area Perut 2: Perut & Core",
+      "th": "ช่วงหลัก 2 หน้าท้อง: หน้าท้องและแกนกลางลำตัว",
+      "vi": "Phần chính 2 vùng bụng: Cơ bụng và cơ lõi",
+      "my": "ဝမ်းဗိုက် အဓိက 2: ဝမ်းဗိုက်နှင့် ကိုယ် အလယ်ပိုင်း",
+      "sw": "Sehemu Kuu 2 Tumbo: Tumbo na Kiini"
+    },
+    "descriptions": {
+      "ja": "準備1分: 床に仰向けになり、お腹に意識を向ける。クランチ→バイシクルクランチ→レッグレイズ→ロシアンツイスト→フォアアームプランク→サイドプランク(左右)を30秒+休憩30秒で1周。クールダウン1分: 腰を伸ばして呼吸を整える。痛みや体調不良を感じたらすぐに中止してください。",
+      "en": "Prep (1 min): lie on your back on the floor and focus on your abs. Crunches → bicycle crunches → leg raises → Russian twists → forearm plank → side plank (left and right), 30s + 30s rest, 1 round. Cooldown (1 min): stretch your lower back and settle your breathing. Stop immediately if you feel pain or unwell."
+    }
   }
 }

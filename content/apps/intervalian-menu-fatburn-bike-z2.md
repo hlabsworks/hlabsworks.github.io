@@ -24,13 +24,19 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fatburn-bike-z2.jso
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | 準備 | 1 分 |
 | セット数 | 1 |
 | 合計 | 40 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -39,6 +45,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fatburn-bike-z2.jso
 | 3 | アクション | ケイデンスアップ | 2 分 | ギアは軽いまま回転だけ上げる |
 | 4 | アクション | Z2 クルーズ② | 15 分 | ①と同じ強さで。姿勢をゆるめて |
 | 5 | アクション | イージースピン\(クールダウン\) | 3 分 | ペースを落として呼吸を整える |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

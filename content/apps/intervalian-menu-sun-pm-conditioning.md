@@ -22,18 +22,20 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-pm-conditioning
 
 ## 含まれるメニュー（実行する順）
 
-1. 準備運動（関節ほぐし）（4 分 30 秒）
-2. メインブロック①（モビリティストレッチ）（9 分 40 秒）
-3. メインブロック②（コアスタビリティ）（8 分 30 秒）
-4. ストレッチ（仕上げのディープリラックス）（8 分 40 秒）
+1. 日曜午後ウォームアップ\: 関節ほぐし（4 分 30 秒）
+2. 日曜午後メイン①\: モビリティストレッチ（9 分 40 秒）
+3. 日曜午後メイン②\: コアスタビリティ（8 分 30 秒）
+4. 日曜午後クールダウン\: 仕上げのディープリラックス（8 分 40 秒）
 
 ## 時間配分
 
-### 1. 準備運動（関節ほぐし）
+### 1. 日曜午後ウォームアップ\: 関節ほぐし
 
 カタログでは『日曜午後ウォームアップ\: 関節ほぐし（5分）』として、単体のメニューでも公開しています。
 
 首・手首・足首・肩甲骨を30秒ずつゆっくり動かして関節をゆるめる軽いウォームアップ。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -41,7 +43,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-pm-conditioning
 | セット数 | 1 |
 | 合計 | 4 分 30 秒（約 5 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -53,11 +59,15 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-pm-conditioning
 | 6 | 休憩 | 休憩 | 30 秒 | 軽く体を揺すりながら次の動きに備える |
 | 7 | アクション | 呼吸を整える（深呼吸をしながら軽く体を揺らす） | 30 秒 | 深呼吸をしながら体を軽く揺らし、リラックスして心拍を落ち着ける |
 
-### 2. メインブロック①（モビリティストレッチ）
+</div>
+
+### 2. 日曜午後メイン①\: モビリティストレッチ
 
 カタログでは『日曜午後メイン①\: モビリティストレッチ（10分）』として、単体のメニューでも公開しています。
 
 準備1分\: 呼吸を整え、動かす関節を確認する。肩→股関節→背骨→足首の順にモビリティストレッチを40秒\+休憩20秒で8本。クールダウン1分\: 深呼吸をして体を落ち着け、メイン②へ。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -66,7 +76,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-pm-conditioning
 | クールダウン | 1 分 |
 | 合計 | 9 分 40 秒（約 10 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -86,11 +100,15 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-pm-conditioning
 | 14 | 休憩 | 休憩 | 20 秒 | 呼吸を整え、次のセットに備える |
 | 15 | アクション | モビリティストレッチ | 40 秒 | 足首・ふくらはぎを大きく動かし、下腿の可動域を広げる |
 
-### 3. メインブロック②（コアスタビリティ）
+</div>
+
+### 3. 日曜午後メイン②\: コアスタビリティ
 
 カタログでは『日曜午後メイン②\: コアスタビリティ（9分）』として、単体のメニューでも公開しています。
 
 準備1分\: プランク姿勢を軽く確認し、体幹に意識を向ける。コアスタビリティ\(プランク\)を30秒\+休憩30秒で7本。クールダウン1分\: 腰を伸ばして呼吸を整える。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -99,7 +117,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-pm-conditioning
 | クールダウン | 1 分 |
 | 合計 | 8 分 30 秒（約 9 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -117,11 +139,15 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-pm-conditioning
 | 12 | 休憩 | 休憩 | 30 秒 | 力を抜いて次の種目に備える |
 | 13 | アクション | コアスタビリティ（プランク） | 30 秒 | 肘とつま先で体を一直線に支え、呼吸を止めずに体幹を締め続ける |
 
-### 4. ストレッチ（仕上げのディープリラックス）
+</div>
+
+### 4. 日曜午後クールダウン\: 仕上げのディープリラックス
 
 カタログでは『日曜午後クールダウン\: 仕上げのディープリラックス（9分）』として、単体のメニューでも公開しています。
 
 モビリティストレッチとコアスタビリティの後、仰向けの姿勢で全身をゆるめる仕上げのディープリラックスストレッチ。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -129,7 +155,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-pm-conditioning
 | セット数 | 1 |
 | 合計 | 8 分 40 秒（約 9 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -148,6 +178,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sun-pm-conditioning
 | 13 | アクション | コープスポーズ（仰向けで全身の力を抜き深呼吸） | 40 秒 | 仰向けで手足を投げ出し、全身の力を抜いて深呼吸する |
 | 14 | 休憩 | 休憩 | 20 秒 | 深呼吸をして体の力を抜く |
 | 15 | アクション | コープスポーズ（呼吸を整えながら仕上げのリラックス） | 40 秒 | 仰向けで手足を投げ出したまま、呼吸を整えて仕上げのリラックスをする |
+
+</div>
 
 ## Intervalian でこのルーティンを使う
 
@@ -172,6 +204,7 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 - [肩こり・首ストレッチ 8分](/apps/intervalian/menus/neck-shoulder-stretch/)（8 分）
 - [朝のモビリティ 6分](/apps/intervalian/menus/morning-mobility-6/)（6 分）
+- [30秒ストレッチ 全身 10分](/apps/intervalian/menus/stretch-30s-fullbody-10/)（10 分）
 - [睡眠前ストレッチ 10分](/apps/intervalian/menus/sleep-stretch-10/)（10 分）
 - [椅子ヨガ・デスクストレッチ 5分](/apps/intervalian/menus/chair-yoga-5/)（5 分）
 

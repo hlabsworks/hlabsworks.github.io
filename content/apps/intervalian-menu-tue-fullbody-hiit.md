@@ -22,18 +22,20 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/tue-fullbody-hiit.j
 
 ## 含まれるメニュー（実行する順）
 
-1. 準備運動（全身ダイナミックモビリティ）（6 分 30 秒）
-2. メインブロック①（全身HIIT）（9 分 40 秒）
-3. メインブロック②（体幹）（8 分 30 秒）
-4. ストレッチ（下肢・体幹ケアストレッチ）（8 分 40 秒）
+1. 火曜ウォームアップ\: 全身ダイナミックモビリティ（6 分 30 秒）
+2. 火曜メイン①\: 全身HIIT（9 分 40 秒）
+3. 火曜メイン②\: 体幹（8 分 30 秒）
+4. 火曜クールダウン\: 下肢・体幹ケアストレッチ（8 分 40 秒）
 
 ## 時間配分
 
-### 1. 準備運動（全身ダイナミックモビリティ）
+### 1. 火曜ウォームアップ\: 全身ダイナミックモビリティ
 
 カタログでは『火曜ウォームアップ\: 全身ダイナミックモビリティ（7分）』として、単体のメニューでも公開しています。
 
 足踏み・ハイニーなど全身を軽く動かして温める動的ウォームアップ。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -41,7 +43,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/tue-fullbody-hiit.j
 | セット数 | 1 |
 | 合計 | 6 分 30 秒（約 7 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -57,11 +63,15 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/tue-fullbody-hiit.j
 | 10 | 休憩 | 休憩 | 30 秒 | 軽く体を揺すりながら次の動きに備える |
 | 11 | アクション | ダイナミックランジ（交互に踏み込む） | 30 秒 | 前後に交互に踏み込み、股関節と太もも前面を動的に伸ばす |
 
-### 2. メインブロック①（全身HIIT）
+</div>
+
+### 2. 火曜メイン①\: 全身HIIT
 
 カタログでは『火曜メイン①\: 全身HIIT（10分）』として、単体のメニューでも公開しています。
 
 準備1分\: 軽く足踏みしながら心拍を上げ、着地の姿勢を確認する。マウンテンクライマー→ジャンピングスクワット→ハイニー→スケーターホップを40秒\+休憩20秒で2周。クールダウン1分\: 呼吸を整えて心拍を落ち着け、メイン②へ。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -70,7 +80,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/tue-fullbody-hiit.j
 | クールダウン | 1 分 |
 | 合計 | 9 分 40 秒（約 10 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -90,11 +104,15 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/tue-fullbody-hiit.j
 | 14 | 休憩 | 休憩 | 20 秒 | 呼吸を整え、次のセットに備える |
 | 15 | アクション | スケーターホップ | 40 秒 | 横に大きくジャンプして片脚で着地し、バランスを取る。反対側も交互に行う |
 
-### 3. メインブロック②（体幹）
+</div>
+
+### 3. 火曜メイン②\: 体幹
 
 カタログでは『火曜メイン②\: 体幹（9分）』として、単体のメニューでも公開しています。
 
 準備1分\: プランク姿勢を軽く確認し、体幹に意識を向ける。プランクツイスト→レッグレイズ→ニートゥーチェストを30秒\+休憩30秒で2周、仕上げにプランクツイストをもう1本追加。クールダウン1分\: 腰を伸ばして呼吸を整える。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -103,7 +121,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/tue-fullbody-hiit.j
 | クールダウン | 1 分 |
 | 合計 | 8 分 30 秒（約 9 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -121,11 +143,15 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/tue-fullbody-hiit.j
 | 12 | 休憩 | 休憩 | 30 秒 | 力を抜いて次の種目に備える |
 | 13 | アクション | プランクツイスト | 30 秒 | プランク姿勢で腰を左右にひねり、脇腹を意識して床に近づける |
 
-### 4. ストレッチ（下肢・体幹ケアストレッチ）
+</div>
+
+### 4. 火曜クールダウン\: 下肢・体幹ケアストレッチ
 
 カタログでは『火曜クールダウン\: 下肢・体幹ケアストレッチ（9分）』として、単体のメニューでも公開しています。
 
 全身HIITと体幹種目で疲労した脚・股関節・腹斜筋を、40秒\+休憩20秒のペースでケアするクールダウンストレッチ。
+
+<div class="app-timing">
 
 | 項目 | 内容 |
 |---|---|
@@ -133,7 +159,11 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/tue-fullbody-hiit.j
 | セット数 | 1 |
 | 合計 | 8 分 40 秒（約 9 分） |
 
+</div>
+
 #### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -152,6 +182,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/tue-fullbody-hiit.j
 | 13 | アクション | 体側伸ばし（腹斜筋・右側） | 40 秒 | 右腕を頭上に伸ばして体を左に倒し、右の脇腹を伸ばす |
 | 14 | 休憩 | 休憩 | 20 秒 | 深呼吸をして体の力を抜く |
 | 15 | アクション | 体側伸ばし（腹斜筋・左側） | 40 秒 | 左腕を頭上に伸ばして体を右に倒し、左の脇腹を伸ばす |
+
+</div>
 
 ## Intervalian でこのルーティンを使う
 
@@ -176,9 +208,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 - [正月リセットHIIT 15分](/apps/intervalian/menus/newyear-reset-hiit-15/)（15 分）
 - [タバタ式ベーシック](/apps/intervalian/menus/tabata-basic/)（4 分 10 秒）
+- [タバタ式バーピー 4分](/apps/intervalian/menus/tabata-burpee-4/)（4 分 10 秒）
 - [HIIT脂肪燃焼 20分](/apps/intervalian/menus/hiit-20min/)（20 分）
-- [EMOM 10分](/apps/intervalian/menus/emom-10/)（10 分）
-- [全身宅トレ 30分](/apps/intervalian/menus/fullbody-30/)（30 分）
+- [飛ばないHIIT 10分\(マンション向け\)](/apps/intervalian/menus/no-jump-hiit-10/)（10 分）
 
 ### やり方ページ
 

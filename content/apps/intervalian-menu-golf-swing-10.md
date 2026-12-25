@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/golf-swing-10.json"
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 10 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -55,6 +61,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/golf-swing-10.json"
 | 19 | アクション | 片手スイング左 | 40 秒 | 左手だけでクラブを軽く振る |
 | 20 | 休憩 | 休憩 | 20 秒 | クラブを置いて肩を回す |
 
+</div>
+
 ## Intervalian でこのメニューを使う
 
 公開メニューは、アプリから取り込んで使えます。
@@ -76,7 +84,10 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 ### 同じ種類のメニュー
 
+- [ボクシング 2分×4ラウンド](/apps/intervalian/menus/boxing-2min-rounds-4/)（11 分 30 秒）
+- [ボクシング 3分×3ラウンド](/apps/intervalian/menus/boxing-rounds-3/)（11 分 30 秒）
 - [ボクシング 3分×6ラウンド](/apps/intervalian/menus/boxing-rounds-6/)（24 分 30 秒）
+- [ボクシング 3分×12ラウンド](/apps/intervalian/menus/boxing-rounds-12/)（47 分 30 秒）
 - [ランニング ドリル 15分](/apps/intervalian/menus/running-drills-15/)（15 分）
 
 ### やり方ページ

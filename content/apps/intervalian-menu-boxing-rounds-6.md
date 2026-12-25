@@ -1,7 +1,7 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "ボクシング 3分×6ラウンドのメニューとタイマー設定"
+title: "ボクシング 3分×6ラウンドのメニューとタイマー設定（約 25 分）"
 url: /apps/intervalian/menus/boxing-rounds-6/
 summary: "ボクシング 3分×6ラウンドの時間配分（合計 24 分 30 秒）。3分×6ラウンドのボクシング練習。"
 images: ["/images/apps/intervalian/icon.png"]
@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/boxing-rounds-6.jso
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 24 分 30 秒（約 25 分） |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -47,6 +53,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/boxing-rounds-6.jso
 | 11 | 休憩 | 休憩 | 1 分 | ガードを下ろして歩き、呼吸を整える |
 | 12 | アクション | ラウンド6 フリースタイル | 3 分 | 好きな組み合わせで最後まで動き続ける |
 | 13 | 休憩 | 休憩 | 1 分 | ガードを下ろして歩き、呼吸を整える |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 
@@ -69,8 +77,11 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 ### 同じ種類のメニュー
 
+- [ボクシング 3分×12ラウンド](/apps/intervalian/menus/boxing-rounds-12/)（47 分 30 秒）
 - [ランニング ドリル 15分](/apps/intervalian/menus/running-drills-15/)（15 分）
 - [ゴルフ素振り 10分](/apps/intervalian/menus/golf-swing-10/)（10 分）
+- [ボクシング 2分×4ラウンド](/apps/intervalian/menus/boxing-2min-rounds-4/)（11 分 30 秒）
+- [ボクシング 3分×3ラウンド](/apps/intervalian/menus/boxing-rounds-3/)（11 分 30 秒）
 
 ### やり方ページ
 

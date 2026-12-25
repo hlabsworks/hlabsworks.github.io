@@ -24,13 +24,19 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-reading-summa
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | 準備 | 1 分 |
 | セット数 | 1 |
 | 合計 | 45 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -38,6 +44,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-reading-summa
 | 2 | 休憩 | 休憩 | 3 分 | 目を休める。遠くを見る |
 | 3 | アクション | 続きを読む | 15 分 | 付箋の所と結論を意識して |
 | 4 | アクション | 要約を書く | 6 分 | 3 行で。筆者の主張と自分の気づき |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

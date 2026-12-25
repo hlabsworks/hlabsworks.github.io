@@ -23,7 +23,27 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "スクリプトは見ない。内容の大枠をつかむ",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "音声を通して聞く",
+          "en": "Listen all the way through",
+          "de": "Audio ganz durchhören",
+          "fr": "Écoutez l'audio en entier",
+          "es": "Escucha el audio completo",
+          "pt": "Ouça o áudio inteiro",
+          "it": "Ascolta l'audio per intero",
+          "ru": "Прослушайте аудио целиком",
+          "ko": "음성을 끝까지 듣기",
+          "zh-Hans": "完整听一遍音频",
+          "zh-Hant": "完整聽一遍音檔",
+          "ar": "استمع إلى التسجيل كاملاً",
+          "hi": "पूरा ऑडियो सुनो",
+          "id": "Dengarkan audio sampai selesai",
+          "th": "ฟังเสียงตั้งแต่ต้นจนจบ",
+          "vi": "Nghe hết bài một lượt",
+          "my": "အသံကို အစအဆုံး နားထောင်",
+          "sw": "Sikiliza sauti mwanzo hadi mwisho"
+        }
       },
       {
         "id": "cat-shadow-m1-s2",
@@ -33,7 +53,27 @@
         "durationSeconds": 300,
         "type": 1,
         "description": "音声に 1 語遅れでついていく",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "スクリプトを見ながら復唱",
+          "en": "Repeat with the script",
+          "de": "Mit Skript nachsprechen",
+          "fr": "Répétez en lisant le script",
+          "es": "Repite leyendo el guion",
+          "pt": "Repita lendo o roteiro",
+          "it": "Ripeti guardando il testo",
+          "ru": "Повторяйте, глядя в текст",
+          "ko": "스크립트를 보며 따라 말하기",
+          "zh-Hans": "看着原文跟读",
+          "zh-Hant": "看著原稿跟讀",
+          "ar": "كرر مع النظر إلى النص",
+          "hi": "स्क्रिप्ट देखकर दोहराओ",
+          "id": "Ulangi sambil melihat naskah",
+          "th": "พูดตามโดยดูบท",
+          "vi": "Nhìn lời thoại và lặp lại",
+          "my": "စာသားကြည့်ပြီး လိုက်ဆို",
+          "sw": "Rudia ukitazama maandishi"
+        }
       },
       {
         "id": "cat-shadow-m1-s3",
@@ -42,7 +82,27 @@
         "name": "休憩",
         "durationSeconds": 60,
         "type": 2,
-        "description": "のどを休める"
+        "description": "のどを休める",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-shadow-m1-s4",
@@ -52,7 +112,27 @@
         "durationSeconds": 300,
         "type": 1,
         "description": "聞こえたまま。止まらずに続ける",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "スクリプトなしでシャドーイング",
+          "en": "Shadow without the script",
+          "de": "Shadowing ohne Skript",
+          "fr": "Shadowing sans le script",
+          "es": "Shadowing sin guion",
+          "pt": "Shadowing sem roteiro",
+          "it": "Shadowing senza testo",
+          "ru": "Шедоуинг без текста",
+          "ko": "스크립트 없이 섀도잉",
+          "zh-Hans": "不看原文影子跟读",
+          "zh-Hant": "不看原稿影子跟讀",
+          "ar": "التظليل بدون النص",
+          "hi": "बिना स्क्रिप्ट शैडोइंग",
+          "id": "Shadowing tanpa naskah",
+          "th": "แชโดว์อิ้งโดยไม่ดูบท",
+          "vi": "Shadowing không nhìn lời thoại",
+          "my": "စာသားမကြည့်ဘဲ Shadowing",
+          "sw": "Shadowing bila maandishi"
+        }
       },
       {
         "id": "cat-shadow-m1-s5",
@@ -61,7 +141,27 @@
         "name": "休憩",
         "durationSeconds": 60,
         "type": 2,
-        "description": "水を一口"
+        "description": "水を一口",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-shadow-m1-s6",
@@ -71,9 +171,53 @@
         "durationSeconds": 240,
         "type": 1,
         "description": "自分の声と音声の違いを 1 つ直す",
-        "illustrationId": null
+        "illustrationId": null,
+        "names": {
+          "ja": "録音して聞き比べる",
+          "en": "Record and compare",
+          "de": "Aufnehmen und vergleichen",
+          "fr": "Enregistrez-vous et comparez",
+          "es": "Grábate y compara",
+          "pt": "Grave e compare",
+          "it": "Registrati e confronta",
+          "ru": "Запишите себя и сравните",
+          "ko": "녹음해서 비교해 듣기",
+          "zh-Hans": "录音并对比",
+          "zh-Hant": "錄音並比較",
+          "ar": "سجّل صوتك وقارن",
+          "hi": "रिकॉर्ड करके तुलना करो",
+          "id": "Rekam dan bandingkan",
+          "th": "อัดเสียงแล้วฟังเทียบ",
+          "vi": "Ghi âm và nghe so sánh",
+          "my": "အသံသွင်းပြီး နှိုင်းယှဉ် နားထောင်",
+          "sw": "Rekodi na ulinganishe"
+        }
       }
     ],
-    "description": "準備1分→通して聞く3分→復唱5分→休憩→シャドーイング5分→休憩→録音比較4分。音声は1〜2分ほどの短い素材を使うと繰り返しやすくなります。"
+    "description": "準備1分→通して聞く3分→復唱5分→休憩→シャドーイング5分→休憩→録音比較4分。音声は1〜2分ほどの短い素材を使うと繰り返しやすくなります。",
+    "names": {
+      "ja": "語学: リスニング&シャドーイング",
+      "en": "Language: Listening & Shadowing",
+      "de": "Sprachen: Hören & Shadowing",
+      "fr": "Langues : écoute et shadowing",
+      "es": "Idiomas: escucha y shadowing",
+      "pt": "Idiomas: escuta e shadowing",
+      "it": "Lingue: ascolto e shadowing",
+      "ru": "Язык: аудирование и шедоуинг",
+      "ko": "어학: 리스닝 & 섀도잉",
+      "zh-Hans": "语言：听力与影子跟读",
+      "zh-Hant": "語言：聽力與影子跟讀",
+      "ar": "اللغات: الاستماع والتظليل",
+      "hi": "भाषा: लिसनिंग और शैडोइंग",
+      "id": "Bahasa: Menyimak & Shadowing",
+      "th": "ภาษา: ฟังและแชโดว์อิ้ง",
+      "vi": "Ngôn ngữ: Nghe & shadowing",
+      "my": "ဘာသာစကား: နားထောင်ခြင်းနှင့် Shadowing",
+      "sw": "Lugha: Kusikiliza na Shadowing"
+    },
+    "descriptions": {
+      "ja": "準備1分→通して聞く3分→復唱5分→休憩→シャドーイング5分→休憩→録音比較4分。音声は1〜2分ほどの短い素材を使うと繰り返しやすくなります。",
+      "en": "One minute to prepare, then listen (3 min), repeat with script (5), break, shadow (5), break, record and compare (4). Pick a clip of one or two minutes so you can loop it easily."
+    }
   }
 }

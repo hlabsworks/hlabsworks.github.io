@@ -23,7 +23,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで膝を胸に引き寄せ、骨盤を丸めて下腹部を収縮させる",
-        "illustrationId": "reverse-crunch-supine"
+        "illustrationId": "reverse-crunch-supine",
+        "names": {
+          "ja": "リバースクランチ",
+          "en": "Reverse crunches",
+          "de": "Reverse Crunch",
+          "fr": "Crunch inversé",
+          "es": "Crunch inverso",
+          "pt": "Crunch reverso",
+          "it": "Crunch inverso",
+          "ru": "Обратные скручивания",
+          "ko": "리버스 크런치",
+          "zh-Hans": "反向卷腹",
+          "zh-Hant": "反向捲腹",
+          "ar": "كرانش عكسي",
+          "hi": "रिवर्स क्रंच",
+          "id": "Reverse crunch",
+          "th": "รีเวิร์สครันช์",
+          "vi": "Crunch ngược",
+          "my": "ပြောင်းပြန် Crunch",
+          "sw": "Crunch za kinyume"
+        }
       },
       {
         "id": "cat-mon-m2-s2-solo",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-mon-m2-s3-solo",
@@ -42,7 +82,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで自転車を漕ぐように肘とひざを交互にタッチさせ、腹斜筋を意識する",
-        "illustrationId": "bicycle-crunch-supine"
+        "illustrationId": "bicycle-crunch-supine",
+        "names": {
+          "ja": "バイシクルクランチ",
+          "en": "Bicycle crunches",
+          "de": "Fahrrad-Crunch",
+          "fr": "Crunch vélo",
+          "es": "Crunch bicicleta",
+          "pt": "Crunch bicicleta",
+          "it": "Crunch bicicletta",
+          "ru": "Скручивания «велосипед»",
+          "ko": "바이시클 크런치",
+          "zh-Hans": "自行车卷腹",
+          "zh-Hant": "腳踏車捲腹",
+          "ar": "كرانش الدراجة",
+          "hi": "बाइसिकल क्रंच",
+          "id": "Bicycle crunch",
+          "th": "ครันช์จักรยาน",
+          "vi": "Crunch đạp xe",
+          "my": "စက်ဘီး Crunch",
+          "sw": "Crunch za baiskeli"
+        }
       },
       {
         "id": "cat-mon-m2-s4-solo",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-mon-m2-s5-solo",
@@ -61,7 +141,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "プランク姿勢から片膝を胸に引き寄せ、体幹を締めたまま戻す",
-        "illustrationId": "mountain-climber-plank"
+        "illustrationId": "mountain-climber-plank",
+        "names": {
+          "ja": "プランクニーイン",
+          "en": "Plank knee-ins",
+          "de": "Plank mit Knieanziehen",
+          "fr": "Planche genou à la poitrine",
+          "es": "Plancha con rodilla al pecho",
+          "pt": "Prancha com joelho ao peito",
+          "it": "Plank con ginocchia al petto",
+          "ru": "Планка с подтягиванием колена",
+          "ko": "플랭크 니인",
+          "zh-Hans": "平板支撑收膝",
+          "zh-Hant": "平板支撐收膝",
+          "ar": "بلانك مع سحب الركبة",
+          "hi": "प्लैंक नी-इन",
+          "id": "Plank tarik lutut",
+          "th": "แพลงก์ดึงเข่าเข้า",
+          "vi": "Plank kéo gối",
+          "my": "Plank ဒူးဆွဲသွင်း",
+          "sw": "Plank ya kuvuta goti"
+        }
       },
       {
         "id": "cat-mon-m2-s6-solo",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-mon-m2-s1-r2-solo",
@@ -80,7 +200,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで膝を胸に引き寄せ、骨盤を丸めて下腹部を収縮させる",
-        "illustrationId": "reverse-crunch-supine"
+        "illustrationId": "reverse-crunch-supine",
+        "names": {
+          "ja": "リバースクランチ",
+          "en": "Reverse crunches",
+          "de": "Reverse Crunch",
+          "fr": "Crunch inversé",
+          "es": "Crunch inverso",
+          "pt": "Crunch reverso",
+          "it": "Crunch inverso",
+          "ru": "Обратные скручивания",
+          "ko": "리버스 크런치",
+          "zh-Hans": "反向卷腹",
+          "zh-Hant": "反向捲腹",
+          "ar": "كرانش عكسي",
+          "hi": "रिवर्स क्रंच",
+          "id": "Reverse crunch",
+          "th": "รีเวิร์สครันช์",
+          "vi": "Crunch ngược",
+          "my": "ပြောင်းပြန် Crunch",
+          "sw": "Crunch za kinyume"
+        }
       },
       {
         "id": "cat-mon-m2-s2-r2-solo",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-mon-m2-s3-r2-solo",
@@ -99,7 +259,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで自転車を漕ぐように肘とひざを交互にタッチさせ、腹斜筋を意識する",
-        "illustrationId": "bicycle-crunch-supine"
+        "illustrationId": "bicycle-crunch-supine",
+        "names": {
+          "ja": "バイシクルクランチ",
+          "en": "Bicycle crunches",
+          "de": "Fahrrad-Crunch",
+          "fr": "Crunch vélo",
+          "es": "Crunch bicicleta",
+          "pt": "Crunch bicicleta",
+          "it": "Crunch bicicletta",
+          "ru": "Скручивания «велосипед»",
+          "ko": "바이시클 크런치",
+          "zh-Hans": "自行车卷腹",
+          "zh-Hant": "腳踏車捲腹",
+          "ar": "كرانش الدراجة",
+          "hi": "बाइसिकल क्रंच",
+          "id": "Bicycle crunch",
+          "th": "ครันช์จักรยาน",
+          "vi": "Crunch đạp xe",
+          "my": "စက်ဘီး Crunch",
+          "sw": "Crunch za baiskeli"
+        }
       },
       {
         "id": "cat-mon-m2-s4-r2-solo",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-mon-m2-s5-r2-solo",
@@ -118,7 +318,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "プランク姿勢から片膝を胸に引き寄せ、体幹を締めたまま戻す",
-        "illustrationId": "mountain-climber-plank"
+        "illustrationId": "mountain-climber-plank",
+        "names": {
+          "ja": "プランクニーイン",
+          "en": "Plank knee-ins",
+          "de": "Plank mit Knieanziehen",
+          "fr": "Planche genou à la poitrine",
+          "es": "Plancha con rodilla al pecho",
+          "pt": "Prancha com joelho ao peito",
+          "it": "Plank con ginocchia al petto",
+          "ru": "Планка с подтягиванием колена",
+          "ko": "플랭크 니인",
+          "zh-Hans": "平板支撑收膝",
+          "zh-Hant": "平板支撐收膝",
+          "ar": "بلانك مع سحب الركبة",
+          "hi": "प्लैंक नी-इन",
+          "id": "Plank tarik lutut",
+          "th": "แพลงก์ดึงเข่าเข้า",
+          "vi": "Plank kéo gối",
+          "my": "Plank ဒူးဆွဲသွင်း",
+          "sw": "Plank ya kuvuta goti"
+        }
       },
       {
         "id": "cat-mon-m2-s6-r2-solo",
@@ -127,7 +347,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "力を抜いて次の種目に備える"
+        "description": "力を抜いて次の種目に備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-mon-m2-s1-r3-solo",
@@ -137,11 +377,55 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで膝を胸に引き寄せ、骨盤を丸めて下腹部を収縮させる",
-        "illustrationId": "reverse-crunch-supine"
+        "illustrationId": "reverse-crunch-supine",
+        "names": {
+          "ja": "リバースクランチ",
+          "en": "Reverse crunches",
+          "de": "Reverse Crunch",
+          "fr": "Crunch inversé",
+          "es": "Crunch inverso",
+          "pt": "Crunch reverso",
+          "it": "Crunch inverso",
+          "ru": "Обратные скручивания",
+          "ko": "리버스 크런치",
+          "zh-Hans": "反向卷腹",
+          "zh-Hant": "反向捲腹",
+          "ar": "كرانش عكسي",
+          "hi": "रिवर्स क्रंच",
+          "id": "Reverse crunch",
+          "th": "รีเวิร์สครันช์",
+          "vi": "Crunch ngược",
+          "my": "ပြောင်းပြန် Crunch",
+          "sw": "Crunch za kinyume"
+        }
       }
     ],
     "description": "準備1分: 仰向けで骨盤の位置を確認し、下腹部に軽く力を入れる準備をする。リバースクランチ→バイシクルクランチ→プランクニーインを30秒+休憩30秒で2周、仕上げにリバースクランチをもう1本追加。クールダウン1分: 腰を伸ばして呼吸を整える。",
     "estimatedKcalMin": 46,
-    "estimatedKcalMax": 72
+    "estimatedKcalMax": 72,
+    "names": {
+      "ja": "月曜メイン②: 下腹部",
+      "en": "Mon Main 2: Lower Abs",
+      "de": "Mo – Hauptteil 2: Unterbauch",
+      "fr": "Lun. – Principal 2 : bas des abdos",
+      "es": "Lun. – Principal 2: abdomen inferior",
+      "pt": "Seg. – Principal 2: abdômen inferior",
+      "it": "Lunedì, parte principale 2: addominali bassi",
+      "ru": "Понедельник, основная часть 2: нижний пресс",
+      "ko": "월요일 메인 2: 하복부",
+      "zh-Hans": "周一主训练2：下腹部",
+      "zh-Hant": "週一主訓練②：下腹部",
+      "ar": "تمرين الاثنين الرئيسي 2: أسفل البطن",
+      "hi": "सोमवार मेन 2: निचला पेट",
+      "id": "Latihan Utama Senin 2: Perut Bawah",
+      "th": "ช่วงหลัก 2 วันจันทร์: ท้องน้อย",
+      "vi": "Phần chính 2 thứ Hai: Bụng dưới",
+      "my": "တနင်္လာ အဓိက 2: ဝမ်းဗိုက်အောက်ပိုင်း",
+      "sw": "Sehemu Kuu 2 Jumatatu: Tumbo la Chini"
+    },
+    "descriptions": {
+      "ja": "準備1分: 仰向けで骨盤の位置を確認し、下腹部に軽く力を入れる準備をする。リバースクランチ→バイシクルクランチ→プランクニーインを30秒+休憩30秒で2周、仕上げにリバースクランチをもう1本追加。クールダウン1分: 腰を伸ばして呼吸を整える。",
+      "en": "Prep (1 min): lie on your back, check your pelvic position and get ready to lightly engage your lower abs. Reverse crunches → bicycle crunches → plank knee-ins, 30s + 30s rest, 2 rounds, then finish with one extra set of reverse crunches. Cooldown (1 min): stretch your lower back and settle your breathing."
+    }
   }
 }

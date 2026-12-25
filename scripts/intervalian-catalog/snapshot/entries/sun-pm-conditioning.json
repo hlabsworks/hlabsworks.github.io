@@ -30,7 +30,27 @@
         "menuId": "cat-sunpm-m3",
         "setsOverride": null
       }
-    ]
+    ],
+    "names": {
+      "ja": "日曜午後: モビリティ&コアコンディショニング",
+      "en": "Sunday PM: Mobility & Core Conditioning",
+      "de": "Sonntagnachmittag: Mobilität & Rumpf-Training",
+      "fr": "Dimanche après-midi : mobilité et gainage",
+      "es": "Domingo por la tarde: movilidad y acondicionamiento del core",
+      "pt": "Domingo à tarde: mobilidade e condicionamento do core",
+      "it": "Domenica pomeriggio: mobilità e condizionamento del core",
+      "ru": "Воскресенье днём: мобильность и тренировка кора",
+      "ko": "일요일 오후: 모빌리티 & 코어 컨디셔닝",
+      "zh-Hans": "周日下午：灵活性与核心训练",
+      "zh-Hant": "週日下午：活動度與核心體能訓練",
+      "ar": "بعد ظهر الأحد: الحركة وتكييف الجذع",
+      "hi": "रविवार दोपहर: मोबिलिटी और कोर कंडीशनिंग",
+      "id": "Minggu Sore: Mobilitas & Pengondisian Core",
+      "th": "บ่ายวันอาทิตย์: ขยับร่างกายและฝึกแกนกลางลำตัว",
+      "vi": "Chiều Chủ nhật: Vận động linh hoạt & rèn cơ lõi",
+      "my": "တနင်္ဂနွေ မွန်းလွဲ: လှုပ်ရှားမှုနှင့် ကိုယ် အလယ်ပိုင်း လေ့ကျင့်",
+      "sw": "Jumapili Alasiri: Uhamaji na Mazoezi ya Kiini"
+    }
   },
   "menus": [
     {
@@ -56,7 +76,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "首をゆっくり左右に倒し、力を抜いて回す",
-          "illustrationId": "neck-side-stretch"
+          "illustrationId": "neck-side-stretch",
+          "names": {
+            "ja": "首回し（ゆっくり左右に）",
+            "en": "Neck rolls (slowly, left and right)",
+            "de": "Nackenkreisen (langsam nach links und rechts)",
+            "fr": "Rotations du cou (lentement, à gauche et à droite)",
+            "es": "Rotación de cuello (despacio, a ambos lados)",
+            "pt": "Rotação de pescoço (devagar, para os dois lados)",
+            "it": "Rotazione collo (lenta, destra e sinistra)",
+            "ru": "Вращение шеей (медленно в обе стороны)",
+            "ko": "목 돌리기 (천천히 좌우로)",
+            "zh-Hans": "脖子绕环（缓慢左右）",
+            "zh-Hant": "脖子繞環（慢慢左右轉）",
+            "ar": "تدوير الرقبة (ببطء يميناً ويساراً)",
+            "hi": "गर्दन घुमाना (धीरे-धीरे दाएँ-बाएँ)",
+            "id": "Putar leher (perlahan ke kanan dan kiri)",
+            "th": "หมุนคอ (ช้าๆ ซ้ายขวา)",
+            "vi": "Xoay cổ (chậm rãi sang hai bên)",
+            "my": "လည်ပင်း လှည့် (ဖြည်းဖြည်း ဘယ်ညာ)",
+            "sw": "Kuzungusha shingo (polepole kushoto na kulia)"
+          }
         },
         {
           "id": "cat-sunpm-m0-s2",
@@ -65,7 +105,27 @@
           "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
-          "description": "軽く体を揺すりながら次の動きに備える"
+          "description": "軽く体を揺すりながら次の動きに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m0-s3",
@@ -75,7 +135,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "座った姿勢で手首・足首をゆっくり回し、末端の血流を促す",
-          "illustrationId": "wrist-forearm-stretch"
+          "illustrationId": "wrist-forearm-stretch",
+          "names": {
+            "ja": "手首・足首回し（座って軽く回す）",
+            "en": "Wrist & ankle circles (seated, gentle)",
+            "de": "Hand- & Fußgelenke kreisen (locker im Sitzen)",
+            "fr": "Rotations des poignets et chevilles (assis, en douceur)",
+            "es": "Rotación de muñecas y tobillos (sentado, suave)",
+            "pt": "Rotação de punhos e tornozelos (sentado, leve)",
+            "it": "Cerchi con polsi e caviglie (da seduti, leggeri)",
+            "ru": "Вращение запястьями и стопами (сидя, легко)",
+            "ko": "손목·발목 돌리기 (앉아서 가볍게)",
+            "zh-Hans": "手腕与脚踝绕环（坐姿轻转）",
+            "zh-Hant": "手腕與腳踝繞環（坐著輕輕轉動）",
+            "ar": "تدوير المعصمين والكاحلين (برفق جالساً)",
+            "hi": "कलाई और टखने घुमाना (बैठकर हल्के से)",
+            "id": "Putar pergelangan tangan & kaki (duduk, perlahan)",
+            "th": "หมุนข้อมือและข้อเท้า (นั่งหมุนเบาๆ)",
+            "vi": "Xoay cổ tay và cổ chân (ngồi xoay nhẹ)",
+            "my": "လက်ကောက်ဝတ်နှင့် ခြေကျင်းဝတ် လှည့် (ထိုင်ပြီး ပေါ့ပေါ့)",
+            "sw": "Kuzungusha vifundo vya mikono na miguu (ukiwa umekaa, taratibu)"
+          }
         },
         {
           "id": "cat-sunpm-m0-s4",
@@ -84,7 +164,27 @@
           "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
-          "description": "軽く体を揺すりながら次の動きに備える"
+          "description": "軽く体を揺すりながら次の動きに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m0-s5",
@@ -94,7 +194,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "肩をすくめて下げるを繰り返し、肩甲骨まわりをほぐす",
-          "illustrationId": "arm-circles-standing"
+          "illustrationId": "arm-circles-standing",
+          "names": {
+            "ja": "肩甲骨回し（軽く上下に動かす）",
+            "en": "Shoulder blade circles (gently up and down)",
+            "de": "Schulterblattkreisen (leicht auf und ab)",
+            "fr": "Rotations des omoplates (légèrement de haut en bas)",
+            "es": "Rotación de omóplatos (suave, arriba y abajo)",
+            "pt": "Rotação das escápulas (leve, para cima e para baixo)",
+            "it": "Rotazione scapole (leggera, su e giù)",
+            "ru": "Вращение лопатками (легко вверх и вниз)",
+            "ko": "견갑골 돌리기 (가볍게 위아래로)",
+            "zh-Hans": "肩胛骨绕环（轻轻上下活动）",
+            "zh-Hant": "肩胛骨繞環（輕輕上下移動）",
+            "ar": "تدوير لوحي الكتف (حرّكهما برفق للأعلى والأسفل)",
+            "hi": "कंधे की हड्डियाँ घुमाना (हल्के से ऊपर-नीचे)",
+            "id": "Putar tulang belikat (gerakkan ringan naik-turun)",
+            "th": "หมุนสะบัก (ขยับขึ้นลงเบาๆ)",
+            "vi": "Xoay xương bả vai (nhẹ nhàng lên xuống)",
+            "my": "ပခုံးရိုး လှည့် (အပေါ်အောက် ပေါ့ပေါ့ လှုပ်)",
+            "sw": "Kuzungusha mifupa ya mabega (juu na chini taratibu)"
+          }
         },
         {
           "id": "cat-sunpm-m0-s6",
@@ -103,7 +223,27 @@
           "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
-          "description": "軽く体を揺すりながら次の動きに備える"
+          "description": "軽く体を揺すりながら次の動きに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m0-s7",
@@ -113,12 +253,56 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "深呼吸をしながら体を軽く揺らし、リラックスして心拍を落ち着ける",
-          "illustrationId": "corpse-pose-supine"
+          "illustrationId": "corpse-pose-supine",
+          "names": {
+            "ja": "呼吸を整える（深呼吸をしながら軽く体を揺らす）",
+            "en": "Settle your breath (breathe deeply and sway gently)",
+            "de": "Atem beruhigen (tief atmen, Körper leicht wiegen)",
+            "fr": "Calmez la respiration (respirez profondément en vous balançant)",
+            "es": "Calma la respiración (respira profundo y balancea el cuerpo)",
+            "pt": "Acalme a respiração (respire fundo e balance o corpo)",
+            "it": "Regola il respiro (respiri profondi, dondola leggermente)",
+            "ru": "Выровняйте дыхание (глубоко дышите, слегка покачиваясь)",
+            "ko": "호흡 가다듬기 (심호흡하며 몸을 가볍게 흔들기)",
+            "zh-Hans": "调整呼吸（深呼吸并轻晃身体）",
+            "zh-Hant": "調整呼吸（邊深呼吸邊輕搖身體）",
+            "ar": "نظّم تنفسك (تنفس بعمق وهز جسمك برفق)",
+            "hi": "साँस सामान्य करो (गहरी साँस लेते हुए शरीर हल्का हिलाओ)",
+            "id": "Atur napas (napas dalam sambil goyangkan tubuh perlahan)",
+            "th": "ปรับลมหายใจ (หายใจลึกๆ พร้อมโยกตัวเบาๆ)",
+            "vi": "Điều hòa hơi thở (hít thở sâu, đung đưa nhẹ)",
+            "my": "အသက်ရှူ ညှိ (အသက်ပြင်းပြင်းရှူရင်း ကိုယ်ကို ပေါ့ပေါ့ ယိမ်း)",
+            "sw": "Tuliza pumzi (pumua kwa kina ukiyumbisha mwili taratibu)"
+          }
         }
       ],
       "description": "首・手首・足首・肩甲骨を30秒ずつゆっくり動かして関節をゆるめる軽いウォームアップ。",
       "estimatedKcalMin": 8,
-      "estimatedKcalMax": 16
+      "estimatedKcalMax": 16,
+      "names": {
+        "ja": "日曜午後ウォームアップ: 関節ほぐし",
+        "en": "Sun PM Warm-up: Gentle Joint Loosener",
+        "de": "So Nachmittag – Aufwärmen: Gelenke lockern",
+        "fr": "Dim. après-midi – Échauffement : assouplissement des articulations",
+        "es": "Dom. tarde – Calentamiento: soltar las articulaciones",
+        "pt": "Dom. tarde – Aquecimento: soltar as articulações",
+        "it": "Domenica pomeriggio, riscaldamento: scioglimento articolare",
+        "ru": "Воскресенье днём, разминка: мягкая разминка суставов",
+        "ko": "일요일 오후 워밍업: 관절 풀기",
+        "zh-Hans": "周日下午热身：关节放松",
+        "zh-Hant": "週日下午熱身：關節鬆動",
+        "ar": "إحماء بعد ظهر الأحد: تليين المفاصل",
+        "hi": "रविवार दोपहर वार्म-अप: जोड़ों को ढीला करना",
+        "id": "Pemanasan Minggu Sore: Pelemasan Sendi",
+        "th": "วอร์มอัพบ่ายวันอาทิตย์: คลายข้อต่อ",
+        "vi": "Khởi động chiều Chủ nhật: Thả lỏng khớp",
+        "my": "တနင်္ဂနွေ မွန်းလွဲ အပူပေး: အဆစ် ဖြေလျှော့",
+        "sw": "Kuamsha Mwili Jumapili Alasiri: Kulegeza Viungo"
+      },
+      "descriptions": {
+        "ja": "首・手首・足首・肩甲骨を30秒ずつゆっくり動かして関節をゆるめる軽いウォームアップ。",
+        "en": "Light warm-up that loosens the joints by slowly moving the neck, wrists, ankles and shoulder blades for 30 seconds each."
+      }
     },
     {
       "id": "cat-sunpm-m1",
@@ -143,7 +327,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "肩を大きく回し、肩甲骨まわりの可動域を広げる",
-          "illustrationId": "arm-circles-standing"
+          "illustrationId": "arm-circles-standing",
+          "names": {
+            "ja": "モビリティストレッチ",
+            "en": "Mobility stretch",
+            "de": "Mobilitätsdehnung",
+            "fr": "Étirements de mobilité",
+            "es": "Estiramientos de movilidad",
+            "pt": "Alongamento de mobilidade",
+            "it": "Stretching di mobilità",
+            "ru": "Растяжка на мобильность",
+            "ko": "모빌리티 스트레칭",
+            "zh-Hans": "灵活性拉伸",
+            "zh-Hant": "活動度拉伸",
+            "ar": "تمدد الحركة",
+            "hi": "मोबिलिटी स्ट्रेच",
+            "id": "Peregangan mobilitas",
+            "th": "ยืดเพิ่มการเคลื่อนไหว",
+            "vi": "Giãn cơ linh hoạt",
+            "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
+            "sw": "Kunyoosha kwa uhamaji"
+          }
         },
         {
           "id": "cat-sunpm-m1-s2",
@@ -152,7 +356,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "呼吸を整え、次のセットに備える"
+          "description": "呼吸を整え、次のセットに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m1-s1-r2",
@@ -162,7 +386,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "股関節を前後・左右に大きく動かし、骨盤まわりをほぐす",
-          "illustrationId": "hip-circle-standing"
+          "illustrationId": "hip-circle-standing",
+          "names": {
+            "ja": "モビリティストレッチ",
+            "en": "Mobility stretch",
+            "de": "Mobilitätsdehnung",
+            "fr": "Étirements de mobilité",
+            "es": "Estiramientos de movilidad",
+            "pt": "Alongamento de mobilidade",
+            "it": "Stretching di mobilità",
+            "ru": "Растяжка на мобильность",
+            "ko": "모빌리티 스트레칭",
+            "zh-Hans": "灵活性拉伸",
+            "zh-Hant": "活動度拉伸",
+            "ar": "تمدد الحركة",
+            "hi": "मोबिलिटी स्ट्रेच",
+            "id": "Peregangan mobilitas",
+            "th": "ยืดเพิ่มการเคลื่อนไหว",
+            "vi": "Giãn cơ linh hoạt",
+            "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
+            "sw": "Kunyoosha kwa uhamaji"
+          }
         },
         {
           "id": "cat-sunpm-m1-s2-r2",
@@ -171,7 +415,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "呼吸を整え、次のセットに備える"
+          "description": "呼吸を整え、次のセットに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m1-s1-r3",
@@ -181,7 +445,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "四つ這いで背骨を丸める→反らすを繰り返し、背中全体をゆるめる",
-          "illustrationId": "cat-cow-quadruped"
+          "illustrationId": "cat-cow-quadruped",
+          "names": {
+            "ja": "モビリティストレッチ",
+            "en": "Mobility stretch",
+            "de": "Mobilitätsdehnung",
+            "fr": "Étirements de mobilité",
+            "es": "Estiramientos de movilidad",
+            "pt": "Alongamento de mobilidade",
+            "it": "Stretching di mobilità",
+            "ru": "Растяжка на мобильность",
+            "ko": "모빌리티 스트레칭",
+            "zh-Hans": "灵活性拉伸",
+            "zh-Hant": "活動度拉伸",
+            "ar": "تمدد الحركة",
+            "hi": "मोबिलिटी स्ट्रेच",
+            "id": "Peregangan mobilitas",
+            "th": "ยืดเพิ่มการเคลื่อนไหว",
+            "vi": "Giãn cơ linh hoạt",
+            "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
+            "sw": "Kunyoosha kwa uhamaji"
+          }
         },
         {
           "id": "cat-sunpm-m1-s2-r3",
@@ -190,7 +474,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "呼吸を整え、次のセットに備える"
+          "description": "呼吸を整え、次のセットに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m1-s1-r4",
@@ -200,7 +504,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "足首・ふくらはぎを大きく動かし、下腿の可動域を広げる",
-          "illustrationId": "calf-stretch-wall"
+          "illustrationId": "calf-stretch-wall",
+          "names": {
+            "ja": "モビリティストレッチ",
+            "en": "Mobility stretch",
+            "de": "Mobilitätsdehnung",
+            "fr": "Étirements de mobilité",
+            "es": "Estiramientos de movilidad",
+            "pt": "Alongamento de mobilidade",
+            "it": "Stretching di mobilità",
+            "ru": "Растяжка на мобильность",
+            "ko": "모빌리티 스트레칭",
+            "zh-Hans": "灵活性拉伸",
+            "zh-Hant": "活動度拉伸",
+            "ar": "تمدد الحركة",
+            "hi": "मोबिलिटी स्ट्रेच",
+            "id": "Peregangan mobilitas",
+            "th": "ยืดเพิ่มการเคลื่อนไหว",
+            "vi": "Giãn cơ linh hoạt",
+            "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
+            "sw": "Kunyoosha kwa uhamaji"
+          }
         },
         {
           "id": "cat-sunpm-m1-s2-r4",
@@ -209,7 +533,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "呼吸を整え、次のセットに備える"
+          "description": "呼吸を整え、次のセットに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m1-s1-r5",
@@ -219,7 +563,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "肩を大きく回し、肩甲骨まわりの可動域を広げる",
-          "illustrationId": "arm-circles-standing"
+          "illustrationId": "arm-circles-standing",
+          "names": {
+            "ja": "モビリティストレッチ",
+            "en": "Mobility stretch",
+            "de": "Mobilitätsdehnung",
+            "fr": "Étirements de mobilité",
+            "es": "Estiramientos de movilidad",
+            "pt": "Alongamento de mobilidade",
+            "it": "Stretching di mobilità",
+            "ru": "Растяжка на мобильность",
+            "ko": "모빌리티 스트레칭",
+            "zh-Hans": "灵活性拉伸",
+            "zh-Hant": "活動度拉伸",
+            "ar": "تمدد الحركة",
+            "hi": "मोबिलिटी स्ट्रेच",
+            "id": "Peregangan mobilitas",
+            "th": "ยืดเพิ่มการเคลื่อนไหว",
+            "vi": "Giãn cơ linh hoạt",
+            "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
+            "sw": "Kunyoosha kwa uhamaji"
+          }
         },
         {
           "id": "cat-sunpm-m1-s2-r5",
@@ -228,7 +592,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "呼吸を整え、次のセットに備える"
+          "description": "呼吸を整え、次のセットに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m1-s1-r6",
@@ -238,7 +622,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "股関節を前後・左右に大きく動かし、骨盤まわりをほぐす",
-          "illustrationId": "hip-circle-standing"
+          "illustrationId": "hip-circle-standing",
+          "names": {
+            "ja": "モビリティストレッチ",
+            "en": "Mobility stretch",
+            "de": "Mobilitätsdehnung",
+            "fr": "Étirements de mobilité",
+            "es": "Estiramientos de movilidad",
+            "pt": "Alongamento de mobilidade",
+            "it": "Stretching di mobilità",
+            "ru": "Растяжка на мобильность",
+            "ko": "모빌리티 스트레칭",
+            "zh-Hans": "灵活性拉伸",
+            "zh-Hant": "活動度拉伸",
+            "ar": "تمدد الحركة",
+            "hi": "मोबिलिटी स्ट्रेच",
+            "id": "Peregangan mobilitas",
+            "th": "ยืดเพิ่มการเคลื่อนไหว",
+            "vi": "Giãn cơ linh hoạt",
+            "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
+            "sw": "Kunyoosha kwa uhamaji"
+          }
         },
         {
           "id": "cat-sunpm-m1-s2-r6",
@@ -247,7 +651,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "呼吸を整え、次のセットに備える"
+          "description": "呼吸を整え、次のセットに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m1-s1-r7",
@@ -257,7 +681,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "四つ這いで背骨を丸める→反らすを繰り返し、背中全体をゆるめる",
-          "illustrationId": "cat-cow-quadruped"
+          "illustrationId": "cat-cow-quadruped",
+          "names": {
+            "ja": "モビリティストレッチ",
+            "en": "Mobility stretch",
+            "de": "Mobilitätsdehnung",
+            "fr": "Étirements de mobilité",
+            "es": "Estiramientos de movilidad",
+            "pt": "Alongamento de mobilidade",
+            "it": "Stretching di mobilità",
+            "ru": "Растяжка на мобильность",
+            "ko": "모빌리티 스트레칭",
+            "zh-Hans": "灵活性拉伸",
+            "zh-Hant": "活動度拉伸",
+            "ar": "تمدد الحركة",
+            "hi": "मोबिलिटी स्ट्रेच",
+            "id": "Peregangan mobilitas",
+            "th": "ยืดเพิ่มการเคลื่อนไหว",
+            "vi": "Giãn cơ linh hoạt",
+            "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
+            "sw": "Kunyoosha kwa uhamaji"
+          }
         },
         {
           "id": "cat-sunpm-m1-s2-r7",
@@ -266,7 +710,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "呼吸を整え、次のセットに備える"
+          "description": "呼吸を整え、次のセットに備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m1-s1-r8",
@@ -276,12 +740,56 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "足首・ふくらはぎを大きく動かし、下腿の可動域を広げる",
-          "illustrationId": "calf-stretch-wall"
+          "illustrationId": "calf-stretch-wall",
+          "names": {
+            "ja": "モビリティストレッチ",
+            "en": "Mobility stretch",
+            "de": "Mobilitätsdehnung",
+            "fr": "Étirements de mobilité",
+            "es": "Estiramientos de movilidad",
+            "pt": "Alongamento de mobilidade",
+            "it": "Stretching di mobilità",
+            "ru": "Растяжка на мобильность",
+            "ko": "모빌리티 스트레칭",
+            "zh-Hans": "灵活性拉伸",
+            "zh-Hant": "活動度拉伸",
+            "ar": "تمدد الحركة",
+            "hi": "मोबिलिटी स्ट्रेच",
+            "id": "Peregangan mobilitas",
+            "th": "ยืดเพิ่มการเคลื่อนไหว",
+            "vi": "Giãn cơ linh hoạt",
+            "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
+            "sw": "Kunyoosha kwa uhamaji"
+          }
         }
       ],
       "description": "準備1分: 呼吸を整え、動かす関節を確認する。肩→股関節→背骨→足首の順にモビリティストレッチを40秒+休憩20秒で8本。クールダウン1分: 深呼吸をして体を落ち着け、メイン②へ。",
       "estimatedKcalMin": 20,
-      "estimatedKcalMax": 40
+      "estimatedKcalMax": 40,
+      "names": {
+        "ja": "日曜午後メイン①: モビリティストレッチ",
+        "en": "Sun PM Main 1: Mobility Stretch",
+        "de": "So Nachmittag – Hauptteil 1: Mobilitätsdehnung",
+        "fr": "Dim. après-midi – Principal 1 : étirements de mobilité",
+        "es": "Dom. tarde – Principal 1: estiramientos de movilidad",
+        "pt": "Dom. tarde – Principal 1: alongamento de mobilidade",
+        "it": "Domenica pomeriggio, parte principale 1: stretching di mobilità",
+        "ru": "Воскресенье днём, основная часть 1: растяжка на мобильность",
+        "ko": "일요일 오후 메인 1: 모빌리티 스트레칭",
+        "zh-Hans": "周日下午主训练1：灵活性拉伸",
+        "zh-Hant": "週日下午主訓練①：活動度拉伸",
+        "ar": "تمرين بعد ظهر الأحد الرئيسي 1: تمدد الحركة",
+        "hi": "रविवार दोपहर मेन 1: मोबिलिटी स्ट्रेच",
+        "id": "Latihan Utama Minggu Sore 1: Peregangan Mobilitas",
+        "th": "ช่วงหลัก 1 บ่ายวันอาทิตย์: ยืดเพิ่มการเคลื่อนไหว",
+        "vi": "Phần chính 1 chiều Chủ nhật: Giãn cơ linh hoạt",
+        "my": "တနင်္ဂနွေ မွန်းလွဲ အဓိက 1: လှုပ်ရှားမှု ဆွဲဆန့်",
+        "sw": "Sehemu Kuu 1 Jumapili Alasiri: Kunyoosha kwa Uhamaji"
+      },
+      "descriptions": {
+        "ja": "準備1分: 呼吸を整え、動かす関節を確認する。肩→股関節→背骨→足首の順にモビリティストレッチを40秒+休憩20秒で8本。クールダウン1分: 深呼吸をして体を落ち着け、メイン②へ。",
+        "en": "Prep (1 min): settle your breathing and check the joints you will move. 8 mobility stretches in the order shoulders → hips → spine → ankles, 40s + 20s rest. Cooldown (1 min): take deep breaths and let your body settle before Main 2."
+      }
     },
     {
       "id": "cat-sunpm-m2",
@@ -306,7 +814,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "肘とつま先で体を一直線に支え、呼吸を止めずに体幹を締め続ける",
-          "illustrationId": "plank-forearm"
+          "illustrationId": "plank-forearm",
+          "names": {
+            "ja": "コアスタビリティ（プランク）",
+            "en": "Core stability (plank)",
+            "de": "Rumpfstabilität (Plank)",
+            "fr": "Stabilité du tronc (planche)",
+            "es": "Estabilidad del core (plancha)",
+            "pt": "Estabilidade do core (prancha)",
+            "it": "Stabilità del core (plank)",
+            "ru": "Стабильность кора (планка)",
+            "ko": "코어 안정성 (플랭크)",
+            "zh-Hans": "核心稳定（平板支撑）",
+            "zh-Hant": "核心穩定（平板支撐）",
+            "ar": "استقرار الجذع (بلانك)",
+            "hi": "कोर स्टेबिलिटी (प्लैंक)",
+            "id": "Stabilitas core (plank)",
+            "th": "ความมั่นคงแกนกลางลำตัว (แพลงก์)",
+            "vi": "Ổn định cơ lõi (plank)",
+            "my": "ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (Plank)",
+            "sw": "Uthabiti wa kiini (plank)"
+          }
         },
         {
           "id": "cat-sunpm-m2-s2",
@@ -315,7 +843,27 @@
           "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
-          "description": "力を抜いて次の種目に備える"
+          "description": "力を抜いて次の種目に備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m2-s1-r2",
@@ -325,7 +873,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "腰が反らないよう下腹部に力を入れ、プランク姿勢を静かに保つ",
-          "illustrationId": "plank-forearm"
+          "illustrationId": "plank-forearm",
+          "names": {
+            "ja": "コアスタビリティ（プランク）",
+            "en": "Core stability (plank)",
+            "de": "Rumpfstabilität (Plank)",
+            "fr": "Stabilité du tronc (planche)",
+            "es": "Estabilidad del core (plancha)",
+            "pt": "Estabilidade do core (prancha)",
+            "it": "Stabilità del core (plank)",
+            "ru": "Стабильность кора (планка)",
+            "ko": "코어 안정성 (플랭크)",
+            "zh-Hans": "核心稳定（平板支撑）",
+            "zh-Hant": "核心穩定（平板支撐）",
+            "ar": "استقرار الجذع (بلانك)",
+            "hi": "कोर स्टेबिलिटी (प्लैंक)",
+            "id": "Stabilitas core (plank)",
+            "th": "ความมั่นคงแกนกลางลำตัว (แพลงก์)",
+            "vi": "Ổn định cơ lõi (plank)",
+            "my": "ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (Plank)",
+            "sw": "Uthabiti wa kiini (plank)"
+          }
         },
         {
           "id": "cat-sunpm-m2-s2-r2",
@@ -334,7 +902,27 @@
           "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
-          "description": "力を抜いて次の種目に備える"
+          "description": "力を抜いて次の種目に備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m2-s1-r3",
@@ -344,7 +932,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "肩の真下に肘を置き、体幹全体で姿勢をキープする",
-          "illustrationId": "plank-forearm"
+          "illustrationId": "plank-forearm",
+          "names": {
+            "ja": "コアスタビリティ（プランク）",
+            "en": "Core stability (plank)",
+            "de": "Rumpfstabilität (Plank)",
+            "fr": "Stabilité du tronc (planche)",
+            "es": "Estabilidad del core (plancha)",
+            "pt": "Estabilidade do core (prancha)",
+            "it": "Stabilità del core (plank)",
+            "ru": "Стабильность кора (планка)",
+            "ko": "코어 안정성 (플랭크)",
+            "zh-Hans": "核心稳定（平板支撑）",
+            "zh-Hant": "核心穩定（平板支撐）",
+            "ar": "استقرار الجذع (بلانك)",
+            "hi": "कोर स्टेबिलिटी (प्लैंक)",
+            "id": "Stabilitas core (plank)",
+            "th": "ความมั่นคงแกนกลางลำตัว (แพลงก์)",
+            "vi": "Ổn định cơ lõi (plank)",
+            "my": "ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (Plank)",
+            "sw": "Uthabiti wa kiini (plank)"
+          }
         },
         {
           "id": "cat-sunpm-m2-s2-r3",
@@ -353,7 +961,27 @@
           "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
-          "description": "力を抜いて次の種目に備える"
+          "description": "力を抜いて次の種目に備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m2-s1-r4",
@@ -363,7 +991,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "肘とつま先で体を一直線に支え、呼吸を止めずに体幹を締め続ける",
-          "illustrationId": "plank-forearm"
+          "illustrationId": "plank-forearm",
+          "names": {
+            "ja": "コアスタビリティ（プランク）",
+            "en": "Core stability (plank)",
+            "de": "Rumpfstabilität (Plank)",
+            "fr": "Stabilité du tronc (planche)",
+            "es": "Estabilidad del core (plancha)",
+            "pt": "Estabilidade do core (prancha)",
+            "it": "Stabilità del core (plank)",
+            "ru": "Стабильность кора (планка)",
+            "ko": "코어 안정성 (플랭크)",
+            "zh-Hans": "核心稳定（平板支撑）",
+            "zh-Hant": "核心穩定（平板支撐）",
+            "ar": "استقرار الجذع (بلانك)",
+            "hi": "कोर स्टेबिलिटी (प्लैंक)",
+            "id": "Stabilitas core (plank)",
+            "th": "ความมั่นคงแกนกลางลำตัว (แพลงก์)",
+            "vi": "Ổn định cơ lõi (plank)",
+            "my": "ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (Plank)",
+            "sw": "Uthabiti wa kiini (plank)"
+          }
         },
         {
           "id": "cat-sunpm-m2-s2-r4",
@@ -372,7 +1020,27 @@
           "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
-          "description": "力を抜いて次の種目に備える"
+          "description": "力を抜いて次の種目に備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m2-s1-r5",
@@ -382,7 +1050,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "腰が反らないよう下腹部に力を入れ、プランク姿勢を静かに保つ",
-          "illustrationId": "plank-forearm"
+          "illustrationId": "plank-forearm",
+          "names": {
+            "ja": "コアスタビリティ（プランク）",
+            "en": "Core stability (plank)",
+            "de": "Rumpfstabilität (Plank)",
+            "fr": "Stabilité du tronc (planche)",
+            "es": "Estabilidad del core (plancha)",
+            "pt": "Estabilidade do core (prancha)",
+            "it": "Stabilità del core (plank)",
+            "ru": "Стабильность кора (планка)",
+            "ko": "코어 안정성 (플랭크)",
+            "zh-Hans": "核心稳定（平板支撑）",
+            "zh-Hant": "核心穩定（平板支撐）",
+            "ar": "استقرار الجذع (بلانك)",
+            "hi": "कोर स्टेबिलिटी (प्लैंक)",
+            "id": "Stabilitas core (plank)",
+            "th": "ความมั่นคงแกนกลางลำตัว (แพลงก์)",
+            "vi": "Ổn định cơ lõi (plank)",
+            "my": "ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (Plank)",
+            "sw": "Uthabiti wa kiini (plank)"
+          }
         },
         {
           "id": "cat-sunpm-m2-s2-r5",
@@ -391,7 +1079,27 @@
           "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
-          "description": "力を抜いて次の種目に備える"
+          "description": "力を抜いて次の種目に備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m2-s1-r6",
@@ -401,7 +1109,27 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "肩の真下に肘を置き、体幹全体で姿勢をキープする",
-          "illustrationId": "plank-forearm"
+          "illustrationId": "plank-forearm",
+          "names": {
+            "ja": "コアスタビリティ（プランク）",
+            "en": "Core stability (plank)",
+            "de": "Rumpfstabilität (Plank)",
+            "fr": "Stabilité du tronc (planche)",
+            "es": "Estabilidad del core (plancha)",
+            "pt": "Estabilidade do core (prancha)",
+            "it": "Stabilità del core (plank)",
+            "ru": "Стабильность кора (планка)",
+            "ko": "코어 안정성 (플랭크)",
+            "zh-Hans": "核心稳定（平板支撑）",
+            "zh-Hant": "核心穩定（平板支撐）",
+            "ar": "استقرار الجذع (بلانك)",
+            "hi": "कोर स्टेबिलिटी (प्लैंक)",
+            "id": "Stabilitas core (plank)",
+            "th": "ความมั่นคงแกนกลางลำตัว (แพลงก์)",
+            "vi": "Ổn định cơ lõi (plank)",
+            "my": "ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (Plank)",
+            "sw": "Uthabiti wa kiini (plank)"
+          }
         },
         {
           "id": "cat-sunpm-m2-s2-r6",
@@ -410,7 +1138,27 @@
           "name": "休憩",
           "durationSeconds": 30,
           "type": 2,
-          "description": "力を抜いて次の種目に備える"
+          "description": "力を抜いて次の種目に備える",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m2-s1-r7",
@@ -420,12 +1168,56 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "肘とつま先で体を一直線に支え、呼吸を止めずに体幹を締め続ける",
-          "illustrationId": "plank-forearm"
+          "illustrationId": "plank-forearm",
+          "names": {
+            "ja": "コアスタビリティ（プランク）",
+            "en": "Core stability (plank)",
+            "de": "Rumpfstabilität (Plank)",
+            "fr": "Stabilité du tronc (planche)",
+            "es": "Estabilidad del core (plancha)",
+            "pt": "Estabilidade do core (prancha)",
+            "it": "Stabilità del core (plank)",
+            "ru": "Стабильность кора (планка)",
+            "ko": "코어 안정성 (플랭크)",
+            "zh-Hans": "核心稳定（平板支撑）",
+            "zh-Hant": "核心穩定（平板支撐）",
+            "ar": "استقرار الجذع (بلانك)",
+            "hi": "कोर स्टेबिलिटी (प्लैंक)",
+            "id": "Stabilitas core (plank)",
+            "th": "ความมั่นคงแกนกลางลำตัว (แพลงก์)",
+            "vi": "Ổn định cơ lõi (plank)",
+            "my": "ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (Plank)",
+            "sw": "Uthabiti wa kiini (plank)"
+          }
         }
       ],
       "description": "準備1分: プランク姿勢を軽く確認し、体幹に意識を向ける。コアスタビリティ(プランク)を30秒+休憩30秒で7本。クールダウン1分: 腰を伸ばして呼吸を整える。",
       "estimatedKcalMin": 36,
-      "estimatedKcalMax": 54
+      "estimatedKcalMax": 54,
+      "names": {
+        "ja": "日曜午後メイン②: コアスタビリティ",
+        "en": "Sun PM Main 2: Core Stability",
+        "de": "So Nachmittag – Hauptteil 2: Rumpfstabilität",
+        "fr": "Dim. après-midi – Principal 2 : stabilité du tronc",
+        "es": "Dom. tarde – Principal 2: estabilidad del core",
+        "pt": "Dom. tarde – Principal 2: estabilidade do core",
+        "it": "Domenica pomeriggio, parte principale 2: stabilità del core",
+        "ru": "Воскресенье днём, основная часть 2: стабильность кора",
+        "ko": "일요일 오후 메인 2: 코어 안정성",
+        "zh-Hans": "周日下午主训练2：核心稳定",
+        "zh-Hant": "週日下午主訓練②：核心穩定",
+        "ar": "تمرين بعد ظهر الأحد الرئيسي 2: استقرار الجذع",
+        "hi": "रविवार दोपहर मेन 2: कोर स्टेबिलिटी",
+        "id": "Latihan Utama Minggu Sore 2: Stabilitas Core",
+        "th": "ช่วงหลัก 2 บ่ายวันอาทิตย์: ความมั่นคงแกนกลางลำตัว",
+        "vi": "Phần chính 2 chiều Chủ nhật: Ổn định cơ lõi",
+        "my": "တနင်္ဂနွေ မွန်းလွဲ အဓိက 2: ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု",
+        "sw": "Sehemu Kuu 2 Jumapili Alasiri: Uthabiti wa Kiini"
+      },
+      "descriptions": {
+        "ja": "準備1分: プランク姿勢を軽く確認し、体幹に意識を向ける。コアスタビリティ(プランク)を30秒+休憩30秒で7本。クールダウン1分: 腰を伸ばして呼吸を整える。",
+        "en": "Prep (1 min): briefly check your plank position and focus on your core. 7 sets of core stability (plank), 30s + 30s rest. Cooldown (1 min): stretch your lower back and settle your breathing."
+      }
     },
     {
       "id": "cat-sunpm-m3",
@@ -450,7 +1242,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "仰向けで両膝を揃えて右に倒し、背骨をゆるめる",
-          "illustrationId": "supine-twist"
+          "illustrationId": "supine-twist",
+          "names": {
+            "ja": "仰向け脊柱ひねり（膝を倒してリラックス・右）",
+            "en": "Lying spinal twist (drop the knees and relax, right)",
+            "de": "Wirbelsäulendrehung im Liegen (Knie ablegen, entspannen, rechts)",
+            "fr": "Torsion allongée (laissez tomber les genoux, relâchez, droite)",
+            "es": "Giro espinal boca arriba (deja caer las rodillas y relaja, derecha)",
+            "pt": "Torção deitada (solte os joelhos para o lado e relaxe, direita)",
+            "it": "Torsione spinale da supini (lascia cadere le ginocchia, destra)",
+            "ru": "Скручивание лёжа (опустите колени и расслабьтесь, вправо)",
+            "ko": "누워서 척추 비틀기 (무릎 내리고 릴랙스·오른쪽)",
+            "zh-Hans": "仰卧脊柱扭转（倒膝放松·右）",
+            "zh-Hant": "仰臥脊椎扭轉（膝蓋倒向一側放鬆、右）",
+            "ar": "التواء العمود الفقري مستلقياً (أنزل الركبتين واسترخِ، يميناً)",
+            "hi": "लेटकर रीढ़ मोड़ना (घुटने गिराकर रिलैक्स, दाएँ)",
+            "id": "Putaran tulang belakang telentang (jatuhkan lutut, rileks, kanan)",
+            "th": "นอนหงายบิดกระดูกสันหลัง (เอนเข่าผ่อนคลาย ขวา)",
+            "vi": "Nằm ngửa xoay cột sống (ngả gối thư giãn, phải)",
+            "my": "ပက်လက် ကျောရိုး လှည့် (ဒူးချပြီး ဖြေလျှော့၊ ညာ)",
+            "sw": "Kugeuza uti wa mgongo ukilala chali (laza magoti, kulia)"
+          }
         },
         {
           "id": "cat-sunpm-m3-s2",
@@ -459,7 +1271,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "深呼吸をして体の力を抜く"
+          "description": "深呼吸をして体の力を抜く",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m3-s3",
@@ -469,7 +1301,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "仰向けで両膝を揃えて左に倒し、背骨をゆるめる",
-          "illustrationId": "supine-twist"
+          "illustrationId": "supine-twist",
+          "names": {
+            "ja": "仰向け脊柱ひねり（膝を倒してリラックス・左）",
+            "en": "Lying spinal twist (drop the knees and relax, left)",
+            "de": "Wirbelsäulendrehung im Liegen (Knie ablegen, entspannen, links)",
+            "fr": "Torsion allongée (laissez tomber les genoux, relâchez, gauche)",
+            "es": "Giro espinal boca arriba (deja caer las rodillas y relaja, izquierda)",
+            "pt": "Torção deitada (solte os joelhos para o lado e relaxe, esquerda)",
+            "it": "Torsione spinale da supini (lascia cadere le ginocchia, sinistra)",
+            "ru": "Скручивание лёжа (опустите колени и расслабьтесь, влево)",
+            "ko": "누워서 척추 비틀기 (무릎 내리고 릴랙스·왼쪽)",
+            "zh-Hans": "仰卧脊柱扭转（倒膝放松·左）",
+            "zh-Hant": "仰臥脊椎扭轉（膝蓋倒向一側放鬆、左）",
+            "ar": "التواء العمود الفقري مستلقياً (أنزل الركبتين واسترخِ، يساراً)",
+            "hi": "लेटकर रीढ़ मोड़ना (घुटने गिराकर रिलैक्स, बाएँ)",
+            "id": "Putaran tulang belakang telentang (jatuhkan lutut, rileks, kiri)",
+            "th": "นอนหงายบิดกระดูกสันหลัง (เอนเข่าผ่อนคลาย ซ้าย)",
+            "vi": "Nằm ngửa xoay cột sống (ngả gối thư giãn, trái)",
+            "my": "ပက်လက် ကျောရိုး လှည့် (ဒူးချပြီး ဖြေလျှော့၊ ဘယ်)",
+            "sw": "Kugeuza uti wa mgongo ukilala chali (laza magoti, kushoto)"
+          }
         },
         {
           "id": "cat-sunpm-m3-s4",
@@ -478,7 +1330,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "深呼吸をして体の力を抜く"
+          "description": "深呼吸をして体の力を抜く",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m3-s5",
@@ -488,7 +1360,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "壁に脚を上げて仰向けになり、脚の疲れを抜く",
-          "illustrationId": "legs-up-wall"
+          "illustrationId": "legs-up-wall",
+          "names": {
+            "ja": "レッグスアップウォール（壁に脚を上げてリラックス）",
+            "en": "Legs up the wall (relax)",
+            "de": "Beine an der Wand (Beine hochlegen und entspannen)",
+            "fr": "Jambes au mur (levez les jambes et relâchez)",
+            "es": "Piernas en la pared (súbelas y relájate)",
+            "pt": "Pernas na parede (eleve-as e relaxe)",
+            "it": "Gambe al muro (solleva le gambe e rilassati)",
+            "ru": "Ноги на стене (поднимите ноги и расслабьтесь)",
+            "ko": "벽에 다리 올리기 (다리 올리고 릴랙스)",
+            "zh-Hans": "靠墙抬腿（双腿上墙放松）",
+            "zh-Hant": "靠牆抬腿（雙腿靠牆抬高放鬆）",
+            "ar": "رفع الساقين على الحائط (استرخِ)",
+            "hi": "लेग्स अप द वॉल (दीवार पर पैर उठाकर रिलैक्स)",
+            "id": "Kaki di dinding (angkat kaki ke dinding dan rileks)",
+            "th": "ยกขาพิงกำแพง (ผ่อนคลาย)",
+            "vi": "Gác chân lên tường (thư giãn)",
+            "my": "နံရံပေါ် ခြေထောက်တင် (ဖြေလျှော့)",
+            "sw": "Miguu juu ya ukuta (tulia)"
+          }
         },
         {
           "id": "cat-sunpm-m3-s6",
@@ -497,7 +1389,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "深呼吸をして体の力を抜く"
+          "description": "深呼吸をして体の力を抜く",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m3-s7",
@@ -507,7 +1419,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "仰向けで両膝を抱え、足裏を持って股関節を開く",
-          "illustrationId": "glute-stretch-figure4"
+          "illustrationId": "glute-stretch-figure4",
+          "names": {
+            "ja": "ハッピーベイビーポーズ（仰向けで股関節を開いてリラックス）",
+            "en": "Happy baby pose (on your back, open the hips and relax)",
+            "de": "Happy Baby (Rückenlage, Hüfte öffnen und entspannen)",
+            "fr": "Posture du bébé heureux (sur le dos, ouvrez les hanches et relâchez)",
+            "es": "Postura del bebé feliz (boca arriba, abre la cadera y relájate)",
+            "pt": "Postura do bebê feliz (deitado, abra o quadril e relaxe)",
+            "it": "Happy baby (supini, apri le anche e rilassati)",
+            "ru": "Поза счастливого ребёнка (лёжа, раскройте бёдра и расслабьтесь)",
+            "ko": "해피 베이비 자세 (누워서 고관절 열고 릴랙스)",
+            "zh-Hans": "快乐婴儿式（仰卧打开髋部放松）",
+            "zh-Hant": "快樂嬰兒式（仰臥打開髖關節放鬆）",
+            "ar": "وضعية الطفل السعيد (مستلقياً، افتح الورك واسترخِ)",
+            "hi": "हैप्पी बेबी पोज़ (लेटकर कूल्हे खोलो और रिलैक्स)",
+            "id": "Pose bayi bahagia (telentang, buka pinggul, rileks)",
+            "th": "ท่าแฮปปี้เบบี้ (นอนหงายเปิดสะโพก ผ่อนคลาย)",
+            "vi": "Tư thế em bé hạnh phúc (nằm ngửa mở hông, thư giãn)",
+            "my": "ပျော်ရွှင်သော ကလေး ပုံစံ (ပက်လက် တင်ပါးဖွင့်ပြီး ဖြေလျှော့)",
+            "sw": "Mkao wa mtoto mwenye furaha (lala chali, fungua nyonga, tulia)"
+          }
         },
         {
           "id": "cat-sunpm-m3-s8",
@@ -516,7 +1448,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "深呼吸をして体の力を抜く"
+          "description": "深呼吸をして体の力を抜く",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m3-s9",
@@ -526,7 +1478,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "仰向けで両膝を抱え、腰とお尻の力を抜く",
-          "illustrationId": "knee-hug-supine"
+          "illustrationId": "knee-hug-supine",
+          "names": {
+            "ja": "仰向けニーハグ（腰・お尻をリラックス）",
+            "en": "Lying knee hug (relax lower back and glutes)",
+            "de": "Knie zur Brust im Liegen (unteren Rücken und Gesäß entspannen)",
+            "fr": "Genoux à la poitrine, allongé (relâchez le bas du dos et les fessiers)",
+            "es": "Rodillas al pecho, boca arriba (relaja la zona lumbar y los glúteos)",
+            "pt": "Joelhos ao peito, deitado (relaxe a lombar e os glúteos)",
+            "it": "Ginocchia al petto da supini (rilassa lombari e glutei)",
+            "ru": "Колени к груди лёжа (расслабьте поясницу и ягодицы)",
+            "ko": "누워서 무릎 안기 (허리·엉덩이 릴랙스)",
+            "zh-Hans": "仰卧抱膝（放松腰部与臀部）",
+            "zh-Hant": "仰臥抱膝（放鬆腰部與臀部）",
+            "ar": "ضم الركبتين مستلقياً (أرخِ أسفل الظهر والأرداف)",
+            "hi": "लेटकर घुटने छाती से लगाना (कमर और कूल्हे ढीले छोड़ो)",
+            "id": "Peluk lutut telentang (rilekskan pinggang dan bokong)",
+            "th": "นอนหงายกอดเข่า (ผ่อนคลายเอวและก้น)",
+            "vi": "Nằm ngửa ôm gối (thư giãn thắt lưng và mông)",
+            "my": "ပက်လက် ဒူးပွေ့ (ခါးနှင့် တင်ပါး ဖြေလျှော့)",
+            "sw": "Kukumbatia magoti ukilala chali (legeza kiuno na matako)"
+          }
         },
         {
           "id": "cat-sunpm-m3-s10",
@@ -535,7 +1507,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "深呼吸をして体の力を抜く"
+          "description": "深呼吸をして体の力を抜く",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m3-s11",
@@ -545,7 +1537,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "仰向けで足裏を合わせ、膝を開いて深呼吸する",
-          "illustrationId": "glute-stretch-figure4"
+          "illustrationId": "glute-stretch-figure4",
+          "names": {
+            "ja": "リクライニングバタフライ（仰向けで股関節を開き呼吸を深める）",
+            "en": "Reclined butterfly (on your back, open the hips, breathe deeply)",
+            "de": "Liegender Schmetterling (Hüfte öffnen, tiefer atmen)",
+            "fr": "Papillon allongé (ouvrez les hanches, respirez plus profondément)",
+            "es": "Mariposa reclinada (boca arriba, abre la cadera y respira más profundo)",
+            "pt": "Borboleta reclinada (deitado, abra o quadril e respire mais fundo)",
+            "it": "Farfalla reclinata (supini, apri le anche, respiro profondo)",
+            "ru": "Бабочка лёжа (раскройте бёдра и дышите глубже)",
+            "ko": "누운 나비 자세 (고관절 열고 깊게 호흡)",
+            "zh-Hans": "仰卧蝴蝶式（打开髋部，加深呼吸）",
+            "zh-Hant": "仰臥蝴蝶式（仰臥打開髖關節，加深呼吸）",
+            "ar": "الفراشة المستلقية (افتح الورك وعمّق تنفسك)",
+            "hi": "रिक्लाइनिंग बटरफ्लाई (लेटकर कूल्हे खोलो, साँस गहरी करो)",
+            "id": "Kupu-kupu telentang (buka pinggul, perdalam napas)",
+            "th": "ท่าผีเสื้อนอนหงาย (เปิดสะโพก หายใจลึกขึ้น)",
+            "vi": "Tư thế bướm nằm (nằm ngửa mở hông, thở sâu hơn)",
+            "my": "ပက်လက် လိပ်ပြာ ပုံစံ (တင်ပါးဖွင့်ပြီး အသက်ပြင်းပြင်းရှူ)",
+            "sw": "Kipepeo cha kulala chali (fungua nyonga, pumua kwa kina)"
+          }
         },
         {
           "id": "cat-sunpm-m3-s12",
@@ -554,7 +1566,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "深呼吸をして体の力を抜く"
+          "description": "深呼吸をして体の力を抜く",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m3-s13",
@@ -564,7 +1596,27 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "仰向けで手足を投げ出し、全身の力を抜いて深呼吸する",
-          "illustrationId": "corpse-pose-supine"
+          "illustrationId": "corpse-pose-supine",
+          "names": {
+            "ja": "コープスポーズ（仰向けで全身の力を抜き深呼吸）",
+            "en": "Corpse pose (on your back, let go and breathe deeply)",
+            "de": "Totenstellung (Rückenlage, alles loslassen, tief atmen)",
+            "fr": "Posture du cadavre (sur le dos, relâchez tout le corps, respirez profondément)",
+            "es": "Postura del cadáver (boca arriba, suelta todo el cuerpo, respira profundo)",
+            "pt": "Postura do cadáver (deitado, solte o corpo todo, respire fundo)",
+            "it": "Posizione del cadavere (supini, rilassa tutto il corpo e respira)",
+            "ru": "Шавасана (лёжа, расслабьте всё тело и дышите глубоко)",
+            "ko": "송장 자세 (누워서 온몸의 힘 빼고 심호흡)",
+            "zh-Hans": "摊尸式（仰卧全身放松，深呼吸）",
+            "zh-Hant": "攤屍式（仰臥放鬆全身，深呼吸）",
+            "ar": "وضعية الجثة (استلقِ وأرخِ جسمك كاملاً وتنفس بعمق)",
+            "hi": "शवासन (लेटकर पूरा शरीर ढीला छोड़ो, गहरी साँस लो)",
+            "id": "Pose mayat (telentang, lemaskan seluruh tubuh, napas dalam)",
+            "th": "ท่าศพ (นอนหงายผ่อนคลายทั้งตัว หายใจลึกๆ)",
+            "vi": "Tư thế xác chết (nằm ngửa thả lỏng toàn thân, thở sâu)",
+            "my": "Savasana (ပက်လက် တစ်ကိုယ်လုံး ဖြေလျှော့ပြီး အသက်ပြင်းပြင်းရှူ)",
+            "sw": "Savasana (lala chali, legeza mwili wote, pumua kwa kina)"
+          }
         },
         {
           "id": "cat-sunpm-m3-s14",
@@ -573,7 +1625,27 @@
           "name": "休憩",
           "durationSeconds": 20,
           "type": 2,
-          "description": "深呼吸をして体の力を抜く"
+          "description": "深呼吸をして体の力を抜く",
+          "names": {
+            "ja": "休憩",
+            "en": "Rest",
+            "de": "Pause",
+            "fr": "Repos",
+            "es": "Descanso",
+            "pt": "Descanso",
+            "it": "Riposo",
+            "ru": "Отдых",
+            "ko": "휴식",
+            "zh-Hans": "休息",
+            "zh-Hant": "休息",
+            "ar": "استراحة",
+            "hi": "आराम",
+            "id": "Istirahat",
+            "th": "พัก",
+            "vi": "Nghỉ",
+            "my": "နားချိန်",
+            "sw": "Mapumziko"
+          }
         },
         {
           "id": "cat-sunpm-m3-s15",
@@ -583,12 +1655,56 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "仰向けで手足を投げ出したまま、呼吸を整えて仕上げのリラックスをする",
-          "illustrationId": "corpse-pose-supine"
+          "illustrationId": "corpse-pose-supine",
+          "names": {
+            "ja": "コープスポーズ（呼吸を整えながら仕上げのリラックス）",
+            "en": "Corpse pose (settle your breath for a final relaxation)",
+            "de": "Totenstellung (Atem beruhigen, zum Abschluss entspannen)",
+            "fr": "Posture du cadavre (calmez la respiration, relaxation finale)",
+            "es": "Postura del cadáver (calma la respiración, relajación final)",
+            "pt": "Postura do cadáver (acalme a respiração, relaxamento final)",
+            "it": "Posizione del cadavere (regola il respiro, rilassamento finale)",
+            "ru": "Шавасана (выровняйте дыхание, финальное расслабление)",
+            "ko": "송장 자세 (호흡 가다듬으며 마무리 릴랙스)",
+            "zh-Hans": "摊尸式（调整呼吸，收尾放松）",
+            "zh-Hant": "攤屍式（調整呼吸，收尾放鬆）",
+            "ar": "وضعية الجثة (نظّم تنفسك، استرخاء ختامي)",
+            "hi": "शवासन (साँस सामान्य करते हुए अंतिम रिलैक्स)",
+            "id": "Pose mayat (atur napas, relaksasi penutup)",
+            "th": "ท่าศพ (ปรับลมหายใจ ผ่อนคลายปิดท้าย)",
+            "vi": "Tư thế xác chết (điều hòa hơi thở, thư giãn kết thúc)",
+            "my": "Savasana (အသက်ရှူ ညှိရင်း အဆုံးသတ် ဖြေလျှော့)",
+            "sw": "Savasana (tuliza pumzi, utulivu wa kumalizia)"
+          }
         }
       ],
       "description": "モビリティストレッチとコアスタビリティの後、仰向けの姿勢で全身をゆるめる仕上げのディープリラックスストレッチ。",
       "estimatedKcalMin": 16,
-      "estimatedKcalMax": 32
+      "estimatedKcalMax": 32,
+      "names": {
+        "ja": "日曜午後クールダウン: 仕上げのディープリラックス",
+        "en": "Sun PM Cooldown: Deep Relaxation Finisher",
+        "de": "So Nachmittag – Abkühlen: Tiefenentspannung zum Abschluss",
+        "fr": "Dim. après-midi – Retour au calme : relaxation profonde finale",
+        "es": "Dom. tarde – Enfriamiento: relajación profunda final",
+        "pt": "Dom. tarde – Desaquecimento: relaxamento profundo final",
+        "it": "Domenica pomeriggio, defaticamento: rilassamento profondo finale",
+        "ru": "Воскресенье днём, заминка: глубокое расслабление в завершение",
+        "ko": "일요일 오후 쿨다운: 마무리 딥 릴랙스",
+        "zh-Hans": "周日下午放松：收尾深度放松",
+        "zh-Hant": "週日下午放鬆：收尾深度放鬆",
+        "ar": "تهدئة بعد ظهر الأحد: استرخاء عميق ختامي",
+        "hi": "रविवार दोपहर कूल-डाउन: अंतिम गहरा रिलैक्स",
+        "id": "Pendinginan Minggu Sore: Relaksasi Dalam Penutup",
+        "th": "คูลดาวน์บ่ายวันอาทิตย์: ผ่อนคลายลึกปิดท้าย",
+        "vi": "Thả lỏng chiều Chủ nhật: Thư giãn sâu kết thúc",
+        "my": "တနင်္ဂနွေ မွန်းလွဲ အအေးခံ: အဆုံးသတ် နက်ရှိုင်းစွာ ဖြေလျှော့",
+        "sw": "Kupoa Jumapili Alasiri: Utulivu wa Kina wa Kumalizia"
+      },
+      "descriptions": {
+        "ja": "モビリティストレッチとコアスタビリティの後、仰向けの姿勢で全身をゆるめる仕上げのディープリラックスストレッチ。",
+        "en": "Finishing deep relaxation stretch, done lying on your back to loosen the whole body after the mobility stretches and core stability work."
+      }
     }
   ]
 }

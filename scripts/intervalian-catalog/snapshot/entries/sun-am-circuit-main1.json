@@ -23,7 +23,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "足を肩幅に開き、膝とつま先を同じ向きに曲げて腰を落とす",
-        "illustrationId": "squat-bodyweight"
+        "illustrationId": "squat-bodyweight",
+        "names": {
+          "ja": "自重スクワット",
+          "en": "Bodyweight squats",
+          "de": "Kniebeugen ohne Gewicht",
+          "fr": "Squats au poids du corps",
+          "es": "Sentadillas con peso corporal",
+          "pt": "Agachamentos com peso do corpo",
+          "it": "Squat a corpo libero",
+          "ru": "Приседания с весом тела",
+          "ko": "맨몸 스쿼트",
+          "zh-Hans": "自重深蹲",
+          "zh-Hant": "徒手深蹲",
+          "ar": "قرفصاء بوزن الجسم",
+          "hi": "बॉडीवेट स्क्वैट",
+          "id": "Squat beban tubuh",
+          "th": "สควอทน้ำหนักตัว",
+          "vi": "Squat trọng lượng cơ thể",
+          "my": "ကိုယ်အလေးချိန် ထိုင်ထ",
+          "sw": "Squat za uzito wa mwili"
+        }
       },
       {
         "id": "cat-sunam-m1-s2-solo",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunam-m1-s3-solo",
@@ -42,7 +82,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "手幅は肩幅程度、体を一直線に保ったまま胸を床に近づけて押し上げる",
-        "illustrationId": "push-up-prone"
+        "illustrationId": "push-up-prone",
+        "names": {
+          "ja": "ノーマルプッシュアップ",
+          "en": "Standard push-ups",
+          "de": "Normale Liegestütze",
+          "fr": "Pompes classiques",
+          "es": "Flexiones normales",
+          "pt": "Flexões normais",
+          "it": "Flessioni classiche",
+          "ru": "Обычные отжимания",
+          "ko": "노멀 푸시업",
+          "zh-Hans": "标准俯卧撑",
+          "zh-Hant": "標準俯臥撐",
+          "ar": "تمرين الضغط العادي",
+          "hi": "नॉर्मल पुश-अप",
+          "id": "Push-up biasa",
+          "th": "วิดพื้นปกติ",
+          "vi": "Chống đẩy thường",
+          "my": "ပုံမှန် ဒိုက်ထိုး",
+          "sw": "Push-up za kawaida"
+        }
       },
       {
         "id": "cat-sunam-m1-s4-solo",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunam-m1-s5-solo",
@@ -61,7 +141,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "前に大きく踏み込み、後ろ膝が床につく手前で戻る。太もも前面とお尻を使う",
-        "illustrationId": "lunge-forward"
+        "illustrationId": "lunge-forward",
+        "names": {
+          "ja": "フロントランジ",
+          "en": "Forward lunges",
+          "de": "Ausfallschritte nach vorn",
+          "fr": "Fentes avant",
+          "es": "Zancadas frontales",
+          "pt": "Afundos frontais",
+          "it": "Affondo frontale",
+          "ru": "Выпад вперёд",
+          "ko": "프런트 런지",
+          "zh-Hans": "前弓步",
+          "zh-Hant": "前弓步",
+          "ar": "اندفاع أمامي",
+          "hi": "फ्रंट लंज",
+          "id": "Lunge depan",
+          "th": "ลันจ์หน้า",
+          "vi": "Lunge trước",
+          "my": "ရှေ့ ခြေလှမ်းကျယ်",
+          "sw": "Lunge za mbele"
+        }
       },
       {
         "id": "cat-sunam-m1-s6-solo",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunam-m1-s7-solo",
@@ -80,7 +200,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "プランク姿勢から膝を交互に胸へ引き寄せる。体幹を締めて腰が落ちないようにする",
-        "illustrationId": "mountain-climber-plank"
+        "illustrationId": "mountain-climber-plank",
+        "names": {
+          "ja": "マウンテンクライマー",
+          "en": "Mountain climbers",
+          "de": "Bergsteiger",
+          "fr": "Mountain climbers",
+          "es": "Escaladores",
+          "pt": "Escaladores",
+          "it": "Mountain climber",
+          "ru": "Скалолаз",
+          "ko": "마운틴 클라이머",
+          "zh-Hans": "登山跑",
+          "zh-Hant": "登山跑",
+          "ar": "متسلق الجبال",
+          "hi": "माउंटेन क्लाइंबर",
+          "id": "Mountain climber",
+          "th": "เมาน์เทนไคลม์เบอร์",
+          "vi": "Leo núi tại chỗ",
+          "my": "Mountain climber",
+          "sw": "Mountain climber"
+        }
       },
       {
         "id": "cat-sunam-m1-s8-solo",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunam-m1-s1-r2-solo",
@@ -99,7 +259,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "足を肩幅に開き、膝とつま先を同じ向きに曲げて腰を落とす",
-        "illustrationId": "squat-bodyweight"
+        "illustrationId": "squat-bodyweight",
+        "names": {
+          "ja": "自重スクワット",
+          "en": "Bodyweight squats",
+          "de": "Kniebeugen ohne Gewicht",
+          "fr": "Squats au poids du corps",
+          "es": "Sentadillas con peso corporal",
+          "pt": "Agachamentos com peso do corpo",
+          "it": "Squat a corpo libero",
+          "ru": "Приседания с весом тела",
+          "ko": "맨몸 스쿼트",
+          "zh-Hans": "自重深蹲",
+          "zh-Hant": "徒手深蹲",
+          "ar": "قرفصاء بوزن الجسم",
+          "hi": "बॉडीवेट स्क्वैट",
+          "id": "Squat beban tubuh",
+          "th": "สควอทน้ำหนักตัว",
+          "vi": "Squat trọng lượng cơ thể",
+          "my": "ကိုယ်အလေးချိန် ထိုင်ထ",
+          "sw": "Squat za uzito wa mwili"
+        }
       },
       {
         "id": "cat-sunam-m1-s2-r2-solo",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunam-m1-s3-r2-solo",
@@ -118,7 +318,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "手幅は肩幅程度、体を一直線に保ったまま胸を床に近づけて押し上げる",
-        "illustrationId": "push-up-prone"
+        "illustrationId": "push-up-prone",
+        "names": {
+          "ja": "ノーマルプッシュアップ",
+          "en": "Standard push-ups",
+          "de": "Normale Liegestütze",
+          "fr": "Pompes classiques",
+          "es": "Flexiones normales",
+          "pt": "Flexões normais",
+          "it": "Flessioni classiche",
+          "ru": "Обычные отжимания",
+          "ko": "노멀 푸시업",
+          "zh-Hans": "标准俯卧撑",
+          "zh-Hant": "標準俯臥撐",
+          "ar": "تمرين الضغط العادي",
+          "hi": "नॉर्मल पुश-अप",
+          "id": "Push-up biasa",
+          "th": "วิดพื้นปกติ",
+          "vi": "Chống đẩy thường",
+          "my": "ပုံမှန် ဒိုက်ထိုး",
+          "sw": "Push-up za kawaida"
+        }
       },
       {
         "id": "cat-sunam-m1-s4-r2-solo",
@@ -127,7 +347,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunam-m1-s5-r2-solo",
@@ -137,7 +377,27 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "前に大きく踏み込み、後ろ膝が床につく手前で戻る。太もも前面とお尻を使う",
-        "illustrationId": "lunge-forward"
+        "illustrationId": "lunge-forward",
+        "names": {
+          "ja": "フロントランジ",
+          "en": "Forward lunges",
+          "de": "Ausfallschritte nach vorn",
+          "fr": "Fentes avant",
+          "es": "Zancadas frontales",
+          "pt": "Afundos frontais",
+          "it": "Affondo frontale",
+          "ru": "Выпад вперёд",
+          "ko": "프런트 런지",
+          "zh-Hans": "前弓步",
+          "zh-Hant": "前弓步",
+          "ar": "اندفاع أمامي",
+          "hi": "फ्रंट लंज",
+          "id": "Lunge depan",
+          "th": "ลันจ์หน้า",
+          "vi": "Lunge trước",
+          "my": "ရှေ့ ခြေလှမ်းကျယ်",
+          "sw": "Lunge za mbele"
+        }
       },
       {
         "id": "cat-sunam-m1-s6-r2-solo",
@@ -146,7 +406,27 @@
         "name": "休憩",
         "durationSeconds": 20,
         "type": 2,
-        "description": "呼吸を整え、次のセットに備える"
+        "description": "呼吸を整え、次のセットに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-sunam-m1-s7-r2-solo",
@@ -156,11 +436,55 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "プランク姿勢から膝を交互に胸へ引き寄せる。体幹を締めて腰が落ちないようにする",
-        "illustrationId": "mountain-climber-plank"
+        "illustrationId": "mountain-climber-plank",
+        "names": {
+          "ja": "マウンテンクライマー",
+          "en": "Mountain climbers",
+          "de": "Bergsteiger",
+          "fr": "Mountain climbers",
+          "es": "Escaladores",
+          "pt": "Escaladores",
+          "it": "Mountain climber",
+          "ru": "Скалолаз",
+          "ko": "마운틴 클라이머",
+          "zh-Hans": "登山跑",
+          "zh-Hant": "登山跑",
+          "ar": "متسلق الجبال",
+          "hi": "माउंटेन क्लाइंबर",
+          "id": "Mountain climber",
+          "th": "เมาน์เทนไคลม์เบอร์",
+          "vi": "Leo núi tại chỗ",
+          "my": "Mountain climber",
+          "sw": "Mountain climber"
+        }
       }
     ],
     "description": "準備1分: 軽く足踏みしながら心拍を上げ、フォームを確認する。自重スクワット→ノーマルプッシュアップ→フロントランジ→マウンテンクライマーを40秒+休憩20秒で2周。クールダウン1分: 呼吸を整えて心拍を落ち着け、メイン②へ。",
     "estimatedKcalMin": 80,
-    "estimatedKcalMax": 120
+    "estimatedKcalMax": 120,
+    "names": {
+      "ja": "日曜午前メイン①: 全身サーキット",
+      "en": "Sun AM Main 1: Full-Body Circuit",
+      "de": "So Vormittag – Hauptteil 1: Ganzkörper-Zirkel",
+      "fr": "Dim. matin – Principal 1 : circuit corps entier",
+      "es": "Dom. mañana – Principal 1: circuito de cuerpo completo",
+      "pt": "Dom. manhã – Principal 1: circuito de corpo inteiro",
+      "it": "Domenica mattina, parte principale 1: circuito corpo intero",
+      "ru": "Воскресенье утром, основная часть 1: круг для всего тела",
+      "ko": "일요일 오전 메인 1: 전신 서킷",
+      "zh-Hans": "周日上午主训练1：全身循环训练",
+      "zh-Hant": "週日上午主訓練①：全身循環訓練",
+      "ar": "تمرين صباح الأحد الرئيسي 1: دائرة الجسم كاملاً",
+      "hi": "रविवार सुबह मेन 1: पूरा शरीर सर्किट",
+      "id": "Latihan Utama Minggu Pagi 1: Sirkuit Seluruh Tubuh",
+      "th": "ช่วงหลัก 1 เช้าวันอาทิตย์: เซอร์กิตทั้งตัว",
+      "vi": "Phần chính 1 sáng Chủ nhật: Vòng tập toàn thân",
+      "my": "တနင်္ဂနွေ နံနက် အဓိက 1: တစ်ကိုယ်လုံး စက်ဝိုင်း",
+      "sw": "Sehemu Kuu 1 Jumapili Asubuhi: Mzunguko wa Mwili Mzima"
+    },
+    "descriptions": {
+      "ja": "準備1分: 軽く足踏みしながら心拍を上げ、フォームを確認する。自重スクワット→ノーマルプッシュアップ→フロントランジ→マウンテンクライマーを40秒+休憩20秒で2周。クールダウン1分: 呼吸を整えて心拍を落ち着け、メイン②へ。",
+      "en": "Prep (1 min): march lightly in place to raise your heart rate and check your form. Bodyweight squats → standard push-ups → forward lunges → mountain climbers, 40s + 20s rest, 2 rounds. Cooldown (1 min): settle your breathing and bring your heart rate down before Main 2."
+    }
   }
 }

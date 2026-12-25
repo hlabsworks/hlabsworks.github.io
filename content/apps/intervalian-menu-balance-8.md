@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/balance-8.json"
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 8 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -50,6 +56,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/balance-8.json"
 | 14 | 休憩 | 休憩 | 20 秒 | 椅子に手を添えて呼吸を整える |
 | 15 | アクション | つま先歩き（壁に沿って） | 40 秒 | 壁に沿ってつま先で小さく歩く |
 | 16 | 休憩 | 休憩 | 20 秒 | 椅子に手を添えて呼吸を整える |
+
+</div>
 
 ## 注意書き
 

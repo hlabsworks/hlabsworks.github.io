@@ -23,7 +23,27 @@
         "durationSeconds": 240,
         "type": 1,
         "description": "軽いギアでくるくる回して体を温める",
-        "illustrationId": "cycling-riding"
+        "illustrationId": "cycling-riding",
+        "names": {
+          "ja": "イージースピン",
+          "en": "Easy spin",
+          "de": "Locker treten",
+          "fr": "Pédalage souple",
+          "es": "Pedaleo suave",
+          "pt": "Pedalada leve",
+          "it": "Pedalata facile",
+          "ru": "Лёгкое вращение педалей",
+          "ko": "이지 스핀",
+          "zh-Hans": "轻松踩踏",
+          "zh-Hant": "輕鬆踩踏",
+          "ar": "تبديل خفيف",
+          "hi": "आसान पेडलिंग",
+          "id": "Kayuh ringan",
+          "th": "ปั่นเบาๆ",
+          "vi": "Đạp nhẹ",
+          "my": "ပေါ့ပေါ့ နင်း",
+          "sw": "Kanyaga kwa wepesi"
+        }
       },
       {
         "id": "cat-bikez2-m1-s2",
@@ -33,7 +53,27 @@
         "durationSeconds": 900,
         "type": 1,
         "description": "会話できる強さ。心拍は最大の 60〜70%",
-        "illustrationId": "cycling-riding"
+        "illustrationId": "cycling-riding",
+        "names": {
+          "ja": "Z2 クルーズ①",
+          "en": "Zone 2 cruise 1",
+          "de": "Z2-Tempo 1",
+          "fr": "Allure Z2 1",
+          "es": "Crucero Z2 1",
+          "pt": "Ritmo Z2 1",
+          "it": "Andatura costante Z2 1",
+          "ru": "Ровный темп Z2, часть 1",
+          "ko": "Z2 크루즈 1",
+          "zh-Hans": "Z2 巡航1",
+          "zh-Hant": "Z2 巡航①",
+          "ar": "ركوب ثابت Z2 1",
+          "hi": "Z2 क्रूज़ 1",
+          "id": "Jelajah Z2 1",
+          "th": "ปั่นครูซ Z2 1",
+          "vi": "Đạp đều Z2 1",
+          "my": "Z2 ပုံမှန်နှုန်း 1",
+          "sw": "Mwendo thabiti Z2 1"
+        }
       },
       {
         "id": "cat-bikez2-m1-s3",
@@ -43,7 +83,27 @@
         "durationSeconds": 120,
         "type": 1,
         "description": "ギアは軽いまま回転だけ上げる",
-        "illustrationId": "cycling-riding"
+        "illustrationId": "cycling-riding",
+        "names": {
+          "ja": "ケイデンスアップ",
+          "en": "Cadence lift",
+          "de": "Trittfrequenz steigern",
+          "fr": "Augmentez la cadence",
+          "es": "Aumenta la cadencia",
+          "pt": "Aumente a cadência",
+          "it": "Aumenta la cadenza",
+          "ru": "Повышение каденса",
+          "ko": "케이던스 업",
+          "zh-Hans": "提高踏频",
+          "zh-Hant": "提高迴轉速",
+          "ar": "زيادة وتيرة التبديل",
+          "hi": "केडेंस बढ़ाना",
+          "id": "Naikkan kadens",
+          "th": "เพิ่มรอบขา",
+          "vi": "Tăng nhịp đạp",
+          "my": "နင်းနှုန်း မြှင့်",
+          "sw": "Ongeza kasi ya kukanyaga"
+        }
       },
       {
         "id": "cat-bikez2-m1-s4",
@@ -53,7 +113,27 @@
         "durationSeconds": 900,
         "type": 1,
         "description": "①と同じ強さで。姿勢をゆるめて",
-        "illustrationId": "cycling-riding"
+        "illustrationId": "cycling-riding",
+        "names": {
+          "ja": "Z2 クルーズ②",
+          "en": "Zone 2 cruise 2",
+          "de": "Z2-Tempo 2",
+          "fr": "Allure Z2 2",
+          "es": "Crucero Z2 2",
+          "pt": "Ritmo Z2 2",
+          "it": "Andatura costante Z2 2",
+          "ru": "Ровный темп Z2, часть 2",
+          "ko": "Z2 크루즈 2",
+          "zh-Hans": "Z2 巡航2",
+          "zh-Hant": "Z2 巡航②",
+          "ar": "ركوب ثابت Z2 2",
+          "hi": "Z2 क्रूज़ 2",
+          "id": "Jelajah Z2 2",
+          "th": "ปั่นครูซ Z2 2",
+          "vi": "Đạp đều Z2 2",
+          "my": "Z2 ပုံမှန်နှုန်း 2",
+          "sw": "Mwendo thabiti Z2 2"
+        }
       },
       {
         "id": "cat-bikez2-m1-s5",
@@ -63,11 +143,55 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "ペースを落として呼吸を整える",
-        "illustrationId": "cycling-riding"
+        "illustrationId": "cycling-riding",
+        "names": {
+          "ja": "イージースピン(クールダウン)",
+          "en": "Easy spin (cool-down)",
+          "de": "Locker treten (Abkühlen)",
+          "fr": "Pédalage souple (retour au calme)",
+          "es": "Pedaleo suave (enfriamiento)",
+          "pt": "Pedalada leve (desaquecimento)",
+          "it": "Pedalata facile (defaticamento)",
+          "ru": "Лёгкое вращение педалей (заминка)",
+          "ko": "이지 스핀 (쿨다운)",
+          "zh-Hans": "轻松踩踏（放松）",
+          "zh-Hant": "輕鬆踩踏（放鬆）",
+          "ar": "تبديل خفيف (تهدئة)",
+          "hi": "आसान पेडलिंग (कूल-डाउन)",
+          "id": "Kayuh ringan (pendinginan)",
+          "th": "ปั่นเบาๆ (คูลดาวน์)",
+          "vi": "Đạp nhẹ (thả lỏng)",
+          "my": "ပေါ့ပေါ့ နင်း (အအေးခံ)",
+          "sw": "Kanyaga kwa wepesi (kupoa)"
+        }
       }
     ],
     "description": "準備1分→イージースピン4分→Z2 15分→ケイデンスアップ2分→Z2 15分→イージースピン3分。話せる強さを保ち、きつくなったらギアを軽くしてください。",
     "estimatedKcalMin": 215,
-    "estimatedKcalMax": 300
+    "estimatedKcalMax": 300,
+    "names": {
+      "ja": "脂肪燃焼 自転車 Z2 ライド",
+      "en": "Fat-Burn Bike Zone 2 Ride",
+      "de": "Fettverbrennung: Radfahren in Z2",
+      "fr": "Sortie vélo Z2 brûle-graisse",
+      "es": "Bicicleta en Z2 quema grasa",
+      "pt": "Pedal em Z2 queima de gordura",
+      "it": "Bici brucia grassi in Z2",
+      "ru": "Велозаезд в Z2 для жиросжигания",
+      "ko": "지방연소 자전거 Z2 라이드",
+      "zh-Hans": "燃脂骑行 Z2",
+      "zh-Hant": "燃脂自行車 Z2 騎乘",
+      "ar": "ركوب الدراجة Z2 لحرق الدهون",
+      "hi": "फैट बर्न साइकिल Z2 राइड",
+      "id": "Bersepeda Z2 Pembakar Lemak",
+      "th": "ปั่นจักรยาน Z2 เผาผลาญไขมัน",
+      "vi": "Đạp xe Z2 đốt mỡ",
+      "my": "အဆီလောင်ကျွမ်း စက်ဘီး Z2 စီးခြင်း",
+      "sw": "Kuendesha Baiskeli Z2 Kuchoma Mafuta"
+    },
+    "descriptions": {
+      "ja": "準備1分→イージースピン4分→Z2 15分→ケイデンスアップ2分→Z2 15分→イージースピン3分。話せる強さを保ち、きつくなったらギアを軽くしてください。",
+      "en": "One minute to prepare, then easy spin (4 min), zone 2 (15), cadence lift (2), zone 2 (15), and easy spin (3). Stay at a pace where you can talk; shift lighter if it gets hard."
+    }
   }
 }

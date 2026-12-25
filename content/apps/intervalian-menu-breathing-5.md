@@ -25,17 +25,25 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/breathing-5.json"
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 30 |
 | 合計 | 5 分 |
 
+</div>
+
 ### ステップ（1 セット分）
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
 | 1 | アクション | 吸う | 4 秒 | 4秒かけて、鼻からゆっくり吸う |
 | 2 | 休憩 | 吐く | 6 秒 | 6秒かけて、口からゆっくり吐く |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

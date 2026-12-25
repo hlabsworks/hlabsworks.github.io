@@ -205,12 +205,22 @@ class FormatTest(unittest.TestCase):
                 self.assertEqual(bmp.page_title(kind, name, seconds), title)
 
     def test_a_time_already_in_the_name_is_not_repeated(self):
-        for name in ("脂肪燃焼タバタ 2ラウンド(12分)", "背中（自宅33分）", "インターバルウォーキング 30分", "学習ブロック(2時間)"):
+        for name in ("脂肪燃焼タバタ 2ラウンド(12分)", "背中（自宅33分）", "インターバルウォーキング 30分", "学習ブロック(2時間)",
+                     "プランク 1分×3セット(4分)"):
             with self.subTest(name=name):
                 self.assertEqual(bmp.page_title("menu", name, 100), f"{name}のメニューとタイマー設定")
 
     def test_a_split_count_is_not_a_time(self):
         self.assertEqual(bmp.page_title("menu", "3分割メニュー例", 90), "3分割メニュー例のメニューとタイマー設定（約 2 分）")
+
+    def test_the_length_of_one_round_or_set_is_not_the_total_time(self):
+        for name, seconds, about in (
+            ("ボクシング 3分×12ラウンド", 2850, "約 48 分"),
+            ("プランク 1分×3セット", 250, "約 4 分"),
+            ("ボクシング 3分 × 6ラウンド", 1470, "約 25 分"),
+        ):
+            with self.subTest(name=name):
+                self.assertEqual(bmp.page_title("menu", name, seconds), f"{name}のメニューとタイマー設定（{about}）")
 
     def test_timer_in_the_name_is_not_repeated_in_the_title(self):
         for kind, name, seconds, title in (
@@ -353,6 +363,35 @@ class RoutinePageTest(TempDirTestCase):
         entry["estimatedSeconds"] += total_of(dict(squat, sets=1)) - total_of(squat)
         page = self.pages(catalog)["intervalian-menu-day-set.md"]
         self.assertIn("1. [スクワット\\(3分\\)](/apps/intervalian/menus/squat/)（1 分 10 秒）", page)
+
+
+class DisplayNameTest(TempDirTestCase):
+    """ルーティンに含まれるメニューの名前とステップ名は、names.ja(無ければ name)を出す。"""
+
+    def test_the_japanese_names_replace_the_plain_ones(self):
+        segment = step("原名ステップ", 60)
+        segment["names"] = {"ja": "表示ステップ", "en": "Step"}
+        menu = menu_body("原名メニュー", steps=[segment], description="流れ", names={"ja": "表示メニュー", "en": "Menu"})
+        pages = self.pages([menu_entry("solo", "単体", menu), routine_entry("set", "セット", [menu], [])])
+        routine = pages["intervalian-menu-set.md"]
+        self.assertIn("1. 表示メニュー（1 分 10 秒）\n", routine)
+        self.assertIn("### 1. 表示メニュー\n", routine)
+        for name in ("intervalian-menu-set.md", "intervalian-menu-solo.md"):
+            with self.subTest(page=name):
+                self.assertIn("| 1 | アクション | 表示ステップ | 1 分 |  |", pages[name])
+                self.assertNotIn("原名", pages[name])
+
+    def test_the_plain_name_is_used_without_a_japanese_one(self):
+        # "no ja" のときアプリは en を出すが、日本語のページなので name にする。
+        for label, names in (("no names", None), ("no ja", {"en": "x"}), ("empty", {"ja": ""}), ("blank", {"ja": " "})):
+            with self.subTest(label):
+                segment = step("原名ステップ", 60)
+                menu = menu_body("原名メニュー", steps=[segment])
+                if names is not None:
+                    menu["names"] = segment["names"] = names
+                page = self.pages([routine_entry("set", "セット", [menu], [])])["intervalian-menu-set.md"]
+                self.assertIn("### 1. 原名メニュー\n", page)
+                self.assertIn("| 1 | アクション | 原名ステップ | 1 分 |  |", page)
 
 
 class ComponentTest(TempDirTestCase):
@@ -596,7 +635,7 @@ class IndexPageTest(TempDirTestCase):
 class EscapeTest(TempDirTestCase):
     HOSTILE = (
         'a|b "c" <script>alert(1)</script> {{< figure >}} {{% x %}} [x](javascript:alert(1)) '
-        "https://evil.invalid : \\ `code`\n改行\r\n## 見出し"
+        "https://evil.invalid : \\ `code`\n改行\r\n## 見出し\n</div>\n<div class=\"app-steps\">"
     )
 
     def hostile_pages(self) -> dict[str, str]:
@@ -611,12 +650,18 @@ class EscapeTest(TempDirTestCase):
         for name, page in self.hostile_pages().items():
             with self.subTest(page=name):
                 body = page.split("\n---\n", 1)[1]
-                own_html = bmp._store_links()
+                own_html = [*bmp._store_links(), "</div>",
+                            *(f'<div class="{c}">' for c in (bmp.TIMING_TABLE_CLASS, bmp.STEPS_TABLE_CLASS))]
                 text = "\n".join(line for line in body.split("\n") if line not in own_html)
                 unescaped = re.sub(r"\\.", "", text)
                 for forbidden in ("<", "{{", "{%", "](javascript", "://", "`"):
                     self.assertNotIn(forbidden, unescaped)
                 self.assertNotRegex(unescaped, r"(?m)^## 見出し")
+                # 上で除いた囲みの行に紛れて、カタログの文字列が囲みを閉じたり開いたりしていない。
+                lines = body.split("\n")
+                tables = sum(line.startswith(("| 項目 |", "| 順 |")) for line in lines)
+                self.assertEqual((lines.count("</div>"), sum(line.startswith("<div") for line in lines)),
+                                 (tables, tables))
 
     def test_table_rows_keep_their_column_count(self):
         page = self.hostile_pages()["intervalian-menu-hostile.md"]
@@ -698,6 +743,24 @@ class ValidationTest(TempDirTestCase):
                 else:
                     segment[key] = value
                 self.assert_build_fails([(entry, body)], key)
+
+    def test_names_must_be_a_map_of_strings(self):
+        for holder in ("menu", "step"):
+            for names, message in (("x", "names: オブジェクトではありません"), ({"ja": 1}, "names: ja が文字列ではありません")):
+                with self.subTest(holder=holder, names=names):
+                    entry, body = menu_entry("ok", "ok")
+                    target = body["menu"] if holder == "menu" else body["menu"]["segments"][0]
+                    target["names"] = names
+                    self.assert_build_fails([(entry, body)], message)
+
+    def test_a_japanese_name_does_not_replace_the_required_plain_name(self):
+        for holder in ("menu", "step"):
+            with self.subTest(holder):
+                entry, body = menu_entry("ok", "ok")
+                target = body["menu"] if holder == "menu" else body["menu"]["segments"][0]
+                target["names"] = {"ja": "表示名"}
+                del target["name"]
+                self.assert_build_fails([(entry, body)], "name が無い")
 
     def test_estimated_seconds_must_match_the_steps(self):
         # 目録の秒数(題名と説明に出る)と、ステップから計算した合計(表に出る)が食い違うページは作らない。
@@ -857,9 +920,11 @@ class FetchTest(TempDirTestCase):
         return {p.relative_to(self.snapshot).as_posix(): p.read_bytes()
                 for p in self.snapshot.rglob("*") if p.is_file()}
 
-    def test_fetch_stores_japanese_entries_byte_for_byte_and_drops_stale_ones(self):
+    def test_fetch_stores_japanese_entries_indented_and_drops_stale_ones(self):
         english = index_entry("english", "en", 10, language="en")
         files = self.files(sample_catalog(), [english])
+        # 公開中の index.json と同じ、字下げの無い 1 行。
+        self.assertFalse(any(b"\n" in data for data in files.values()))
         (self.snapshot / "entries").mkdir(parents=True)
         (self.snapshot / "entries" / "retired.json").write_text("{}", encoding="utf-8")
         requested = []
@@ -868,7 +933,32 @@ class FetchTest(TempDirTestCase):
 
         self.assertEqual([i.id for i in items], ["squat", "push", "bike-tabata", "day-set"])
         self.assertNotIn("entries/english.json", requested)
-        self.assertEqual(self.read_snapshot(), files)
+        expected = {
+            name: (json.dumps(json.loads(data), ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+            for name, data in files.items()
+        }
+        self.assertEqual(self.read_snapshot(), expected)
+        bmp.fetch(self.snapshot, BASE_URL, self.getter(files))
+        self.assertEqual(self.read_snapshot(), expected)
+
+    def test_a_file_that_cannot_be_indented_leaves_the_snapshot_untouched(self):
+        # 字下げ付きの書き出しは、読み取りより浅い入れ子で失敗する版の Python(3.12)がある。
+        # 最後にそろえる index.json だけを失敗させて、先の項目も書き換わらないことを確かめる。
+        bmp.fetch(self.snapshot, BASE_URL, self.getter(self.files(sample_catalog())))
+        before = self.read_snapshot()
+        renamed = self.files(sample_catalog())
+        renamed["entries/push.json"] = renamed["entries/push.json"].replace("腕立て".encode("utf-8"), b"x")
+        real_dumps = json.dumps
+
+        def dumps(value, **options):
+            if options.get("indent") and "catalogVersion" in value:
+                raise RecursionError
+            return real_dumps(value, **options)
+
+        with mock.patch.object(json, "dumps", dumps):
+            with self.assertRaisesRegex(bmp.CatalogError, "index.json: 入れ子"):
+                bmp.fetch(self.snapshot, BASE_URL, self.getter(renamed))
+        self.assertEqual(self.read_snapshot(), before)
 
     def test_a_failed_download_or_broken_entry_leaves_the_snapshot_untouched(self):
         bmp.fetch(self.snapshot, BASE_URL, self.getter(self.files(sample_catalog())))
@@ -1064,6 +1154,31 @@ class RepositorySnapshotTest(unittest.TestCase):
             with self.subTest(page=name):
                 self.assertNotIn("自宅", page)
 
+    def test_the_committed_snapshot_is_indented(self):
+        snapshot = bmp.DEFAULT_SNAPSHOT_DIR
+        for path in [snapshot / "index.json", *sorted((snapshot / "entries").glob("*.json"))]:
+            with self.subTest(path.name):
+                data = path.read_bytes()
+                self.assertEqual(data, bmp._indented(data, path.name), "fetch をやり直してください")
+
+    def test_every_table_is_wrapped_as_markdown(self):
+        # 開きタグの後と閉じタグの前に空行が無いと、中身が表にならず文字のまま出る。
+        classes = {"| 項目 | 内容 |": "app-timing", "| 順 | 種類 | ステップ名 | 時間 | 説明 |": "app-steps"}
+        problems, tables = [], 0
+        for name, page in self.pages.items():
+            lines = page.split("\n")
+            starts = [i for i, line in enumerate(lines) if line.startswith("|") and not lines[i - 1].startswith("|")]
+            for start in starts:
+                end = next(i for i in range(start, len(lines)) if not lines[i].startswith("|"))
+                opened = [f'<div class="{classes.get(lines[start])}">', ""]
+                if lines[start - 2:start] != opened or lines[end:end + 2] != ["", "</div>"]:
+                    problems.append(f"{name}:{start + 1}")
+            if lines.count("</div>") != len(starts):
+                problems.append(f"{name}: </div> の数が表の数と違う")
+            tables += len(starts)
+        self.assertEqual(problems, [])
+        self.assertGreater(tables, 0)
+
     def test_page_titles_are_unique(self):
         titles = [re.search(r"^title: (.+)$", page, re.M).group(1) for page in self.pages.values()]
         self.assertEqual(len(titles), len(set(titles)))
@@ -1120,6 +1235,38 @@ class SiteWiringTest(unittest.TestCase):
                 links = self.play_links(self.read(f"content/apps/{name}.md"))
                 self.assertTrue(links)
                 self.assertEqual(set(links), {bmp.play_url(campaign)})
+
+    def test_the_table_wrappers_are_styled(self):
+        # 表のある側と CSS でクラス名が食い違うと、狭い画面で表の右の列が画面の外に出る。
+        pages = [*bmp.render_pages(bmp.load_snapshot(bmp.DEFAULT_SNAPSHOT_DIR)).values(),
+                 *(self.read(f"content/apps/intervalian-guide-{slug}.md") for slug in bmp.GUIDES)]
+        classes = {name for page in pages for name in re.findall(r'^<div class="([^"]+)">$', page, re.M)}
+        expected = ("app-timing", "app-steps", "app-table")
+        with self.subTest("classes"):
+            self.assertEqual(classes, set(expected))
+        # どの画面の幅でも効く指定だけを見るので、@media のブロックは除く。
+        css = re.sub(r"/\*.*?\*/", "", self.read("assets/css/extended/apps.css"), flags=re.S)
+        css = re.sub(r"@media[^{]*\{(?:[^{}]*\{[^{}]*\})*[^{}]*\}", "", css)
+        rules = [([s.strip() for s in selectors.split(",")], body)
+                 for selectors, body in re.findall(r"([^{}]+)\{([^{}]*)\}", css)]
+
+        def declared(selector, declaration):
+            return any(selector in selectors and declaration in body for selectors, body in rules)
+
+        for css_class in expected:
+            for declaration in ("word-break: normal;", "overflow-wrap: anywhere;"):
+                with self.subTest(css_class=css_class, declaration=declaration):
+                    self.assertTrue(declared(f".post-content .{css_class} table", declaration))
+        for cell in ("th", "td"):
+            target = f".post-content.md-content .app-steps table {cell}"
+            for selector, declaration in (
+                (target, "min-width: 0;"),
+                # Safari は短い列を 1 文字の幅まで縮めるので、ステップ名と説明の列には最小幅が要る。
+                (f"{target}:nth-child(3)", "min-width: 5em;"),
+                (f"{target}:nth-child(5)", "min-width: 4em;"),
+            ):
+                with self.subTest(selector=selector):
+                    self.assertTrue(declared(selector, declaration))
 
     def test_every_guide_page_is_in_the_guide_table(self):
         files = {p.stem.removeprefix("intervalian-guide-") for p in bmp.DEFAULT_OUT_DIR.glob("intervalian-guide-*.md")}

@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/shadowing-10.json"
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 10 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -106,6 +112,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/shadowing-10.json"
 | 70 | アクション | Let\'s take a break and have some tea\. | 10 秒 |  |
 | 71 | アクション | 繰り返す | 10 秒 |  |
 | 72 | 休憩 | 休憩 | 5 秒 | 呼吸を整える |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

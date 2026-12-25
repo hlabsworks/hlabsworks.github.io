@@ -25,12 +25,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/arms-shoulders-8.js
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | セット数 | 1 |
 | 合計 | 8 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -50,6 +56,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/arms-shoulders-8.js
 | 14 | 休憩 | 休憩 | 20 秒 | 呼吸を整える |
 | 15 | アクション | プランク | 40 秒 | 肘を肩の下につき、頭からかかとを一直線に |
 | 16 | 休憩 | 休憩 | 20 秒 | 呼吸を整える |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 
@@ -74,9 +82,9 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 - [初心者サーキット 10分](/apps/intervalian/menus/beginner-circuit-10/)（10 分）
 - [コア10分](/apps/intervalian/menus/core-10/)（10 分）
-- [脚トレ サーキット 12分](/apps/intervalian/menus/legs-circuit-12/)（12 分）
-- [上半身サーキット 12分](/apps/intervalian/menus/upper-body-circuit-12/)（12 分）
-- [腹筋集中 8分](/apps/intervalian/menus/abs-8/)（8 分）
+- [プランク 1分×3セット](/apps/intervalian/menus/plank-1min-3/)（4 分 10 秒）
+- [EMOM 腕立て 10分](/apps/intervalian/menus/emom-pushups-10/)（10 分 10 秒）
+- [EMOM 懸垂 10分](/apps/intervalian/menus/emom-pullups-10/)（10 分 10 秒）
 
 ### やり方ページ
 

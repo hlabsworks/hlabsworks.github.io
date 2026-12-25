@@ -23,7 +23,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "片脚立ちで膝を大きく回し、股関節の可動域を広げる",
-        "illustrationId": "hip-circle-standing"
+        "illustrationId": "hip-circle-standing",
+        "names": {
+          "ja": "股関節回し（大きく前後・左右に）",
+          "en": "Hip circles (big, front to back and side to side)",
+          "de": "Hüftkreisen (groß, vor/zurück und seitlich)",
+          "fr": "Cercles de hanches (amples, avant-arrière et côtés)",
+          "es": "Círculos de cadera (amplios, adelante-atrás y a los lados)",
+          "pt": "Círculos de quadril (amplos, frente-trás e para os lados)",
+          "it": "Cerchi con le anche (ampi, avanti-indietro e di lato)",
+          "ru": "Вращение бёдрами (широко вперёд-назад и в стороны)",
+          "ko": "고관절 돌리기 (앞뒤·좌우로 크게)",
+          "zh-Hans": "髋关节绕环（前后左右大幅）",
+          "zh-Hant": "髖關節繞環（大幅前後左右）",
+          "ar": "تدوير الورك (بحركة واسعة في كل الاتجاهات)",
+          "hi": "कूल्हे घुमाना (बड़े घेरे में आगे-पीछे, दाएँ-बाएँ)",
+          "id": "Putar pinggul (lebar ke depan-belakang, kanan-kiri)",
+          "th": "หมุนสะโพก (วงกว้าง หน้า-หลังและซ้าย-ขวา)",
+          "vi": "Xoay hông (vòng rộng trước sau, trái phải)",
+          "my": "တင်ပါး လှည့် (ရှေ့နောက် ဘယ်ညာ ကျယ်ကျယ်)",
+          "sw": "Kuzungusha nyonga (kwa upana mbele, nyuma na kando)"
+        }
       },
       {
         "id": "cat-satam-m0-s2-solo",
@@ -32,7 +52,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "軽く体を揺すりながら次の動きに備える"
+        "description": "軽く体を揺すりながら次の動きに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-satam-m0-s3-solo",
@@ -42,7 +82,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "かかとを大きく上げ下げし、ふくらはぎとアキレス腱を温める",
-        "illustrationId": "calf-stretch-wall"
+        "illustrationId": "calf-stretch-wall",
+        "names": {
+          "ja": "ダイナミックカーフレイズ（かかと上げ下げ）",
+          "en": "Dynamic calf raises (heels up and down)",
+          "de": "Dynamisches Wadenheben (Fersen heben und senken)",
+          "fr": "Élévations de mollets dynamiques (montez et descendez les talons)",
+          "es": "Elevación de pantorrillas dinámica (sube y baja los talones)",
+          "pt": "Elevação de panturrilhas dinâmica (suba e desça os calcanhares)",
+          "it": "Sollevamento polpacci dinamico (talloni su e giù)",
+          "ru": "Динамические подъёмы на носки (пятки вверх и вниз)",
+          "ko": "다이내믹 카프 레이즈 (뒤꿈치 올렸다 내리기)",
+          "zh-Hans": "动态提踵（脚跟抬起放下）",
+          "zh-Hant": "動態提踵（腳跟抬起放下）",
+          "ar": "رفع عضلة الساق الديناميكي (ارفع الكعبين وأنزلهما)",
+          "hi": "डायनेमिक काफ रेज़ (एड़ी ऊपर-नीचे)",
+          "id": "Angkat betis dinamis (tumit naik-turun)",
+          "th": "ยกน่องแบบเคลื่อนไหว (ยกและลดส้นเท้า)",
+          "vi": "Nhón bắp chân động (nâng hạ gót)",
+          "my": "တက်ကြွ ခြေသလုံး မြှောက် (ဖနောင့် တင်လိုက် ချလိုက်)",
+          "sw": "Kuinua ndama kwa mwendo (inua na shusha visigino)"
+        }
       },
       {
         "id": "cat-satam-m0-s4-solo",
@@ -51,7 +111,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "軽く体を揺すりながら次の動きに備える"
+        "description": "軽く体を揺すりながら次の動きに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-satam-m0-s5-solo",
@@ -61,7 +141,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "仰向けで骨盤を持ち上げ下げを繰り返し、お尻とハムストリングを目覚めさせる",
-        "illustrationId": "glute-bridge-supine"
+        "illustrationId": "glute-bridge-supine",
+        "names": {
+          "ja": "グルートブリッジ（動的・お尻を引き締めて持ち上げる）",
+          "en": "Glute bridges (dynamic, squeeze the glutes and lift)",
+          "de": "Gesäßbrücke (dynamisch, Gesäß anspannen und heben)",
+          "fr": "Pont fessier (dynamique, contractez les fessiers et montez)",
+          "es": "Puente de glúteos (dinámico, contrae los glúteos y sube)",
+          "pt": "Ponte de glúteos (dinâmica, contraia os glúteos e suba)",
+          "it": "Ponte glutei (dinamico, contrai i glutei e solleva)",
+          "ru": "Ягодичный мост (динамично, сожмите ягодицы и поднимайте)",
+          "ko": "글루트 브리지 (동적·엉덩이 조이며 들기)",
+          "zh-Hans": "臀桥（动态·收紧臀部抬起）",
+          "zh-Hant": "臀橋（動態、收緊臀部並抬起）",
+          "ar": "جسر الأرداف (ديناميكي، شد الأرداف وارفعها)",
+          "hi": "ग्लूट ब्रिज (डायनेमिक, ग्लूट्स कसकर ऊपर उठाओ)",
+          "id": "Jembatan glute (dinamis, kencangkan bokong dan angkat)",
+          "th": "สะพานก้น (เคลื่อนไหว เกร็งก้นแล้วยกขึ้น)",
+          "vi": "Cầu mông (động, siết mông rồi nâng lên)",
+          "my": "တင်ပါး တံတား (တက်ကြွ၊ တင်ပါး ညှစ်ပြီး မြှောက်)",
+          "sw": "Daraja la matako (kwa mwendo, kaza matako na uinue)"
+        }
       },
       {
         "id": "cat-satam-m0-s6-solo",
@@ -70,7 +170,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "軽く体を揺すりながら次の動きに備える"
+        "description": "軽く体を揺すりながら次の動きに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-satam-m0-s7-solo",
@@ -80,7 +200,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "壁などに手を添え、片脚を前後に振って股関節の可動域を広げる。左右交互に",
-        "illustrationId": "high-knees-run"
+        "illustrationId": "high-knees-run",
+        "names": {
+          "ja": "レッグスイング（前後に振る・左右交互）",
+          "en": "Leg swings (front to back, alternating sides)",
+          "de": "Beinschwingen (vor und zurück, abwechselnd)",
+          "fr": "Balancements de jambe (avant-arrière, alternés)",
+          "es": "Balanceo de piernas (adelante y atrás, alterno)",
+          "pt": "Balanço de pernas (para frente e para trás, alternado)",
+          "it": "Slanci delle gambe (avanti e indietro, alternati)",
+          "ru": "Махи ногами (вперёд-назад, поочерёдно)",
+          "ko": "레그 스윙 (앞뒤로 흔들기·좌우 교대)",
+          "zh-Hans": "摆腿（前后摆动·左右交替）",
+          "zh-Hant": "擺腿（前後擺動、左右交替）",
+          "ar": "أرجحة الساق (للأمام والخلف، بالتناوب)",
+          "hi": "लेग स्विंग (आगे-पीछे, बारी-बारी से)",
+          "id": "Ayunan kaki (depan-belakang, bergantian)",
+          "th": "แกว่งขา (หน้า-หลัง สลับซ้ายขวา)",
+          "vi": "Vung chân (trước sau, đổi bên)",
+          "my": "ခြေထောက် လွှဲ (ရှေ့နောက်၊ ဘယ်ညာ တစ်လှည့်စီ)",
+          "sw": "Kubembeza miguu (mbele na nyuma, badilisha pande)"
+        }
       },
       {
         "id": "cat-satam-m0-s8-solo",
@@ -89,7 +229,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "軽く体を揺すりながら次の動きに備える"
+        "description": "軽く体を揺すりながら次の動きに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-satam-m0-s9-solo",
@@ -99,7 +259,27 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "その場で前後に交互に踏み込み、太もも・お尻を温める",
-        "illustrationId": "lunge-forward"
+        "illustrationId": "lunge-forward",
+        "names": {
+          "ja": "ウォーキングランジ（その場で交互に踏み込む）",
+          "en": "Walking lunges (in place, alternating steps)",
+          "de": "Walking Lunges (auf der Stelle, abwechselnd)",
+          "fr": "Fentes marchées (sur place, alternées)",
+          "es": "Zancadas caminando (en el sitio, alternas)",
+          "pt": "Afundos caminhando (no lugar, alternados)",
+          "it": "Affondi camminati (sul posto, alternati)",
+          "ru": "Шагающие выпады (на месте, поочерёдно)",
+          "ko": "워킹 런지 (제자리에서 번갈아 내딛기)",
+          "zh-Hans": "行进弓步（原地交替迈步）",
+          "zh-Hant": "行走弓步（原地左右交替跨步）",
+          "ar": "اندفاع المشي (في المكان بالتناوب)",
+          "hi": "वॉकिंग लंज (जगह पर बारी-बारी से कदम बढ़ाओ)",
+          "id": "Walking lunge (di tempat, bergantian)",
+          "th": "วอล์กกิ้งลันจ์ (ก้าวสลับอยู่กับที่)",
+          "vi": "Lunge bước (đổi chân tại chỗ)",
+          "my": "လမ်းလျှောက် ခြေလှမ်းကျယ် (နေရာတွင် တစ်လှည့်စီ လှမ်း)",
+          "sw": "Lunge za kutembea (kupokezana mahali)"
+        }
       },
       {
         "id": "cat-satam-m0-s10-solo",
@@ -108,7 +288,27 @@
         "name": "休憩",
         "durationSeconds": 30,
         "type": 2,
-        "description": "軽く体を揺すりながら次の動きに備える"
+        "description": "軽く体を揺すりながら次の動きに備える",
+        "names": {
+          "ja": "休憩",
+          "en": "Rest",
+          "de": "Pause",
+          "fr": "Repos",
+          "es": "Descanso",
+          "pt": "Descanso",
+          "it": "Riposo",
+          "ru": "Отдых",
+          "ko": "휴식",
+          "zh-Hans": "休息",
+          "zh-Hant": "休息",
+          "ar": "استراحة",
+          "hi": "आराम",
+          "id": "Istirahat",
+          "th": "พัก",
+          "vi": "Nghỉ",
+          "my": "နားချိန်",
+          "sw": "Mapumziko"
+        }
       },
       {
         "id": "cat-satam-m0-s11-solo",
@@ -118,11 +318,55 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "手首を大きく回し、ハンドル荷重に備えて前腕をほぐす",
-        "illustrationId": "wrist-forearm-stretch"
+        "illustrationId": "wrist-forearm-stretch",
+        "names": {
+          "ja": "手首・前腕ほぐし（グリップに備えて手首を回す）",
+          "en": "Wrist & forearm loosener (circle the wrists to prep your grip)",
+          "de": "Handgelenke & Unterarme lockern (Handgelenke für den Griff kreisen)",
+          "fr": "Assouplissement poignets et avant-bras (tournez les poignets)",
+          "es": "Soltar muñecas y antebrazos (gira las muñecas para el agarre)",
+          "pt": "Soltar punhos e antebraços (gire os punhos para a pegada)",
+          "it": "Sciogli polsi e avambracci (ruota i polsi per la presa)",
+          "ru": "Разминка запястий и предплечий (вращайте запястья перед хватом)",
+          "ko": "손목·전완 풀기 (그립에 대비해 손목 돌리기)",
+          "zh-Hans": "手腕与前臂放松（转动手腕，为握把做准备）",
+          "zh-Hant": "手腕與前臂放鬆（轉動手腕，準備握把）",
+          "ar": "إرخاء المعصم والساعد (أدر المعصمين استعداداً للقبضة)",
+          "hi": "कलाई और फोरआर्म ढीला करना (पकड़ के लिए कलाई घुमाओ)",
+          "id": "Pelemasan pergelangan & lengan bawah (putar pergelangan, siap menggenggam)",
+          "th": "คลายข้อมือและแขนท่อนล่าง (หมุนข้อมือเตรียมจับแฮนด์)",
+          "vi": "Thả lỏng cổ tay và cẳng tay (xoay cổ tay chuẩn bị nắm tay lái)",
+          "my": "လက်ကောက်ဝတ်နှင့် လက်ဖျံ ဖြေ (လက်ကိုင် ကိုင်ရန် လက်ကောက်ဝတ် လှည့်)",
+          "sw": "Legeza vifundo vya mikono na vigasha (zungusha kujiandaa kushika usukani)"
+        }
       }
     ],
     "description": "股関節・カーフ・グリップを30秒ずつ動かして温める、乗車前の動的ウォームアップ。",
     "estimatedKcalMin": 30,
-    "estimatedKcalMax": 42
+    "estimatedKcalMax": 42,
+    "names": {
+      "ja": "土曜午前ウォームアップ: 下肢のダイナミックモビリティ",
+      "en": "Sat AM Warm-up: Dynamic Leg Mobility",
+      "de": "Sa Vormittag – Aufwärmen: Dynamische Bein-Mobilität",
+      "fr": "Sam. matin – Échauffement : mobilité dynamique des jambes",
+      "es": "Sáb. mañana – Calentamiento: movilidad dinámica de piernas",
+      "pt": "Sáb. manhã – Aquecimento: mobilidade dinâmica de pernas",
+      "it": "Sabato mattina, riscaldamento: mobilità dinamica delle gambe",
+      "ru": "Суббота утром, разминка: динамическая мобильность ног",
+      "ko": "토요일 오전 워밍업: 하체 다이내믹 모빌리티",
+      "zh-Hans": "周六上午热身：下肢动态活动",
+      "zh-Hant": "週六上午熱身：下肢動態活動度",
+      "ar": "إحماء صباح السبت: حركة ديناميكية للساقين",
+      "hi": "शनिवार सुबह वार्म-अप: पैरों की डायनेमिक मोबिलिटी",
+      "id": "Pemanasan Sabtu Pagi: Mobilitas Dinamis Kaki",
+      "th": "วอร์มอัพเช้าวันเสาร์: ขยับขาแบบเคลื่อนไหว",
+      "vi": "Khởi động sáng thứ Bảy: Vận động linh hoạt chân",
+      "my": "စနေ နံနက် အပူပေး: ခြေထောက် တက်ကြွ လှုပ်ရှားမှု",
+      "sw": "Kuamsha Mwili Jumamosi Asubuhi: Uhamaji wa Miguu"
+    },
+    "descriptions": {
+      "ja": "股関節・カーフ・グリップを30秒ずつ動かして温める、乗車前の動的ウォームアップ。",
+      "en": "Pre-ride dynamic warm-up that moves and warms the hips, calves and grip for 30 seconds each."
+    }
   }
 }

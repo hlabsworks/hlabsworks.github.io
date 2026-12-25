@@ -24,13 +24,19 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-math-practice
 
 ## 時間配分
 
+<div class="app-timing">
+
 | 項目 | 内容 |
 |---|---|
 | 準備 | 1 分 |
 | セット数 | 1 |
 | 合計 | 50 分 |
 
+</div>
+
 ### ステップ
+
+<div class="app-steps">
 
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
@@ -41,6 +47,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-math-practice
 | 5 | アクション | 類題にチャレンジ | 11 分 | 同じ型の別問題で定着を確かめる |
 | 6 | 休憩 | 休憩 | 2 分 | 目を閉じて深呼吸 |
 | 7 | アクション | 振り返りメモ | 3 分 | つまずいた所と次に解く問題を書く |
+
+</div>
 
 ## Intervalian でこのメニューを使う
 

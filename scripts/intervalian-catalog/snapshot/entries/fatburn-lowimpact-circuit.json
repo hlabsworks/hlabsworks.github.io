@@ -196,30 +196,30 @@
         "id": "cat-circuit-m1-s7",
         "orderIndex": 6,
         "sourceTemplateId": null,
-        "name": "プランク→立ち上がり",
+        "name": "プランクから立ち上がり",
         "durationSeconds": 40,
         "type": 1,
         "description": "プランクから静かに立ち上がり、繰り返す",
         "illustrationId": "plank-to-stand",
         "names": {
-          "ja": "プランク→立ち上がり",
+          "ja": "プランクから立ち上がり",
           "en": "Plank to stand",
-          "de": "Plank → Aufstehen",
-          "fr": "Planche → debout",
-          "es": "Plancha → de pie",
-          "pt": "Prancha → em pé",
-          "it": "Plank → in piedi",
-          "ru": "Планка → встать",
-          "ko": "플랭크→일어서기",
-          "zh-Hans": "平板支撑→站起",
-          "zh-Hant": "平板支撐→站起",
-          "ar": "بلانك ← وقوف",
-          "hi": "प्लैंक → खड़े होना",
-          "id": "Plank → berdiri",
-          "th": "แพลงก์→ลุกขึ้นยืน",
-          "vi": "Plank→đứng dậy",
-          "my": "Plank→မတ်တတ်ရပ်",
-          "sw": "Plank→simama"
+          "de": "Aus der Plank in den Stand",
+          "fr": "Planche puis debout",
+          "es": "De plancha a posición de pie",
+          "pt": "Da prancha à posição em pé",
+          "it": "Dal plank alla posizione in piedi",
+          "ru": "Из планки в положение стоя",
+          "ko": "플랭크에서 일어서기",
+          "zh-Hans": "平板支撑转站立",
+          "zh-Hant": "平板支撐轉站立",
+          "ar": "من البلانك إلى الوقوف",
+          "hi": "प्लैंक से खड़े होना",
+          "id": "Dari plank ke berdiri",
+          "th": "แพลงก์แล้วลุกขึ้นยืน",
+          "vi": "Từ plank đứng dậy",
+          "my": "Plank မှ မတ်တတ်ရပ်",
+          "sw": "Plank kisha simama"
         }
       },
       {
@@ -278,7 +278,7 @@
           "th": "เดินอยู่กับที่ (ยกเข่าสูง)",
           "vi": "Giậm chân tại chỗ (nâng cao gối)",
           "my": "နေရာတွင် လမ်းလျှောက် (ဒူး မြင့်မြင့်)",
-          "sw": "Kutembea mahali (magoti juu)"
+          "sw": "Kutembea mahali pamoja (magoti juu)"
         }
       },
       {
@@ -337,7 +337,7 @@
           "th": "สะพานก้น",
           "vi": "Cầu mông",
           "my": "တင်ပါး တံတား",
-          "sw": "Daraja la matako"
+          "sw": "Daraja la makalio"
         }
       }
     ],

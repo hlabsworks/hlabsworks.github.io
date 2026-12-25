@@ -1200,6 +1200,30 @@ class RepositorySnapshotTest(unittest.TestCase):
                 with self.subTest(guide=slug, menu=menu_id):
                     self.assertIn(f"このメニューのやり方: [{title}]({url})", self.pages[f"intervalian-menu-{menu_id}.md"])
 
+    def test_exercise_names_copied_into_guide_pages_match_the_catalog(self):
+        # 手書きのページの種目名は build で直らないので、カタログで名前が変わったら気づけるようにする。
+        menus = {item.id: item.menus[0] for item in self.items}
+        found = 0
+        for slug, menu_ids in bmp.GUIDE_MENUS.items():
+            exercises = {
+                menu_id: list(dict.fromkeys(
+                    s.name for s in menus[menu_id].segments if s.kind == bmp.SEGMENT_KIND_LABELS[1]))
+                for menu_id in menu_ids
+            }
+            page = f"intervalian-guide-{slug}.md"
+            for number, line in enumerate((bmp.GUIDE_DIR / page).read_text(encoding="utf-8").split("\n"), 1):
+                listed = re.match(r"- ((?:「[^」]+」)+)の\s*(\d+)\s*種目", line)
+                if not listed:
+                    continue
+                found += 1
+                names = re.findall(r"「([^」]+)」", listed.group(1))
+                # どのメニューとも違うときは、名前がいちばん多く重なるメニューと比べて違いを出す。
+                menu_id = max(menu_ids, key=lambda m: (exercises[m] == names, len(set(names) & set(exercises[m]))))
+                with self.subTest(page=page, line=number, menu=menu_id):
+                    self.assertEqual(names, exercises[menu_id], "やり方ページの種目名を直してください")
+                    self.assertEqual(int(listed.group(2)), len(names), "種目の数が名前の数と違います")
+        self.assertGreater(found, 0)
+
 
 class SiteWiringTest(unittest.TestCase):
     """生成スクリプトの定数がサイトの内容とずれていないこと。CI がこのテストを呼ぶことは

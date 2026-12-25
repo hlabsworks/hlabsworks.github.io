@@ -141,7 +141,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "手を後ろで組み、胸を開いて上を向く",
-        "illustrationId": "chest-stretch-doorway",
+        "illustrationId": null,
         "names": {
           "ja": "胸を開く",
           "en": "Chest opener",

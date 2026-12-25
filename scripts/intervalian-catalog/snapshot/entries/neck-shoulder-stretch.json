@@ -229,7 +229,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "両手を後ろで組み、胸を張って肩を後ろへ",
-        "illustrationId": "chest-stretch-doorway",
+        "illustrationId": null,
         "names": {
           "ja": "胸を開く",
           "en": "Open the chest",

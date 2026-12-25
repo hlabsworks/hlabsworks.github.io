@@ -137,13 +137,13 @@
         "id": "cat-satam-m3-s5-solo",
         "orderIndex": 4,
         "sourceTemplateId": null,
-        "name": "臀筋ストレッチ（座位で片脚を組んで前屈・右）",
+        "name": "お尻ストレッチ（座って右脚を組み、体を前に倒す）",
         "durationSeconds": 40,
         "type": 1,
         "description": "座って右脚を組み、上体を前に倒してお尻を伸ばす",
         "illustrationId": "glute-stretch-figure4",
         "names": {
-          "ja": "臀筋ストレッチ（座位で片脚を組んで前屈・右）",
+          "ja": "お尻ストレッチ（座って右脚を組み、体を前に倒す）",
           "en": "Glute stretch (seated, cross one leg and fold forward, right)",
           "de": "Gesäßdehnung (im Sitzen, Bein überschlagen, vorbeugen, rechts)",
           "fr": "Étirement des fessiers (assis, jambe croisée, penchez-vous, droite)",
@@ -160,7 +160,7 @@
           "th": "ยืดก้น (นั่งไขว้ขาแล้วก้มตัว ข้างขวา)",
           "vi": "Giãn cơ mông (ngồi vắt chân, cúi người, phải)",
           "my": "တင်ပါး ဆွဲဆန့် (ထိုင်ပြီး ခြေချိတ် ရှေ့ကုန်း၊ ညာ)",
-          "sw": "Kunyoosha makalio (kaa, pandisha mguu, inama mbele, kulia)"
+          "sw": "Kunyoosha makalio (kaa, weka mguu wa kulia juu ya mwingine, inama mbele)"
         }
       },
       {
@@ -196,13 +196,13 @@
         "id": "cat-satam-m3-s7-solo",
         "orderIndex": 6,
         "sourceTemplateId": null,
-        "name": "臀筋ストレッチ（座位で片脚を組んで前屈・左）",
+        "name": "お尻ストレッチ（座って左脚を組み、体を前に倒す）",
         "durationSeconds": 40,
         "type": 1,
         "description": "座って左脚を組み、上体を前に倒してお尻を伸ばす",
         "illustrationId": "glute-stretch-figure4",
         "names": {
-          "ja": "臀筋ストレッチ（座位で片脚を組んで前屈・左）",
+          "ja": "お尻ストレッチ（座って左脚を組み、体を前に倒す）",
           "en": "Glute stretch (seated, cross one leg and fold forward, left)",
           "de": "Gesäßdehnung (im Sitzen, Bein überschlagen, vorbeugen, links)",
           "fr": "Étirement des fessiers (assis, jambe croisée, penchez-vous, gauche)",
@@ -219,7 +219,7 @@
           "th": "ยืดก้น (นั่งไขว้ขาแล้วก้มตัว ข้างซ้าย)",
           "vi": "Giãn cơ mông (ngồi vắt chân, cúi người, trái)",
           "my": "တင်ပါး ဆွဲဆန့် (ထိုင်ပြီး ခြေချိတ် ရှေ့ကုန်း၊ ဘယ်)",
-          "sw": "Kunyoosha makalio (kaa, pandisha mguu, inama mbele, kushoto)"
+          "sw": "Kunyoosha makalio (kaa, weka mguu wa kushoto juu ya mwingine, inama mbele)"
         }
       },
       {
@@ -376,7 +376,7 @@
         "name": "ハムストリングストレッチ（右脚・前屈）",
         "durationSeconds": 40,
         "type": 1,
-        "description": "右脚を前に伸ばして座り、股関節から上体を前屈させて太もも裏を伸ばす",
+        "description": "右脚を前に伸ばして座り、股関節から上体を前に倒して太もも裏を伸ばす",
         "illustrationId": "hamstring-fold-standing",
         "names": {
           "ja": "ハムストリングストレッチ（右脚・前屈）",

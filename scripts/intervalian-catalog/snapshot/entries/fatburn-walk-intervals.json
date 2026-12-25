@@ -23,7 +23,7 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "会話できるペースで心拍を少し上げる",
-        "illustrationId": "high-knees-run",
+        "illustrationId": null,
         "names": {
           "ja": "ゆっくり歩く(ウォームアップ)",
           "en": "Easy walk (warm-up)",
@@ -53,7 +53,7 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
-        "illustrationId": "high-knees-run",
+        "illustrationId": null,
         "names": {
           "ja": "早歩き",
           "en": "Brisk walk",
@@ -112,7 +112,7 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
-        "illustrationId": "high-knees-run",
+        "illustrationId": null,
         "names": {
           "ja": "早歩き",
           "en": "Brisk walk",
@@ -171,7 +171,7 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
-        "illustrationId": "high-knees-run",
+        "illustrationId": null,
         "names": {
           "ja": "早歩き",
           "en": "Brisk walk",
@@ -230,7 +230,7 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
-        "illustrationId": "high-knees-run",
+        "illustrationId": null,
         "names": {
           "ja": "早歩き",
           "en": "Brisk walk",
@@ -289,7 +289,7 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
-        "illustrationId": "high-knees-run",
+        "illustrationId": null,
         "names": {
           "ja": "早歩き",
           "en": "Brisk walk",
@@ -348,7 +348,7 @@
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
-        "illustrationId": "high-knees-run",
+        "illustrationId": null,
         "names": {
           "ja": "早歩き",
           "en": "Brisk walk",

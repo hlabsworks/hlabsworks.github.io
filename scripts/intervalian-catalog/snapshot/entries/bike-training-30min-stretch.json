@@ -142,7 +142,7 @@
         "name": "背中・骨盤リセット",
         "durationSeconds": 30,
         "type": 1,
-        "description": "背中を丸める→軽く反らすを繰り返し、前傾で固まった背面をほぐし骨盤を立て直す",
+        "description": "背中を丸めて軽く反らす動きを繰り返し、前傾で固まった背面をほぐし骨盤を立て直す",
         "illustrationId": "cat-cow-quadruped",
         "names": {
           "ja": "背中・骨盤リセット",

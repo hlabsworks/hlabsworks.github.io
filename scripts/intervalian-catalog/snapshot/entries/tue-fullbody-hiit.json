@@ -194,7 +194,7 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "かかとをお尻に近づけるように軽く跳ね、ハムストリングを温める",
-          "illustrationId": "high-knees-run",
+          "illustrationId": null,
           "names": {
             "ja": "バットキック（かかとをお尻に近づける）",
             "en": "Butt kicks (heels toward glutes)",

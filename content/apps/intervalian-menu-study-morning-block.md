@@ -1,9 +1,9 @@
 ---
 # 自動生成ファイルです。手で編集しないでください(次の生成で上書きされます)。
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
-title: "学習ブロック: 暗記→演習→暗記(2時間)のルーティンとタイマー設定"
+title: "学習ブロック: 暗記・演習・暗記(2時間)のルーティンとタイマー設定"
 url: /apps/intervalian/menus/study-morning-block/
-summary: "学習ブロック\\: 暗記→演習→暗記\\(2時間\\)の時間配分（合計 120 分）。単語暗記 30 分→数学演習 50 分→歴史の暗記 40 分をひと続きで。"
+summary: "学習ブロック\\: 暗記・演習・暗記\\(2時間\\)の時間配分（合計 120 分）。単語暗記 30 分→数学演習 50 分→歴史の暗記 40 分をひと続きで。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -23,8 +23,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-morning-block
 ## 含まれるメニュー（実行する順）
 
 1. [語学\: 単語暗記サイクル\(30分\)](/apps/intervalian/menus/study-vocab-cycle/)（30 分）
-2. [数学\: 例題→自力→解き直し\(50分\)](/apps/intervalian/menus/study-math-practice/)（50 分）
-3. [歴史・暗記\: 読む→隠す→書く\(40分\)](/apps/intervalian/menus/study-history-recall/)（40 分）
+2. [数学\: 例題・自力・解き直し\(50分\)](/apps/intervalian/menus/study-math-practice/)（50 分）
+3. [歴史・暗記\: 読む、隠す、書く\(40分\)](/apps/intervalian/menus/study-history-recall/)（40 分）
 
 ## 時間配分
 
@@ -60,9 +60,9 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-morning-block
 
 </div>
 
-### 2. 数学\: 例題→自力→解き直し
+### 2. 数学\: 例題・自力・解き直し
 
-このメニューだけのページ: [数学\: 例題→自力→解き直し\(50分\)](/apps/intervalian/menus/study-math-practice/)
+このメニューだけのページ: [数学\: 例題・自力・解き直し\(50分\)](/apps/intervalian/menus/study-math-practice/)
 
 準備1分→例題5分→自力15分→休憩→解き直し10分→類題11分→休憩→振り返り3分。自力パートは解答を見ずに粘ると定着しやすくなります。
 
@@ -92,9 +92,9 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-morning-block
 
 </div>
 
-### 3. 歴史・暗記\: 読む→隠す→書く
+### 3. 歴史・暗記\: 読む、隠す、書く
 
-このメニューだけのページ: [歴史・暗記\: 読む→隠す→書く\(40分\)](/apps/intervalian/menus/study-history-recall/)
+このメニューだけのページ: [歴史・暗記\: 読む、隠す、書く\(40分\)](/apps/intervalian/menus/study-history-recall/)
 
 準備1分→読む8分→書き出し7分→休憩→答え合わせ5分→読み直し5分→休憩→再度書き出し7分→最終確認2分。見直すより思い出す作業を中心にすると定着します。
 
@@ -130,7 +130,7 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-morning-block
 公開ルーティンは、アプリから取り込んで使えます。
 
 1. メニューの一覧の上部にあるカタログのアイコン（地球と虫めがねの絵）をタップします。
-2. 「学習ブロック\: 暗記→演習→暗記\(2時間\)」を選びます。
+2. 「学習ブロック\: 暗記・演習・暗記\(2時間\)」を選びます。
 3. 「取得」のボタンをタップします。
 
 Intervalian は iPhone / iPad と Android で使えます。料金とそのほかの機能は [Intervalian のページ](/apps/intervalian/) に書いています。

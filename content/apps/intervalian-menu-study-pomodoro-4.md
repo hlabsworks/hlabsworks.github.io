@@ -66,10 +66,10 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 ### 同じ種類のメニュー
 
-- [数学\: 例題→自力→解き直し\(50分\)](/apps/intervalian/menus/study-math-practice/)（50 分）
+- [数学\: 例題・自力・解き直し\(50分\)](/apps/intervalian/menus/study-math-practice/)（50 分）
 - [語学\: 単語暗記サイクル\(30分\)](/apps/intervalian/menus/study-vocab-cycle/)（30 分）
 - [語学\: リスニング\&シャドーイング\(20分\)](/apps/intervalian/menus/study-shadowing/)（20 分）
-- [歴史・暗記\: 読む→隠す→書く\(40分\)](/apps/intervalian/menus/study-history-recall/)（40 分）
+- [歴史・暗記\: 読む、隠す、書く\(40分\)](/apps/intervalian/menus/study-history-recall/)（40 分）
 - [資格試験\: 過去問演習\+復習\(90分\)](/apps/intervalian/menus/study-exam-mock/)（90 分）
 
 ### やり方ページ

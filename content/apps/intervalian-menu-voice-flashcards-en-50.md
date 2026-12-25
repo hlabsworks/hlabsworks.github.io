@@ -216,7 +216,7 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [1分スピーチ練習 9分](/apps/intervalian/menus/speech-1min-9/)（9 分）
 - [宿題集中 15\/5](/apps/intervalian/menus/kids-homework-15-5/)（20 分）
 - [ポモドーロ 4セット\(116分\)](/apps/intervalian/menus/study-pomodoro-4/)（116 分）
-- [数学\: 例題→自力→解き直し\(50分\)](/apps/intervalian/menus/study-math-practice/)（50 分）
+- [数学\: 例題・自力・解き直し\(50分\)](/apps/intervalian/menus/study-math-practice/)（50 分）
 
 ### やり方ページ
 

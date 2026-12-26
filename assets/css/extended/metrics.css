@@ -64,6 +64,13 @@
   white-space: nowrap;
 }
 
+/* グラフの枠。Chart.js は maintainAspectRatio: false でこの大きさに合わせて描く。高さを縦横比に
+   任せると、狭い画面では下に並ぶ凡例が枠を使い切り、線や棒を描く部分が無くなる。 */
+.metrics-chart {
+  position: relative;
+  height: 336px;
+}
+
 @media (min-width: 601px) {
   #metrics-layer-cumulative-table th,
   #metrics-layer-cumulative-table td {

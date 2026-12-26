@@ -879,7 +879,7 @@ import sys
 
 dest = pathlib.Path(sys.argv[1])
 css = "".join(path.read_text(encoding="utf-8") for path in sorted(dest.rglob("*.css")))
-script = (dest / "js/metrics-dashboard.js").read_text(encoding="utf-8")
+script = "".join(path.read_text(encoding="utf-8") for path in sorted(dest.glob("js/metrics-dashboard*.js")))
 sources = script + pathlib.Path(sys.argv[2]).read_text(encoding="utf-8")
 # 表を作る関数の中で getElementById している要素が、表の入る囲み。
 containers = sorted({
@@ -927,6 +927,119 @@ while IFS= read -r line; do
   esac
 done < "$T/metricscheck.out"
 if [ "$SAW_METRICS_SUMMARY" = 1 ]; then ok; else fail "計測のページの表の検査のSUMMARY行が出力されなかった"; fi
+
+echo "# 計測のページのグラフ: 専用の囲みに入り、縦横比を保たずに描かれ、隠し方・凡例の幅・明るい暗いの指定がそろうこと"
+# 縦横比を保つと、狭い画面では下に並ぶ凡例が枠の高さを使い切り、グラフを描く部分が無くなる。
+python3 - "$DEST" <<'PYEOF' > "$T/chartcheck.out" 2>"$T/chartcheck.err"
+import pathlib
+import re
+import sys
+import unicodedata
+
+dest = pathlib.Path(sys.argv[1])
+css = "".join(path.read_text(encoding="utf-8") for path in sorted(dest.rglob("*.css")))
+css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+html = (dest / "labs/solar/metrics/index.html").read_text(encoding="utf-8")
+# 名前に中身の印が無いと、HTML より長く控えに残る古い JS が、新しい HTML と組み合わさる。
+loaded = re.search(r"<script\b[^>]*\ssrc=[\"']?[^\"'\s>]*/(js/metrics-dashboard\.[0-9a-f]{64}\.js)\b", html)
+hashed = loaded is not None and (dest / loaded.group(1)).is_file()
+source = dest / (loaded.group(1) if hashed else "js/metrics-dashboard.js")
+problems = [] if hashed else ["計測のページが、名前に中身の印が付いた JS を読んでいない(前に見た人に古い JS が最大 4 時間残り、グラフが崩れる)"]
+# 行ごとのコメントは除いて読む。コメントにした指定で通ったり、説明の文で止まったりしないように。
+script = re.sub(r"^\s*//.*$", "", source.read_text(encoding="utf-8"), flags=re.M)
+
+
+def function_body(name):
+    found = re.search(rf"function {name}\(.*?^  \}}", script, flags=re.S | re.M)
+    return found.group(0) if found else ""
+
+
+# 囲み。JS が innerHTML で作る分は、文字列のつなぎ目と \" をほどいて、HTML と同じ形で調べる。
+markup = re.sub(r'"\s*\+\s*"', "", script).replace('\\"', '"')
+frame = r'<div\b[^>]*\sclass=(?:["\'][^"\'>]*(?<![\w-])|)metrics-chart(?![\w-])[^>]*>\s*$'
+canvases = 0
+for name, text in (("/labs/solar/metrics/", html), ("metrics-dashboard.js", markup)):
+    for tag in re.finditer(r"<canvas\b[^>]*>", text):
+        canvases += 1
+        if not (re.search(frame, text[:tag.start()]) and re.match(r"[^<]*</canvas>\s*</div>", text[tag.end():])):
+            problems.append(f"{name} の canvas が、専用の .metrics-chart の囲みのすぐ中に無い(大きさが決まらない): {tag.group(0)}")
+
+# 囲みの高さ。狭い画面向けの指定で低くしても気づけるように、当たる指定を全部見る。
+rules = [([selector.strip() for selector in head.split(";")[-1].split(",")], body)
+         for head, body in re.findall(r"([^{}]+)\{([^{}]*)\}", css)]
+styles = [
+    dict(part.split(":", 1) for part in body.split(";") if ":" in part)
+    for selectors, body in rules
+    if any(re.search(r"\.metrics-chart(?![\w-])[^\s>+~]*$", selector) for selector in selectors)
+]
+if not any(style.get("position") == "relative" for style in styles):
+    problems.append("出力CSSの .metrics-chart に position:relative が無い(グラフが囲みの大きさに合わせられない)")
+heights = [re.fullmatch(r"([\d.]+)px", style[key]) for style in styles for key in ("height", "max-height") if key in style]
+if not any("height" in style for style in styles) or not all(height and float(height.group(1)) >= 300 for height in heights):
+    problems.append("出力CSSの .metrics-chart の高さが 300px 以上の px で決まっていない(線や棒を描く部分が足りなくなる)")
+
+# 縦横比。どのグラフも chartOptions() の結果をそのまま使い、その中で縦横比を保たないこと。
+charts = len(re.findall(r"\bnew\s+Chart\s*\(", script))
+chart_options = function_body("chartOptions")
+if len(re.findall(r"\boptions:\s*chartOptions\(", script)) != charts:
+    problems.append("options に chartOptions() をそのまま使っていないグラフがある(狭い画面で凡例だけで枠が埋まる)")
+if not re.search(r"^[ \t]*maintainAspectRatio: false,?\s*$", chart_options, flags=re.M):
+    problems.append("chartOptions() に maintainAspectRatio: false が無い(狭い画面で凡例だけで枠が埋まる)")
+
+# 描けないときは囲みごと隠し、凡例を押して隠した系列は、作り直しても隠したままにする。
+if not re.search(r"canvas\.parentNode\.style\.display\s*=", function_body("canDraw")):
+    problems.append("canDraw() が囲みごと隠していない(描けないとき、高さのある空きが残る)")
+if len(re.findall(r"(?<!function )\bcanDraw\(", script)) != charts:
+    problems.append("canDraw() を使っていないグラフがある(描けないとき、高さのある空きが残る)")
+if len(re.findall(r"\bhidden: isHidden\(", script)) != charts:
+    problems.append("hidden: isHidden() の無いグラフがある(単価や明るい・暗いを切り替えると、隠した系列がまた出る)")
+
+# 明るい・暗いを切り替えたら、テーマの色で描き直す。
+if "bindChartsToTheme(" not in function_body("init") or '"data-theme"' not in function_body("bindChartsToTheme"):
+    problems.append("init() が data-theme の見張りを始めていない(明るい・暗いを切り替えても、グラフの色が前のまま)")
+for target, variable in (("color", "--secondary"), ("borderColor", "--tertiary")):
+    if not re.search(rf'Chart\.defaults\.{target}\s*=[^\n]*"{variable}"', chart_options):
+        problems.append(f"chartOptions() が Chart.defaults.{target} に {variable} を入れていない(暗い表示で文字や線が読みにくくなる)")
+    for root in (":root", ":root[data-theme=dark]"):
+        if not any(f"{variable}:" in body for selectors, body in rules if root in [s.replace('"', "") for s in selectors]):
+            problems.append(f"出力CSSの {root} に {variable} が無い(グラフの色が決まらない)")
+
+# 凡例の名前は全角 2・半角 1 と数えて 49 まで。超えると、幅の狭い画面で左右が切れる。
+for key, rule, what in (("boxWidth", r"isNarrow\(context\) \? 12 :", "色見本を 12px に"), ("font", r"\? 11 :", "字を 11px に")):
+    if not re.search(rf"\b{key}:[^\n]*{rule}", chart_options):
+        problems.append(f"狭い画面で凡例の{what}する指定が無い(長い名前が左右に切れる)")
+names = re.search(r"var LAYER_NAMES = \{(.*?)\};", script, flags=re.S)
+widths = {label: sum(2 if unicodedata.east_asian_width(char) in "FW" else 1 for char in label)
+          for label in re.findall(r'"([^"]*)"', names.group(1) if names else "")}
+if not widths or max(widths.values()) > 49:
+    longest = max(widths, key=widths.get, default="(LAYER_NAMES が読めない)")
+    problems.append(f"凡例の名前が長すぎる(幅の狭い画面で左右が切れる。全角 2・半角 1 で 49 まで): {longest}")
+
+if charts > canvases:
+    problems.append("new Chart より canvas が少ない(囲みを確かめられないグラフがある)")
+for problem in problems:
+    print(f"FAIL:{problem}")
+print(f"SUMMARY:{charts}:{canvases}:{len(problems)}")
+PYEOF
+CHART_CHECK_RC=$?
+if [ "$CHART_CHECK_RC" = 0 ]; then ok; else fail "計測のページのグラフの検査のPythonが異常終了した(rc=$CHART_CHECK_RC): $(cat "$T/chartcheck.err")"; fi
+SAW_CHART_SUMMARY=0
+while IFS= read -r line; do
+  case "$line" in
+    FAIL:*) fail "計測のページのグラフ: ${line#FAIL:}" ;;
+    SUMMARY:*)
+      SAW_CHART_SUMMARY=1
+      IFS=: read -r _ charts_n canvases_n chart_bad_n <<<"$line"
+      echo "  グラフ: ${charts_n} 個、canvas: ${canvases_n} 個、不備: ${chart_bad_n} 件"
+      if [ "$charts_n" -lt 2 ] || [ "$canvases_n" -lt 2 ]; then
+        fail "計測のページのグラフ: グラフが2つ未満(new Chart ${charts_n}個、canvas ${canvases_n}個)。検査漏れの疑い"
+      elif [ "$chart_bad_n" = "0" ]; then
+        ok
+      fi
+      ;;
+  esac
+done < "$T/chartcheck.out"
+if [ "$SAW_CHART_SUMMARY" = 1 ]; then ok; else fail "計測のページのグラフの検査のSUMMARY行が出力されなかった"; fi
 
 echo "# 数字の列: 記事と月次レポートの数の列が、右寄せで折り返さない指定に当たること"
 # 数字の列は Markdown の区切りの行を ---: にする。CSS は Hugo が右寄せのセルに付ける style を
@@ -1173,6 +1286,8 @@ for path in sorted(dest.rglob("*")):
     if scan_exclude_dirnames & set(path.relative_to(dest).parts[:-1]):
         continue
     text = path.read_text(encoding="utf-8", errors="replace")
+    # ファイル名に付く中身の印(64 桁の 16 進)は、数字が続くと電話番号と見分けられないので除いて調べる。
+    text = re.sub(r"(?<=\.)[0-9a-f]{64}(?=\.(?:js|css)\b)", "", text)
     rel = path.relative_to(dest)
     if is_phone_like(text):
         problems.append(f"{rel} に電話番号らしき文字列が含まれている(phoneは非掲載のはず)")

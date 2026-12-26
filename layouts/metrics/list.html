@@ -42,7 +42,7 @@
     <h2>日ごとの電気代（5つの構成で比較）</h2>
     <p class="metrics-notes">試算の4本はシミュレーション、実際の1本は計測値です。</p>
     <div id="metrics-daily-layers-empty"></div>
-    <canvas id="chart-daily-layers" height="140"></canvas>
+    <div class="metrics-chart"><canvas id="chart-daily-layers"></canvas></div>
 
     <h2>月ごとの電気代と節約額</h2>
     <div id="metrics-monthly-section"></div>
@@ -64,11 +64,13 @@
 {{- /* footer.html は partialCached でラップされ .Type をキーに含まないため、
        extend_footer.html 経由だと他セクションのキャッシュが混入する。
        ページ固有のスクリプトはこの main ブロック内（非キャッシュ）で読み込む。
-       外部CDNは使わない（chart.umd.min.js は Maven webjar からの vendored copy）。 */}}
+       外部CDNは使わない（chart.umd.min.js は Maven webjar からの vendored copy）。
+       ブラウザーの控えは JS のほうが HTML より長く残り、名前が同じだと新しい HTML に古い JS が
+       組み合わさるので、metrics-dashboard.js は名前に中身の印を付ける（fingerprint）。 */}}
 {{- with resources.Get "js/vendor/chart.umd.min.js" }}
 <script defer src="{{ .RelPermalink }}"></script>
 {{- end }}
-{{- with resources.Get "js/metrics-dashboard.js" }}
+{{- with resources.Get "js/metrics-dashboard.js" | fingerprint }}
 <script defer src="{{ .RelPermalink }}"></script>
 {{- end }}
 {{- end }}

@@ -243,6 +243,11 @@ Intervalian の Google Play のリンクには、流入元の印（`&referrer=` 
 除いて、空でないセルがすべて数で単位のあるセルを含む列が右寄せでないと失敗する。
 計測のページ（`/labs/solar/metrics/`）の月ごとの比較表（9 列）は、パソコンの本文の幅（720px）では
 全部の列が収まり、狭い画面では表の中で横に動く（`assets/css/extended/metrics.css`）。
+計測のページのグラフは、新しく足すものも canvas を 1 つずつ `<div class="metrics-chart">` に入れて高さを
+決め、指定は `chartOptions()` で作る（縦横比のまま縮むと、狭い画面では凡例だけで枠が埋まる）。凡例に出す
+名前（`LAYER_NAMES`）は、全角 2・半角 1 と数えて 49 まで（超えると幅 320〜345px の画面で左右が切れる）。
+JS は `fingerprint` で名前に中身の印を付ける（控えの期限が HTML より長いので、名前が同じだと新しい HTML に
+古い JS が組み合わさる）。これらは `site-structure-test.sh` が検査する。
 
 **公開メニューのページ（`/apps/intervalian/menus/`、2026-12-24 追加）**: Intervalian の公開カタログ
 （`https://hlabsworks.com/docs/intervalian/catalog/v1/`）の日本語の項目を紹介するページ。

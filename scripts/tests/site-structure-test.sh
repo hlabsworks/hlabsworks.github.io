@@ -986,6 +986,10 @@ if len(re.findall(r"\boptions:\s*chartOptions\(", script)) != charts:
 if not re.search(r"^[ \t]*maintainAspectRatio: false,?\s*$", chart_options, flags=re.M):
     problems.append("chartOptions() に maintainAspectRatio: false が無い(狭い画面で凡例だけで枠が埋まる)")
 
+# Chart.js は、動きの最後のコマと重なった大きさの変更を次に描くまで適用しないので、終わったら描く。
+if not re.search(r"\banimation:\s*\{[^}]*\bonComplete:[^}]*\.draw\(\)", chart_options):
+    problems.append("chartOptions() の onComplete が draw() を呼んでいない(画面を回したとき、グラフが前の幅のまま残ることがある)")
+
 # 描けないときは囲みごと隠し、凡例を押して隠した系列は、作り直しても隠したままにする。
 if not re.search(r"canvas\.parentNode\.style\.display\s*=", function_body("canDraw")):
     problems.append("canDraw() が囲みごと隠していない(描けないとき、高さのある空きが残る)")

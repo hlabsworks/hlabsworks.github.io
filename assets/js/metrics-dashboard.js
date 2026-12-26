@@ -290,6 +290,9 @@
       responsive: true,
       // 枠の高さは CSS の .metrics-chart で決める。縦横比を保つと、狭い画面では凡例が枠を使い切る。
       maintainAspectRatio: false,
+      // Chart.js は、動きの最後のコマと重なった大きさの変更を次に描くまで適用しない。枠の高さが一定だと
+      // 知らせは 1 回しか来ないので、動きが終わったときに描いて適用させる。
+      animation: { onComplete: function (context) { context.chart.draw(); } },
       elements: {
         // 狭い画面では太い線が重なり、下の線が隠れて見分けられない。
         line: { borderWidth: function (context) { return isNarrow(context) ? 1.5 : 3; } },

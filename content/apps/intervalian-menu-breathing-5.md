@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/breathing-5.json"
 - 種類: 生活
 - レベル: 初級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"呼吸・瞑想 5分","sets":30,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"吸う","seconds":4},{"type":"rest","name":"吐く","seconds":6}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/exam-sprint-50-10.j
 - 種類: 学習
 - レベル: 中級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"受験スプリント 50/10","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"集中","seconds":3000},{"type":"rest","name":"休憩","seconds":600}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

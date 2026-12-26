@@ -21,6 +21,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-study-full.
 - 種類: 学習
 - レベル: 中級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":true,"menus":[{"name":"ポモドーロ勉強 25/5","sets":4,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"集中","seconds":1500},{"type":"rest","name":"休憩","seconds":300}]},{"name":"長休憩 20分","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"rest","name":"休憩","seconds":1200}]}]}
+{{< /intervalian-timer >}}
+
 ## 含まれるメニュー（実行する順）
 
 1. [ポモドーロ勉強 25\/5](/apps/intervalian/menus/pomodoro-25-5/)（120 分）

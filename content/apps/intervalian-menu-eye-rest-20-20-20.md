@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/eye-rest-20-20-20.j
 - 種類: 生活
 - レベル: 初級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"目の休憩 20-20-20","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"作業","seconds":1200},{"type":"rest","name":"遠くを見る","seconds":20}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

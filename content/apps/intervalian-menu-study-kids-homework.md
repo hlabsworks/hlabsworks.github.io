@@ -22,6 +22,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-kids-homework
 - 合計時間: 30 分
 - 種類: 学習
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"子どもの宿題タイム","sets":1,"prepare":60,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"宿題その 1","seconds":600},{"type":"rest","name":"休憩","seconds":180},{"type":"work","name":"宿題その 2","seconds":600},{"type":"rest","name":"休憩","seconds":120},{"type":"work","name":"音読・見直し","seconds":240}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

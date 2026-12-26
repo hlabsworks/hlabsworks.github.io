@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/morning-mobility-6.
 - 種類: ストレッチ
 - レベル: 初級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"朝のモビリティ 6分","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"rest","name":"はじめの深呼吸","seconds":30},{"type":"work","name":"猫と牛のポーズ","seconds":40},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"股関節回し","seconds":40},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"足首回し","seconds":40},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"体側伸ばし","seconds":40},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"肩回し","seconds":40},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"深呼吸","seconds":40},{"type":"rest","name":"休憩","seconds":10},{"type":"rest","name":"終わりの深呼吸","seconds":30}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

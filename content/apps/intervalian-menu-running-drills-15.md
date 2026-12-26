@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/running-drills-15.j
 - 種類: スポーツ
 - レベル: 中級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"ランニング ドリル 15分","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"ウォームアップ","seconds":180},{"type":"work","name":"膝上げ","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"スキップ","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"バウンディング","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"流し","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"膝上げ","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"スキップ","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"バウンディング","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"流し","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"流し","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"rest","name":"クールダウン","seconds":180}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

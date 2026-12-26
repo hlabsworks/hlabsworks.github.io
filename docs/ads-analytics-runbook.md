@@ -121,6 +121,11 @@ AdSense の審査は独自コンテンツの量・質を見る。2026-09-26 時�
   常に広告が出る）
 - 回帰テスト: `scripts/tests/site-head-test.sh` が `adsOnBusinessPages` true/false 両方の
   ケースを検証する
+- **例外: ブラウザーで使うタイマーの部品があるページ**（`intervalian-timer` ショートコードを使うページ。
+  タイマーのページ・公開メニューのページ・やり方ページ）には、`adsOnBusinessPages` の値に関わらず
+  広告タグ（`adsbygoogle.js`）を出さない。操作のボタンの近くに自動広告が入ると誤って押されるため
+  （出典: https://support.google.com/adsense/answer/1346295 、2026-12-27 取得）。所有権確認の meta と
+  GA4・Cloudflare の計測は、これまでどおり出す。`site-head-test.sh` の 2d が検査する
 - `content/privacy-policy.md` の広告配信についての記述は、事業ページでの表示有無を断定しない
   表現にしてある（フラグの値によって内容が事実と食い違わないようにするため）
 

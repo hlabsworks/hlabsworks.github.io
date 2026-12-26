@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/no-jump-hiit-10.jso
 - 種類: HIIT
 - レベル: 中級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"飛ばないHIIT 10分(マンション向け)","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"ウォームアップ","seconds":30},{"type":"work","name":"スクワット","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"シャドーパンチ","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"リバースランジ","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"プランクから立ち上がり","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"マウンテンクライマー(ゆっくり)","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"スクワット","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"シャドーパンチ","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"リバースランジ","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"プランクから立ち上がり","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"マウンテンクライマー(ゆっくり)","seconds":30}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

@@ -24,6 +24,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-pomodoro-4.js
 
 このメニューのやり方: [ポモドーロ・テクニックのやり方とタイマーの設定（25 分・5 分）](/apps/intervalian/guides/pomodoro/)
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"ポモドーロ 4セット","sets":4,"prepare":60,"restBetweenSets":300,"cooldown":0,"segments":[{"type":"work","name":"集中して取り組む","seconds":1500}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

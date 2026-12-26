@@ -20,7 +20,11 @@
 {{- /* noThirdPartyTags: URL に利用者のデータが入るページ(/apps/intervalian/import/)では、
      URL を外部へ送る解析・広告のスクリプトを、ほかの設定に関わらず出さない。GA4 は head.html。 */ -}}
 {{- $noThirdParty := .Params.noThirdPartyTags -}}
-{{- if not (or $noAds $noThirdParty) -}}
+{{- /* ブラウザーで使うタイマーの部品があるページには、広告のタグを出さない。操作のボタンの近くに自動広告が
+     入ると、誤って押されるため(Google は、操作する部品と広告を離すよう求めている)。所有権確認の meta と解析は出す。
+     出典: https://support.google.com/adsense/answer/1346295（取得日 2026-12-27） */ -}}
+{{- $hasTimer := .HasShortcode "intervalian-timer" -}}
+{{- if not (or $noAds $noThirdParty $hasTimer) -}}
 {{- with site.Params.adsense.client -}}
 {{- /* Google AdSense 自動広告タグ。site.Params.adsense.client が空文字なら本ブロック全体を
      出力しない（ID未取得の間は一切のタグを出さない設計）。
@@ -35,5 +39,25 @@
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ . }}"}'></script>
 {{- end -}}
 {{- end -}}
+{{- end -}}
+{{- /* Smart App Banner(iPhone / iPad の Safari が、ページの上にアプリの案内を出す)。Intervalian のページだけ。
+     利用者のデータが URL に入る着地ページ(noThirdPartyTags)には出さない。app-argument は、アプリに受ける処理が
+     無いので付けない。
+     出典: https://developer.apple.com/documentation/webkit/promoting-apps-with-smart-app-banners（取得日 2026-12-27） */ -}}
+{{- if and (hasPrefix .RelPermalink "/apps/intervalian/") (not .Params.noThirdPartyTags) -}}
+<meta name="apple-itunes-app" content="app-id=6795600024">
+{{- end -}}
+{{- /* ブラウザーで使うタイマー。自分のサイトのファイルなので、本番でなくても読み込む。ある頁だけ。
+     中身で決まる名前(fingerprint)にして、更新が確実に届くようにする。 */ -}}
+{{- if .HasShortcode "intervalian-timer" -}}
+{{- $timerCSS := resources.Get "css/intervalian-timer.css" | minify | fingerprint -}}
+{{- $timerJS := slice (resources.Get "js/intervalian-timer-core.js") (resources.Get "js/intervalian-timer.js") | resources.Concat "js/intervalian-timer.bundle.js" | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $timerCSS.RelPermalink }}" integrity="{{ $timerCSS.Data.Integrity }}">
+{{- /* 部品のスクリプトを読み込めないと(通信の失敗、改ざんの検査の不一致)、押せるボタンの無い部品が残る。
+     そのときは、部品と見出しと案内の文を出さない。 */ -}}
+<style>.itimer-unavailable .itimer,.itimer-unavailable [data-itimer-lead],.itimer-unavailable [id="ブラウザーで使う"]{display:none!important}</style>
+<script defer src="{{ $timerJS.RelPermalink }}" integrity="{{ $timerJS.Data.Integrity }}" onerror="document.documentElement.classList.add('itimer-unavailable')"></script>
+{{- /* JavaScript が動かないときも同じ(本文はそのまま読める)。 */ -}}
+<noscript><style>.itimer,[data-itimer-lead],[id="ブラウザーで使う"]{display:none!important}</style></noscript>
 {{- end -}}
 {{- /* Head custom content area end */ -}}

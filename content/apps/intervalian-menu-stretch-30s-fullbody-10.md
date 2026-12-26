@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/stretch-30s-fullbod
 - 種類: ストレッチ
 - レベル: 初級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"30秒ストレッチ 全身 10分","sets":1,"prepare":10,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"首を右へ","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"首を左へ","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"胸を開く","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"二の腕ストレッチ右","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"二の腕ストレッチ左","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"体側ストレッチ右","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"体側ストレッチ左","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"もも前ストレッチ右","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"もも前ストレッチ左","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"もも裏ストレッチ","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"ふくらはぎストレッチ右","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"ふくらはぎストレッチ左","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"お尻ストレッチ右","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"お尻ストレッチ左","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"仰向け膝抱え","seconds":30}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

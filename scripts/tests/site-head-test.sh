@@ -38,9 +38,9 @@ assert_no_ads_but_ga() { # $1=file $2=label
   local file="$1" label="$2"
   local content
   content=$(cat "$file" 2>/dev/null || true)
-  if printf '%s' "$content" | /usr/bin/grep -qF "adsbygoogle"; then fail "$label: noAdsページなのにadsbygoogleが出力されている"; else ok; fi
+  if printf '%s' "$content" | /usr/bin/grep -qF "adsbygoogle"; then fail "$label: 広告を出さないページなのにadsbygoogleが出力されている"; else ok; fi
   # サイト所有権確認用の meta タグは広告の有無に関わらず全ページに出す（extend_head.html 参照）。
-  if printf '%s' "$content" | /usr/bin/grep -qF 'name="google-adsense-account"'; then ok; else fail "$label: noAdsページでも google-adsense-account の meta タグは出るはず"; fi
+  if printf '%s' "$content" | /usr/bin/grep -qF 'name="google-adsense-account"'; then ok; else fail "$label: 広告を出さないページでも google-adsense-account の meta タグは出るはず"; fi
   if printf '%s' "$content" | /usr/bin/grep -qF "gtag("; then ok; else fail "$label: gtag( が見つからない"; fi
 }
 
@@ -193,6 +193,54 @@ for rel in index.html apps/intervalian/index.html apps/intervalian/menus/tabata-
 done
 CSP_ELSEWHERE=$(/usr/bin/grep -rliE '<meta http-equiv="?content-security-policy' "$DEST2" 2>/dev/null | /usr/bin/grep -v "^$DEST2/apps/intervalian/import/index.html$" || true)
 if [ -z "$CSP_ELSEWHERE" ]; then ok; else fail "2c: 着地ページ以外に CSP の meta がある: $CSP_ELSEWHERE"; fi
+
+echo "# 2d. ブラウザーで使うタイマーの部品があるページ: 広告のタグ(adsbygoogle)を出さない。所有権確認の meta と解析は出す"
+# 操作のボタンの近くに自動広告が入ると、誤って押されるため。部品の無いページは今までどおり広告のタグを出す。
+for rel in apps/intervalian/timer/index.html apps/intervalian/menus/tabata-basic/index.html apps/intervalian/guides/tabata/index.html; do
+  assert_no_ads_but_ga "$DEST2/$rel" "2d-${rel}"
+  if /usr/bin/grep -qF "cloudflareinsights" "$DEST2/$rel" 2>/dev/null; then ok; else fail "2d: $rel に cloudflareinsights が無い"; fi
+done
+# 全ページ: 部品のあるページは広告なし、無いページは広告あり(QR の着地ページと転送用のページは除く)。
+# Smart App Banner: /apps/intervalian/ 配下(着地ページを除く)に 1 個だけ、ほかのアプリ・Labs・トップには無い。
+cat > "$T/page_tags.py" <<'PY'
+import pathlib
+import re
+import sys
+
+dest = pathlib.Path(sys.argv[1])
+refresh = re.compile(r'http-equiv="?refresh')
+banner = re.compile(r'<meta name="?apple-itunes-app"? content="app-id=6795600024"\s*/?>')
+import_page = "apps/intervalian/import/index.html"
+with_timer, targets, wrong_ads, wrong_banner = 0, 0, [], []
+for page in sorted(dest.rglob("*.html")):
+    html = page.read_text(encoding="utf-8")
+    rel = page.relative_to(dest).as_posix()
+    if refresh.search(html):
+        continue
+    if rel != import_page:
+        has_timer = "data-itimer-data" in html
+        with_timer += has_timer
+        if has_timer == ("adsbygoogle" in html):
+            wrong_ads.append(rel)
+    expected = 1 if rel.startswith("apps/intervalian/") and rel != import_page else 0
+    targets += expected
+    if html.count("apple-itunes-app") != expected or len(banner.findall(html)) != expected:
+        wrong_banner.append(rel)
+print(f"ADS {with_timer} {len(wrong_ads)} {','.join(wrong_ads[:3])}")
+print(f"BANNER {targets} {len(wrong_banner)} {','.join(wrong_banner[:3])}")
+PY
+python3 "$T/page_tags.py" "$DEST2" >"$T/page-tags.out" 2>"$T/page-tags.err"
+read -r _ TIMER_PAGES ADS_WRONG ADS_EXAMPLES <<<"$(/usr/bin/grep '^ADS ' "$T/page-tags.out")"
+if [ "${TIMER_PAGES:-0}" -gt 0 ] && [ "${ADS_WRONG:-1}" = 0 ]; then ok; else fail "2d: 部品のあるページ=${TIMER_PAGES:-?} 件、広告の有無が違うページ=${ADS_WRONG:-?} 件(例 ${ADS_EXAMPLES:-}) $(cat "$T/page-tags.err")"; fi
+echo "# 2e. Smart App Banner の meta"
+read -r _ BANNER_PAGES BANNER_WRONG BANNER_EXAMPLES <<<"$(/usr/bin/grep '^BANNER ' "$T/page-tags.out")"
+if [ "${BANNER_PAGES:-0}" -gt 0 ] && [ "${BANNER_WRONG:-1}" = 0 ]; then ok; else fail "2e: 対象のページ=${BANNER_PAGES:-?} 件、meta の数が違うページ=${BANNER_WRONG:-?} 件(例 ${BANNER_EXAMPLES:-})"; fi
+for rel in apps/intervalian/index.html apps/intervalian/menus/index.html apps/intervalian/guides/index.html apps/intervalian/timer/index.html; do
+  if /usr/bin/grep -qF 'content="app-id=6795600024"' "$DEST2/$rel" 2>/dev/null; then ok; else fail "2e: $rel に Smart App Banner が無い"; fi
+done
+for rel in index.html apps/index.html labs/index.html labs/solar/index.html apps/intervalian/import/index.html; do
+  if [ -s "$DEST2/$rel" ] && ! /usr/bin/grep -qF 'apple-itunes-app' "$DEST2/$rel"; then ok; else fail "2e: $rel が無いか、Smart App Banner がある"; fi
+done
 
 echo "# 3. override設定(ID設定済み) + development ビルド: 3タグとも出力されない"
 DEST3="$T/override-development"

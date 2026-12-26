@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/beginner-circuit-10
 - 種類: 筋力トレーニング
 - レベル: 初級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"初心者サーキット 10分","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"その場足踏み","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"椅子スクワット","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"壁腕立て","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"かかと上げ","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"膝上げ","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"肩回し","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"体側伸ばし","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"首回し","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"その場足踏み","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"椅子スクワット","seconds":30},{"type":"rest","name":"休憩","seconds":30}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

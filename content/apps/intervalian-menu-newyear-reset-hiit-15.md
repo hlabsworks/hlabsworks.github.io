@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/newyear-reset-hiit-
 - 種類: HIIT
 - レベル: 中級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"正月リセットHIIT 15分","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"ウォームアップ","seconds":60},{"type":"work","name":"その場ジョグ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"スクワット","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"腕立て伏せ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"マウンテンクライマー","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ランジ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"プランク","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"その場ジョグ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"スクワット","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"腕立て伏せ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"マウンテンクライマー","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ランジ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"プランク","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"rest","name":"クールダウン","seconds":60},{"type":"rest","name":"深呼吸","seconds":60}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

@@ -6,6 +6,7 @@
   python3 scripts/intervalian-catalog/build_menu_pages.py build   # 写しから content/apps/ のページを生成
 
 ビルド(hugo)がネットワークに依存せず、差分をレビューできるように、取得と生成は別の操作にする。
+build は、ブラウザーで使うタイマーの設定(data/intervalian_timer.json)も、同じ写しから作る。
 カタログの文字列は信頼しない入力として扱い、本文は ASCII の記号をすべてバックスラッシュで
 エスケープする。URL とファイル名には、検証した id だけを使う。
 生成する対象・書かないもの・更新の手順は docs/site-structure-runbook.md §4。
@@ -55,6 +56,23 @@ APP_STORE_URL = "https://apps.apple.com/jp/app/id6795600024"
 PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian"
 PLAY_CAMPAIGN = "intervalian_menus"
 
+# ブラウザーで使うタイマー(layouts/_shortcodes/intervalian-timer.html と assets/js/intervalian-timer*.js)。
+TIMER_URL = "/apps/intervalian/timer/"
+TIMER_HEADING = "## ブラウザーで使う"
+TIMER_OPEN = "{{< intervalian-timer >}}"
+TIMER_CLOSE = "{{< /intervalian-timer >}}"
+TIMER_CAMPAIGN = "intervalian_web_timer"
+DEFAULT_DATA_PATH = REPO_ROOT / "data" / "intervalian_timer.json"
+# タイマーのページの「よく使う設定」(やり方ページの部品も同じ)。設定の名前に出す数値は、このメニューの写しから作る。
+TIMER_PRESETS = (
+    ("tabata", "tabata-basic"),
+    ("hiit", "fatburn-lowimpact-circuit"),
+    ("walking", "interval-walking-30"),
+    ("pomodoro", "study-pomodoro-4"),
+    ("emom", "emom-10"),
+    ("stretch", "stretch-30s-fullbody-10"),
+)
+
 # 表示名はアプリの画面の文言(IntervalMenuEditor の lib/l10n/app_ja.arb)に合わせる。
 CATEGORY_LABELS = {
     "hiit": "HIIT",
@@ -77,7 +95,10 @@ TAG_LABELS = {
 LEVEL_LABELS = {"beginner": "初級", "intermediate": "中級", "advanced": "上級"}
 # lib/domain/value_objects/segment_type.dart の値(0〜3)と画面の呼び名。
 SEGMENT_KIND_LABELS = {0: "準備", 1: "アクション", 2: "休憩", 3: "クールダウン"}
+WORK_KIND = SEGMENT_KIND_LABELS[1]
 REST_KIND = SEGMENT_KIND_LABELS[2]
+# タイマー(intervalian-timer-core.js)が受け取る種類の名前。
+SEGMENT_TYPE_KEYS = {SEGMENT_KIND_LABELS[n]: key for n, key in enumerate(("prepare", "work", "rest", "cooldown"))}
 
 # 一覧と「同じ種類のメニュー」の分類。category がある項目はそれを使い、無い項目は tags を
 # この順に調べて最初に一致したものにする。
@@ -143,6 +164,7 @@ _PUNCTUATION_RE = re.compile("([" + re.escape(string.punctuation) + "])")
 # 改行とタブ以外の制御文字と、表示の向きを変える文字。
 _CONTROL_RE = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f\u200b\u200e\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
 _PARAGRAPH_BREAKS = ("\r\n", "\r", "\u2028", "\u2029")
+_LANG_RE = re.compile(r"[a-z]{2,3}(-[A-Za-z0-9]{1,8})*\Z")
 
 
 class CatalogError(Exception):
@@ -155,6 +177,8 @@ class Segment:
     name: str
     seconds: int
     note: str
+    # ステップ名を読み上げる言語(ttsLang)。無ければ空。
+    lang: str = ""
 
 
 @dataclass(frozen=True)
@@ -280,6 +304,9 @@ def parse_menu(raw: object, where: str) -> Menu:
         kind = _number(segment, "type", label)
         if kind not in SEGMENT_KIND_LABELS:
             _fail(label, f"type が未知の値です: {kind}")
+        lang = _optional_text(segment, "ttsLang", label)
+        if lang and not _LANG_RE.match(lang):
+            _fail(label, f"ttsLang が言語の指定ではありません: {lang!r}")
         segments.append((
             _number(segment, "orderIndex", label),
             Segment(
@@ -287,6 +314,7 @@ def parse_menu(raw: object, where: str) -> Menu:
                 name=_display_name(segment, label),
                 seconds=_number(segment, "durationSeconds", label),
                 note=_optional_text(segment, "description", label),
+                lang=lang,
             ),
         ))
     if len({order for order, _ in segments}) != len(segments):
@@ -503,6 +531,93 @@ def first_sentence(text: str, limit: int = 80) -> str:
 def play_url(campaign: str) -> str:
     referrer = f"utm_source=hlabsworks.com&utm_medium=referral&utm_campaign={campaign}"
     return f"{PLAY_STORE_URL}&referrer={urllib.parse.quote(referrer, safe='')}"
+
+
+# --- ブラウザーで使うタイマー ----------------------------------------------------------------------
+def _timer_menu(menu: Menu) -> dict:
+    segments = []
+    for segment in menu.segments:
+        step = {"type": SEGMENT_TYPE_KEYS[segment.kind], "name": _one_line(segment.name), "seconds": segment.seconds}
+        if segment.lang:
+            step["lang"] = segment.lang
+        segments.append(step)
+    return {
+        "name": _one_line(menu.name), "sets": menu.sets, "prepare": menu.prepare,
+        "restBetweenSets": menu.rest_between_sets, "cooldown": menu.cooldown, "segments": segments,
+    }
+
+
+def timer_menus(item: Item) -> dict:
+    return {"v": 1, "routine": item.kind == "routine", "menus": [_timer_menu(menu) for menu in item.menus]}
+
+
+def script_json(value: object) -> str:
+    """<script type="application/json"> の中身にする 1 行の JSON。< > & は終了タグやコメントを作らないために、
+    % は Hugo の shortcode の開き({{%)を作らないために、\\uXXXX にする({{< は < を逃がすので作られない)。"""
+    text = json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+    for char in ("<", ">", "&", "%", "\u2028", "\u2029"):
+        text = text.replace(char, f"\\u{ord(char):04x}")
+    return text
+
+
+def _timer_section(item: Item) -> list[str]:
+    return [TIMER_HEADING, "", TIMER_OPEN, script_json(timer_menus(item)), TIMER_CLOSE, ""]
+
+
+def _preset_label(key: str, menu: Menu, where: str) -> tuple[str, str]:
+    """設定のボタンの名前と、その下の数値の行。数値はメニューから作る。そろっていなければ失敗する。"""
+    works = [s for s in menu.segments if s.kind == WORK_KIND]
+    rests = [s for s in menu.segments if s.kind == REST_KIND]
+
+    def one(values: list, what: str):
+        if len(set(values)) != 1:
+            _fail(where, f"{what}がそろっていないので、設定の名前を作れません(TIMER_PRESETS を見直してください)")
+        return values[0]
+
+    def work() -> str:
+        return format_exact(one([s.seconds for s in works], "運動の長さ"))
+
+    def rest() -> str:
+        if not rests and menu.sets > 1 and menu.rest_between_sets:
+            return format_exact(menu.rest_between_sets)
+        return format_exact(one([s.seconds for s in rests], "休憩の長さ"))
+
+    rounds = len(works) * menu.sets
+    if key == "tabata":
+        return "タバタ", f"{work()} / {rest()} × {rounds}"
+    if key == "hiit":
+        return "HIIT", f"{work()} / {rest()}"
+    if key == "walking":
+        names = one([s.name for s in works], "運動の名前"), one([s.name for s in rests], "休憩の名前")
+        return f"{work()}ウォーキング", f"{names[0]} {work()}・{names[1]} {rest()} × {rounds}"
+    if key == "pomodoro":
+        return "ポモドーロ", f"{work()} / {rest()}"
+    if key == "emom":
+        return "EMOM", ""
+    if key == "stretch":
+        return f"{work()}ストレッチ", ""
+    _fail(where, f"名前の作り方が決まっていない設定です: {key}")
+
+
+def render_timer_data(items: list[Item]) -> str:
+    """data/intervalian_timer.json の内容。タイマーのページとやり方ページの部品が読む。"""
+    by_id = {item.id: item for item in items if item.kind == "menu"}
+    parts = component_ids(items)
+    presets = []
+    for key, menu_id in TIMER_PRESETS:
+        item = by_id.get(menu_id)
+        if item is None or menu_id in parts:
+            raise CatalogError(f"タイマーの設定のメニューのページがありません({key}): {menu_id}")
+        name, detail = _preset_label(key, item.menus[0], f"タイマーの設定 {key}({menu_id})")
+        presets.append({
+            "key": key, "name": name, "detail": detail, "menuName": item.title, "menuUrl": item.url,
+            "total": format_exact(item.seconds), "data": timer_menus(item),
+        })
+    document = {
+        "generatedBy": SCRIPT_REL, "appStore": APP_STORE_URL, "playStore": play_url(TIMER_CAMPAIGN),
+        "appUrl": APP_URL, "presets": presets,
+    }
+    return json.dumps(document, ensure_ascii=False, indent=2) + "\n"
 
 
 def _store_links() -> list[str]:
@@ -771,6 +886,7 @@ def _render_menu_page(item: Item, items: list[Item], parts: set[str]) -> str:
         *_summary_lines(item),
         *_own_guide_line(item),
         "",
+        *_timer_section(item),
         "## 時間配分",
         "",
         *_timing_tables(menu, heading_level=3),
@@ -817,6 +933,7 @@ def _render_routine_page(item: Item, items: list[Item], parts: set[str]) -> str:
         *_description_paragraphs(item.lead, ""),
         *_summary_lines(item),
         "",
+        *_timer_section(item),
         "## 含まれるメニュー（実行する順）",
         "",
         *contents,
@@ -872,6 +989,8 @@ def _render_index_page(items: list[Item], parts: set[str]) -> str:
         f"Intervalian の公開カタログから、日本語の{counts}を紹介します。名前を選ぶと、時間配分と取り込み方を見られます。ルーティンに含まれるメニューの時間配分は、各ルーティンのページにも載せています。",
         "",
         f"タイマーの設定のしかたは、[やり方ページの一覧]({GUIDES_URL}) にまとめています。",
+        "",
+        f"ブラウザーで使える、読み上げつきの[インターバルタイマー]({TIMER_URL})もあります。",
         "",
     ]
     for group in GROUP_ORDER:
@@ -965,10 +1084,29 @@ def check_guide_menus(items: list[Item]) -> None:
             raise CatalogError(f"対応表のメニューのページがありません({name}): {', '.join(missing)}")
 
 
-def build(snapshot_dir: Path, out_dir: Path) -> list[Item]:
+def _is_generated_data(path: Path) -> bool:
+    if path.is_symlink() or not path.is_file():
+        return False
+    try:
+        return json.loads(path.read_text(encoding="utf-8")).get("generatedBy") == SCRIPT_REL
+    except (ValueError, AttributeError):
+        return False
+
+
+def build(snapshot_dir: Path, out_dir: Path, data_path: Path | None = None) -> list[Item]:
+    """data_path を渡したときだけ、タイマーの設定も書く(試しの生成で data/ を書き換えない)。"""
     items = load_snapshot(snapshot_dir)
     check_guide_menus(items)
-    write_pages(render_pages(items), out_dir)
+    pages = render_pages(items)
+    data = None
+    if data_path is not None:
+        data = render_timer_data(items).encode("utf-8")
+        if (data_path.exists() or data_path.is_symlink()) and not _is_generated_data(data_path):
+            raise CatalogError(f"生成の印が無いファイルは上書きしません: {data_path}")
+    write_pages(pages, out_dir)
+    if data is not None:
+        data_path.parent.mkdir(parents=True, exist_ok=True)
+        _write_if_changed(data_path, data)
     return items
 
 
@@ -1046,6 +1184,10 @@ def main(argv: list[str] | None = None) -> int:
     fetch_parser.add_argument("--base-url", default=CATALOG_BASE_URL)
     build_parser = commands.add_parser("build", help="写しからページを生成する")
     build_parser.add_argument("--out", type=Path, default=DEFAULT_OUT_DIR)
+    build_parser.add_argument(
+        "--data", type=Path, default=None,
+        help=f"タイマーの設定の書き出し先(省略すると、--out が既定のときだけ {DEFAULT_DATA_PATH} に書く)",
+    )
     for sub in (fetch_parser, build_parser):
         sub.add_argument("--snapshot", type=Path, default=DEFAULT_SNAPSHOT_DIR)
     args = parser.parse_args(argv)
@@ -1055,11 +1197,15 @@ def main(argv: list[str] | None = None) -> int:
             items = fetch(args.snapshot, args.base_url)
             print(f"fetch: {_counts(items)}を {args.snapshot} に保存しました")
         else:
-            items = build(args.snapshot, args.out)
+            data_path = args.data
+            if data_path is None and args.out.resolve() == DEFAULT_OUT_DIR.resolve():
+                data_path = DEFAULT_DATA_PATH
+            items = build(args.snapshot, args.out, data_path)
             parts = component_ids(items)
+            written = f"。タイマーの設定は {data_path} に書きました" if data_path else "。タイマーの設定は書いていません"
             print(
                 f"build: {_counts(items)}を読み、ページ {len(items) - len(parts)} 件"
-                f"(ルーティンの部品のメニュー {len(parts)} 件は作らない)と一覧 1 件を {args.out} に生成しました"
+                f"(ルーティンの部品のメニュー {len(parts)} 件は作らない)と一覧 1 件を {args.out} に生成しました{written}"
             )
             for routine_id in unresolved_routines(items):
                 print(

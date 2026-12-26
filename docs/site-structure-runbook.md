@@ -218,7 +218,26 @@ Intervalian の Google Play のリンクには、流入元の印（`&referrer=` 
 を全体ごとパーセントエンコードして付ける。書式の出典: https://developer.android.com/games/playgames/user-acquisition 、
 2026-12-24 取得）を付ける。`<値>` は、`appStores`（事業トップのカード）= `intervalian_home`、アプリページの本文 =
 `intervalian_app_page`、やり方ページとその一覧 = `intervalian_guides`、公開メニューのページ =
-`intervalian_menus`、QR の着地ページ = `intervalian_qr`。unittest と `site-structure-test.sh` が検査する。
+`intervalian_menus`、QR の着地ページ = `intervalian_qr`、ブラウザーで使うタイマー（部品とタイマーのページ）=
+`intervalian_web_timer`。unittest と `site-structure-test.sh` が検査する。
+
+**Smart App Banner**: `/apps/intervalian/` 配下のページには `<meta name="apple-itunes-app">` を出す
+（`layouts/_partials/extend_head.html`。利用者のデータが URL に入る `/apps/intervalian/import/` には出さない。
+出典: https://developer.apple.com/documentation/webkit/promoting-apps-with-smart-app-banners 、2026-12-27 取得）。
+`site-head-test.sh` の 2e が検査する。
+
+**ブラウザーで使うタイマー（`/apps/intervalian/timer/`、2026-12-27 追加）**: 部品は
+`layouts/_shortcodes/intervalian-timer.html`、計算は `assets/js/intervalian-timer-core.js`（DOM に触らない。
+`scripts/intervalian-catalog/intervalian_timer.test.js` が Node で確かめる）、画面は `assets/js/intervalian-timer.js`
+（`intervalian_timer_ui.test.js` が偽の DOM・読み上げ・時計で確かめる）。タイマーのページは大見出しを短くするため
+`layouts/apps/timer-page.html`（テーマの `single.html` の写し。テーマを更新したら同期する）を使う。
+見た目は `assets/css/intervalian-timer.css`。部品のあるページ（タイマー・公開メニュー・やり方）だけが、中身の印の
+付いた名前で読み込み、広告タグは出さない（`docs/ads-analytics-runbook.md` §3-3）。メニューのページの手順の
+データは生成ページに埋め込まれる。タイマーのページとやり方ページの設定は `data/intervalian_timer.json`
+（`build` が写しから作るので手で直さない。設定とメニューの対応は `TIMER_PRESETS`）。設定のメニューがカタログから
+消えた・部品になった・数値がそろわないと、`build` は失敗する。読み上げの言葉はアプリと同じにしているので、
+アプリの読み上げの言葉を変えたら `intervalian-timer-core.js` も直す。違いは 1 つで、名前の付いた休憩
+(「ゆっくり」「止める」など)は名前で言う(2026-12-27。アプリにも同じ直しを提案する)。
 
 **やり方ページ（`/apps/<slug>/guides/<guide>/`、2026-12-11 追加）**: アプリを使った具体的な方法
 （タバタ式、HIIT、ポモドーロ、インターバルウォーキング）を 1 ページに 1 つずつ説明する。`content/apps/<slug>-guide-<guide>.md`
@@ -270,7 +289,7 @@ python3 -m unittest discover -s scripts/intervalian-catalog -p 'test_*.py'
 bash scripts/tests/site-structure-test.sh
 ```
 
-写しと生成したページは同じコミットに入れる（食い違うと unittest が失敗する）。
+写しと生成したページと `data/intervalian_timer.json` は同じコミットに入れる（食い違うと unittest が失敗する）。
 `fetch` と `build` は、目録（index.json）の `estimatedSeconds` がステップの合計と違うと失敗する（カタログ側を直す）。
 `fetch` の転送は、https で同じホストのときだけ従う。
 公開中の `index.json` は字下げの無い 1 行で配信されるので、`fetch` は差分を行ごとに読めるように、
@@ -298,6 +317,9 @@ bash scripts/tests/site-structure-test.sh
 書かないもの: 消費カロリーの目安（`estimatedKcalMin/Max`。公開中のアプリでまだ出しておらず、健康に
 関する数値のため）、価格や「無料」の断定、効果・効能の新しい主張（カタログの説明文はそのまま出す。
 アプリの料金はアプリページへのリンクで案内する）。
+例外は、ブラウザーで使うタイマーの部品の下の案内「画面を消したまま使うなら、アプリ Intervalian を
+どうぞ（無料。広告あり）」。広告が出ることを同じ文で示していて、アプリページの「無料（広告あり）」と
+同じ内容だから。使い方の上限などの条件は、これまでどおりアプリページで案内する。
 
 部品のメニュー: ルーティンの `menuEntryIds`（index.json）にあり、id が「ルーティンの id + `-`」で始まる
 メニューは、個別ページを作らず一覧にも並べない（中身はルーティンのページに載る）。それ以外の
@@ -465,6 +487,10 @@ Cloudflare 側の無効化が完了するまでの間、Cloudflare が `/posts/X
   データのエラー・生成の印が無いファイルを上書きしないこと・手書きページの Play の印・
   同じ入力で同じ出力）と、コミットしたページが写しから生成した内容と一致することを検証する
   （ネットワークを使わない。`hugo.yml` の「Run intervalian-catalog unit tests」）。
+- `scripts/intervalian-catalog/test_intervalian_timer.py`: ブラウザーで使うタイマー（全メニューの手順の合計が
+  ページの合計と一致すること・読み上げの言葉・`data/intervalian_timer.json` が写しと一致すること・埋め込みの
+  エスケープ・部品の置き場所）。中で `node --test`（`intervalian_timer.test.js` と `intervalian_timer_ui.test.js`）を呼ぶ。Node が無いとき、
+  手元では飛ばし、CI（環境変数 `CI`）では失敗する（同じステップで実行される）。
 
 ## 7. content/metrics・content/solar-charge-controller.md の配置方式の比較
 

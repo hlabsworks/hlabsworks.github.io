@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/arms-shoulders-8.js
 - 種類: 筋力トレーニング
 - レベル: 初級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"二の腕・肩 8分","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"椅子ディップス","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"膝つきプッシュアップ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"肩タップ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"プランク","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"椅子ディップス","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"膝つきプッシュアップ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"肩タップ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"プランク","seconds":40},{"type":"rest","name":"休憩","seconds":20}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

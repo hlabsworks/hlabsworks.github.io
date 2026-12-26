@@ -20,6 +20,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-morning-block
 - 合計時間: 120 分
 - 種類: 学習
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":true,"menus":[{"name":"語学: 単語暗記サイクル","sets":1,"prepare":60,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"新しい単語を声に出して読む","seconds":300},{"type":"work","name":"意味を隠してテスト","seconds":300},{"type":"rest","name":"休憩","seconds":120},{"type":"work","name":"印の単語を書いて覚える","seconds":300},{"type":"work","name":"もう一度テスト","seconds":300},{"type":"rest","name":"休憩","seconds":120},{"type":"work","name":"例文を作って声に出す","seconds":300}]},{"name":"数学: 例題・自力・解き直し","sets":1,"prepare":60,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"例題を読んで解き方をつかむ","seconds":300},{"type":"work","name":"自力で解く","seconds":900},{"type":"rest","name":"休憩","seconds":180},{"type":"work","name":"解答を確認して解き直す","seconds":600},{"type":"work","name":"類題にチャレンジ","seconds":660},{"type":"rest","name":"休憩","seconds":120},{"type":"work","name":"振り返りメモ","seconds":180}]},{"name":"歴史・暗記: 読む、隠す、書く","sets":1,"prepare":60,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"年表・用語を読む","seconds":480},{"type":"work","name":"隠して書き出す","seconds":420},{"type":"rest","name":"休憩","seconds":180},{"type":"work","name":"答え合わせ","seconds":300},{"type":"work","name":"印の所だけ読み直す","seconds":300},{"type":"rest","name":"休憩","seconds":120},{"type":"work","name":"もう一度書き出す","seconds":420},{"type":"work","name":"最終確認","seconds":120}]}]}
+{{< /intervalian-timer >}}
+
 ## 含まれるメニュー（実行する順）
 
 1. [語学\: 単語暗記サイクル\(30分\)](/apps/intervalian/menus/study-vocab-cycle/)（30 分）

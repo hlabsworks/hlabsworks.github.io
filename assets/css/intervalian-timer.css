@@ -1,0 +1,210 @@
+/* ブラウザーで使うインターバルタイマー(layouts/_shortcodes/intervalian-timer.html)。
+   色は PaperMod の変数を使い、ダーク表示に追従する。高さは先に決めておき、動いている間に下の本文を動かさない。 */
+
+.itimer {
+  position: relative;
+  margin-bottom: var(--content-gap);
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--entry);
+  text-align: center;
+  line-height: 1.5;
+  --itimer-accent: #8d5a00;
+  --itimer-bar: #8d5a00;
+}
+
+/* 種類の色。字は白で読める濃い色(文字でも種類を出す)。棒は、ダーク表示では明るめにする。 */
+.itimer[data-type="work"] { --itimer-accent: #c62828; --itimer-bar: #c62828; }
+.itimer[data-type="rest"] { --itimer-accent: #1b5e20; --itimer-bar: #1b5e20; }
+.itimer[data-type="cooldown"] { --itimer-accent: #1565c0; --itimer-bar: #1565c0; }
+:root[data-theme="dark"] .itimer { --itimer-bar: #ffb74d; }
+:root[data-theme="dark"] .itimer[data-type="work"] { --itimer-bar: #ef5350; }
+:root[data-theme="dark"] .itimer[data-type="rest"] { --itimer-bar: #66bb6a; }
+:root[data-theme="dark"] .itimer[data-type="cooldown"] { --itimer-bar: #64b5f6; }
+
+.itimer [hidden] { display: none !important; }
+
+/* 動いている表示と終わった表示は、同じ場所に重ねて、大きい方の高さを取る。 */
+.itimer-screen { display: grid; }
+.itimer-panel { grid-area: 1 / 1; min-width: 0; }
+.itimer[data-state="done"] .itimer-running,
+.itimer:not([data-state="done"]) .itimer-done { visibility: hidden; }
+
+.itimer-done { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 12px; }
+.itimer-done-title { font-size: 28px; font-weight: 700; color: var(--primary); }
+
+.itimer-meta { display: flex; justify-content: center; align-items: center; gap: 10px; font-size: 14px; color: var(--secondary); }
+.itimer-type {
+  display: inline-block;
+  padding: 2px 12px;
+  border-radius: 999px;
+  background: var(--itimer-accent);
+  color: #fff;
+  font-weight: 700;
+}
+.itimer-routine {
+  height: 3em;
+  margin-top: 2px;
+  font-size: 13px;
+  color: var(--secondary);
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+.itimer-name-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: calc(3 * 1.35 * 24px);
+}
+.itimer-name {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+  /* 狭い画面では、長いステップ名(全角 33 字ほど)が 3 行に収まる大きさにする。 */
+  font-size: clamp(20px, 6.6vw, 24px);
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--primary);
+}
+.itimer-time {
+  font-size: clamp(56px, 20vw, 112px);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+  white-space: nowrap;
+  color: var(--primary);
+}
+.itimer-next {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  height: 3em;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  font-size: clamp(13px, 4.4vw, 16px);
+  color: var(--secondary);
+}
+
+.itimer-progress {
+  height: 10px;
+  margin-top: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--code-bg);
+}
+.itimer-bar { width: 0; height: 100%; background: var(--itimer-bar); transition: width 0.2s linear; }
+.itimer-total { margin-top: 4px; font-size: 14px; color: var(--secondary); font-variant-numeric: tabular-nums; }
+
+.itimer-controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+.itimer-primary { grid-column: span 2; }
+.itimer-btn {
+  min-height: 48px;
+  padding: 6px 4px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--code-bg);
+  color: var(--primary);
+  /* 幅 320px で「声：オン」が 2 行にならない大きさ。 */
+  font-size: 16px;
+  font-weight: 700;
+  touch-action: manipulation;
+}
+.itimer-primary { background: var(--primary); border-color: var(--primary); color: var(--theme); font-size: 20px; }
+.itimer button:disabled { opacity: 0.4; cursor: default; }
+.itimer button:focus-visible,
+.itimer input:focus-visible,
+.itimer a:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+
+.itimer-message { min-height: 1.5em; margin-top: 6px; font-size: 13px; color: var(--primary); }
+.itimer-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.itimer-presets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 8px; }
+.itimer-preset {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 56px;
+  padding: 6px 4px;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  color: var(--primary);
+  overflow-wrap: anywhere;
+}
+/* 名前と数値が長い設定は、2 つ分の幅を使う(語の途中で折れないように)。 */
+.itimer-preset[data-itimer-preset="walking"] { grid-column: span 2; }
+.itimer-preset[aria-pressed="true"] { border-color: var(--primary); background: var(--code-bg); }
+.itimer-preset-name { font-size: 15px; font-weight: 700; line-height: 1.35; }
+.itimer-preset-detail { font-size: 12px; line-height: 1.35; color: var(--secondary); }
+
+.itimer-options { display: grid; margin-top: 10px; }
+.itimer-options > * { grid-area: 1 / 1; min-width: 0; }
+.itimer[data-mode="custom"] .itimer-info,
+.itimer:not([data-mode="custom"]) .itimer-custom { visibility: hidden; }
+/* 入力欄の分の高さは空けたまま、選んだメニューの名前は設定のすぐ下に置く。 */
+.itimer-info { align-self: start; font-size: 14px; color: var(--secondary); overflow-wrap: anywhere; }
+.itimer-custom { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.itimer-custom label { display: flex; flex-direction: column; gap: 2px; font-size: 13px; color: var(--secondary); }
+.itimer-custom input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 44px;
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--theme);
+  color: var(--primary);
+  /* 16px 未満だと、iPhone の Safari が入力のときに画面を拡大する。 */
+  font-size: 16px;
+  text-align: center;
+}
+
+.itimer-app { margin-top: 12px; font-size: 13px; color: var(--secondary); }
+.itimer-stores { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 6px; }
+.itimer-stores a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+@media (min-width: 600px) {
+  .itimer-controls { grid-template-columns: 2fr 1.2fr 1fr 1fr 1fr; }
+  .itimer-primary { grid-column: auto; }
+  .itimer-presets { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* タイマーのページ。大見出しは 1 行に収め、狭い画面(高さ 664px 前後が目安)の最初の画面に「開始」が入るように、
+   見出しと引用の余白と、手順の名前の欄(設定の手順の名前は短いので 2 行)を詰める。 */
+.itimer-page .post-title { font-size: clamp(24px, 7.6vw, 40px); }
+.itimer-page .post-description { margin-top: 4px; font-size: 15px; }
+@media (max-width: 599px) {
+  .itimer-page .post-header { margin: 0 auto 12px; }
+  .itimer-page .post-content > blockquote { margin: 0 0 8px; }
+  .itimer[data-itimer-selector] .itimer-name-box { height: calc(2 * 1.35 * 24px); }
+  .itimer[data-itimer-selector] .itimer-name { -webkit-line-clamp: 2; }
+  .itimer[data-itimer-selector] .itimer-time { line-height: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .itimer-bar { transition: none; }
+}

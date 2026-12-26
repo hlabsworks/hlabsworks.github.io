@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/speech-1min-9.json"
 - 種類: 学習
 - レベル: 中級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"1分スピーチ練習 9分","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"テーマ：自己紹介","seconds":60},{"type":"rest","name":"振り返り","seconds":30},{"type":"work","name":"テーマ：好きな食べ物","seconds":60},{"type":"rest","name":"振り返り","seconds":30},{"type":"work","name":"テーマ：最近あった嬉しいこと","seconds":60},{"type":"rest","name":"振り返り","seconds":30},{"type":"work","name":"テーマ：行ってみたい場所","seconds":60},{"type":"rest","name":"振り返り","seconds":30},{"type":"work","name":"テーマ：尊敬する人","seconds":60},{"type":"rest","name":"振り返り","seconds":30},{"type":"work","name":"テーマ：10年後の自分","seconds":60},{"type":"rest","name":"振り返り","seconds":30}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

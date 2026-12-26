@@ -25,6 +25,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/interval-walking-30
 
 このメニューのやり方: [インターバルウォーキングのやり方とタイマーの設定（速歩 3 分・ゆっくり 3 分 × 5）](/apps/intervalian/guides/interval-walking/)
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"インターバルウォーキング 30分","sets":5,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"速歩","seconds":180},{"type":"rest","name":"ゆっくり","seconds":180}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

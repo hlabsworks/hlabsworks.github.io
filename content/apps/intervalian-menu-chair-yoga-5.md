@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/chair-yoga-5.json"
 - 種類: ストレッチ
 - レベル: 初級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"椅子ヨガ・デスクストレッチ 5分","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"座って背伸び","seconds":40},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"首回し","seconds":40},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"肩回し","seconds":40},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"体側伸ばし","seconds":40},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"座って体を前に倒す","seconds":40},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"深呼吸","seconds":40},{"type":"rest","name":"休憩","seconds":10}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

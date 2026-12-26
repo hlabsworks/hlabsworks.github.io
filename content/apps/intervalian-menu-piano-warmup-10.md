@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/piano-warmup-10.jso
 - 種類: 音楽
 - レベル: 初級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"ピアノ指ウォームアップ 10分","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"5本指スケール右手","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"5本指スケール左手","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"アルペジオ右手","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"アルペジオ左手","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"オクターブ右手","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"オクターブ左手","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"指くぐり右手","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"指くぐり左手","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"両手スケール","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"両手アルペジオ","seconds":40},{"type":"rest","name":"休憩","seconds":20}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

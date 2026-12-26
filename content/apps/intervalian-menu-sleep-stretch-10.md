@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sleep-stretch-10.js
 - 種類: ストレッチ
 - レベル: 初級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"睡眠前ストレッチ 10分","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"首回し","seconds":50},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"肩の力を抜く","seconds":50},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"もも裏ストレッチ","seconds":50},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"開脚前屈","seconds":50},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"仰向け膝抱え","seconds":50},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"ねじり右","seconds":50},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"ねじり左","seconds":50},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"足首回し","seconds":50},{"type":"rest","name":"休憩","seconds":10},{"type":"rest","name":"深呼吸","seconds":120}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

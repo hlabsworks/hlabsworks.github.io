@@ -24,6 +24,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fatburn-tabata-2r.j
 
 このメニューのやり方: [タバタ式トレーニングのやり方とタイマーの設定（20 秒・10 秒 × 8）](/apps/intervalian/guides/tabata/)
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"脂肪燃焼タバタ 2ラウンド","sets":2,"prepare":60,"restBetweenSets":120,"cooldown":60,"segments":[{"type":"work","name":"ジャンピングスクワット","seconds":20},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"ハイニー","seconds":20},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"マウンテンクライマー","seconds":20},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"スケーターホップ","seconds":20},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"ジャンピングスクワット","seconds":20},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"ハイニー","seconds":20},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"マウンテンクライマー","seconds":20},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"スケーターホップ","seconds":20}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

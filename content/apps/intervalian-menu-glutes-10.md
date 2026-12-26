@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/glutes-10.json"
 - 種類: 筋力トレーニング
 - レベル: 中級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"お尻トレ 10分","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"グルートブリッジ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ドンキーキック右","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ドンキーキック左","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ファイアハイドラント右","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ファイアハイドラント左","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"グルートブリッジ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ドンキーキック右","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ドンキーキック左","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ファイアハイドラント右","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ファイアハイドラント左","seconds":40},{"type":"rest","name":"休憩","seconds":20}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

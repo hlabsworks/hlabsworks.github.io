@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/boxing-rounds-12.js
 - 種類: スポーツ
 - レベル: 上級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"ボクシング 3分×12ラウンド","sets":1,"prepare":30,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"ラウンド1 ジャブ中心","seconds":180},{"type":"rest","name":"休憩","seconds":60},{"type":"work","name":"ラウンド2 ワンツー","seconds":180},{"type":"rest","name":"休憩","seconds":60},{"type":"work","name":"ラウンド3 フックを混ぜる","seconds":180},{"type":"rest","name":"休憩","seconds":60},{"type":"work","name":"ラウンド4 アッパーを混ぜる","seconds":180},{"type":"rest","name":"休憩","seconds":60},{"type":"work","name":"ラウンド5 コンビネーション","seconds":180},{"type":"rest","name":"休憩","seconds":60},{"type":"work","name":"ラウンド6 フリースタイル","seconds":180},{"type":"rest","name":"休憩","seconds":60},{"type":"work","name":"ラウンド7 ジャブ中心","seconds":180},{"type":"rest","name":"休憩","seconds":60},{"type":"work","name":"ラウンド8 ワンツー","seconds":180},{"type":"rest","name":"休憩","seconds":60},{"type":"work","name":"ラウンド9 フックを混ぜる","seconds":180},{"type":"rest","name":"休憩","seconds":60},{"type":"work","name":"ラウンド10 アッパーを混ぜる","seconds":180},{"type":"rest","name":"休憩","seconds":60},{"type":"work","name":"ラウンド11 コンビネーション","seconds":180},{"type":"rest","name":"休憩","seconds":60},{"type":"work","name":"ラウンド12 フリースタイル","seconds":180}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

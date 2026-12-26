@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/balance-8.json"
 - 種類: 健康
 - レベル: 初級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"バランス訓練 転倒予防 8分","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"片脚立ち右（椅子につかまって）","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"片脚立ち左（椅子につかまって）","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"かかと上げ下げ（椅子につかまって）","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"つま先上げ下げ（椅子につかまって）","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"タンデム立ち右足前（壁の近くで）","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"タンデム立ち左足前（壁の近くで）","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"かかと歩き（壁に沿って）","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"つま先歩き（壁に沿って）","seconds":40},{"type":"rest","name":"休憩","seconds":20}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/desk-reset-3.json"
 - 種類: 健康
 - レベル: 初級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"姿勢リセット 3分","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"首を回す","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"肩を回す","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"胸を開く","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"腰をひねる","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"rest","name":"深呼吸","seconds":20}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

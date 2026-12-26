@@ -23,6 +23,12 @@ HIITをはじめて試す人向けの4分メニュー。立ったままできる
 - 種類: HIIT
 - レベル: 初級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"初心者HIIT 4分","sets":2,"prepare":10,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"その場足踏み","seconds":20},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"スクワット","seconds":20},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"ステップタッチ","seconds":20},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"シャドーパンチ","seconds":20},{"type":"rest","name":"休憩","seconds":10}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

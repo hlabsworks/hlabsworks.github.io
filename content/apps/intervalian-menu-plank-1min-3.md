@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/plank-1min-3.json"
 - 種類: 筋力トレーニング
 - レベル: 中級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"プランク 1分×3セット","sets":3,"prepare":10,"restBetweenSets":30,"cooldown":0,"segments":[{"type":"work","name":"プランク","seconds":60}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

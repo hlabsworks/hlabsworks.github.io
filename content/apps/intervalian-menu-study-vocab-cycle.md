@@ -22,6 +22,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-vocab-cycle.j
 - 合計時間: 30 分
 - 種類: 学習
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"語学: 単語暗記サイクル","sets":1,"prepare":60,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"新しい単語を声に出して読む","seconds":300},{"type":"work","name":"意味を隠してテスト","seconds":300},{"type":"rest","name":"休憩","seconds":120},{"type":"work","name":"印の単語を書いて覚える","seconds":300},{"type":"work","name":"もう一度テスト","seconds":300},{"type":"rest","name":"休憩","seconds":120},{"type":"work","name":"例文を作って声に出す","seconds":300}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

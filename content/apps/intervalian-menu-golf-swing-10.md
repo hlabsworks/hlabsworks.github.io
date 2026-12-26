@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/golf-swing-10.json"
 - 種類: スポーツ
 - レベル: 初級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"ゴルフ素振り 10分","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"ハーフスイング","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"フルスイング","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ゆっくりフォーム確認","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"片手スイング右","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"片手スイング左","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ハーフスイング","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"フルスイング","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ゆっくりフォーム確認","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"片手スイング右","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"片手スイング左","seconds":40},{"type":"rest","name":"休憩","seconds":20}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

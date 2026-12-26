@@ -20,6 +20,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/bike-training-30min
 - 合計時間: 31 分
 - 種類: HIIT・サイクリング・有酸素運動・筋力トレーニング
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":true,"menus":[{"name":"自転車ウォームアップ: 乗車のまま6分","sets":1,"prepare":60,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"ゆるゆるペダリング","seconds":60},{"type":"work","name":"ケイデンスアップ","seconds":60},{"type":"work","name":"ギアを上げて巡航","seconds":60},{"type":"work","name":"高回転ドリル","seconds":30},{"type":"rest","name":"流し","seconds":30},{"type":"work","name":"ビルドアップ","seconds":60}]},{"name":"自転車メイン①: 高強度ペダリング","sets":8,"prepare":60,"restBetweenSets":0,"cooldown":60,"segments":[{"type":"work","name":"高強度ペダリング","seconds":40},{"type":"rest","name":"流し(リカバリー)","seconds":20}]},{"name":"自転車メイン②: 上半身・体幹強化","sets":7,"prepare":60,"restBetweenSets":0,"cooldown":60,"segments":[{"type":"work","name":"フロントアップ","seconds":40},{"type":"rest","name":"流し","seconds":20}]},{"name":"自転車クールダウン: 乗車のまま6分","sets":1,"prepare":60,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"流しペダリング","seconds":90},{"type":"work","name":"カーフリリース(右)","seconds":30},{"type":"work","name":"カーフリリース(左)","seconds":30},{"type":"work","name":"肩・首リセット","seconds":30},{"type":"work","name":"背中・骨盤リセット","seconds":30},{"type":"work","name":"イージースピン","seconds":90}]}]}
+{{< /intervalian-timer >}}
+
 ## 含まれるメニュー（実行する順）
 
 1. 自転車ウォームアップ\: 乗車のまま6分（6 分）

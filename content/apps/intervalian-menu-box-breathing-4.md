@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/box-breathing-4.jso
 - 種類: 健康
 - レベル: 初級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"ボックス呼吸 4分","sets":15,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"吸う","seconds":4},{"type":"rest","name":"止める","seconds":4},{"type":"work","name":"吐く","seconds":4},{"type":"rest","name":"止める","seconds":4}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

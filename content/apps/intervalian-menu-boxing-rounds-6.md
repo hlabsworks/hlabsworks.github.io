@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/boxing-rounds-6.jso
 - 種類: スポーツ
 - レベル: 中級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"ボクシング 3分×6ラウンド","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"rest","name":"準備","seconds":30},{"type":"work","name":"ラウンド1 ジャブ中心","seconds":180},{"type":"rest","name":"休憩","seconds":60},{"type":"work","name":"ラウンド2 ワンツー","seconds":180},{"type":"rest","name":"休憩","seconds":60},{"type":"work","name":"ラウンド3 フックを混ぜる","seconds":180},{"type":"rest","name":"休憩","seconds":60},{"type":"work","name":"ラウンド4 アッパーを混ぜる","seconds":180},{"type":"rest","name":"休憩","seconds":60},{"type":"work","name":"ラウンド5 コンビネーション","seconds":180},{"type":"rest","name":"休憩","seconds":60},{"type":"work","name":"ラウンド6 フリースタイル","seconds":180},{"type":"rest","name":"休憩","seconds":60}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

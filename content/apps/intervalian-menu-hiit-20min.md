@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/hiit-20min.json"
 - 種類: HIIT
 - レベル: 中級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"HIIT脂肪燃焼 20分","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"ウォームアップ","seconds":60},{"type":"work","name":"ジャンピングジャック","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"スクワット","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"プランク","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ランジ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"バーピー","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ロシアンツイスト","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ジャンピングジャック","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"スクワット","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"プランク","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ランジ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"バーピー","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ロシアンツイスト","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ジャンピングジャック","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"スクワット","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"プランク","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ランジ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"バーピー","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ロシアンツイスト","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"rest","name":"クールダウン","seconds":60}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

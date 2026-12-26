@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/neck-shoulder-stret
 - 種類: ストレッチ
 - レベル: 初級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"肩こり・首ストレッチ 8分","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"rest","name":"はじめの深呼吸","seconds":40},{"type":"work","name":"首を右へ","seconds":40},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"首を左へ","seconds":40},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"肩をすくめて落とす","seconds":40},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"胸を開く","seconds":40},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"肩甲骨寄せ","seconds":40},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"腕を回す","seconds":40},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"背伸び","seconds":40},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"深呼吸","seconds":40},{"type":"rest","name":"休憩","seconds":10},{"type":"rest","name":"終わりの深呼吸","seconds":40}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

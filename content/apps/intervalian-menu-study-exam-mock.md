@@ -22,6 +22,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-exam-mock.jso
 - 合計時間: 90 分
 - 種類: 学習
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"資格試験: 過去問演習+復習","sets":1,"prepare":60,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"過去問を本番形式で解く","seconds":3600},{"type":"rest","name":"休憩","seconds":300},{"type":"work","name":"採点","seconds":300},{"type":"work","name":"間違えた問題の解説を読む","seconds":900},{"type":"work","name":"弱点メモ","seconds":240}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

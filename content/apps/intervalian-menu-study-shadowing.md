@@ -22,6 +22,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-shadowing.jso
 - 合計時間: 20 分
 - 種類: 学習
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"語学: リスニング\u0026シャドーイング","sets":1,"prepare":60,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"音声を通して聞く","seconds":180},{"type":"work","name":"スクリプトを見ながら復唱","seconds":300},{"type":"rest","name":"休憩","seconds":60},{"type":"work","name":"スクリプトなしでシャドーイング","seconds":300},{"type":"rest","name":"休憩","seconds":60},{"type":"work","name":"録音して聞き比べる","seconds":240}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

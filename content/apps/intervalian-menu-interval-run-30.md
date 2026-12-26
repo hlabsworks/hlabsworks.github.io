@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/interval-run-30.jso
 - 種類: 有酸素運動
 - レベル: 中級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"インターバル走 30分","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"ウォームアップ","seconds":300},{"type":"work","name":"速く","seconds":180},{"type":"rest","name":"ゆっくり","seconds":120},{"type":"work","name":"速く","seconds":180},{"type":"rest","name":"ゆっくり","seconds":120},{"type":"work","name":"速く","seconds":180},{"type":"rest","name":"ゆっくり","seconds":120},{"type":"work","name":"速く","seconds":180},{"type":"rest","name":"ゆっくり","seconds":120},{"type":"rest","name":"クールダウン","seconds":300}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

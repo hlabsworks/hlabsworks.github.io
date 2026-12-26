@@ -20,6 +20,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sat-am-hill-bike.js
 - 合計時間: 34 分 10 秒（約 34 分）
 - 種類: サイクリング・HIIT
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":true,"menus":[{"name":"土曜午前ウォームアップ: 下肢のダイナミックモビリティ","sets":1,"prepare":60,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"股関節回し（大きく前後・左右に）","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"ダイナミックカーフレイズ（かかと上げ下げ）","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"グルートブリッジ（動的・お尻を引き締めて持ち上げる）","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"レッグスイング（前後に振る・左右交互）","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"ウォーキングランジ（その場で交互に踏み込む）","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"手首・前腕ほぐし（グリップに備えて手首を回す）","seconds":30}]},{"name":"土曜午前メイン①: 坂道ダッシュ","sets":8,"prepare":60,"restBetweenSets":0,"cooldown":60,"segments":[{"type":"work","name":"坂道ダッシュ（立ちこぎ）","seconds":40},{"type":"rest","name":"下り・流し","seconds":20}]},{"name":"土曜午前メイン②: 高負荷シッティング","sets":7,"prepare":60,"restBetweenSets":0,"cooldown":60,"segments":[{"type":"work","name":"高負荷シッティング","seconds":30},{"type":"rest","name":"軽く回す","seconds":30}]},{"name":"土曜午前クールダウン: 下肢ケアストレッチ","sets":1,"prepare":60,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"大腿四頭筋ストレッチ（右脚・立位で足首を持つ）","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"大腿四頭筋ストレッチ（左脚）","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"お尻ストレッチ（座って右脚を組み、体を前に倒す）","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"お尻ストレッチ（座って左脚を組み、体を前に倒す）","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"カーフストレッチ（右脚・壁に手をつき伸ばす）","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"カーフストレッチ（左脚）","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ハムストリングストレッチ（右脚・前屈）","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ハムストリングストレッチ（左脚）","seconds":40}]}]}
+{{< /intervalian-timer >}}
+
 ## 含まれるメニュー（実行する順）
 
 1. 土曜午前ウォームアップ\: 下肢のダイナミックモビリティ（6 分 30 秒）

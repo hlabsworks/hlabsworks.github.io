@@ -38,6 +38,16 @@ play_tagged() { # $1=HTML $2=utm_campaign
   tagged="^https://play\.google\.com/store/apps/details\?id=com\.hlabsworks\.intervalian&(amp;)?referrer=utm_source%3Dhlabsworks\.com%26utm_medium%3Dreferral%26utm_campaign%3D$2\$"
   ! printf '%s\n' "$links" | /usr/bin/grep -qvE "$tagged"
 }
+# ブラウザーで使うタイマーの部品(<section class=itimer>)。部品の中の Google Play のリンクは
+# intervalian_web_timer の印を付けるので、ページ本体のリンクの印と分けて確かめる。
+timer_sections() { # $1=HTML $2=keep(部品だけ)|drop(部品を除いた残り)
+  printf '%s' "$1" | python3 -X utf8 -c '
+import re, sys
+pattern = re.compile(r"(?s)<section class=\"?itimer\"?[ >].*?</section>")
+html = sys.stdin.read()
+sys.stdout.write("".join(pattern.findall(html)) if sys.argv[1] == "keep" else pattern.sub("", html))
+' "$2"
+}
 
 T=$(mktemp -d)
 trap 'rm -rf "$T"' EXIT
@@ -1588,7 +1598,8 @@ while IFS='|' read -r slug source; do
   ghead="${gbody%%<h2*}"
   if [ "$gbody" != "$ghtml" ] && [ "$ghead" != "$gbody" ] && printf '%s' "$ghead" | /usr/bin/grep -qF 'Intervalian の開発元である H Labs Works が書いています'; then ok; else fail "やり方ページ($slug): 開発元の明記が本文の冒頭(最初の見出しより前)に無い"; fi
   if printf '%s' "$ghtml" | /usr/bin/grep -qF 'https://apps.apple.com/jp/app/id6795600024'; then ok; else fail "やり方ページ($slug): App Store へのリンクが無い"; fi
-  if play_tagged "$ghtml" intervalian_guides; then ok; else fail "やり方ページ($slug): Google Play へのリンクが無いか、utm_campaign=intervalian_guides の印が無い"; fi
+  if play_tagged "$(timer_sections "$ghtml" drop)" intervalian_guides; then ok; else fail "やり方ページ($slug): Google Play へのリンクが無いか、utm_campaign=intervalian_guides の印が無い"; fi
+  if play_tagged "$(timer_sections "$ghtml" keep)" intervalian_web_timer; then ok; else fail "やり方ページ($slug): タイマーの部品の Google Play へのリンクが無いか、utm_campaign=intervalian_web_timer の印が無い"; fi
   if printf '%s' "$ghtml" | /usr/bin/grep -qE 'href="?/apps/intervalian/"?[ >]'; then ok; else fail "やり方ページ($slug): アプリページ(/apps/intervalian/)へのリンクが無い"; fi
   if printf '%s' "$ghtml" | /usr/bin/grep -qF "$source"; then ok; else fail "やり方ページ($slug): 出典のURL($source)が無い"; fi
   if printf '%s' "$GUIDE_APP_HTML" | /usr/bin/grep -qE "href=\"?/apps/intervalian/guides/$slug/\"?[ >]"; then ok; else fail "やり方ページ($slug): アプリページから /apps/intervalian/guides/$slug/ へのリンクが無い"; fi
@@ -1665,6 +1676,11 @@ LIST_HREF = re.compile(r'href=["\']?/apps/intervalian/menus/["\']?[ >]')
 # 表の囲み(assets/css/extended/apps.css)の中は、Markdown のまま文字として出ず <table> になる。
 WRAPPER = re.compile(r'<div class=["\']?app-(?:timing|steps|table)["\']?>')
 WRAPPED_TABLE = re.compile(WRAPPER.pattern + r'\s*<table[ >].*?</table>\s*</div>', re.S)
+# ブラウザーで使うタイマーの手順のデータ。本文にある <script> は、この形の JSON だけ。
+TIMER_DATA = re.compile(r'<script type=["\']?application/json["\']? data-itimer-data(?:="")?>(.*?)</script>', re.S)
+TIMER_HREF = re.compile(r'href=["\']?/apps/intervalian/timer/["\']?[ >]')
+TIMER_JS = re.compile(r'<script defer[^>]* src=["\']?/js/intervalian-timer\.bundle\.(?:min\.)?[0-9a-f]{64}\.js')
+TIMER_CSS = re.compile(r'<link rel=["\']?stylesheet["\']? href=["\']?/css/intervalian-timer\.(?:min\.)?[0-9a-f]{64}\.css')
 
 
 def check_page(path, campaign):
@@ -1679,9 +1695,22 @@ def check_page(path, campaign):
     if not re.search(r'play\.google\.com/store/apps/details\?id=com\.hlabsworks\.intervalian&(amp;)?'
                      + re.escape(REFERRER + campaign) + r'["\' >]', body):
         problems.append(f"{rel}: Google Play へのリンク(utm_campaign={campaign})が無い")
-    if "<script" in body:
+    if "<script" in TIMER_DATA.sub("", body):
         problems.append(f"{rel}: 本文に <script がある")
     return body
+
+
+def check_timer(body, rel, expected):
+    payloads = TIMER_DATA.findall(body)
+    if len(payloads) != expected:
+        problems.append(f"{rel}: タイマーの部品の数が {expected} でない")
+    for payload in payloads:
+        try:
+            json.loads(payload)
+        except ValueError:
+            problems.append(f"{rel}: タイマーの手順のデータが JSON として読めない")
+        if "<" in payload:
+            problems.append(f"{rel}: タイマーの手順のデータに生の < がある")
 
 
 if not ids:
@@ -1691,11 +1720,13 @@ if built != ids:
     problems.append(f"メニューのページが index の日本語の項目(部品を除く)と一致しない(index {len(ids)} 件、出力 {len(built)} 件)")
 
 list_body = check_page(app / "menus/index.html", "intervalian_menus")
+check_timer(list_body, "menus", 0)
 listed = set(MENU_HREF.findall(list_body))
 if listed != set(ids):
     problems.append(f"一覧ページのリンクが項目と一致しない(不足 {sorted(set(ids) - listed)[:3]}、余分 {sorted(listed - set(ids))[:3]})")
 for item_id in built:
     body = check_page(app / f"menus/{item_id}/index.html", "intervalian_menus")
+    check_timer(body, f"menus/{item_id}", 1)
     if not LIST_HREF.search(body):
         problems.append(f"menus/{item_id}: 一覧ページへのリンクが無い")
     wrappers = len(WRAPPER.findall(body))
@@ -1706,8 +1737,83 @@ for item_id in built:
 for slug in sys.argv[3:]:
     html = (app / f"guides/{slug}/index.html").read_text(encoding="utf-8")
     body = html.split("post-content", 1)[-1].split("</article>", 1)[0]
+    check_timer(body, f"guides/{slug}", 1)
     if not len(WRAPPER.findall(body)) == len(WRAPPED_TABLE.findall(body)) == len(re.findall(r"<table[ >]", body)):
         problems.append(f"apps/intervalian/guides/{slug}: 表が app-timing / app-table の囲みの中の <table> になっていない")
+
+timer_body = check_page(app / "timer/index.html", "intervalian_web_timer")
+check_timer(timer_body, "timer", 1)
+if not len(WRAPPER.findall(timer_body)) == len(WRAPPED_TABLE.findall(timer_body)) == len(re.findall(r"<table[ >]", timer_body)) == 1:
+    problems.append("apps/intervalian/timer: 表が app-table の囲みの中の <table> になっていない")
+for rel in ("index.html", "menus/index.html", "guides/index.html", "guides/tabata/index.html",
+            "guides/hiit-40-20/index.html", "guides/pomodoro/index.html", "guides/interval-walking/index.html"):
+    if not TIMER_HREF.search((app / rel).read_text(encoding="utf-8")):
+        problems.append(f"apps/intervalian/{rel}: タイマーのページへのリンクが無い")
+
+# 部品のスクリプトと CSS は、部品のあるページ(メニュー・やり方・タイマー)だけで、中身で決まる名前で読み込む。
+with_assets = {
+    path.relative_to(dest).as_posix()
+    for path in dest.rglob("index.html")
+    if "intervalian-timer" in path.read_text(encoding="utf-8").split("</head>", 1)[0]
+}
+expected_assets = (
+    {f"apps/intervalian/menus/{item_id}/index.html" for item_id in ids}
+    | {f"apps/intervalian/guides/{slug}/index.html" for slug in sys.argv[3:]}
+    | {"apps/intervalian/timer/index.html"}
+)
+if with_assets != expected_assets:
+    problems.append(f"タイマーのスクリプトを読み込むページが違う(余分 {sorted(with_assets - expected_assets)[:3]}、"
+                    f"不足 {sorted(expected_assets - with_assets)[:3]})")
+for rel in sorted(expected_assets):
+    head = (dest / rel).read_text(encoding="utf-8").split("</head>", 1)[0]
+    if not TIMER_JS.search(head) or not TIMER_CSS.search(head):
+        problems.append(f"{rel}: タイマーのスクリプトと CSS が、中身で決まる名前で defer 読み込みになっていない")
+
+# JavaScript が切のときと、部品のスクリプトを読み込めなかったときは、部品と見出しと案内の文を出さない。
+HIDDEN = (".itimer", '[id=ブラウザーで使う]', "[data-itimer-lead]")
+TITLE_TAG = re.compile(r"<title>(.*?)</title>", re.S)
+for rel in sorted(expected_assets):
+    html = (dest / rel).read_text(encoding="utf-8")
+    head = html.split("</head>", 1)[0]
+    tag = re.search(r"<script defer[^>]*intervalian-timer\.bundle[^>]*>", head)
+    if not tag or "onerror=" not in tag.group(0) or "itimer-unavailable" not in tag.group(0):
+        problems.append(f"{rel}: スクリプトを読み込めなかったときに部品を隠す onerror が無い")
+    styles = "".join(re.findall(r"<style>(.*?)</style>", head, re.S)).replace('"', "")
+    for selector in HIDDEN:
+        if f".itimer-unavailable {selector}" not in styles:
+            problems.append(f"{rel}: 読み込みに失敗したとき {selector} を隠さない")
+    noscript = "".join(re.findall(r"<noscript>(.*?)</noscript>", head, re.S)).replace('"', "")
+    for selector in HIDDEN:
+        if selector not in noscript:
+            problems.append(f"{rel}: JavaScript が切のとき {selector} を隠さない")
+    # 検索向けの本文(articleBody)には、部品の文字(ボタンなど)を入れない。
+    bodies = [json.loads(block).get("articleBody", "") for block in
+              re.findall(r'<script type=["\']?application/ld\+json["\']?>(.*?)</script>', head, re.S)]
+    article = "".join(bodies)
+    if not article or "声：オン" in article or "残り全体" in article:
+        problems.append(f"{rel}: JSON-LD の本文が無いか、タイマーの部品の文字が入っている")
+    if "/guides/" in rel:
+        body = html.split("post-content", 1)[-1].split("</article>", 1)[0]
+        lead = re.findall(r'<div data-itimer-lead(?:="")?>(.*?)</div>', body, re.S)
+        if len(lead) != 1 or "下のタイマー" not in lead[0] or body.count("下のタイマー") != 1:
+            problems.append(f"{rel}: 「下のタイマー」の文が data-itimer-lead の囲みに入っていない")
+        if "下のタイマー" not in article:
+            problems.append(f"{rel}: 案内の文まで検索向けの本文から消えている")
+
+timer_html = (app / "timer/index.html").read_text(encoding="utf-8")
+TIMER_TITLE = "インターバルタイマー（ブラウザーで使える・読み上げつき）"
+heading = re.search(r"<h1[^>]*>\s*(.*?)\s*</h1>", timer_html, re.S)
+if not heading or heading.group(1) != "インターバルタイマー":
+    problems.append("apps/intervalian/timer: 大見出しが「インターバルタイマー」でない")
+if "ブラウザーで使えて、次の動きを声で知らせます" not in timer_html:
+    problems.append("apps/intervalian/timer: 大見出しの下の一言が無い")
+title = TITLE_TAG.search(timer_html)
+if not title or not title.group(1).startswith(TIMER_TITLE + " | "):
+    problems.append("apps/intervalian/timer: 検索に出る題名(<title>)が変わった")
+menus_heading = re.search(r"<h1[^>]*>\s*(.*?)\s*</h1>", (app / "menus/tabata-basic/index.html").read_text(encoding="utf-8"), re.S)
+menus_title = TITLE_TAG.search((app / "menus/tabata-basic/index.html").read_text(encoding="utf-8"))
+if not menus_heading or not menus_title or not menus_title.group(1).startswith(menus_heading.group(1) + " | "):
+    problems.append("apps/intervalian/menus/tabata-basic: ほかのページの大見出しが題名と違う")
 
 import_body = check_page(app / "import/index.html", "intervalian_qr")
 for wording in ("「メニューを読み込む」", "「QR を読み取る」"):
@@ -1720,7 +1826,7 @@ for rel in ("index.html", "guides/index.html", "guides/tabata/index.html", "guid
         problems.append(f"apps/intervalian/{rel}: 公開メニューの一覧へのリンクが無い")
 
 sitemap = (dest / "sitemap.xml").read_text(encoding="utf-8")
-for url in ["menus/"] + [f"menus/{item_id}/" for item_id in ids]:
+for url in ["timer/", "menus/"] + [f"menus/{item_id}/" for item_id in ids]:
     if f"<loc>https://hlabsworks.com/apps/intervalian/{url}</loc>" not in sitemap:
         problems.append(f"sitemap.xml に /apps/intervalian/{url} が無い")
 if "/apps/intervalian/import/" in sitemap:
@@ -1731,7 +1837,7 @@ if "/apps/intervalian/import/" not in (dest / "privacy-policy/index.html").read_
 # appEntry を持たないのでアプリとして並ばず、hiddenInRss: true なので RSS にも入らない。
 for rel in ("index.html", "apps/index.html", "index.xml", "apps/index.xml"):
     text = (dest / rel).read_text(encoding="utf-8")
-    for url in ("/apps/intervalian/menus/", "/apps/intervalian/import/"):
+    for url in ("/apps/intervalian/menus/", "/apps/intervalian/import/", "/apps/intervalian/timer/"):
         if url in text:
             problems.append(f"{rel} に {url} が混入している")
 
@@ -1968,7 +2074,7 @@ class Collector(HTMLParser):
     def handle_starttag(self, tag, attrs):
         self.elements.append((tag, dict(attrs)))
         if tag == "script":
-            self.script = [dict(attrs).get("type"), ""]
+            self.script = [dict(attrs).get("type"), "", dict(attrs)]
         elif tag == "h2":
             self.heading = ""
         elif tag == "table":
@@ -2014,7 +2120,11 @@ for tag, attrs in page.elements:
         problems.append(f"リンクになった: {href}")
     if tag == "img" and attrs.get("src") in ("x", "x.png"):
         problems.append("<img> がタグになった")
-for kind, data in page.scripts:
+def is_timer_data(kind, attrs):
+    return kind == "application/json" and "data-itimer-data" in attrs
+
+
+for kind, data, attrs in page.scripts:
     if kind == "application/ld+json":
         try:
             json.loads(data)
@@ -2023,10 +2133,23 @@ for kind, data in page.scripts:
         # 上書きした JSON-LD は説明の実体参照を戻すので、< が JSON の中で逃がされていることを確かめる。
         if "<" in data:
             problems.append("JSON-LD に生の < がある")
+    elif is_timer_data(kind, attrs):
+        if "<" in data or ">" in data:
+            problems.append("タイマーの手順のデータに生の < か > がある")
+        try:
+            name = json.loads(data)["menus"][0]["segments"][0]["name"]
+        except (ValueError, KeyError, IndexError):
+            problems.append("タイマーの手順のデータが壊れた")
+        else:
+            if "</script><script>alert(1)</script>" not in name or '{{< figure src="x.png" >}}' not in name:
+                problems.append("タイマーの手順のデータの名前が変わった")
     elif "alert(" in data:
         problems.append("<script> が差し込まれた")
-if any(tag in ("script", "figure") for tag, _ in body.elements):
+if any(tag == "figure" or (tag == "script" and not is_timer_data(attrs.get("type"), attrs))
+       for tag, attrs in body.elements):
     problems.append("本文に script か figure の要素がある")
+if sum(is_timer_data(kind, attrs) for kind, _, attrs in body.scripts) != 1:
+    problems.append("タイマーの手順のデータが 1 つでない")
 if any("injected" in heading for heading in body.headings):
     problems.append("見出しになった")
 body_text = "".join(body.text)

@@ -22,6 +22,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fatburn-walk-interv
 - 合計時間: 35 分
 - 種類: 有酸素運動
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"脂肪燃焼ウォーキング インターバル","sets":1,"prepare":60,"restBetweenSets":0,"cooldown":180,"segments":[{"type":"work","name":"ゆっくり歩く(ウォームアップ)","seconds":180},{"type":"work","name":"早歩き","seconds":180},{"type":"rest","name":"ゆっくり歩く","seconds":120},{"type":"work","name":"早歩き","seconds":180},{"type":"rest","name":"ゆっくり歩く","seconds":120},{"type":"work","name":"早歩き","seconds":180},{"type":"rest","name":"ゆっくり歩く","seconds":120},{"type":"work","name":"早歩き","seconds":180},{"type":"rest","name":"ゆっくり歩く","seconds":120},{"type":"work","name":"早歩き","seconds":180},{"type":"rest","name":"ゆっくり歩く","seconds":120},{"type":"work","name":"早歩き","seconds":180}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

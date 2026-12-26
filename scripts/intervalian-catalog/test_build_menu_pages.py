@@ -503,7 +503,7 @@ class GuideMenuTest(TempDirTestCase):
         line = f"このメニューのやり方: [{title}]({url})"
         for name in ("intervalian-menu-bike-tabata.md", "intervalian-menu-push.md"):
             with self.subTest(page=name):
-                self.assertIn(f"\n\n{line}\n\n## 時間配分\n", pages[name])
+                self.assertIn(f"\n\n{line}\n\n{bmp.TIMER_HEADING}\n", pages[name])
                 # 関連の欄で同じページへのリンクを繰り返さない。
                 self.assertEqual(pages[name].count(f"]({url})"), 1)
         self.assertNotIn("このメニューのやり方", pages["intervalian-menu-squat.md"])
@@ -652,7 +652,12 @@ class EscapeTest(TempDirTestCase):
                 body = page.split("\n---\n", 1)[1]
                 own_html = [*bmp._store_links(), "</div>",
                             *(f'<div class="{c}">' for c in (bmp.TIMING_TABLE_CLASS, bmp.STEPS_TABLE_CLASS))]
-                text = "\n".join(line for line in body.split("\n") if line not in own_html)
+                lines = body.split("\n")
+                # タイマーの手順のデータは Markdown ではない(test_intervalian_timer.py が中身を確かめる)。
+                if bmp.TIMER_OPEN in lines:
+                    start = lines.index(bmp.TIMER_OPEN)
+                    del lines[start:start + 3]
+                text = "\n".join(line for line in lines if line not in own_html)
                 unescaped = re.sub(r"\\.", "", text)
                 for forbidden in ("<", "{{", "{%", "](javascript", "://", "`"):
                     self.assertNotIn(forbidden, unescaped)

@@ -39,6 +39,16 @@ ShowShareButtons: false
 
 </div>
 
+## ブラウザーで使う
+
+<div data-itimer-lead>
+
+下のタイマーは、公開メニュー「タバタ式ベーシック」を、そのままブラウザーで実行します。ほかの時間配分は、[インターバルタイマー](/apps/intervalian/timer/)のページで選べます。
+
+</div>
+
+{{< intervalian-timer preset="tabata" />}}
+
 ## 種目の組み方の例
 
 8 回の運動の組み方の一例です。種目は自由に入れ替えられます。

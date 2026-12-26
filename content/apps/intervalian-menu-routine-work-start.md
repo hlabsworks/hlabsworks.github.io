@@ -21,6 +21,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-work-start.
 - 種類: 学習
 - レベル: 初級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":true,"menus":[{"name":"姿勢リセット 3分","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"首を回す","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"肩を回す","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"胸を開く","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"腰をひねる","seconds":30},{"type":"rest","name":"休憩","seconds":10},{"type":"rest","name":"深呼吸","seconds":20}]},{"name":"合間の休憩 10秒","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"rest","name":"休憩","seconds":10}]},{"name":"ポモドーロ勉強 25/5","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"集中","seconds":1500},{"type":"rest","name":"休憩","seconds":300}]}]}
+{{< /intervalian-timer >}}
+
 ## 含まれるメニュー（実行する順）
 
 1. [姿勢リセット 3分](/apps/intervalian/menus/desk-reset-3/)（3 分）

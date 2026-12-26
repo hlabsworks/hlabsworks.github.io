@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/breathing-478.json"
 - 種類: 健康
 - レベル: 初級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"4-7-8呼吸 就寝前","sets":10,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"吸う","seconds":4},{"type":"rest","name":"止める","seconds":7},{"type":"work","name":"吐く","seconds":8}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

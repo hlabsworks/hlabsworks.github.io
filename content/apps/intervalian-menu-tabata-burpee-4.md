@@ -25,6 +25,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/tabata-burpee-4.jso
 
 このメニューのやり方: [タバタ式トレーニングのやり方とタイマーの設定（20 秒・10 秒 × 8）](/apps/intervalian/guides/tabata/)
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"タバタ式バーピー 4分","sets":8,"prepare":10,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"バーピー","seconds":20},{"type":"rest","name":"休憩","seconds":10}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

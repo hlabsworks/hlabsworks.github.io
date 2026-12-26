@@ -22,6 +22,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sat-pm-recovery.jso
 - 合計時間: 30 分
 - 種類: 有酸素運動・モビリティ
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"リカバリーライド","sets":1,"prepare":60,"restBetweenSets":0,"cooldown":60,"segments":[{"type":"work","name":"軽い散歩・クルージング","seconds":1680}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

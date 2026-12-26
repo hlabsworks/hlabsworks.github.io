@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/emom-10.json"
 - 種類: HIIT
 - レベル: 中級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"EMOM 10分","sets":2,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"スクワット10回","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"腕立て伏せ8回","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"ランジ左右5回ずつ","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"プランク30秒","seconds":30},{"type":"rest","name":"休憩","seconds":30},{"type":"work","name":"バーピー6回","seconds":30},{"type":"rest","name":"休憩","seconds":30}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

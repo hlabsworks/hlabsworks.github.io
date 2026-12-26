@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/emom-pullups-10.jso
 - 種類: 筋力トレーニング
 - レベル: 上級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"EMOM 懸垂 10分","sets":10,"prepare":10,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"懸垂5回","seconds":30},{"type":"rest","name":"休憩","seconds":30}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

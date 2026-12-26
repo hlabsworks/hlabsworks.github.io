@@ -19,6 +19,8 @@ Intervalian の公開カタログから、日本語のメニュー 61 件とル�
 
 タイマーの設定のしかたは、[やり方ページの一覧](/apps/intervalian/guides/) にまとめています。
 
+ブラウザーで使える、読み上げつきの[インターバルタイマー](/apps/intervalian/timer/)もあります。
+
 ## HIIT
 
 - [正月リセットHIIT 15分](/apps/intervalian/menus/newyear-reset-hiit-15/)（15 分・中級）— その場ジョグ、スクワット、腕立て伏せ、マウンテンクライマー、ランジ、プランクの6種目を2周する15分HIIT。

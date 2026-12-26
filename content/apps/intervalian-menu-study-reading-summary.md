@@ -22,6 +22,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-reading-summa
 - 合計時間: 45 分
 - 種類: 学習
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"読書: 集中読書と要約","sets":1,"prepare":60,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"集中して読む","seconds":1200},{"type":"rest","name":"休憩","seconds":180},{"type":"work","name":"続きを読む","seconds":900},{"type":"work","name":"要約を書く","seconds":360}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

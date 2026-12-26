@@ -21,6 +21,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/routine-bedtime.jso
 - 種類: 健康
 - レベル: 初級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":true,"menus":[{"name":"睡眠前ストレッチ 10分","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"首回し","seconds":50},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"肩の力を抜く","seconds":50},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"もも裏ストレッチ","seconds":50},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"開脚前屈","seconds":50},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"仰向け膝抱え","seconds":50},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"ねじり右","seconds":50},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"ねじり左","seconds":50},{"type":"rest","name":"休憩","seconds":10},{"type":"work","name":"足首回し","seconds":50},{"type":"rest","name":"休憩","seconds":10},{"type":"rest","name":"深呼吸","seconds":120}]},{"name":"合間の休憩 10秒","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"rest","name":"休憩","seconds":10}]},{"name":"4-7-8呼吸 就寝前","sets":10,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"吸う","seconds":4},{"type":"rest","name":"止める","seconds":7},{"type":"work","name":"吐く","seconds":8}]}]}
+{{< /intervalian-timer >}}
+
 ## 含まれるメニュー（実行する順）
 
 1. [睡眠前ストレッチ 10分](/apps/intervalian/menus/sleep-stretch-10/)（10 分）

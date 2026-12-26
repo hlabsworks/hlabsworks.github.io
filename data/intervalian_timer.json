@@ -1,0 +1,451 @@
+{
+  "generatedBy": "scripts/intervalian-catalog/build_menu_pages.py",
+  "appStore": "https://apps.apple.com/jp/app/id6795600024",
+  "playStore": "https://play.google.com/store/apps/details?id=com.hlabsworks.intervalian&referrer=utm_source%3Dhlabsworks.com%26utm_medium%3Dreferral%26utm_campaign%3Dintervalian_web_timer",
+  "appUrl": "/apps/intervalian/",
+  "presets": [
+    {
+      "key": "tabata",
+      "name": "タバタ",
+      "detail": "20 秒 / 10 秒 × 8",
+      "menuName": "タバタ式ベーシック",
+      "menuUrl": "/apps/intervalian/menus/tabata-basic/",
+      "total": "4 分 10 秒",
+      "data": {
+        "v": 1,
+        "routine": false,
+        "menus": [
+          {
+            "name": "タバタ式ベーシック",
+            "sets": 2,
+            "prepare": 10,
+            "restBetweenSets": 0,
+            "cooldown": 0,
+            "segments": [
+              {
+                "type": "work",
+                "name": "スクワット",
+                "seconds": 20
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 10
+              },
+              {
+                "type": "work",
+                "name": "腕立て伏せ",
+                "seconds": 20
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 10
+              },
+              {
+                "type": "work",
+                "name": "マウンテンクライマー",
+                "seconds": 20
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 10
+              },
+              {
+                "type": "work",
+                "name": "バーピー",
+                "seconds": 20
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 10
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "hiit",
+      "name": "HIIT",
+      "detail": "40 秒 / 20 秒",
+      "menuName": "脂肪燃焼 低衝撃サーキット(21分)",
+      "menuUrl": "/apps/intervalian/menus/fatburn-lowimpact-circuit/",
+      "total": "21 分",
+      "data": {
+        "v": 1,
+        "routine": false,
+        "menus": [
+          {
+            "name": "脂肪燃焼 低衝撃サーキット",
+            "sets": 3,
+            "prepare": 60,
+            "restBetweenSets": 60,
+            "cooldown": 60,
+            "segments": [
+              {
+                "type": "work",
+                "name": "スクワット",
+                "seconds": 40
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 20
+              },
+              {
+                "type": "work",
+                "name": "フロントランジ",
+                "seconds": 40
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 20
+              },
+              {
+                "type": "work",
+                "name": "マウンテンクライマー(ゆっくり)",
+                "seconds": 40
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 20
+              },
+              {
+                "type": "work",
+                "name": "プランクから立ち上がり",
+                "seconds": 40
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 20
+              },
+              {
+                "type": "work",
+                "name": "その場足踏み(膝高く)",
+                "seconds": 40
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 20
+              },
+              {
+                "type": "work",
+                "name": "ヒップリフト",
+                "seconds": 40
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "walking",
+      "name": "3 分ウォーキング",
+      "detail": "速歩 3 分・ゆっくり 3 分 × 5",
+      "menuName": "インターバルウォーキング 30分",
+      "menuUrl": "/apps/intervalian/menus/interval-walking-30/",
+      "total": "30 分",
+      "data": {
+        "v": 1,
+        "routine": false,
+        "menus": [
+          {
+            "name": "インターバルウォーキング 30分",
+            "sets": 5,
+            "prepare": 0,
+            "restBetweenSets": 0,
+            "cooldown": 0,
+            "segments": [
+              {
+                "type": "work",
+                "name": "速歩",
+                "seconds": 180
+              },
+              {
+                "type": "rest",
+                "name": "ゆっくり",
+                "seconds": 180
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "pomodoro",
+      "name": "ポモドーロ",
+      "detail": "25 分 / 5 分",
+      "menuName": "ポモドーロ 4セット(116分)",
+      "menuUrl": "/apps/intervalian/menus/study-pomodoro-4/",
+      "total": "116 分",
+      "data": {
+        "v": 1,
+        "routine": false,
+        "menus": [
+          {
+            "name": "ポモドーロ 4セット",
+            "sets": 4,
+            "prepare": 60,
+            "restBetweenSets": 300,
+            "cooldown": 0,
+            "segments": [
+              {
+                "type": "work",
+                "name": "集中して取り組む",
+                "seconds": 1500
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "emom",
+      "name": "EMOM",
+      "detail": "",
+      "menuName": "EMOM 10分",
+      "menuUrl": "/apps/intervalian/menus/emom-10/",
+      "total": "10 分",
+      "data": {
+        "v": 1,
+        "routine": false,
+        "menus": [
+          {
+            "name": "EMOM 10分",
+            "sets": 2,
+            "prepare": 0,
+            "restBetweenSets": 0,
+            "cooldown": 0,
+            "segments": [
+              {
+                "type": "work",
+                "name": "スクワット10回",
+                "seconds": 30
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 30
+              },
+              {
+                "type": "work",
+                "name": "腕立て伏せ8回",
+                "seconds": 30
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 30
+              },
+              {
+                "type": "work",
+                "name": "ランジ左右5回ずつ",
+                "seconds": 30
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 30
+              },
+              {
+                "type": "work",
+                "name": "プランク30秒",
+                "seconds": 30
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 30
+              },
+              {
+                "type": "work",
+                "name": "バーピー6回",
+                "seconds": 30
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 30
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "stretch",
+      "name": "30 秒ストレッチ",
+      "detail": "",
+      "menuName": "30秒ストレッチ 全身 10分",
+      "menuUrl": "/apps/intervalian/menus/stretch-30s-fullbody-10/",
+      "total": "10 分",
+      "data": {
+        "v": 1,
+        "routine": false,
+        "menus": [
+          {
+            "name": "30秒ストレッチ 全身 10分",
+            "sets": 1,
+            "prepare": 10,
+            "restBetweenSets": 0,
+            "cooldown": 0,
+            "segments": [
+              {
+                "type": "work",
+                "name": "首を右へ",
+                "seconds": 30
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 10
+              },
+              {
+                "type": "work",
+                "name": "首を左へ",
+                "seconds": 30
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 10
+              },
+              {
+                "type": "work",
+                "name": "胸を開く",
+                "seconds": 30
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 10
+              },
+              {
+                "type": "work",
+                "name": "二の腕ストレッチ右",
+                "seconds": 30
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 10
+              },
+              {
+                "type": "work",
+                "name": "二の腕ストレッチ左",
+                "seconds": 30
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 10
+              },
+              {
+                "type": "work",
+                "name": "体側ストレッチ右",
+                "seconds": 30
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 10
+              },
+              {
+                "type": "work",
+                "name": "体側ストレッチ左",
+                "seconds": 30
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 10
+              },
+              {
+                "type": "work",
+                "name": "もも前ストレッチ右",
+                "seconds": 30
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 10
+              },
+              {
+                "type": "work",
+                "name": "もも前ストレッチ左",
+                "seconds": 30
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 10
+              },
+              {
+                "type": "work",
+                "name": "もも裏ストレッチ",
+                "seconds": 30
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 10
+              },
+              {
+                "type": "work",
+                "name": "ふくらはぎストレッチ右",
+                "seconds": 30
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 10
+              },
+              {
+                "type": "work",
+                "name": "ふくらはぎストレッチ左",
+                "seconds": 30
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 10
+              },
+              {
+                "type": "work",
+                "name": "お尻ストレッチ右",
+                "seconds": 30
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 10
+              },
+              {
+                "type": "work",
+                "name": "お尻ストレッチ左",
+                "seconds": 30
+              },
+              {
+                "type": "rest",
+                "name": "休憩",
+                "seconds": 10
+              },
+              {
+                "type": "work",
+                "name": "仰向け膝抱え",
+                "seconds": 30
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

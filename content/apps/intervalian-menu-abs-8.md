@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/abs-8.json"
 - 種類: 筋力トレーニング
 - レベル: 中級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"腹筋集中 8分","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"クランチ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"レッグレイズ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ロシアンツイスト","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"プランク","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"クランチ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"レッグレイズ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ロシアンツイスト","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"プランク","seconds":40},{"type":"rest","name":"休憩","seconds":20}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

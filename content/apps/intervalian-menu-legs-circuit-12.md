@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/legs-circuit-12.jso
 - 種類: 筋力トレーニング
 - レベル: 中級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"脚トレ サーキット 12分","sets":2,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"スクワット","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ランジ右","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ランジ左","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"カーフレイズ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"グルートブリッジ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"壁座り","seconds":40},{"type":"rest","name":"休憩","seconds":20}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

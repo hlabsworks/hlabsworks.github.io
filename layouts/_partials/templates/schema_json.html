@@ -1,4 +1,4 @@
-{{- /* themes/PaperMod/layouts/_partials/templates/schema_json.html(サブモジュール d376885)の上書き: 日付の無いページに 0001-01-01 を出さないことと、説明の &amp; などを戻すことだけが差分。テーマを更新したら同期する。 */ -}}
+{{- /* themes/PaperMod/layouts/_partials/templates/schema_json.html(サブモジュール d376885)の上書き: 日付の無いページに 0001-01-01 を出さないこと、説明の &amp; などを戻すこと、本文の欄にタイマーの部品を入れないことだけが差分。テーマを更新したら同期する。 */ -}}
 {{ if .IsHome }}
 <script type="application/ld+json">
 {
@@ -61,6 +61,9 @@
 }
 </script>
 {{- if .IsPage }}
+{{- /* ブラウザーで使うタイマーの部品(ボタンの文字など)は、検索向けの本文に入れない。 */}}
+{{- $articleBody := .Content }}
+{{- if .HasShortcode "intervalian-timer" }}{{ $articleBody = replaceRE `(?s)<section class="itimer".*?</section>` "" $articleBody | safeHTML }}{{ end }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -75,7 +78,7 @@
     {{ range $i, $e := .Params.tags }}{{ if $i }}, {{ end }}{{ $e }}{{ end }}
     {{- end }}
   ],
-  "articleBody": {{ .Content | safeJS | htmlUnescape | plainify }},
+  "articleBody": {{ $articleBody | safeJS | htmlUnescape | plainify }},
   "wordCount" : "{{ .WordCount }}",
   "inLanguage": {{ .Language.Lang | default "en-us" }},
   {{ if .Params.cover.image -}}

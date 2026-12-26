@@ -22,6 +22,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fatburn-bike-z2.jso
 - 合計時間: 40 分
 - 種類: サイクリング・有酸素運動
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"脂肪燃焼 自転車 Z2 ライド","sets":1,"prepare":60,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"イージースピン","seconds":240},{"type":"work","name":"Z2 クルーズ①","seconds":900},{"type":"work","name":"ケイデンスアップ","seconds":120},{"type":"work","name":"Z2 クルーズ②","seconds":900},{"type":"work","name":"イージースピン(クールダウン)","seconds":180}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

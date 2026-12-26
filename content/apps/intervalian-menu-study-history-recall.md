@@ -22,6 +22,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-history-recal
 - 合計時間: 40 分
 - 種類: 学習
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"歴史・暗記: 読む、隠す、書く","sets":1,"prepare":60,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"年表・用語を読む","seconds":480},{"type":"work","name":"隠して書き出す","seconds":420},{"type":"rest","name":"休憩","seconds":180},{"type":"work","name":"答え合わせ","seconds":300},{"type":"work","name":"印の所だけ読み直す","seconds":300},{"type":"rest","name":"休憩","seconds":120},{"type":"work","name":"もう一度書き出す","seconds":420},{"type":"work","name":"最終確認","seconds":120}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

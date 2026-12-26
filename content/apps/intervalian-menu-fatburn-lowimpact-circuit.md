@@ -24,6 +24,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fatburn-lowimpact-c
 
 このメニューのやり方: [HIIT のタイマーの設定（運動 40 秒・休憩 20 秒）](/apps/intervalian/guides/hiit-40-20/)
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"脂肪燃焼 低衝撃サーキット","sets":3,"prepare":60,"restBetweenSets":60,"cooldown":60,"segments":[{"type":"work","name":"スクワット","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"フロントランジ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"マウンテンクライマー(ゆっくり)","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"プランクから立ち上がり","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"その場足踏み(膝高く)","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"ヒップリフト","seconds":40}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

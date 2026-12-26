@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fullbody-30.json"
 - 種類: HIIT
 - レベル: 中級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"全身宅トレ 30分","sets":1,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"ウォームアップ","seconds":120},{"type":"work","name":"スクワット","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"膝つきプッシュアップ","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"グルートブリッジ","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"ステップタッチ","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"ランジ","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"プランク","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"スクワット","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"膝つきプッシュアップ","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"グルートブリッジ","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"ステップタッチ","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"ランジ","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"プランク","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"スクワット","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"膝つきプッシュアップ","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"グルートブリッジ","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"ステップタッチ","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"ランジ","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"プランク","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"スクワット","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"膝つきプッシュアップ","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"グルートブリッジ","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"ステップタッチ","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"ランジ","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"work","name":"プランク","seconds":45},{"type":"rest","name":"休憩","seconds":15},{"type":"rest","name":"クールダウン","seconds":240}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

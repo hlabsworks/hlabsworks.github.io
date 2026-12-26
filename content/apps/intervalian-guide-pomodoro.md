@@ -39,6 +39,16 @@ Francesco Cirillo 氏が、大学生だった 1980 年代に考え始めた方�
 
 </div>
 
+## ブラウザーで使う
+
+<div data-itimer-lead>
+
+下のタイマーは、公開メニュー「ポモドーロ 4セット(116分)」を、そのままブラウザーで実行します。ほかの時間配分は、[インターバルタイマー](/apps/intervalian/timer/)のページで選べます。
+
+</div>
+
+{{< intervalian-timer preset="pomodoro" />}}
+
 ## 受験勉強での使い方の例
 
 受験勉強に使うときのねらいは 2 つあります。

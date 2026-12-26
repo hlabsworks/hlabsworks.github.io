@@ -22,6 +22,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-math-practice
 - 合計時間: 50 分
 - 種類: 学習
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"数学: 例題・自力・解き直し","sets":1,"prepare":60,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"例題を読んで解き方をつかむ","seconds":300},{"type":"work","name":"自力で解く","seconds":900},{"type":"rest","name":"休憩","seconds":180},{"type":"work","name":"解答を確認して解き直す","seconds":600},{"type":"work","name":"類題にチャレンジ","seconds":660},{"type":"rest","name":"休憩","seconds":120},{"type":"work","name":"振り返りメモ","seconds":180}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

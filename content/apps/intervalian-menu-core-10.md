@@ -23,6 +23,12 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/core-10.json"
 - 種類: 筋力トレーニング
 - レベル: 中級
 
+## ブラウザーで使う
+
+{{< intervalian-timer >}}
+{"v":1,"routine":false,"menus":[{"name":"コア10分","sets":2,"prepare":0,"restBetweenSets":0,"cooldown":0,"segments":[{"type":"work","name":"プランク","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"デッドバグ","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"サイドプランク右","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"サイドプランク左","seconds":40},{"type":"rest","name":"休憩","seconds":20},{"type":"work","name":"バードドッグ","seconds":40},{"type":"rest","name":"休憩","seconds":20}]}]}
+{{< /intervalian-timer >}}
+
 ## 時間配分
 
 <div class="app-timing">

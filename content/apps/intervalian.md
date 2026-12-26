@@ -78,6 +78,8 @@ Bluetooth の心拍計（胸ベルト、または標準の Bluetooth LE で心�
 
 公開カタログのメニューとルーティンは、時間配分つきの [公開メニューの一覧](/apps/intervalian/menus/) にまとめています。
 
+アプリを入れずに使える、ブラウザー版の[インターバルタイマー（読み上げつき）](/apps/intervalian/timer/)もあります。
+
 ## 画面
 
 <div class="app-shots">

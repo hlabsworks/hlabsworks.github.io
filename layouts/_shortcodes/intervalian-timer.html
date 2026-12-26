@@ -1,0 +1,74 @@
+{{- /*
+ブラウザーで使うインターバルタイマー。計算は assets/js/intervalian-timer-core.js、画面は intervalian-timer.js。
+手順のデータの渡し方は 3 通り。
+  本文の JSON : 生成するメニューのページ(scripts/intervalian-catalog/build_menu_pages.py が書く)
+  preset="…"  : data/intervalian_timer.json の設定(やり方のページ)
+  selector="true" : 設定を選べる形(タイマーのページ)
+設定の数値とストアのリンクは、公開カタログの写しから作る data/intervalian_timer.json にある。
+*/ -}}
+{{- $timer := site.Data.intervalian_timer -}}
+{{- $selector := eq (.Get "selector") "true" -}}
+{{- $preset := .Get "preset" -}}
+{{- $payload := "" -}}
+{{- if $selector -}}
+  {{- $payload = dict "v" 1 "presets" $timer.presets | jsonify -}}
+{{- else if $preset -}}
+  {{- $found := where $timer.presets "key" $preset -}}
+  {{- if not $found -}}
+    {{- errorf "intervalian-timer: preset=%q は data/intervalian_timer.json にありません(%s)" $preset .Position -}}
+  {{- else -}}
+    {{- $payload = (index $found 0).data | jsonify -}}
+  {{- end -}}
+{{- else -}}
+  {{- $payload = .Inner | strings.TrimSpace -}}
+  {{- if not $payload -}}
+    {{- errorf "intervalian-timer: 手順のデータがありません(%s)" .Position -}}
+  {{- end -}}
+{{- end -}}
+<section class="itimer" data-itimer{{ if $selector }} data-itimer-selector{{ end }} data-state="idle" aria-label="インターバルタイマー">
+<div class="itimer-screen">
+<div class="itimer-panel itimer-running">
+<div class="itimer-meta"><span class="itimer-type" data-itimer-type></span><span data-itimer-set></span></div>
+<div class="itimer-routine" data-itimer-routine hidden></div>
+<div class="itimer-name-box"><div class="itimer-name" data-itimer-name></div></div>
+<div class="itimer-time" role="timer" aria-live="off"><span class="itimer-sr">残り時間 </span><span data-itimer-time></span></div>
+<div class="itimer-next" data-itimer-upcoming></div>
+</div>
+<div class="itimer-panel itimer-done">
+<div class="itimer-done-title">おつかれさまでした</div>
+<div class="itimer-done-app"><a href="{{ $timer.appUrl }}">アプリ Intervalian を見る</a></div>
+</div>
+</div>
+<div class="itimer-progress" role="progressbar" aria-label="全体の進み具合" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-itimer-progress><div class="itimer-bar" data-itimer-bar></div></div>
+<div class="itimer-total">残り全体 <span data-itimer-total></span></div>
+<div class="itimer-controls">
+<button type="button" class="itimer-btn itimer-primary" data-itimer-action="primary" disabled>開始</button>
+<button type="button" class="itimer-btn" data-itimer-action="voice" disabled>声：オン</button>
+<button type="button" class="itimer-btn" data-itimer-action="prev" disabled>前へ</button>
+<button type="button" class="itimer-btn" data-itimer-action="next" disabled>次へ</button>
+<button type="button" class="itimer-btn" data-itimer-action="stop" disabled>やめる</button>
+</div>
+<div class="itimer-message" role="status" data-itimer-message></div>
+<div class="itimer-sr" aria-live="polite" data-itimer-live></div>
+{{- if $selector }}
+<div class="itimer-presets" role="group" aria-label="よく使う設定">
+{{- range $i, $p := $timer.presets }}
+<button type="button" class="itimer-preset" data-itimer-preset="{{ $p.key }}" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}" disabled><span class="itimer-preset-name">{{ $p.name }}</span>{{ with $p.detail }}<span class="itimer-preset-detail">{{ . }}</span>{{ end }}</button>
+{{- end }}
+<button type="button" class="itimer-preset" data-itimer-preset="custom" aria-pressed="false" disabled><span class="itimer-preset-name">自由に決める</span></button>
+</div>
+<div class="itimer-options">
+{{- with index $timer.presets 0 }}
+<div class="itimer-info" data-itimer-info><a href="{{ .menuUrl }}" data-itimer-menu>{{ .menuName }}</a>（合計 <span data-itimer-length>{{ .total }}</span>）</div>
+{{- end }}
+<form class="itimer-custom" data-itimer-custom>
+<label>準備（秒）<input type="number" name="prepare" inputmode="numeric" disabled></label>
+<label>運動（秒）<input type="number" name="work" inputmode="numeric" disabled></label>
+<label>休憩（秒）<input type="number" name="rest" inputmode="numeric" disabled></label>
+<label>回数<input type="number" name="rounds" inputmode="numeric" disabled></label>
+</form>
+</div>
+{{- end }}
+<div class="itimer-app">画面を消したまま使うなら、アプリ Intervalian をどうぞ（無料。広告あり）<span class="itimer-stores"><a href="{{ $timer.appStore }}" rel="noopener">App Store で見る</a><a href="{{ $timer.playStore | safeURL }}" rel="noopener">Google Play で見る</a></span></div>
+<script type="application/json" data-itimer-data>{{ $payload | safeJS }}</script>
+</section>

@@ -287,7 +287,8 @@ bash scripts/tests/site-structure-test.sh
 無いと en を先に見るが、日本語のページなので出さない）を使う。ページの題名、一覧の名前、個別ページの
 あるメニューへのリンクの文字は index.json の `title.ja`。
 「項目 / 内容」の表は `app-timing`、ステップの表は `app-steps` の `<div>` で囲み、狭い画面でも全部の列が
-収まるように `assets/css/extended/apps.css` で整える（幅 360px 未満では少し横に動く表がある）。
+収まるように `assets/css/extended/apps.css` で整える（幅 600px 以下では、ステップの表の説明を 2 段目に
+回して、横幅いっぱいにする）。
 
 書かないもの: 消費カロリーの目安（`estimatedKcalMin/Max`。公開中のアプリでまだ出しておらず、健康に
 関する数値のため）、価格や「無料」の断定、効果・効能の新しい主張（カタログの説明文はそのまま出す。

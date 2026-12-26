@@ -113,12 +113,11 @@
   margin: 0.4em 0 0;
 }
 
-/* 公開メニューのページ(scripts/intervalian-catalog)とやり方ページの表。テーマの keep-all と min-width の
- * ままでは日本語が折り返されず、スマホで右の列が画面の外に出る。 */
+/* 公開メニューのページ(scripts/intervalian-catalog)とやり方ページの表。テーマの min-width のままでは
+ * 列が縮まず、スマホで右の列が画面の外に出る。長い英単語の列も縮むように、どこでも折り返せるようにする。 */
 .post-content .app-timing table,
 .post-content .app-steps table,
 .post-content .app-table table {
-  word-break: normal;
   overflow-wrap: anywhere;
 }
 
@@ -128,7 +127,7 @@
   padding: 6px 10px;
 }
 
-/* 項目・順・種類・時間は短いので折り返さず、残りの幅を長い列に回す。 */
+/* 項目・順・種類・時間・合計は短いので折り返さず、残りの幅を長い列に回す。 */
 .post-content .app-timing th:nth-child(1),
 .post-content .app-timing td:nth-child(1),
 .post-content .app-steps th:nth-child(1),
@@ -136,23 +135,21 @@
 .post-content .app-steps th:nth-child(2),
 .post-content .app-steps td:nth-child(2),
 .post-content .app-steps th:nth-child(4),
-.post-content .app-steps td:nth-child(4) {
+.post-content .app-steps td:nth-child(4),
+.post-content .app-table th:last-child,
+.post-content .app-table td:last-child {
   white-space: nowrap;
 }
 
-@media (max-width: 600px) {
-  .post-content .app-steps table {
-    font-size: 0.85em;
-  }
-
-  .post-content.md-content .app-steps table th,
-  .post-content.md-content .app-steps table td {
-    padding: 6px 4px;
-  }
+/* 最後の行が 1〜2 文字だけにならないように、行の長さをそろえる。 */
+.post-content .app-timing th,
+.post-content .app-timing td,
+.post-content .app-table th,
+.post-content .app-table td {
+  text-wrap: balance;
 }
 
-/* Safari は短い列を 1 文字の幅まで縮めるので、ステップ名と説明の列に最小幅を付ける。幅 360px 未満では
- * 表が少しだけ横に動くが、縦に 1 文字ずつ並ぶより読みやすいので、そのままにする。 */
+/* Safari は短い列を 1 文字の幅まで縮めるので、ステップ名と説明の列に最小幅を付ける。 */
 .post-content.md-content .app-steps table th:nth-child(3),
 .post-content.md-content .app-steps table td:nth-child(3) {
   min-width: 5em;
@@ -161,4 +158,78 @@
 .post-content.md-content .app-steps table th:nth-child(5),
 .post-content.md-content .app-steps table td:nth-child(5) {
   min-width: 4em;
+}
+
+/* 最小幅の指定を打ち消すので、それより後に置く。 */
+@media (max-width: 600px) {
+  .post-content .app-steps table,
+  .post-content .app-table table {
+    font-size: 0.85em;
+  }
+
+  .post-content.md-content .app-table table th,
+  .post-content.md-content .app-table table td {
+    padding: 6px 4px;
+  }
+
+  /* Safari は短い列を縮めて「サーキット」を途中で折るので、1 列目に最小幅を付ける。 */
+  .post-content.md-content .app-table table th:nth-child(1),
+  .post-content.md-content .app-table table td:nth-child(1) {
+    min-width: 6em;
+  }
+
+  /* 5 列を横に並べると、縦向きのスマホでは説明が 1 行に数文字になるので、行を grid にして
+   * 説明を 2 段目に回す。行を囲む要素も表の組み方から外さないと、行が grid にならない。 */
+  .post-content .app-steps table {
+    border: 1px solid var(--border);
+  }
+
+  .post-content .app-steps thead,
+  .post-content .app-steps tbody {
+    display: block;
+  }
+
+  /* 行ごとに別の grid になるので、順と種類の列は固定の幅にして縦をそろえる。種類は、ふだんの
+   * 「アクション」が入る幅にして、名前の列を広く取り、長い「クールダウン」の行だけ広げる。 */
+  .post-content .app-steps tr {
+    display: grid;
+    grid-template-columns: 2em minmax(5em, max-content) 1fr auto;
+    column-gap: 6px;
+    padding: 6px;
+  }
+
+  .post-content .app-steps tbody tr {
+    border-top: 1px solid var(--border);
+  }
+
+  .post-content.md-content .app-steps table th,
+  .post-content.md-content .app-steps table td {
+    padding: 0;
+    border: 0;
+  }
+
+  .post-content.md-content .app-steps table th:nth-child(3),
+  .post-content.md-content .app-steps table td:nth-child(3),
+  .post-content.md-content .app-steps table th:nth-child(5),
+  .post-content.md-content .app-steps table td:nth-child(5) {
+    min-width: 0;
+  }
+
+  .post-content .app-steps th:nth-child(4),
+  .post-content .app-steps td:nth-child(4) {
+    text-align: right;
+  }
+
+  .post-content .app-steps th:nth-child(5),
+  .post-content .app-steps td:nth-child(5) {
+    grid-column: 2 / -1;
+  }
+
+  .post-content .app-steps td:nth-child(3) {
+    font-weight: bold;
+  }
+
+  .post-content .app-steps td:nth-child(5):empty {
+    display: none;
+  }
 }

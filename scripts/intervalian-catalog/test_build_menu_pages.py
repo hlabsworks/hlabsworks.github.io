@@ -1260,6 +1260,21 @@ class SiteWiringTest(unittest.TestCase):
                 self.assertTrue(links)
                 self.assertEqual(set(links), {bmp.play_url(campaign)})
 
+    def css_rules(self, relative: str, media: str = "") -> list[tuple[list[str], str]]:
+        """コメントを除いた CSS の規則。media が空なら @media の外の規則、指定があればその条件の @media の中の規則。"""
+        css = re.sub(r"/\*.*?\*/", "", self.read(relative), flags=re.S)
+        if media:
+            block = rf"@media {re.escape(media)}\s*\{{((?:[^{{}}]*\{{[^{{}}]*\}})*)\s*\}}"
+            css = "".join(re.findall(block, css))
+        else:
+            css = re.sub(r"@media[^{]*\{(?:[^{}]*\{[^{}]*\})*[^{}]*\}", "", css)
+        return [([s.strip() for s in selectors.split(",")], body)
+                for selectors, body in re.findall(r"([^{}]+)\{([^{}]*)\}", css)]
+
+    @staticmethod
+    def declared(rules: list[tuple[list[str], str]], selector: str, declaration: str) -> bool:
+        return any(selector in selectors and declaration in body for selectors, body in rules)
+
     def test_the_table_wrappers_are_styled(self):
         # 表のある側と CSS でクラス名が食い違うと、狭い画面で表の右の列が画面の外に出る。
         pages = [*bmp.render_pages(bmp.load_snapshot(bmp.DEFAULT_SNAPSHOT_DIR)).values(),
@@ -1268,19 +1283,18 @@ class SiteWiringTest(unittest.TestCase):
         expected = ("app-timing", "app-steps", "app-table")
         with self.subTest("classes"):
             self.assertEqual(classes, set(expected))
-        # どの画面の幅でも効く指定だけを見るので、@media のブロックは除く。
-        css = re.sub(r"/\*.*?\*/", "", self.read("assets/css/extended/apps.css"), flags=re.S)
-        css = re.sub(r"@media[^{]*\{(?:[^{}]*\{[^{}]*\})*[^{}]*\}", "", css)
-        rules = [([s.strip() for s in selectors.split(",")], body)
-                 for selectors, body in re.findall(r"([^{}]+)\{([^{}]*)\}", css)]
-
-        def declared(selector, declaration):
-            return any(selector in selectors and declaration in body for selectors, body in rules)
-
+        # どの画面の幅でも効く指定だけを見る。
+        tables = self.css_rules("assets/css/extended/tables.css")
+        # テーマの word-break: keep-all は日本語を区切らないので、記事を含むすべての表で打ち消す。
+        with self.subTest("word-break"):
+            self.assertTrue(self.declared(tables, ".post-content table", "word-break: normal;"))
+        # 記事の表は数字と単位や英単語を途中で切らないので、どこでも折り返す指定は付けない。
+        with self.subTest("no overflow-wrap on every table"):
+            self.assertFalse(any("overflow-wrap" in body for _, body in tables))
+        rules = self.css_rules("assets/css/extended/apps.css")
         for css_class in expected:
-            for declaration in ("word-break: normal;", "overflow-wrap: anywhere;"):
-                with self.subTest(css_class=css_class, declaration=declaration):
-                    self.assertTrue(declared(f".post-content .{css_class} table", declaration))
+            with self.subTest(css_class=css_class):
+                self.assertTrue(self.declared(rules, f".post-content .{css_class} table", "overflow-wrap: anywhere;"))
         for cell in ("th", "td"):
             target = f".post-content.md-content .app-steps table {cell}"
             for selector, declaration in (
@@ -1290,7 +1304,55 @@ class SiteWiringTest(unittest.TestCase):
                 (f"{target}:nth-child(5)", "min-width: 4em;"),
             ):
                 with self.subTest(selector=selector):
-                    self.assertTrue(declared(selector, declaration))
+                    self.assertTrue(self.declared(rules, selector, declaration))
+
+    def test_narrow_screens_move_the_step_description_to_a_second_line(self):
+        # 5 列を横に並べたままだと、縦向きのスマホでは説明が 1 行に数文字になる。
+        narrow = self.css_rules("assets/css/extended/apps.css", "(max-width: 600px)")
+        for selector, declaration in (
+            # 行を grid にするには、行を囲む要素も表の組み方から外す必要がある。
+            (".post-content .app-steps thead", "display: block;"),
+            (".post-content .app-steps tbody", "display: block;"),
+            (".post-content .app-steps tr", "display: grid;"),
+            (".post-content .app-steps th:nth-child(5)", "grid-column: 2 / -1;"),
+            (".post-content .app-steps td:nth-child(5)", "grid-column: 2 / -1;"),
+            (".post-content .app-steps td:nth-child(5):empty", "display: none;"),
+        ):
+            with self.subTest(selector=selector, declaration=declaration):
+                self.assertTrue(self.declared(narrow, selector, declaration))
+        with self.subTest("wide screens keep the table"):
+            changed = [selectors for selectors, body in self.css_rules("assets/css/extended/apps.css")
+                       if any(".app-steps" in s for s in selectors) and re.search(r"(^|[\s;])(display|grid[a-z-]*):", body)]
+            self.assertEqual(changed, [])
+
+    def test_the_kind_column_fits_every_kind_label(self):
+        # 行ごとに別の grid になるので、ふだんの行はそろう固定の幅にし、長い種類名の行だけ広げる。
+        narrow = self.css_rules("assets/css/extended/apps.css", "(max-width: 600px)")
+        widths = [float(width) for selectors, body in narrow if ".post-content .app-steps tr" in selectors
+                  for width in re.findall(r"grid-template-columns: [\d.]+em minmax\(([\d.]+)em, max-content\)", body)]
+        self.assertEqual(len(widths), 1)
+        self.assertGreaterEqual(widths[0], max(len(bmp.SEGMENT_KIND_LABELS[1]), len(bmp.REST_KIND)))
+
+    def test_the_guide_tables_wrap_evenly_and_keep_the_total_on_one_line(self):
+        rules = self.css_rules("assets/css/extended/apps.css")
+        narrow = self.css_rules("assets/css/extended/apps.css", "(max-width: 600px)")
+        for cell in ("th", "td"):
+            for selector, declaration in (
+                # 合計の「7 分 40 秒」が「7 分 40」と「秒」に分かれないようにする。
+                (f".post-content .app-table {cell}:last-child", "white-space: nowrap;"),
+                (f".post-content .app-table {cell}", "text-wrap: balance;"),
+                (f".post-content .app-timing {cell}", "text-wrap: balance;"),
+            ):
+                with self.subTest(selector=selector, declaration=declaration):
+                    self.assertTrue(self.declared(rules, selector, declaration))
+            with self.subTest(narrow=cell):
+                self.assertTrue(self.declared(narrow, f".post-content.md-content .app-table table {cell}",
+                                              "padding: 6px 4px;"))
+                # Safari は短い列を縮めるので、1 列目には「サーキット」が入る最小幅が要る。
+                self.assertTrue(self.declared(narrow, f".post-content.md-content .app-table table {cell}:nth-child(1)",
+                                              "min-width: 6em;"))
+        with self.subTest("narrow font size"):
+            self.assertTrue(self.declared(narrow, ".post-content .app-table table", "font-size: 0.85em;"))
 
     def test_every_guide_page_is_in_the_guide_table(self):
         files = {p.stem.removeprefix("intervalian-guide-") for p in bmp.DEFAULT_OUT_DIR.glob("intervalian-guide-*.md")}

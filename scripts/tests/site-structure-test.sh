@@ -282,6 +282,90 @@ done <<< "$DRAFT_PATHS"
 DRAFT_MARKER_HITS=$(find "$DEST" -name 'index.html' -exec /usr/bin/grep -lF -e "下書きメモ" -e "TODO" {} + 2>/dev/null)
 if [ -z "$DRAFT_MARKER_HITS" ]; then ok; else fail "出力に「下書きメモ」または「TODO」を含むページがある: $DRAFT_MARKER_HITS"; fi
 
+echo "# 強調の印: 書き出した全ページの本文に Markdown の ** が文字のまま出ていないこと"
+# 印の内側が記号で外側が日本語だと、Markdown は強調と見ないで ** をそのまま出す。
+# コード(pre と code)の中の ** と、数字に挟まれた ** (2**10 など)は対象外。
+python3 - "$DEST" <<'PYEOF' > "$T/boldcheck.out" 2>"$T/boldcheck.err"
+import pathlib
+import re
+import sys
+from html.parser import HTMLParser
+
+MARK = re.compile(r"(?<!\d)\*\*|\*\*(?!\d)")
+
+
+class Text(HTMLParser):
+    SKIPPED = ("pre", "code", "script", "style")
+
+    def __init__(self):
+        super().__init__()
+        self.skipped = 0
+        self.chunks = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.SKIPPED:
+            self.skipped += 1
+
+    def handle_endtag(self, tag):
+        if tag in self.SKIPPED and self.skipped:
+            self.skipped -= 1
+
+    def handle_data(self, data):
+        if not self.skipped:
+            self.chunks.append(data)
+
+
+def marks_in(html):
+    parser = Text()
+    parser.feed(html)
+    parser.close()
+    found = []
+    for chunk in parser.chunks:
+        mark = MARK.search(chunk)
+        if mark:
+            found.append(chunk[max(0, mark.start() - 10):mark.start() + 20].strip())
+    return found
+
+
+bad = 0
+# 検査そのものの見本: 累乗の書き方とコードの中は通し、そのまま出た強調の印は見つけること。
+for sample, expected in (("<p>2**10 は 1024 です。</p>", False),
+                         ("<p><code>a**b</code></p>", False),
+                         ("<p>今月は**+370円**（差）でした。</p>", True),
+                         ("<p>**10%**で止める。</p>", True)):
+    if bool(marks_in(sample)) != expected:
+        bad += 1
+        print(f"FAIL:検査の見本の結果が違う: {sample}")
+dest = pathlib.Path(sys.argv[1])
+checked = 0
+for page in sorted(dest.rglob("*.html")):
+    checked += 1
+    for found in marks_in(page.read_text(encoding="utf-8", errors="replace")):
+        bad += 1
+        print(f"FAIL:{page.relative_to(dest)}: {found}")
+print(f"SUMMARY:{checked}:{bad}")
+PYEOF
+BOLD_CHECK_RC=$?
+if [ "$BOLD_CHECK_RC" = 0 ]; then ok; else fail "強調の印の検査のPythonが異常終了した(rc=$BOLD_CHECK_RC): $(cat "$T/boldcheck.err")"; fi
+SAW_BOLD_SUMMARY=0
+while IFS= read -r line; do
+  case "$line" in
+    FAIL:*) fail "強調の印がそのまま出ている: ${line#FAIL:}" ;;
+    SUMMARY:*)
+      SAW_BOLD_SUMMARY=1
+      rest="${line#SUMMARY:}"
+      bold_checked_n="${rest%%:*}"; bold_bad_n="${rest#*:}"
+      echo "  強調の印の検査対象: ${bold_checked_n} 件、該当: ${bold_bad_n} 件"
+      if [ "$bold_checked_n" -lt "$MIN_PAGES" ]; then
+        fail "強調の印の検査対象が${MIN_PAGES}件未満(${bold_checked_n}件)。検査漏れの疑い"
+      elif [ "$bold_bad_n" = "0" ]; then
+        ok
+      fi
+      ;;
+  esac
+done < "$T/boldcheck.out"
+if [ "$SAW_BOLD_SUMMARY" = 1 ]; then ok; else fail "強調の印の検査のSUMMARY行が出力されなかった"; fi
+
 echo "# 言語設定: 全HTMLページの<html lang>がjaであること"
 # defaultContentLanguage/[languages.ja]を外すと<html lang="en">
 # に戻る（PaperModのbaseof.htmlは.Site.Language.Langを出す。languageCodeパラメータだけでは

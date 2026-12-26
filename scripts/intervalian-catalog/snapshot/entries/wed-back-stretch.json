@@ -259,7 +259,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "座った姿勢で右手を後ろにつき、上体を右に大きくひねって背骨をほぐす",
-        "illustrationId": "russian-twist-seated",
+        "illustrationId": null,
         "names": {
           "ja": "座位スパイナルツイスト（背骨を捻る・右）",
           "en": "Seated spinal twist (right)",
@@ -318,7 +318,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "座った姿勢で左手を後ろにつき、上体を左に大きくひねって背骨をほぐす",
-        "illustrationId": "russian-twist-seated",
+        "illustrationId": null,
         "names": {
           "ja": "座位スパイナルツイスト（背骨を捻る・左）",
           "en": "Seated spinal twist (left)",

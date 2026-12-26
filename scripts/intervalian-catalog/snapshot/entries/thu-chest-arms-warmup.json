@@ -82,7 +82,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "両腕を前で交差させてから大きく開くを繰り返し、胸筋を温める",
-        "illustrationId": "thoracic-rotation-quadruped",
+        "illustrationId": "arm-circles-standing",
         "names": {
           "ja": "動的チェストオープナー（胸を開いて閉じる）",
           "en": "Dynamic chest opener (open and close the chest)",
@@ -200,7 +200,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "腕を頭上に上げ、肘を曲げ伸ばして三頭筋を温める",
-        "illustrationId": "y-raise-prone",
+        "illustrationId": "triceps-overhead-stretch",
         "names": {
           "ja": "トライセプスドロー（肘を曲げ伸ばしして三頭筋を温める）",
           "en": "Triceps warm-up (bend and extend the elbows)",

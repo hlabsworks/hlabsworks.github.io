@@ -135,7 +135,7 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "座った姿勢で手首・足首をゆっくり回し、末端の血流を促す",
-          "illustrationId": "wrist-forearm-stretch",
+          "illustrationId": null,
           "names": {
             "ja": "手首・足首回し（座って軽く回す）",
             "en": "Wrist & ankle circles (seated, gentle)",
@@ -194,7 +194,7 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "肩をすくめて下げるを繰り返し、肩甲骨まわりをほぐす",
-          "illustrationId": "arm-circles-standing",
+          "illustrationId": null,
           "names": {
             "ja": "肩甲骨回し（軽く上下に動かす）",
             "en": "Shoulder blade circles (gently up and down)",
@@ -253,7 +253,7 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "深呼吸をしながら体を軽く揺らし、リラックスして心拍を落ち着ける",
-          "illustrationId": "corpse-pose-supine",
+          "illustrationId": null,
           "names": {
             "ja": "呼吸を整える（深呼吸をしながら軽く体を揺らす）",
             "en": "Settle your breath (breathe deeply and sway gently)",
@@ -504,7 +504,7 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "足首・ふくらはぎを大きく動かし、下腿の可動域を広げる",
-          "illustrationId": "calf-stretch-wall",
+          "illustrationId": null,
           "names": {
             "ja": "モビリティストレッチ",
             "en": "Mobility stretch",
@@ -740,7 +740,7 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "足首・ふくらはぎを大きく動かし、下腿の可動域を広げる",
-          "illustrationId": "calf-stretch-wall",
+          "illustrationId": null,
           "names": {
             "ja": "モビリティストレッチ",
             "en": "Mobility stretch",
@@ -1419,7 +1419,7 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "仰向けで両膝を抱え、足裏を持って股関節を開く",
-          "illustrationId": "glute-stretch-figure4",
+          "illustrationId": null,
           "names": {
             "ja": "ハッピーベイビーポーズ（仰向けで股関節を開いてリラックス）",
             "en": "Happy baby pose (on your back, open the hips and relax)",
@@ -1537,7 +1537,7 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "仰向けで足裏を合わせ、膝を開いて深呼吸する",
-          "illustrationId": "glute-stretch-figure4",
+          "illustrationId": null,
           "names": {
             "ja": "リクライニングバタフライ（仰向けで股関節を開き呼吸を深める）",
             "en": "Reclined butterfly (on your back, open the hips, breathe deeply)",

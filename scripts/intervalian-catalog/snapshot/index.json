@@ -882,7 +882,7 @@
         "th": "เซอร์กิตสำหรับผู้เริ่มต้น 10 นาที",
         "vi": "Vòng tập cho người mới 10 phút",
         "my": "အစပြုသူများအတွက် စက်ဝိုင်း 10 မိနစ်",
-        "sw": "Mzunguko wa Wanaoanza 10"
+        "sw": "Mzunguko wa Wanaoanza Dakika 10"
       },
       "description": {
         "ja": "その場足踏みから首回しまで、30秒動いて30秒休む。8種目に最初の2種目をもう1周して10分。運動を始めたばかりの人向けです。痛みが出たら中止してください。体調に合わせて調整してください。",
@@ -943,7 +943,7 @@
         "th": "เซอร์กิตสำหรับผู้เริ่มต้น 10 นาที",
         "vi": "Vòng tập cho người mới 10 phút",
         "my": "အစပြုသူများအတွက် စက်ဝိုင်း 10 မိနစ်",
-        "sw": "Mzunguko wa Wanaoanza 10"
+        "sw": "Mzunguko wa Wanaoanza Dakika 10"
       },
       "description": {
         "en": "Eight easy moves, 30 seconds each with 30 seconds rest, plus the first two again for 10 minutes. For people just starting to exercise. Stop if you feel pain. Adjust the intensity to how you feel."
@@ -1004,7 +1004,7 @@
         "th": "เดินแบบอินเทอร์วัล 30 นาที",
         "vi": "Đi bộ ngắt quãng 30 phút",
         "my": "ကြားဖြတ်လမ်းလျှောက် 30 မိနစ်",
-        "sw": "Kutembea kwa Vipindi 30"
+        "sw": "Kutembea kwa Vipindi (Dakika 30)"
       },
       "description": {
         "ja": "速歩3分とゆっくり歩き3分を5回繰り返す30分。運動不足の人や中高年の人向けです。速歩は息が弾むが会話はできる程度が目安です。体調に合わせて調整してください。",
@@ -1065,7 +1065,7 @@
         "th": "เดินแบบอินเทอร์วัล 30 นาที",
         "vi": "Đi bộ ngắt quãng 30 phút",
         "my": "ကြားဖြတ်လမ်းလျှောက် 30 မိနစ်",
-        "sw": "Kutembea kwa Vipindi 30"
+        "sw": "Kutembea kwa Vipindi (Dakika 30)"
       },
       "description": {
         "en": "Five rounds of 3 minutes brisk walking and 3 minutes easy walking, 30 minutes in total. For older adults and people who are out of practice with exercise. Brisk means breathing harder but still able to talk. Adjust the intensity to how you feel."
@@ -1126,7 +1126,7 @@
         "th": "ยืดคอและไหล่ 8 นาที",
         "vi": "Giãn cổ và vai 8 phút",
         "my": "လည်ပင်းနှင့် ပခုံးဆွဲဆန့် 8 မိနစ်",
-        "sw": "Kunyoosha Shingo na Mabega 8"
+        "sw": "Kunyoosha Shingo na Mabega Dakika 8"
       },
       "description": {
         "ja": "首を右へ・左へ、肩をすくめて落とす、胸を開くなど8種目を40秒ずつ。デスクワークの合間に首や肩まわりを動かしたい人向けの8分メニューです。体調に合わせて調整してください。",
@@ -1187,7 +1187,7 @@
         "th": "ยืดคอและไหล่ 8 นาที",
         "vi": "Giãn cổ và vai 8 phút",
         "my": "လည်ပင်းနှင့် ပခုံးဆွဲဆန့် 8 မိနစ်",
-        "sw": "Kunyoosha Shingo na Mabega 8"
+        "sw": "Kunyoosha Shingo na Mabega Dakika 8"
       },
       "description": {
         "en": "Eight moves for 40 seconds each, from neck tilts and shoulder shrugs to opening the chest. An 8-minute menu for desk workers who want to move the neck and shoulders. Adjust the intensity to how you feel."
@@ -2094,7 +2094,7 @@
         "th": "วิ่งอินเทอร์วัล 30 นาที",
         "vi": "Chạy ngắt quãng 30 phút",
         "my": "ကြားဖြတ် ပြေး 30 မိနစ်",
-        "sw": "Kukimbia kwa Vipindi 30"
+        "sw": "Kukimbia kwa Vipindi (Dakika 30)"
       },
       "description": {
         "ja": "ウォームアップ5分のあと、速く3分とゆっくり2分を4回、クールダウン5分の30分。ランニング中級者向けで、速くは会話が途切れる程度が目安です。体調に合わせて調整してください。",
@@ -2155,7 +2155,7 @@
         "th": "วิ่งอินเทอร์วัล 30 นาที",
         "vi": "Chạy ngắt quãng 30 phút",
         "my": "ကြားဖြတ် ပြေး 30 မိနစ်",
-        "sw": "Kukimbia kwa Vipindi 30"
+        "sw": "Kukimbia kwa Vipindi (Dakika 30)"
       },
       "description": {
         "en": "A 5-minute warm-up, four rounds of 3 minutes fast and 2 minutes easy, then a 5-minute cool-down, 30 minutes in total. For intermediate runners; fast means running hard enough that talking gets broken up. Adjust the intensity to how you feel."
@@ -2588,7 +2588,7 @@
         "th": "เซอร์กิตขา 12 นาที",
         "vi": "Vòng tập chân 12 phút",
         "my": "ခြေထောက် စက်ဝိုင်း 12 မိနစ်",
-        "sw": "Mzunguko wa Miguu 12"
+        "sw": "Mzunguko wa Miguu Dakika 12"
       },
       "description": {
         "ja": "スクワット、ランジ右・左、カーフレイズ、グルートブリッジ、壁座りの6種目を40秒+休憩20秒で2周する12分。脚を集中的に鍛えたい人向けです。体調に合わせて調整してください。",
@@ -2649,7 +2649,7 @@
         "th": "เซอร์กิตขา 12 นาที",
         "vi": "Vòng tập chân 12 phút",
         "my": "ခြေထောက် စက်ဝိုင်း 12 မိနစ်",
-        "sw": "Mzunguko wa Miguu 12"
+        "sw": "Mzunguko wa Miguu Dakika 12"
       },
       "description": {
         "en": "Six leg moves (squats, lunges on each side, calf raises, glute bridges, and a wall sit), 40 seconds each with 20 seconds rest, twice through for 12 minutes. Adjust the intensity to how you feel."
@@ -3926,7 +3926,7 @@
         "th": "ก้น 10 นาที",
         "vi": "Cơ mông 10 phút",
         "my": "တင်ပါး 10 မိနစ်",
-        "sw": "Mazoezi ya Makalio 10"
+        "sw": "Mazoezi ya Makalio Dakika 10"
       },
       "description": {
         "ja": "グルートブリッジ、ドンキーキック、ファイアハイドラントを左右それぞれ2周する10分。お尻まわりを動かしたい人向けです。体調に合わせて調整してください。",
@@ -3987,7 +3987,7 @@
         "th": "ก้น 10 นาที",
         "vi": "Cơ mông 10 phút",
         "my": "တင်ပါး 10 မိနစ်",
-        "sw": "Mazoezi ya Makalio 10"
+        "sw": "Mazoezi ya Makalio Dakika 10"
       },
       "description": {
         "en": "A 10-minute glute menu: glute bridges, donkey kicks and fire hydrants on both sides, twice through. For people who want to work their glutes. Adjust the intensity to how you feel."
@@ -4048,7 +4048,7 @@
         "th": "แขนและไหล่ 8 นาที",
         "vi": "Tay và vai 8 phút",
         "my": "လက်မောင်းနှင့် ပခုံး 8 မိနစ်",
-        "sw": "Mikono na Mabega 8"
+        "sw": "Mikono na Mabega Dakika 8"
       },
       "description": {
         "ja": "椅子ディップス、膝つきプッシュアップ、肩タップ、プランクの4種目を2周する8分。二の腕と肩まわりを動かしたい人向けです。体調に合わせて調整してください。",
@@ -4109,7 +4109,7 @@
         "th": "แขนและไหล่ 8 นาที",
         "vi": "Tay và vai 8 phút",
         "my": "လက်မောင်းနှင့် ပခုံး 8 မိနစ်",
-        "sw": "Mikono na Mabega 8"
+        "sw": "Mikono na Mabega Dakika 8"
       },
       "description": {
         "en": "An 8-minute arms and shoulders menu: chair dips, knee push-ups, shoulder taps and plank, twice through. For people who want to work their arms and shoulders. Adjust the intensity to how you feel."
@@ -4296,7 +4296,7 @@
         "th": "แบบฝึกวิ่ง 15 นาที",
         "vi": "Bài tập kỹ thuật chạy 15 phút",
         "my": "ပြေး လေ့ကျင့်ခန်း 15 မိနစ်",
-        "sw": "Mazoezi ya Kukimbia 15"
+        "sw": "Mazoezi ya Dakika 15 ya Kukimbia"
       },
       "description": {
         "ja": "ウォームアップのあと、膝上げ、スキップ、バウンディング、流しのドリルを9本(各30秒+休憩30秒)行ってクールダウンする15分。ランニングのフォームづくりに取り組む人向けです。体調に合わせて調整してください。",
@@ -4358,7 +4358,7 @@
         "th": "แบบฝึกวิ่ง 15 นาที",
         "vi": "Bài tập kỹ thuật chạy 15 phút",
         "my": "ပြေး လေ့ကျင့်ခန်း 15 မိနစ်",
-        "sw": "Mazoezi ya Kukimbia 15"
+        "sw": "Mazoezi ya Dakika 15 ya Kukimbia"
       },
       "description": {
         "en": "A 15-minute running drill session: warm-up, 9 drills of high knees, skips, bounding and strides (30 seconds each with 30 seconds rest), then a cool-down. For runners working on their form. Adjust the intensity to how you feel."
@@ -4538,7 +4538,7 @@
         "th": "ฝึกแชโดว์อิ้ง 10 นาที",
         "vi": "Luyện shadowing 10 phút",
         "my": "Shadowing လေ့ကျင့် 10 မိနစ်",
-        "sw": "Mazoezi ya Shadowing 10"
+        "sw": "Mazoezi ya Shadowing Dakika 10"
       },
       "description": {
         "ja": "英文8文を聞いて繰り返すシャドーイングを3周する10分。英語の発話練習を刻んで続けたい人向けです。音声ガイドをオンにして使ってください。",
@@ -4597,7 +4597,7 @@
         "th": "ฝึกแชโดว์อิ้ง 10 นาที",
         "vi": "Luyện shadowing 10 phút",
         "my": "Shadowing လေ့ကျင့် 10 မိနစ်",
-        "sw": "Mazoezi ya Shadowing 10"
+        "sw": "Mazoezi ya Shadowing Dakika 10"
       },
       "description": {
         "en": "Ten minutes of shadowing: eight English sentences to listen to and repeat, three times through. For people who want timed speaking practice. Turn the voice guide on."
@@ -4656,7 +4656,7 @@
         "th": "วอร์มนิ้วเปียโน 10 นาที",
         "vi": "Khởi động ngón tay piano 10 phút",
         "my": "စန္ဒရား လက်ချောင်း အပူပေး 10 မိနစ်",
-        "sw": "Kuamsha Vidole vya Piano 10"
+        "sw": "Kuamsha Vidole vya Piano Dakika 10"
       },
       "description": {
         "ja": "5本指スケール、アルペジオ、オクターブ、指くぐりを片手ずつ、最後に両手で行う10分の指ならし。ピアノ練習の前に手を温めたい人向けです。体調に合わせて調整してください。",
@@ -4715,7 +4715,7 @@
         "th": "วอร์มนิ้วเปียโน 10 นาที",
         "vi": "Khởi động ngón tay piano 10 phút",
         "my": "စန္ဒရား လက်ချောင်း အပူပေး 10 မိနစ်",
-        "sw": "Kuamsha Vidole vya Piano 10"
+        "sw": "Kuamsha Vidole vya Piano Dakika 10"
       },
       "description": {
         "en": "A 10-minute finger warm-up: five-finger scales, arpeggios, octaves and thumb-under crossings, one hand at a time and then both hands. For pianists who want to warm up before practice. Adjust it to how you feel."
@@ -4774,7 +4774,7 @@
         "th": "ฝึกกล้ามเนื้ออุ้งเชิงกราน 5 นาที",
         "vi": "Tập cơ sàn chậu 5 phút",
         "my": "တင်ပါးဆုံ ကြွက်သား လေ့ကျင့် 5 မိနစ်",
-        "sw": "Mazoezi ya Misuli ya Sakafu ya Nyonga 5"
+        "sw": "Mazoezi ya Misuli ya Sakafu ya Nyonga Dakika 5"
       },
       "description": {
         "ja": "ゆっくり締める8回、速く締める10回、ゆっくり8回を休憩を挟んで行う5分の骨盤底筋トレーニング。座ったまま音声の合図で取り組みたい人向けです。息を止めず、体調に合わせて無理のない範囲で行ってください。痛みや違和感がある場合は中止し、必要に応じて医療機関に相談してください。",
@@ -4833,7 +4833,7 @@
         "th": "ฝึกกล้ามเนื้ออุ้งเชิงกราน 5 นาที",
         "vi": "Tập cơ sàn chậu 5 phút",
         "my": "တင်ပါးဆုံ ကြွက်သား လေ့ကျင့် 5 မိနစ်",
-        "sw": "Mazoezi ya Misuli ya Sakafu ya Nyonga 5"
+        "sw": "Mazoezi ya Misuli ya Sakafu ya Nyonga Dakika 5"
       },
       "description": {
         "en": "Five minutes of pelvic floor training: 8 slow squeezes, 10 quick squeezes and 8 more slow squeezes with rests between. For people who want voice cues while seated. Keep breathing normally and stay within a comfortable range. Stop if you feel pain or discomfort, and consult a medical professional if needed."
@@ -4892,7 +4892,7 @@
         "th": "ฝึกการทรงตัว 8 นาที",
         "vi": "Tập thăng bằng 8 phút",
         "my": "ဟန်ချက်ညီ လေ့ကျင့် 8 မိနစ်",
-        "sw": "Mazoezi ya Usawa 8"
+        "sw": "Mazoezi ya Usawa Dakika 8"
       },
       "description": {
         "ja": "椅子につかまっての片脚立ちやかかと上げ下げ、壁の近くでのタンデム立ち、壁に沿ったかかと歩きとつま先歩きの8種目を行う8分のバランス訓練。必ず椅子や壁など、つかまれる場所の近くで行ってください。ふらついたらすぐに足をつき、めまいや痛みがある場合は中止してください。立てる秒数から始めて構いません。転倒を繰り返している方や持病のある方は、事前に医師などへ相談してください。",
@@ -4951,7 +4951,7 @@
         "th": "ฝึกการทรงตัว 8 นาที",
         "vi": "Tập thăng bằng 8 phút",
         "my": "ဟန်ချက်ညီ လေ့ကျင့် 8 မိနစ်",
-        "sw": "Mazoezi ya Usawa 8"
+        "sw": "Mazoezi ya Usawa Dakika 8"
       },
       "description": {
         "en": "Eight minutes of balance training: single-leg stands and heel raises holding a chair, tandem stances near a wall, then heel and toe walking along the wall. Always practise near a chair or wall you can hold. Put your foot down if you wobble, and stop if you feel dizzy or in pain. Start with as many seconds as you can manage. If you fall often or have a medical condition, consult a doctor first."
@@ -5364,7 +5364,7 @@
         "th": "ฝึกพูด 1 นาที 9 นาที",
         "vi": "Luyện nói 1 phút 9 phút",
         "my": "1 မိနစ် မိန့်ခွန်း လေ့ကျင့် 9 မိနစ်",
-        "sw": "Mazoezi ya Hotuba ya Dakika Moja 9"
+        "sw": "Mazoezi ya Dakika 9 ya Hotuba ya Dakika Moja"
       },
       "description": {
         "ja": "自己紹介から10年後の自分まで6つのテーマで1分話し、30秒振り返るを繰り返す9分。プレゼンや面接の練習をしたい人向けです。",
@@ -5423,7 +5423,7 @@
         "th": "ฝึกพูด 1 นาที 9 นาที",
         "vi": "Luyện nói 1 phút 9 phút",
         "my": "1 မိနစ် မိန့်ခွန်း လေ့ကျင့် 9 မိနစ်",
-        "sw": "Mazoezi ya Hotuba ya Dakika Moja 9"
+        "sw": "Mazoezi ya Dakika 9 ya Hotuba ya Dakika Moja"
       },
       "description": {
         "en": "Nine minutes of speaking practice: talk on six topics, from introducing yourself to yourself in 10 years, 1 minute each with a 30-second review. For people preparing for presentations or interviews."
@@ -5600,7 +5600,7 @@
         "th": "ฝึกวงสวิงกอล์ฟ 10 นาที",
         "vi": "Luyện vung gậy golf 10 phút",
         "my": "ဂေါ့ဖ် လွှဲ လေ့ကျင့် 10 မိနစ်",
-        "sw": "Mazoezi ya Swing ya Golf 10"
+        "sw": "Mazoezi ya Swing ya Golf Dakika 10"
       },
       "description": {
         "ja": "ハーフスイング、フルスイング、フォーム確認、片手スイングを2周する10分の素振りメニュー。自宅や練習場で素振りを習慣にしたい人向けです。周囲の安全を確認してください。",
@@ -5661,7 +5661,7 @@
         "th": "ฝึกวงสวิงกอล์ฟ 10 นาที",
         "vi": "Luyện vung gậy golf 10 phút",
         "my": "ဂေါ့ဖ် လွှဲ လေ့ကျင့် 10 မိနစ်",
-        "sw": "Mazoezi ya Swing ya Golf 10"
+        "sw": "Mazoezi ya Swing ya Golf Dakika 10"
       },
       "description": {
         "en": "A 10-minute swing practice: half swings, full swings, a form check and one-hand swings, twice through. For golfers who want a regular swing routine at home or on the range. Check that the area around you is clear."

@@ -932,7 +932,7 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "プランク姿勢で腰を左右にひねり、脇腹を意識して床に近づける",
-          "illustrationId": "side-plank",
+          "illustrationId": "plank-forearm",
           "names": {
             "ja": "プランクツイスト",
             "en": "Plank twists",
@@ -1050,7 +1050,7 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "座った姿勢で上体を後傾させ、膝を胸に引き寄せて下腹部を収縮させる",
-          "illustrationId": "knee-hug-supine",
+          "illustrationId": null,
           "names": {
             "ja": "ニートゥーチェスト",
             "en": "Knees to chest",
@@ -1109,7 +1109,7 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "プランク姿勢で腰を左右にひねり、脇腹を意識して床に近づける",
-          "illustrationId": "side-plank",
+          "illustrationId": "plank-forearm",
           "names": {
             "ja": "プランクツイスト",
             "en": "Plank twists",
@@ -1227,7 +1227,7 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "座った姿勢で上体を後傾させ、膝を胸に引き寄せて下腹部を収縮させる",
-          "illustrationId": "knee-hug-supine",
+          "illustrationId": null,
           "names": {
             "ja": "ニートゥーチェスト",
             "en": "Knees to chest",
@@ -1286,7 +1286,7 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "プランク姿勢で腰を左右にひねり、脇腹を意識して床に近づける",
-          "illustrationId": "side-plank",
+          "illustrationId": "plank-forearm",
           "names": {
             "ja": "プランクツイスト",
             "en": "Plank twists",
@@ -1477,8 +1477,8 @@
           "name": "ハムストリングストレッチ（右脚）",
           "durationSeconds": 40,
           "type": 1,
-          "description": "脚を前に伸ばし、股関節から上体を倒して太もも裏を伸ばす",
-          "illustrationId": "hamstring-fold-standing",
+          "description": "座って右脚を前に伸ばし、股関節から上体を前に倒して太もも裏を伸ばす",
+          "illustrationId": null,
           "names": {
             "ja": "ハムストリングストレッチ（右脚）",
             "en": "Hamstring stretch (right leg)",
@@ -1536,8 +1536,8 @@
           "name": "ハムストリングストレッチ（左脚）",
           "durationSeconds": 40,
           "type": 1,
-          "description": "脚を前に伸ばし、股関節から上体を倒して太もも裏を伸ばす（左脚）",
-          "illustrationId": "hamstring-fold-standing",
+          "description": "座って左脚を前に伸ばし、股関節から上体を前に倒して太もも裏を伸ばす",
+          "illustrationId": null,
           "names": {
             "ja": "ハムストリングストレッチ（左脚）",
             "en": "Hamstring stretch (left leg)",

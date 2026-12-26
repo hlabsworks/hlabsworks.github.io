@@ -82,7 +82,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "肩甲骨を背骨に寄せるように胸を開き、背中の意識を高める",
-        "illustrationId": "y-raise-prone",
+        "illustrationId": null,
         "names": {
           "ja": "肩甲骨引き寄せ（胸を開いて肩甲骨を寄せる）",
           "en": "Shoulder blade squeeze (open the chest, draw the blades together)",

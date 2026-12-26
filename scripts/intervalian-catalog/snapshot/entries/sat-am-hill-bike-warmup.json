@@ -23,7 +23,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "片脚立ちで膝を大きく回し、股関節の可動域を広げる",
-        "illustrationId": "hip-circle-standing",
+        "illustrationId": null,
         "names": {
           "ja": "股関節回し（大きく前後・左右に）",
           "en": "Hip circles (big, front to back and side to side)",
@@ -82,7 +82,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "かかとを大きく上げ下げし、ふくらはぎとアキレス腱を温める",
-        "illustrationId": "calf-stretch-wall",
+        "illustrationId": null,
         "names": {
           "ja": "ダイナミックカーフレイズ（かかと上げ下げ）",
           "en": "Dynamic calf raises (heels up and down)",

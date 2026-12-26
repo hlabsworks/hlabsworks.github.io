@@ -259,25 +259,65 @@
 
   function renderDailyLayersEmptyState(daily) {
     var el = document.getElementById("metrics-daily-layers-empty");
-    var canvas = document.getElementById("chart-daily-layers");
     if (!el) return;
-    if (daily && daily.length > 0) {
-      el.innerHTML = "";
-      if (canvas) canvas.style.display = "";
-      return;
-    }
-    el.innerHTML = "<p>日ごとの電気代を表示するためのデータがまだありません。</p>";
-    if (canvas) canvas.style.display = "none";
+    el.innerHTML = daily && daily.length > 0 ? "" : "<p>日ごとの電気代を表示するためのデータがまだありません。</p>";
+  }
+
+  // グラフを描けるか。描けないときは囲みごと隠す(高さは CSS で決まっているので、空きが残る)。
+  function canDraw(canvas, rows) {
+    var drawable = Boolean(window.Chart && rows && rows.length > 0);
+    canvas.parentNode.style.display = drawable ? "" : "none";
+    return drawable;
+  }
+
+  // 凡例を押して隠した系列か。グラフを作り直しても、隠したままにするために使う。
+  function isHidden(chart, index) {
+    return Boolean(chart) && !chart.isDatasetVisible(index);
+  }
+
+  // 狭いグラフかどうか。指定を値でなく関数で渡すと、端末を回して幅が変わっても見直される。
+  function isNarrow(context) {
+    return context.chart.width < 480;
+  }
+
+  // 2 つのグラフに共通の指定。new Chart に渡す直前に呼ばれるので、色もここでテーマに合わせる
+  // (Chart.js の既定の色は、暗い背景で読めない)。
+  function chartOptions(scales) {
+    var theme = getComputedStyle(document.documentElement);
+    Chart.defaults.color = theme.getPropertyValue("--secondary").trim();
+    Chart.defaults.borderColor = theme.getPropertyValue("--tertiary").trim();
+    return {
+      responsive: true,
+      // 枠の高さは CSS の .metrics-chart で決める。縦横比を保つと、狭い画面では凡例が枠を使い切る。
+      maintainAspectRatio: false,
+      elements: {
+        // 狭い画面では太い線が重なり、下の線が隠れて見分けられない。
+        line: { borderWidth: function (context) { return isNarrow(context) ? 1.5 : 3; } },
+      },
+      plugins: {
+        legend: {
+          position: "bottom",
+          // 色見本が 40px のままだと、いちばん長い凡例は幅の狭い端末で左右に出る。幅 320px の画面では
+          // 字も詰めないと収まらない。
+          labels: {
+            boxWidth: function (context) { return isNarrow(context) ? 12 : 40; },
+            font: function (context) { return { size: context.chart.width < 310 ? 11 : 12 }; },
+          },
+        },
+      },
+      scales: scales,
+    };
   }
 
   function renderDailyLayersChart(layers) {
     var daily = layers && layers.daily;
     renderDailyLayersEmptyState(daily);
     var canvas = document.getElementById("chart-daily-layers");
-    if (!canvas || !window.Chart || !daily || daily.length === 0) return;
-    var datasets = ["L0", "L1", "L1S", "L2", "L3"].map(function (key) {
+    if (!canvas || !canDraw(canvas, daily)) return;
+    var datasets = ["L0", "L1", "L1S", "L2", "L3"].map(function (key, i) {
       return {
         label: LAYER_NAMES[key],
+        hidden: isHidden(dailyLayerChartInstance, i),
         data: daily.map(function (d) {
           var layer = d.layers[key];
           return layer && layer.available ? layer[layerChartMetric] : null;
@@ -296,24 +336,21 @@
     dailyLayerChartInstance = new Chart(canvas.getContext("2d"), {
       type: "line",
       data: { labels: daily.map(function (d) { return d.date; }), datasets: datasets },
-      options: {
-        responsive: true,
-        plugins: { legend: { position: "bottom" } },
-        scales: {
-          x: { ticks: { maxTicksLimit: 14 } },
-          y: { title: { display: true, text: "円/日" } },
-        },
-      },
+      options: chartOptions({
+        x: { ticks: { maxTicksLimit: 14 } },
+        y: { title: { display: true, text: "円/日" } },
+      }),
     });
   }
 
   function renderLayerBillsChart(layers) {
     var canvas = document.getElementById("chart-layer-bills");
-    if (!canvas || !window.Chart || !layers || !layers.months || layers.months.length === 0) return;
-    var months = layers.months;
-    var datasets = ["L0", "L1", "L2", "L3"].map(function (key) {
+    var months = layers && layers.months;
+    if (!canvas || !canDraw(canvas, months)) return;
+    var datasets = ["L0", "L1", "L2", "L3"].map(function (key, i) {
       return {
         label: LAYER_NAMES[key],
+        hidden: isHidden(layerChartInstance, i),
         data: months.map(function (m) {
           var layer = m.layers[key];
           return layer && layer.available ? layer[layerChartMetric] : null;
@@ -327,11 +364,7 @@
     layerChartInstance = new Chart(canvas.getContext("2d"), {
       type: "bar",
       data: { labels: months.map(function (m) { return m.billing_month; }), datasets: datasets },
-      options: {
-        responsive: true,
-        plugins: { legend: { position: "bottom" } },
-        scales: { y: { title: { display: true, text: "円" } } },
-      },
+      options: chartOptions({ y: { title: { display: true, text: "円" } } }),
     });
   }
 
@@ -512,7 +545,7 @@
     el.innerHTML =
       "<p>直近" + cumulative.months_included + "請求月の累計で <strong>" + yen(cumulative.saving_yen_fit) +
       "</strong> 節約できています（そのうち SolarChargeController の効果: " + yen(savingL2L3Yen) + "）。</p>" +
-      "<canvas id=\"chart-layer-bills\" height=\"140\"></canvas>" +
+      "<div class=\"metrics-chart\"><canvas id=\"chart-layer-bills\"></canvas></div>" +
       "<div id=\"metrics-layer-cumulative-table\"></div>" +
       "<div id=\"metrics-l1s-branch-table\"></div>" +
       "<div id=\"metrics-preliminary-months\"></div>";
@@ -570,6 +603,14 @@
     syncButtons();
   }
 
+  // サイト名の隣のボタンで明るい・暗いを切り替えたら、グラフを描き直して色を合わせる。
+  function bindChartsToTheme(layers) {
+    new MutationObserver(function () {
+      renderDailyLayersChart(layers);
+      renderLayerBillsChart(layers);
+    }).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  }
+
   function init() {
     var daily = readJSON("metrics-daily-data");
     var layers = readJSON("metrics-layers-data");
@@ -579,6 +620,7 @@
     renderMonthlySection(layers);
     renderLayerToggle(layers);
     bindPreliminaryMonthsToPriceToggle(layers);
+    bindChartsToTheme(layers);
   }
 
   if (document.readyState === "loading") {

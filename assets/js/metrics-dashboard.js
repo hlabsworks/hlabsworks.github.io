@@ -53,6 +53,17 @@
     return "<span class=\"metrics-badge\">" + escapeHtml(text) + "</span>";
   }
 
+  // 金額と請求月は途中で折らない(metrics.css の .metrics-nowrap)。
+  function nowrap(html) {
+    return "<span class=\"metrics-nowrap\">" + html + "</span>";
+  }
+
+  // 表の中の長い製品名は、語の切れ目でだけ折れるようにする。LAYER_NAMES はグラフの凡例にも
+  // 使うので定数は変えず、表の HTML にだけ足す。
+  function withWordBreakPoints(tableHtml) {
+    return tableHtml.replace(/SolarChargeController/g, "Solar<wbr>Charge<wbr>Controller");
+  }
+
   // 請求月の文字列("2026-09-02"等)から月番号(9)だけを取り出す（月ごとの節約額表示がまだ
   // 無い間の「最初の月（2026年9月分）は10月上旬に表示されます」文言に使う）。
   function monthOf(dateStr) {
@@ -89,7 +100,7 @@
   function diffCellHtml(prevVal, curVal, tag) {
     tag = tag || "td";
     var diff = curVal - prevVal;
-    return "<" + tag + " class=\"" + diffClass(diff) + "\">" + diffAmountText(diff) + "</" + tag + ">";
+    return "<" + tag + " class=\"" + diffClass(diff) + "\">" + nowrap(diffAmountText(diff)) + "</" + tag + ">";
   }
 
   // --- 4つの構成（L0/L1/L2/L3、data/metrics/layers.json） -------------------------------
@@ -164,7 +175,7 @@
       return "<td>―</td>";
     }
     var diff = curLayer[layerChartMetric] - prevLayer[layerChartMetric];
-    return "<td class=\"" + diffClass(diff) + "\">" + escapeHtml(subject) + "で " + diffAmountText(diff) + "</td>";
+    return "<td class=\"" + diffClass(diff) + "\">" + escapeHtml(subject) + "で " + nowrap(diffAmountText(diff)) + "</td>";
   }
 
   // 「今月ここまでの電気代」カード。確定月を待たず、今そろっているデータだけで
@@ -193,7 +204,7 @@
     var rows = LAYER_ORDER.map(function (key, i) {
       var cur = layersByKey[key];
       var diffCell = i === 0 ? "<td>―</td>" : stepDiffCellHtml(LAYER_DIFF_SUBJECT[key], layersByKey[LAYER_ORDER[i - 1]], cur);
-      return "<tr><td>" + LAYER_NAMES[key] + "</td><td>" + inProgressAmountText(cur) + "</td>" + diffCell + "</tr>";
+      return "<tr><td>" + LAYER_NAMES[key] + "</td><td>" + nowrap(inProgressAmountText(cur)) + "</td>" + diffCell + "</tr>";
     }).join("");
 
     var l0l3Available = l0 && l0.available && l3 && l3.available;
@@ -212,8 +223,8 @@
     el.innerHTML =
       "<p>" + badges.join(" ") + "</p>" +
       introText +
-      "<table><thead><tr><th>構成</th><th>電気代</th><th>1つ前の構成との差</th></tr></thead>" +
-      "<tbody>" + rows + "</tbody></table>" +
+      withWordBreakPoints("<table><thead><tr><th>構成</th><th>電気代</th><th>1つ前の構成との差</th></tr></thead>" +
+        "<tbody>" + rows + "</tbody></table>") +
       totalHtml +
       cloudyNote +
       noHomeBatteryBranchHtml(layersByKey.L1, ip.layers.L1S);
@@ -225,7 +236,7 @@
   function noHomeBatteryBranchHtml(l1, l1s) {
     var row2Cells;
     if (l1s && l1s.available) {
-      row2Cells = "<td>" + inProgressAmountText(l1s) + "</td>" + stepDiffCellHtml("SolarChargeController", l1, l1s);
+      row2Cells = "<td>" + nowrap(inProgressAmountText(l1s)) + "</td>" + stepDiffCellHtml("SolarChargeController", l1, l1s);
     } else {
       var reasonLabel = l1s && l1s.unavailable_reason ? l1s.unavailable_reason.reason_label : "";
       row2Cells = "<td>―</td><td>" + escapeHtml(reasonLabel) + "</td>";
@@ -236,11 +247,11 @@
       : "";
     return (
       "<h3>家庭用蓄電池が無いご家庭なら</h3>" +
-      "<table><thead><tr><th>構成</th><th>電気代</th><th>太陽光だけとの差</th></tr></thead>" +
-      "<tbody>" +
-      "<tr><td>" + LAYER_NAMES.L1 + "</td><td>" + inProgressAmountText(l1) + "</td><td>―</td></tr>" +
-      "<tr><td>" + LAYER_NAMES.L1S + "</td>" + row2Cells + "</tr>" +
-      "</tbody></table>" +
+      withWordBreakPoints("<table><thead><tr><th>構成</th><th>電気代</th><th>太陽光だけとの差</th></tr></thead>" +
+        "<tbody>" +
+        "<tr><td>" + LAYER_NAMES.L1 + "</td><td>" + nowrap(inProgressAmountText(l1)) + "</td><td>―</td></tr>" +
+        "<tr><td>" + LAYER_NAMES.L1S + "</td>" + row2Cells + "</tr>" +
+        "</tbody></table>") +
       "<p class=\"metrics-notes\">ポータブル電源には、今つないでいる家電だけをつなぐ前提で試算しています。</p>" +
       cloudyNote
     );
@@ -340,22 +351,22 @@
       var m = monthsByKey[billing_month];
       var l0 = m.layers.L0.net_cost_fit_yen, l1 = m.layers.L1.net_cost_fit_yen;
       var l2 = m.layers.L2.net_cost_fit_yen, l3 = m.layers.L3.net_cost_fit_yen;
-      var monthLabel = escapeHtml(billing_month) +
+      var monthLabel = nowrap(escapeHtml(billing_month)) +
         (m.layers.L0.estimation === "scaled" ? " " + badge("一部の日を補って計算") : "");
       return "<tr>" +
         "<td>" + monthLabel + "</td>" +
-        "<td>" + yen(l0) + "</td>" +
+        "<td>" + nowrap(yen(l0)) + "</td>" +
         diffCellHtml(l0, l1) +
-        "<td>" + yen(l1) + "</td>" +
+        "<td>" + nowrap(yen(l1)) + "</td>" +
         diffCellHtml(l1, l2) +
-        "<td>" + yen(l2) + "</td>" +
+        "<td>" + nowrap(yen(l2)) + "</td>" +
         diffCellHtml(l2, l3) +
-        "<td>" + yen(l3) + "</td>" +
+        "<td>" + nowrap(yen(l3)) + "</td>" +
         diffCellHtml(l0, l3) +
         "</tr>";
     }).join("");
     var c = cumulative.net_cost_fit_yen;
-    el.innerHTML =
+    el.innerHTML = withWordBreakPoints(
       "<table>" +
       "<thead><tr><th>請求月</th>" +
       "<th>" + LAYER_NAMES.L0 + "</th><th>太陽光の効果</th>" +
@@ -363,13 +374,13 @@
       "<th>" + LAYER_NAMES.L2 + "</th><th>SolarChargeControllerの効果</th>" +
       "<th>" + LAYER_NAMES.L3 + "</th><th>合計の効果</th></tr></thead>" +
       "<tbody>" + rows + "</tbody>" +
-      "<tfoot><tr><th>累計（" + escapeHtml(cumulative.months_included) + "請求月）</th>" +
-      "<th>" + yen(c.L0) + "</th>" + diffCellHtml(c.L0, c.L1, "th") +
-      "<th>" + yen(c.L1) + "</th>" + diffCellHtml(c.L1, c.L2, "th") +
-      "<th>" + yen(c.L2) + "</th>" + diffCellHtml(c.L2, c.L3, "th") +
-      "<th>" + yen(c.L3) + "</th>" + diffCellHtml(c.L0, c.L3, "th") +
+      "<tfoot><tr><th>累計（" + nowrap(escapeHtml(cumulative.months_included) + "請求月") + "）</th>" +
+      "<th>" + nowrap(yen(c.L0)) + "</th>" + diffCellHtml(c.L0, c.L1, "th") +
+      "<th>" + nowrap(yen(c.L1)) + "</th>" + diffCellHtml(c.L1, c.L2, "th") +
+      "<th>" + nowrap(yen(c.L2)) + "</th>" + diffCellHtml(c.L2, c.L3, "th") +
+      "<th>" + nowrap(yen(c.L3)) + "</th>" + diffCellHtml(c.L0, c.L3, "th") +
       "</tr></tfoot>" +
-      "</table>";
+      "</table>");
   }
 
   // 月ごとの「家庭用蓄電池が無いご家庭なら」分岐表（DDR §6）。cumulative.billing_monthsの
@@ -392,11 +403,11 @@
       var l1sAmount = "―", diffCell = "<td>―</td>";
       if (l1s && l1s.available) {
         anyL1sAvailable = true;
-        l1sAmount = yen(l1s.net_cost_fit_yen);
+        l1sAmount = nowrap(yen(l1s.net_cost_fit_yen));
         diffCell = diffCellHtml(l1.net_cost_fit_yen, l1s.net_cost_fit_yen);
       }
-      return "<tr><td>" + escapeHtml(billing_month) + "</td>" +
-        "<td>" + yen(l1.net_cost_fit_yen) + "</td>" +
+      return "<tr><td>" + nowrap(escapeHtml(billing_month)) + "</td>" +
+        "<td>" + nowrap(yen(l1.net_cost_fit_yen)) + "</td>" +
         "<td>" + l1sAmount + "</td>" + diffCell + "</tr>";
     }).join("");
     if (!anyL1sAvailable) {
@@ -406,17 +417,17 @@
     var totalRow = "";
     if (cumulative.net_cost_fit_yen.L1S !== undefined) {
       totalRow = "<tfoot><tr><th>累計</th>" +
-        "<th>" + yen(cumulative.net_cost_fit_yen.L1) + "</th>" +
-        "<th>" + yen(cumulative.net_cost_fit_yen.L1S) + "</th>" +
+        "<th>" + nowrap(yen(cumulative.net_cost_fit_yen.L1)) + "</th>" +
+        "<th>" + nowrap(yen(cumulative.net_cost_fit_yen.L1S)) + "</th>" +
         diffCellHtml(cumulative.net_cost_fit_yen.L1, cumulative.net_cost_fit_yen.L1S, "th") +
         "</tr></tfoot>";
     }
     el.innerHTML =
       "<h3>家庭用蓄電池が無いご家庭なら（月ごと）</h3>" +
-      "<table><thead><tr><th>請求月</th><th>" + LAYER_NAMES.L1 + "</th><th>" + LAYER_NAMES.L1S +
-      "</th><th>SolarChargeControllerの効果</th></tr></thead>" +
-      "<tbody>" + rows + "</tbody>" + totalRow +
-      "</table>";
+      withWordBreakPoints("<table><thead><tr><th>請求月</th><th>" + LAYER_NAMES.L1 + "</th><th>" + LAYER_NAMES.L1S +
+        "</th><th>SolarChargeControllerの効果</th></tr></thead>" +
+        "<tbody>" + rows + "</tbody>" + totalRow +
+        "</table>");
   }
 
   // 追補(2026-09-26「速報＋改訂」方式): layers.preliminary_months[]（確定条件
@@ -444,8 +455,8 @@
       .map(function (m) {
         var ym = yearMonthOf(m.usage_period.start);
         var label = ym.year + "年" + ym.month + "月分";
-        return "<tr><td>" + escapeHtml(label) + " " + badge("速報") + "</td>" +
-          "<td>" + yen(m.layers.L3[layerChartMetric]) + "</td></tr>";
+        return "<tr><td>" + nowrap(escapeHtml(label)) + " " + badge("速報") + "</td>" +
+          "<td>" + nowrap(yen(m.layers.L3[layerChartMetric])) + "</td></tr>";
       })
       .join("");
     if (!rows) {

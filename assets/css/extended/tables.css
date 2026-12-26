@@ -1,0 +1,45 @@
+/*
+ * 本文の表すべてに効く指定。テーマの reset.css は table に word-break: keep-all を付けるため、
+ * 日本語が区切れず、スマホで表が画面の外に切れる。どこでも折り返せる overflow-wrap: anywhere は、
+ * 記事の数字と単位や英単語を途中で切るので、ここには付けない。line-break: strict は、行の頭に
+ * 「ー」や小さい文字が来ないようにする。
+ */
+.post-content table {
+  word-break: normal;
+  line-break: strict;
+}
+
+/* 1 文字だけ次の行に回らないように、行の長さをそろえる。text-wrap: pretty は、Safari で表の文字が
+ * 1 文字ずつ縦に並ぶことがあるので使わない。見出しは 540px 以下だけにする(広い画面では
+ * 「（売電16 / 円で計算）」のように割れるため)。 */
+.post-content > table td {
+  text-wrap: balance;
+}
+
+@media (max-width: 540px) {
+  .post-content > table th {
+    text-wrap: balance;
+  }
+}
+
+/* 数字の列は Markdown の区切りの行を ---: にする。右寄せのセルは折り返さず、数字と単位が
+ * 離れないようにする。 */
+.post-content td[style*="text-align:right"] {
+  white-space: nowrap;
+}
+
+/* 記事の表(本文の直下の表)は、狭い画面では字と余白を詰め、列の最小幅を小さくする。.app-* と
+ * 計測のページの表は囲みの中にあるので当たらない。.post-single は、テーマのセルの指定より弱くならない
+ * ように付ける。最小幅は、余白と罫線を引いても 2 文字が入る幅にする(足りないと、端末の字体によっては
+ * 見出しが 1 文字ずつ縦に並ぶ)。 */
+@media (max-width: 600px) {
+  .post-content > table {
+    font-size: 0.85em;
+  }
+
+  .post-single .post-content.md-content > table th,
+  .post-single .post-content.md-content > table td {
+    min-width: 3.5em;
+    padding: 6px 8px;
+  }
+}

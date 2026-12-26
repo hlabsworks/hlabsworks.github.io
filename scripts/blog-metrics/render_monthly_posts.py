@@ -314,7 +314,7 @@ def render_markdown(snapshot: dict) -> str:
         table_rows.append(("CO2排出削減量（試算）", co2_kg, lambda v: f"{v:.1f}kg"))
     parts.append("")
     parts.append("| 項目 | 値 |")
-    parts.append("|---|---|")
+    parts.append("|---|---:|")
     for label, value, fmt in table_rows:
         if value is None:
             continue
@@ -330,7 +330,7 @@ def render_markdown(snapshot: dict) -> str:
     parts.append("## 構成別の電気代")
     parts.append("")
     parts.append("| 構成 | 実質電気代（売電16円で計算） | 実質電気代（売電8円で計算） | 買電 kWh | 売電 kWh |")
-    parts.append("|---|---|---|---|---|")
+    parts.append("|---|---:|---:|---:|---:|")
     for key in ("L0", "L1", "L2"):
         row = layers[key]
         parts.append(

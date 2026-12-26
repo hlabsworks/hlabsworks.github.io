@@ -730,6 +730,332 @@ print('1' if re.search(r'dl\.business-info[^{}]*\{[^{}]*display\s*:\s*block', cs
 ")
 if [ "$CSS_OK" = "1" ]; then ok; else fail "事業者情報の表: 出力CSSに dl.business-info の display:block 上書きルールが見つからない"; fi
 
+echo "# 本文の表の折り返し: テーマの word-break: keep-all を打ち消す .post-content table の指定が出力CSSに含まれること"
+# テーマの reset.css の table { word-break: keep-all } のままだと日本語が区切れず、スマホで表が
+# 画面の外に切れる。上書き(assets/css/extended/tables.css)が、連結・minify後のCSSにも残ること。
+TABLE_CSS_OK=$(printf '%s' "$CSS_TEXT" | python3 -c "
+import re, sys
+css = sys.stdin.read()
+print('1' if re.search(r'\.post-content\s+table\s*\{[^{}]*word-break\s*:\s*normal', css) else '0')
+")
+if [ "$TABLE_CSS_OK" = "1" ]; then ok; else fail "本文の表の折り返し: 出力CSSに .post-content table の word-break:normal が見つからない"; fi
+
+echo "# 記事の表の幅: 幅600px以下で字を小さくし、セルの最小幅は余白と罫線を引いても 2 文字が入ること"
+# 最小幅が 2 文字に足りないと、端末の字体によっては短い見出し(「発電」など)が 1 文字ずつ縦に並ぶ。
+printf '%s' "$CSS_TEXT" > "$T/all.css"
+python3 - "$T/all.css" <<'PYEOF' > "$T/narrowtable.out" 2>&1
+import re
+import sys
+
+css = open(sys.argv[1], encoding="utf-8").read()
+base = float(re.search(r"(?<![\w.-])body\{[^{}]*?font-size:\s*([\d.]+)px", css).group(1))
+scale = re.search(r"\.post-content\s*>\s*table\s*\{[^{}]*font-size:\s*(0?\.\d+)em", css)
+cell = re.search(r"\.md-content\s*>\s*table\s+td\s*\{([^{}]*)\}", css)
+if not scale or not cell:
+    sys.exit("出力CSSに、記事の表の字を小さくする指定か、セルの指定が無い")
+min_width = float(re.search(r"min-width:\s*([\d.]+)em", cell.group(1)).group(1))
+side_padding = float(re.search(r"padding:\s*[\d.]+px\s+([\d.]+)px", cell.group(1)).group(1))
+font = base * float(scale.group(1))
+usable = min_width * font - 2 * side_padding - 2
+if usable < 2 * font:
+    sys.exit(f"最小幅から余白と罫線を引くと {usable:.1f}px で、2 文字({2 * font:.1f}px)が入らない")
+PYEOF
+NARROW_TABLE_RC=$?
+if [ "$NARROW_TABLE_RC" = 0 ]; then ok; else fail "記事の表の幅: $(cat "$T/narrowtable.out")"; fi
+
+echo "# 計測のページの 4 列の表: 幅600px以下で字を 0.8em 以下にする指定が出力CSSに含まれること"
+# SolarChargeController を含む見出しが 2 列に入るので、大きくすると幅 360px の画面で横に動く。
+L1S_NARROW_OK=$(printf '%s' "$CSS_TEXT" | python3 -c "
+import re, sys
+css = sys.stdin.read()
+sizes = [float(m) for block in re.findall(r'#metrics-l1s-branch-table td\{([^{}]*)\}', css)
+         for m in re.findall(r'font-size:\s*(0?\.\d+)em', block)]
+print('1' if sizes and sizes[-1] <= 0.8 else '0')
+")
+if [ "$L1S_NARROW_OK" = "1" ]; then ok; else fail "計測のページの4列の表: 出力CSSの #metrics-l1s-branch-table td の字が 0.8em より大きい"; fi
+
+echo "# 表の折り返し方: 月ごとの比較表を601px以上で詰める指定と、行の頭の禁則・行の長さの指定が出力CSSにあること"
+# 本文の幅 720px では、字と余白を詰めないと 9 列が入りきらず、右の列が隠れる。
+python3 - "$T/all.css" <<'PYEOF' > "$T/wrapcheck.out" 2>&1
+import re
+import sys
+
+css = re.sub(r"/\*.*?\*/", "", open(sys.argv[1], encoding="utf-8").read(), flags=re.S)
+
+
+def rules(text, media=""):
+    """(@media の条件, セレクタの一覧, 宣言) を書かれた順に返す。"""
+    start = 0
+    while (brace := text.find("{", start)) >= 0:
+        depth, end = 1, brace + 1
+        while depth and end < len(text):
+            depth += {"{": 1, "}": -1}.get(text[end], 0)
+            end += 1
+        head, body = text[start:brace].split(";")[-1].strip(), text[brace + 1:end - 1]
+        if head.startswith("@media"):
+            yield from rules(body, head)
+        elif not head.startswith("@"):
+            yield media, [re.sub(r"\s*>\s*", ">", part.strip()) for part in head.split(",")], body
+        start = end
+
+
+RULES = list(rules(css))
+
+
+def declared(selector, applies):
+    values = {}
+    for media, selectors, body in RULES:
+        if selector in selectors and applies(media):
+            for part in body.split(";"):
+                name, _, value = part.partition(":")
+                values[name.strip()] = value.strip()
+    return values
+
+
+def over_600(media):
+    return not re.search(r"max-width:\s*600px", media)
+
+
+def any_width(media):
+    return media == ""
+
+
+def up_to_540(media):
+    return re.search(r"max-width:\s*540px", media) is not None
+
+
+def over_540(media):
+    return not up_to_540(media)
+
+
+def side_paddings(style):
+    """(左, 右) の padding の指定。"""
+    values = style.get("padding", "").split()
+    right = values[1] if len(values) > 1 else "".join(values)
+    left = values[3] if len(values) > 3 else right
+    return style.get("padding-left", left), style.get("padding-right", right)
+
+
+def at_most_03em(value):
+    match = re.fullmatch(r"0|(\d*\.?\d+)em", value)
+    return bool(match) and float(match.group(1) or 0) <= 0.3
+
+
+problems = []
+cell = declared("#metrics-layer-cumulative-table td", over_600)
+size = re.fullmatch(r"(0?\.\d+)em", cell.get("font-size", ""))
+if cell.get("min-width") != "0" or not size or float(size.group(1)) > 0.75:
+    problems.append("月ごとの比較表のセルが、601px以上で min-width:0 と 0.75em 以下の字になっていない")
+# 左右の余白を広げると、パソコンで右の列がまた隠れる。
+for tag in ("th", "td"):
+    paddings = side_paddings(declared("#metrics-layer-cumulative-table " + tag, over_600))
+    if not all(at_most_03em(value) for value in paddings):
+        problems.append(f"月ごとの比較表の {tag} の左右の余白が、601px以上で 0.3em 以下になっていない")
+if declared("#metrics-layer-cumulative-table table", any_width).get("text-wrap") != "balance":
+    problems.append("月ごとの比較表に text-wrap:balance が無い")
+if declared(".post-content table", any_width).get("line-break") != "strict":
+    problems.append("本文の表に line-break:strict が無い")
+if declared(".post-content>table td", any_width).get("text-wrap") != "balance":
+    problems.append("記事の表の本文のセルに text-wrap:balance が無い")
+if declared(".post-content>table th", up_to_540).get("text-wrap") != "balance":
+    problems.append("記事の表の見出しに、540px以下の text-wrap:balance が無い")
+# 広い画面で見出しまでそろえると、「（売電16 / 円で計算）」のように数と単位が割れる。
+if any(declared(selector, over_540).get("text-wrap") for selector in (".post-content>table", ".post-content>table th")):
+    problems.append("記事の表の見出しが、541px以上でも行の長さをそろえる指定になっている")
+if "text-wrap:pretty" in re.sub(r"\s", "", css):
+    problems.append("text-wrap:pretty がある(Safari で表の文字が 1 文字ずつ縦に並ぶことがある)")
+if problems:
+    sys.exit(" / ".join(problems))
+PYEOF
+WRAP_CHECK_RC=$?
+if [ "$WRAP_CHECK_RC" = 0 ]; then ok; else fail "表の折り返し方: $(cat "$T/wrapcheck.out")"; fi
+
+echo "# 計測のページの表: CSSの表の指定が、JSが表を作る囲みのidに当たっていること"
+# 囲みの id と同じ名前の class を指定してしまうと、どの表にも当たらないまま気づけない。
+python3 - "$DEST" "$REPO_ROOT/layouts/metrics/list.html" <<'PYEOF' > "$T/metricscheck.out" 2>"$T/metricscheck.err"
+import pathlib
+import re
+import sys
+
+dest = pathlib.Path(sys.argv[1])
+css = "".join(path.read_text(encoding="utf-8") for path in sorted(dest.rglob("*.css")))
+script = (dest / "js/metrics-dashboard.js").read_text(encoding="utf-8")
+sources = script + pathlib.Path(sys.argv[2]).read_text(encoding="utf-8")
+# 表を作る関数の中で getElementById している要素が、表の入る囲み。
+containers = sorted({
+    element for body in re.split(r"\n  function ", script) if "<table" in body
+    for element in re.findall(r'getElementById\("([^"]+)"\)', body)
+})
+selectors = [
+    selector.strip() for group in re.findall(r"([^{}]+)\{[^{}]*\}", css) for selector in group.split(",")
+    if re.search(r"[#.]metrics-[\w-]+\s(?:.*\s)?(?:table|th|td)\b", selector.strip())
+]
+problems = []
+for element in containers:
+    if not re.search(rf'id=\\?"{element}\\?"', sources):
+        problems.append(f"id={element} の要素が list.html にも JS にも無い")
+    if not any(selector.split()[0] == f"#{element}" for selector in selectors):
+        problems.append(f"#{element} の表に当たる指定が無い")
+for selector in selectors:
+    if selector.split()[0] not in [f"#{element}" for element in containers]:
+        problems.append(f"どの表にも当たらない指定: {selector}")
+if "Solar<wbr>Charge<wbr>Controller" not in script:
+    problems.append("表の SolarChargeController に語の切れ目の折り返し位置が無い")
+if not (re.search(r"\.metrics-nowrap\s*\{[^{}]*white-space\s*:\s*nowrap", css) and "metrics-nowrap" in script):
+    problems.append("金額と請求月を折らない .metrics-nowrap が、CSS と JS の両方にそろっていない")
+for problem in problems:
+    print(f"FAIL:{problem}")
+print(f"SUMMARY:{len(containers)}:{len(problems)}")
+PYEOF
+METRICS_CHECK_RC=$?
+if [ "$METRICS_CHECK_RC" = 0 ]; then ok; else fail "計測のページの表の検査のPythonが異常終了した(rc=$METRICS_CHECK_RC): $(cat "$T/metricscheck.err")"; fi
+SAW_METRICS_SUMMARY=0
+while IFS= read -r line; do
+  case "$line" in
+    FAIL:*) fail "計測のページの表: ${line#FAIL:}" ;;
+    SUMMARY:*)
+      SAW_METRICS_SUMMARY=1
+      rest="${line#SUMMARY:}"
+      containers_n="${rest%%:*}"; metrics_bad_n="${rest#*:}"
+      echo "  表の囲みの id: ${containers_n} 個、不備: ${metrics_bad_n} 件"
+      if [ "$containers_n" -lt 4 ]; then
+        fail "計測のページの表: 表の囲みの id が4個未満(${containers_n}個)。検査漏れの疑い"
+      elif [ "$metrics_bad_n" = "0" ]; then
+        ok
+      fi
+      ;;
+  esac
+done < "$T/metricscheck.out"
+if [ "$SAW_METRICS_SUMMARY" = 1 ]; then ok; else fail "計測のページの表の検査のSUMMARY行が出力されなかった"; fi
+
+echo "# 数字の列: 記事と月次レポートの数の列が、右寄せで折り返さない指定に当たること"
+# 数字の列は Markdown の区切りの行を ---: にする。CSS は Hugo が右寄せのセルに付ける style を
+# 見るので、Hugo の版(CI は 0.148.2)が変わって書き方が変わったら気づけるようにする。
+# この検査は公開の前に走るので、行の見出しや、数と文がまざる列は対象にしない(正しい表で公開が
+# 止まらないように、列ごとに見る)。
+python3 - "$DEST" "$MONTHLY_REPORT_URL" <<'PYEOF' > "$T/numbercheck.out" 2>"$T/numbercheck.err"
+import pathlib
+import re
+import sys
+from html.parser import HTMLParser
+
+# 数。単位と、かっこ書きの注(例「14,336Wh（14.3kWh）」)が付いてもよい。1 つ目のグループが単位。
+NUMBER = re.compile(r"[−+\-]?\d[\d,.]*(\s?(?:円|Wh|kWh|kW|W|kg|%|V))?(?:（[^）]*）)?")
+
+
+class Columns(HTMLParser):
+    """td を (表の番号, 列の番号) ごとにためる。"""
+
+    def __init__(self):
+        super().__init__()
+        self.columns = {}
+        self.table = self.column = -1
+        self.open = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag in ("td", "th", "tr"):
+            self.close_cell()
+        if tag == "table":
+            self.table += 1
+        elif tag == "tr":
+            self.column = -1
+        elif tag in ("td", "th"):
+            self.column += 1
+        if tag == "td":
+            self.open = [dict(attrs).get("style") or "", ""]
+
+    def handle_endtag(self, tag):
+        if tag in ("td", "tr", "table"):
+            self.close_cell()
+
+    def handle_data(self, data):
+        if self.open:
+            self.open[1] += data
+
+    def close_cell(self):
+        if self.open:
+            cell = (self.open[0], self.open[1].strip())
+            self.columns.setdefault((self.table, self.column), []).append(cell)
+        self.open = None
+
+
+def check_tables(html, needle):
+    """(数の列のセルの数, 不備) を返す。数の列は、1 列目を除き、空と「―」だけのセル以外がすべて数で、
+    単位のあるセルを含む列。needle は右寄せのセルの style に含まれるはずの文字列。"""
+    parser = Columns()
+    parser.feed(html)
+    parser.close()
+    count, found = 0, []
+    for (_, column), cells in parser.columns.items():
+        filled = [(style, text) for style, text in cells if text.strip("―—–-")]
+        numbers = [NUMBER.fullmatch(text) for _, text in filled]
+        if column == 0 or not all(numbers) or not any(number.group(1) for number in numbers):
+            continue
+        count += len(filled)
+        if any(needle not in style for style, _ in filled):
+            found.append(f"「{filled[0][1]}」の列が右寄せ(---:)でない")
+    return count, found
+
+
+def sample_table(header, *rows):
+    body = "".join("<tr>" + "".join(f"<td>{cell}</td>" for cell in row) + "</tr>" for row in rows)
+    head = "".join(f"<th>{cell}</th>" for cell in header)
+    return f"<table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>"
+
+
+dest = pathlib.Path(sys.argv[1])
+css = "".join(path.read_text(encoding="utf-8") for path in sorted(dest.rglob("*.css")))
+rule = re.search(r'\.post-content\s+td\[style\*=("[^"]*"|[^\]]*)\]\s*\{[^{}]*white-space\s*:\s*nowrap', css)
+monthly = dest / sys.argv[2]
+problems = []
+checked = {"monthly": 0, "article": 0}
+# 検査そのものの見本: 正しい表は通し、数の列が左寄せの表は落ちること。
+for name, sample, expected in (
+    ("行の見出しが数と単位の表", sample_table(("出力", "表示"), ("1200 W", "黄色で知らせる"), ("1400 W", "赤で知らせる")), False),
+    ("数の行と文の行がまざる表", sample_table(("項目", "内容"), ("定格の出力", "1500W"), ("差し込み口", "4 口とも同じ")), False),
+    ("数の列が左寄せの表", sample_table(("機器", "容量"), ("A", "2,048Wh"), ("合計", "")), True),
+    ("「―」がまざる数の列が左寄せの表", sample_table(("機器", "容量"), ("A", "2,048Wh"), ("B", "―")), True),
+    ("kW の列が左寄せの表", sample_table(("機器", "出力"), ("A", "1.5kW"), ("B", "3 kW")), True),
+):
+    if bool(check_tables(sample, "text-align:right")[1]) != expected:
+        problems.append(f"検査の見本の結果が違う: {name}")
+if not rule:
+    problems.append("出力CSSに右寄せのセルを折り返さない指定が無い")
+else:
+    needle = rule.group(1).strip('"')
+    pages = [monthly, *sorted(dest.glob("labs/*/20[0-9][0-9]/*/index.html"))]
+    for page in pages:
+        count, found = check_tables(page.read_text(encoding="utf-8"), needle)
+        checked["monthly" if page == monthly else "article"] += count
+        problems.extend(f"{page.relative_to(dest)}: {problem}" for problem in found)
+for problem in problems:
+    print(f"FAIL:{problem}")
+print(f"SUMMARY:{checked['monthly']}:{checked['article']}:{len(problems)}")
+PYEOF
+NUMBER_CHECK_RC=$?
+if [ "$NUMBER_CHECK_RC" = 0 ]; then ok; else fail "数字の列の検査のPythonが異常終了した(rc=$NUMBER_CHECK_RC): $(cat "$T/numbercheck.err")"; fi
+SAW_NUMBER_SUMMARY=0
+while IFS= read -r line; do
+  case "$line" in
+    FAIL:*) fail "数字の列: ${line#FAIL:}" ;;
+    SUMMARY:*)
+      SAW_NUMBER_SUMMARY=1
+      IFS=: read -r _ monthly_cells_n article_cells_n number_bad_n <<<"$line"
+      echo "  数の列のセル: 月次レポート ${monthly_cells_n} 個、記事 ${article_cells_n} 個、不備: ${number_bad_n} 件"
+      if [ "$number_bad_n" = "0" ]; then
+        # 月次レポートは固定の見本から作るので、数の列がすべて数えられる(項目・値の 8 と、構成別の
+        # 4 行 × 4 列)。記事は増減するので、下限は低くする。
+        if [ "$monthly_cells_n" -lt 24 ] || [ "$article_cells_n" -lt 5 ]; then
+          fail "数字の列: 調べたセルが少ない(月次レポート ${monthly_cells_n}、記事 ${article_cells_n})。検査漏れの疑い"
+        else
+          ok
+        fi
+      fi
+      ;;
+  esac
+done < "$T/numbercheck.out"
+if [ "$SAW_NUMBER_SUMMARY" = 1 ]; then ok; else fail "数字の列の検査のSUMMARY行が出力されなかった"; fi
+
 echo "# スマホ幅レイアウト: スマホ幅(480px以下)のメディアクエリ内にdtの高さ崩れ対策が含まれること"
 # メディアクエリ内の `.business-info-row dt { flex-basis: auto }`
 # (詳細度0,1,1)が、本文内で効く `.md-content .business-info-row dt { flex: 0 0 6em }`

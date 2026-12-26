@@ -60,6 +60,17 @@ class RenderMarkdownTest(unittest.TestCase):
         self.assertIn("| 買電量（請求書） | 160.0kWh |", md)
         self.assertIn("| 売電量（検針値） | 195.0kWh |", md)
 
+    def test_number_columns_are_right_aligned(self):
+        # 右寄せの列は折り返さないので、数字と単位が 2 行に分かれない(assets/css/extended/tables.css)。
+        lines = rmp.render_markdown(base_snapshot()).split("\n")
+        for header, separator in (
+            ("| 項目 | 値 |", "|---|---:|"),
+            ("| 構成 | 実質電気代（売電16円で計算） | 実質電気代（売電8円で計算） | 買電 kWh | 売電 kWh |",
+             "|---|---:|---:|---:|---:|"),
+        ):
+            with self.subTest(header=header):
+                self.assertEqual(lines[lines.index(header) + 1], separator)
+
     def test_l3_above_band_and_cloudy_gives_s4_and_standby_note_only(self):
         snap = base_snapshot()
         snap["layers"]["L3"]["net_cost_fit_yen"] = 5200  # > band_max(4000)

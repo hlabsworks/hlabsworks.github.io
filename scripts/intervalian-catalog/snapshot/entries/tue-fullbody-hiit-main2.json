@@ -23,7 +23,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "プランク姿勢で腰を左右にひねり、脇腹を意識して床に近づける",
-        "illustrationId": "side-plank",
+        "illustrationId": "plank-forearm",
         "names": {
           "ja": "プランクツイスト",
           "en": "Plank twists",
@@ -141,7 +141,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "座った姿勢で上体を後傾させ、膝を胸に引き寄せて下腹部を収縮させる",
-        "illustrationId": "knee-hug-supine",
+        "illustrationId": null,
         "names": {
           "ja": "ニートゥーチェスト",
           "en": "Knees to chest",
@@ -200,7 +200,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "プランク姿勢で腰を左右にひねり、脇腹を意識して床に近づける",
-        "illustrationId": "side-plank",
+        "illustrationId": "plank-forearm",
         "names": {
           "ja": "プランクツイスト",
           "en": "Plank twists",
@@ -318,7 +318,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "座った姿勢で上体を後傾させ、膝を胸に引き寄せて下腹部を収縮させる",
-        "illustrationId": "knee-hug-supine",
+        "illustrationId": null,
         "names": {
           "ja": "ニートゥーチェスト",
           "en": "Knees to chest",
@@ -377,7 +377,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "プランク姿勢で腰を左右にひねり、脇腹を意識して床に近づける",
-        "illustrationId": "side-plank",
+        "illustrationId": "plank-forearm",
         "names": {
           "ja": "プランクツイスト",
           "en": "Plank twists",

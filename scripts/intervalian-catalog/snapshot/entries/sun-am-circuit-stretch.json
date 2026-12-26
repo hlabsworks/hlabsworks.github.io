@@ -140,8 +140,8 @@
         "name": "ハムストリングストレッチ（右脚）",
         "durationSeconds": 40,
         "type": 1,
-        "description": "脚を前に伸ばし、股関節から上体を倒して太もも裏を伸ばす",
-        "illustrationId": "hamstring-fold-standing",
+        "description": "座って右脚を前に伸ばし、股関節から上体を前に倒して太もも裏を伸ばす",
+        "illustrationId": null,
         "names": {
           "ja": "ハムストリングストレッチ（右脚）",
           "en": "Hamstring stretch (right leg)",
@@ -199,8 +199,8 @@
         "name": "ハムストリングストレッチ（左脚）",
         "durationSeconds": 40,
         "type": 1,
-        "description": "脚を前に伸ばし、股関節から上体を倒して太もも裏を伸ばす（左脚）",
-        "illustrationId": "hamstring-fold-standing",
+        "description": "座って左脚を前に伸ばし、股関節から上体を前に倒して太もも裏を伸ばす",
+        "illustrationId": null,
         "names": {
           "ja": "ハムストリングストレッチ（左脚）",
           "en": "Hamstring stretch (left leg)",

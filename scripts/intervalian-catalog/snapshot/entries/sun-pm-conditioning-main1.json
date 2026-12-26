@@ -200,7 +200,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "足首・ふくらはぎを大きく動かし、下腿の可動域を広げる",
-        "illustrationId": "calf-stretch-wall",
+        "illustrationId": null,
         "names": {
           "ja": "モビリティストレッチ",
           "en": "Mobility stretch",
@@ -436,7 +436,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "足首・ふくらはぎを大きく動かし、下腿の可動域を広げる",
-        "illustrationId": "calf-stretch-wall",
+        "illustrationId": null,
         "names": {
           "ja": "モビリティストレッチ",
           "en": "Mobility stretch",

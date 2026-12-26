@@ -237,7 +237,12 @@ Intervalian の Google Play のリンクには、流入元の印（`&referrer=` 
 一覧と各やり方ページからは、公開メニューの一覧へもリンクする。
 やり方ページの表は、狭い画面に収まるように、2 列なら `<div class="app-timing">`、それ以外は
 `<div class="app-table">` で囲み、前後に空行を入れる（表が囲みの中の `<table>` になっていることを
-`site-structure-test.sh` が検査する）。
+`site-structure-test.sh` が検査する）。記事（Labs）の表は、囲みが無くても折り返される
+（`assets/css/extended/tables.css`）。記事の数字の列は、表の区切りの行を `---:` にする（右寄せになり、
+右寄せのセルは折り返さないので、数字と単位が離れない）。`site-structure-test.sh` は列ごとに調べ、1 列目を
+除いて、空でないセルがすべて数で単位のあるセルを含む列が右寄せでないと失敗する。
+計測のページ（`/labs/solar/metrics/`）の月ごとの比較表（9 列）は、パソコンの本文の幅（720px）では
+全部の列が収まり、狭い画面では表の中で横に動く（`assets/css/extended/metrics.css`）。
 
 **公開メニューのページ（`/apps/intervalian/menus/`、2026-12-24 追加）**: Intervalian の公開カタログ
 （`https://hlabsworks.com/docs/intervalian/catalog/v1/`）の日本語の項目を紹介するページ。
@@ -282,7 +287,8 @@ bash scripts/tests/site-structure-test.sh
 無いと en を先に見るが、日本語のページなので出さない）を使う。ページの題名、一覧の名前、個別ページの
 あるメニューへのリンクの文字は index.json の `title.ja`。
 「項目 / 内容」の表は `app-timing`、ステップの表は `app-steps` の `<div>` で囲み、狭い画面でも全部の列が
-収まるように `assets/css/extended/apps.css` で整える（幅 360px 未満では少し横に動く表がある）。
+収まるように `assets/css/extended/apps.css` で整える（幅 600px 以下では、ステップの表の説明を 2 段目に
+回して、横幅いっぱいにする）。
 
 書かないもの: 消費カロリーの目安（`estimatedKcalMin/Max`。公開中のアプリでまだ出しておらず、健康に
 関する数値のため）、価格や「無料」の断定、効果・効能の新しい主張（カタログの説明文はそのまま出す。

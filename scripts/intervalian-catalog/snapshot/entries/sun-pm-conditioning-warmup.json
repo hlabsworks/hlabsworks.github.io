@@ -82,7 +82,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "座った姿勢で手首・足首をゆっくり回し、末端の血流を促す",
-        "illustrationId": "wrist-forearm-stretch",
+        "illustrationId": null,
         "names": {
           "ja": "手首・足首回し（座って軽く回す）",
           "en": "Wrist & ankle circles (seated, gentle)",
@@ -141,7 +141,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "肩をすくめて下げるを繰り返し、肩甲骨まわりをほぐす",
-        "illustrationId": "arm-circles-standing",
+        "illustrationId": null,
         "names": {
           "ja": "肩甲骨回し（軽く上下に動かす）",
           "en": "Shoulder blade circles (gently up and down)",
@@ -200,7 +200,7 @@
         "durationSeconds": 30,
         "type": 1,
         "description": "深呼吸をしながら体を軽く揺らし、リラックスして心拍を落ち着ける",
-        "illustrationId": "corpse-pose-supine",
+        "illustrationId": null,
         "names": {
           "ja": "呼吸を整える（深呼吸をしながら軽く体を揺らす）",
           "en": "Settle your breath (breathe deeply and sway gently)",

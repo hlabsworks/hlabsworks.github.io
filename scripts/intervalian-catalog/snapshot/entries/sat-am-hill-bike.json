@@ -76,7 +76,7 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "片脚立ちで膝を大きく回し、股関節の可動域を広げる",
-          "illustrationId": "hip-circle-standing",
+          "illustrationId": null,
           "names": {
             "ja": "股関節回し（大きく前後・左右に）",
             "en": "Hip circles (big, front to back and side to side)",
@@ -135,7 +135,7 @@
           "durationSeconds": 30,
           "type": 1,
           "description": "かかとを大きく上げ下げし、ふくらはぎとアキレス腱を温める",
-          "illustrationId": "calf-stretch-wall",
+          "illustrationId": null,
           "names": {
             "ja": "ダイナミックカーフレイズ（かかと上げ下げ）",
             "en": "Dynamic calf raises (heels up and down)",
@@ -769,7 +769,7 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "座って右脚を組み、上体を前に倒してお尻を伸ばす",
-          "illustrationId": "glute-stretch-figure4",
+          "illustrationId": null,
           "names": {
             "ja": "お尻ストレッチ（座って右脚を組み、体を前に倒す）",
             "en": "Glute stretch (seated, cross one leg and fold forward, right)",
@@ -828,7 +828,7 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "座って左脚を組み、上体を前に倒してお尻を伸ばす",
-          "illustrationId": "glute-stretch-figure4",
+          "illustrationId": null,
           "names": {
             "ja": "お尻ストレッチ（座って左脚を組み、体を前に倒す）",
             "en": "Glute stretch (seated, cross one leg and fold forward, left)",
@@ -1005,7 +1005,7 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "右脚を前に伸ばして座り、股関節から上体を前に倒して太もも裏を伸ばす",
-          "illustrationId": "hamstring-fold-standing",
+          "illustrationId": null,
           "names": {
             "ja": "ハムストリングストレッチ（右脚・前屈）",
             "en": "Hamstring stretch (right leg, forward fold)",
@@ -1063,8 +1063,8 @@
           "name": "ハムストリングストレッチ（左脚）",
           "durationSeconds": 40,
           "type": 1,
-          "description": "脚を前に伸ばし、股関節から上体を倒して太もも裏を伸ばす（左脚）",
-          "illustrationId": "hamstring-fold-standing",
+          "description": "左脚を前に伸ばして座り、股関節から上体を前に倒して太もも裏を伸ばす",
+          "illustrationId": null,
           "names": {
             "ja": "ハムストリングストレッチ（左脚）",
             "en": "Hamstring stretch (left leg)",

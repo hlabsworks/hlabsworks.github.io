@@ -460,8 +460,8 @@
       }
     ],
     "description": "全身サーキットと体幹種目で疲労した脚・胸・股関節を、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",
-    "estimatedKcalMin": 16,
-    "estimatedKcalMax": 32,
+    "estimatedKcalMin": 15,
+    "estimatedKcalMax": 20,
     "names": {
       "ja": "日曜午前クールダウン: 全身ケアストレッチ",
       "en": "Sun AM Cooldown: Full-Body Recovery Stretch",

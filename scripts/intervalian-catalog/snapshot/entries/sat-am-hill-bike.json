@@ -5,6 +5,7 @@
     "name": "土曜午前: 坂道バイクトレーニング",
     "createdAt": "2026-07-20T15:00:00Z",
     "updatedAt": "2026-08-08T13:00:00Z",
+    "exerciseType": 3,
     "items": [
       {
         "id": "cat-satam-r1-i1",
@@ -67,6 +68,7 @@
       "cooldownCountdownSeconds": 0,
       "createdAt": "2026-07-26T00:00:00Z",
       "updatedAt": "2026-08-08T13:00:00Z",
+      "exerciseType": 3,
       "segments": [
         {
           "id": "cat-satam-m0-s1",
@@ -395,8 +397,8 @@
         }
       ],
       "description": "股関節・カーフ・グリップを30秒ずつ動かして温める、乗車前の動的ウォームアップ。",
-      "estimatedKcalMin": 30,
-      "estimatedKcalMax": 42,
+      "estimatedKcalMin": 10,
+      "estimatedKcalMax": 14,
       "names": {
         "ja": "土曜午前ウォームアップ: 下肢のダイナミックモビリティ",
         "en": "Sat AM Warm-up: Dynamic Leg Mobility",
@@ -415,7 +417,7 @@
         "th": "วอร์มอัพเช้าวันเสาร์: ขยับขาแบบเคลื่อนไหว",
         "vi": "Khởi động sáng thứ Bảy: Vận động linh hoạt chân",
         "my": "စနေ နံနက် အပူပေး: ခြေထောက် တက်ကြွ လှုပ်ရှားမှု",
-        "sw": "Kuamsha Mwili Jumamosi Asubuhi: Uhamaji wa Miguu"
+        "sw": "Kuamsha Mwili Jumamosi Asubuhi: Unyumbufu wa Miguu"
       },
       "descriptions": {
         "ja": "股関節・カーフ・グリップを30秒ずつ動かして温める、乗車前の動的ウォームアップ。",
@@ -436,6 +438,7 @@
       "cooldownCountdownSeconds": 5,
       "createdAt": "2026-07-20T15:00:00Z",
       "updatedAt": "2026-08-06T13:00:00Z",
+      "exerciseType": 3,
       "segments": [
         {
           "id": "cat-satam-m1-s1",
@@ -498,8 +501,8 @@
         }
       ],
       "description": "準備1分: 軽いギアで回しながら呼吸を整え、前方の安全を確認する。40秒立ちこぎダッシュ+20秒下り・流しを8本。クールダウン1分: ギアを軽くして脚をゆるめ、メイン②へ。",
-      "estimatedKcalMin": 100,
-      "estimatedKcalMax": 140,
+      "estimatedKcalMin": 60,
+      "estimatedKcalMax": 85,
       "names": {
         "ja": "土曜午前メイン①: 坂道ダッシュ",
         "en": "Sat AM Main 1: Hill Dash",
@@ -539,6 +542,7 @@
       "cooldownCountdownSeconds": 5,
       "createdAt": "2026-07-20T15:00:00Z",
       "updatedAt": "2026-08-06T13:00:00Z",
+      "exerciseType": 3,
       "segments": [
         {
           "id": "cat-satam-m2-s1",
@@ -601,8 +605,8 @@
         }
       ],
       "description": "準備1分: サドルに座り直し、ギアを重めに入れ替える。30秒高負荷シッティング+30秒軽く回すを7本。クールダウン1分: 脚の力を抜いて流し、仕上げのクールダウンへ。",
-      "estimatedKcalMin": 60,
-      "estimatedKcalMax": 80,
+      "estimatedKcalMin": 45,
+      "estimatedKcalMax": 65,
       "names": {
         "ja": "土曜午前メイン②: 高負荷シッティング",
         "en": "Sat AM Main 2: High-Resistance Seated",
@@ -642,6 +646,7 @@
       "cooldownCountdownSeconds": 0,
       "createdAt": "2026-07-26T00:00:00Z",
       "updatedAt": "2026-08-08T13:00:00Z",
+      "exerciseType": 3,
       "segments": [
         {
           "id": "cat-satam-m3-s1",
@@ -1088,8 +1093,8 @@
         }
       ],
       "description": "坂道ダッシュと高負荷シッティングで使った太もも・お尻・カーフ・ハムストリングを、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",
-      "estimatedKcalMin": 32,
-      "estimatedKcalMax": 48,
+      "estimatedKcalMin": 15,
+      "estimatedKcalMax": 20,
       "names": {
         "ja": "土曜午前クールダウン: 下肢ケアストレッチ",
         "en": "Sat AM Cooldown: Leg-Recovery Stretch",

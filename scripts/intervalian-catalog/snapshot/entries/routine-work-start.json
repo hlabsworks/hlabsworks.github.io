@@ -61,6 +61,7 @@
       "cooldownCountdownSeconds": 0,
       "createdAt": "2026-12-18T00:00:00Z",
       "updatedAt": "2026-12-18T00:00:00Z",
+      "exerciseType": 6,
       "segments": [
         {
           "id": "cat-routine-work-start-m1-s1",
@@ -347,7 +348,7 @@
         "th": "รีเซ็ตท่าทาง 3 นาที",
         "vi": "Đặt lại tư thế 3 phút",
         "my": "ကိုယ်ဟန် ပြန်ညှိ 3 မိနစ်",
-        "sw": "Kuweka Upya Mkao 3"
+        "sw": "Kuweka Upya Mkao Dakika 3"
       },
       "descriptions": {
         "ja": "首を回す、肩を回す、胸を開く、腰をひねる(各30秒+休憩10秒)→深呼吸20秒(合計3分)。座ったままでも行えます。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。",

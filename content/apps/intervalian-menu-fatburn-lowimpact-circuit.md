@@ -20,7 +20,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fatburn-lowimpact-c
 準備1分→6種目\(各40秒、間に休憩20秒\)を3周\(周回間休憩1分\)→クールダウン1分。跳ばず静かに行える種目だけで構成しています。痛みや体調不良を感じたらすぐに中止してください。
 
 - 合計時間: 21 分
-- 種類: HIIT・有酸素運動・筋力トレーニング
+- 種類: HIIT
+- レベル: 中級
 
 このメニューのやり方: [HIIT のタイマーの設定（運動 40 秒・休憩 20 秒）](/apps/intervalian/guides/hiit-40-20/)
 

@@ -395,8 +395,8 @@
         }
       ],
       "description": "胸・肩・三頭筋を30秒ずつ動かして温める動的ウォームアップ。",
-      "estimatedKcalMin": 12,
-      "estimatedKcalMax": 24,
+      "estimatedKcalMin": 10,
+      "estimatedKcalMax": 14,
       "names": {
         "ja": "木曜ウォームアップ: 胸・肩の動的モビリティ",
         "en": "Thu Warm-up: Chest & Shoulder Dynamic Mobility",
@@ -415,7 +415,7 @@
         "th": "วอร์มอัพวันพฤหัสบดี: ขยับอกและไหล่",
         "vi": "Khởi động thứ Năm: Vận động linh hoạt ngực và vai",
         "my": "ကြာသပတေး အပူပေး: ရင်ဘတ်နှင့် ပခုံး တက်ကြွ လှုပ်ရှားမှု",
-        "sw": "Kuamsha Mwili Alhamisi: Uhamaji wa Kifua na Mabega"
+        "sw": "Kuamsha Mwili Alhamisi: Kunyoosha Kifua na Mabega"
       },
       "descriptions": {
         "ja": "胸・肩・三頭筋を30秒ずつ動かして温める動的ウォームアップ。",
@@ -882,8 +882,8 @@
         }
       ],
       "description": "準備1分: 手首・肩を軽く回して押す動作に備える。ノーマル→クローズグリップ→デクライン→ニーリングの4種プッシュアップを40秒+休憩20秒で2周。クールダウン1分: 肩と胸の力を抜いて息を整え、メイン②へ。",
-      "estimatedKcalMin": 50,
-      "estimatedKcalMax": 80,
+      "estimatedKcalMin": 45,
+      "estimatedKcalMax": 60,
       "names": {
         "ja": "木曜メイン①: プッシュアップ4種",
         "en": "Thu Main 1: Push-up Variations",
@@ -1310,8 +1310,8 @@
         }
       ],
       "description": "準備1分: 仰向けで骨盤の位置を確認し、下腹部に軽く力を入れる準備をする。トゥタッチクランチ→リバースクランチ→バイシクルクランチを30秒+休憩30秒で2周、仕上げにトゥタッチクランチをもう1本追加。クールダウン1分: 腰を伸ばして呼吸を整える。",
-      "estimatedKcalMin": 46,
-      "estimatedKcalMax": 72,
+      "estimatedKcalMin": 30,
+      "estimatedKcalMax": 45,
       "names": {
         "ja": "木曜メイン②: 下腹部",
         "en": "Thu Main 2: Lower Abs",
@@ -1797,8 +1797,8 @@
         }
       ],
       "description": "プッシュアップとクランチ系種目で疲労した胸・三頭筋・手首・腹斜筋を、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",
-      "estimatedKcalMin": 16,
-      "estimatedKcalMax": 32,
+      "estimatedKcalMin": 15,
+      "estimatedKcalMax": 20,
       "names": {
         "ja": "木曜クールダウン: 胸・腕ケアストレッチ",
         "en": "Thu Cooldown: Chest & Arm Recovery Stretch",

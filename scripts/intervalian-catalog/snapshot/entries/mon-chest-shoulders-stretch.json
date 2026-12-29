@@ -436,7 +436,7 @@
         "durationSeconds": 40,
         "type": 1,
         "description": "仰向けで両膝を抱え、腰と下腹部の力を抜く",
-        "illustrationId": "knee-hug-supine",
+        "illustrationId": "knees-to-chest-supine",
         "names": {
           "ja": "仰向けニーハグ（腰・下腹部をリラックス）",
           "en": "Lying knee hug (relax lower back and lower abs)",
@@ -460,8 +460,8 @@
       }
     ],
     "description": "プッシュアップ・下腹部種目で使った胸・三頭筋・肩・体幹を、40秒+休憩20秒のペースで一つずつケアするクールダウンストレッチ。",
-    "estimatedKcalMin": 16,
-    "estimatedKcalMax": 32,
+    "estimatedKcalMin": 15,
+    "estimatedKcalMax": 20,
     "names": {
       "ja": "月曜クールダウン: 筋肉痛ケアストレッチ",
       "en": "Mon Cooldown: DOMS-Relief Stretch",

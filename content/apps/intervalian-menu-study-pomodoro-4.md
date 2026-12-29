@@ -21,6 +21,7 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-pomodoro-4.js
 
 - 合計時間: 116 分
 - 種類: 学習
+- レベル: 中級
 
 このメニューのやり方: [ポモドーロ・テクニックのやり方とタイマーの設定（25 分・5 分）](/apps/intervalian/guides/pomodoro/)
 

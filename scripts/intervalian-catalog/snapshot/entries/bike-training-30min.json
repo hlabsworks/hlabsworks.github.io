@@ -5,6 +5,7 @@
     "name": "自転車トレーニング(31分)",
     "createdAt": "2026-07-20T09:15:00Z",
     "updatedAt": "2026-08-08T13:00:00Z",
+    "exerciseType": 3,
     "items": [
       {
         "id": "cat-bike-r1-i1",
@@ -67,6 +68,7 @@
       "cooldownCountdownSeconds": 0,
       "createdAt": "2026-07-20T09:15:00Z",
       "updatedAt": "2026-08-06T13:00:00Z",
+      "exerciseType": 3,
       "segments": [
         {
           "id": "cat-bike-m0-s1",
@@ -249,8 +251,8 @@
         }
       ],
       "description": "すべて自転車に乗ったまま行うウォームアップ。軽いギアから段階的に上げ、最後にメイン①へつなげる。",
-      "estimatedKcalMin": 25,
-      "estimatedKcalMax": 35,
+      "estimatedKcalMin": 30,
+      "estimatedKcalMax": 40,
       "names": {
         "ja": "自転車ウォームアップ: 乗車のまま6分",
         "en": "Bike Warm-up: On-the-Bike 6 min",
@@ -290,6 +292,7 @@
       "cooldownCountdownSeconds": 5,
       "createdAt": "2026-07-20T09:15:00Z",
       "updatedAt": "2026-08-06T13:00:00Z",
+      "exerciseType": 3,
       "segments": [
         {
           "id": "cat-bike-m1-s1",
@@ -352,8 +355,8 @@
         }
       ],
       "description": "準備1分: 軽いギアで回しながら呼吸を整え、前方の安全を確認。40秒全力+20秒流しを8本。クールダウン1分: ギアを軽くして脚をゆるめ、メイン②へ。",
-      "estimatedKcalMin": 100,
-      "estimatedKcalMax": 140,
+      "estimatedKcalMin": 60,
+      "estimatedKcalMax": 85,
       "names": {
         "ja": "自転車メイン①: 高強度ペダリング",
         "en": "Bike Main 1: High-Intensity Pedaling",
@@ -393,6 +396,7 @@
       "cooldownCountdownSeconds": 5,
       "createdAt": "2026-07-20T09:15:00Z",
       "updatedAt": "2026-08-06T13:00:00Z",
+      "exerciseType": 3,
       "segments": [
         {
           "id": "cat-bike-m2-s1",
@@ -455,8 +459,8 @@
         }
       ],
       "description": "準備1分: ギアを軽くし、ハンドル荷重と体幹の意識を確認。40秒+流し20秒を7本。クールダウン1分: 上半身の力を抜いて流し、仕上げのクールダウンへ。",
-      "estimatedKcalMin": 60,
-      "estimatedKcalMax": 80,
+      "estimatedKcalMin": 45,
+      "estimatedKcalMax": 65,
       "names": {
         "ja": "自転車メイン②: 上半身・体幹強化",
         "en": "Bike Main 2: Upper Body & Core",
@@ -475,7 +479,7 @@
         "th": "จักรยานช่วงหลัก 2: เสริมส่วนบนและแกนกลางลำตัว",
         "vi": "Xe đạp phần chính 2: Tăng cường thân trên & cơ lõi",
         "my": "စက်ဘီး အဓိက 2: အပေါ်ပိုင်းနှင့် ကိုယ် အလယ်ပိုင်း အားဖြည့်",
-        "sw": "Baiskeli Sehemu Kuu 2: Kuimarisha Mwili wa Juu na Kiini"
+        "sw": "Baiskeli Sehemu Kuu 2: Kuimarisha Mwili wa Juu na Misuli ya Tumbo"
       },
       "descriptions": {
         "ja": "準備1分: ギアを軽くし、ハンドル荷重と体幹の意識を確認。40秒+流し20秒を7本。クールダウン1分: 上半身の力を抜いて流し、仕上げのクールダウンへ。",
@@ -496,6 +500,7 @@
       "cooldownCountdownSeconds": 0,
       "createdAt": "2026-07-20T09:15:00Z",
       "updatedAt": "2026-08-08T13:00:00Z",
+      "exerciseType": 3,
       "segments": [
         {
           "id": "cat-bike-m3-s1",
@@ -679,8 +684,8 @@
         }
       ],
       "description": "ウォームアップ→メイン①→メイン②で使った脚・ふくらはぎ・肩まわりを、自転車に乗ったままケアするクールダウン。",
-      "estimatedKcalMin": 20,
-      "estimatedKcalMax": 30,
+      "estimatedKcalMin": 16,
+      "estimatedKcalMax": 25,
       "names": {
         "ja": "自転車クールダウン: 乗車のまま6分",
         "en": "Bike Cooldown: On-the-Bike 6 min",

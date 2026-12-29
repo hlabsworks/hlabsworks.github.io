@@ -85,6 +85,7 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 ### 同じ種類のメニュー
 
 - [脂肪燃焼ウォーキング インターバル\(35分\)](/apps/intervalian/menus/fatburn-walk-intervals/)（35 分）
+- [脂肪燃焼 自転車 Z2 ライド\(40分\)](/apps/intervalian/menus/fatburn-bike-z2/)（40 分）
 - [土曜午後\: リカバリーライド（30分）](/apps/intervalian/menus/sat-pm-recovery/)（30 分）
 - [インターバルウォーキング 30分](/apps/intervalian/menus/interval-walking-30/)（30 分）
 

@@ -395,8 +395,8 @@
         }
       ],
       "description": "足踏みや股関節・背骨の動きで心拍を上げ、体幹まわりを動かす動的ウォームアップ。30秒+休憩30秒。",
-      "estimatedKcalMin": 12,
-      "estimatedKcalMax": 24,
+      "estimatedKcalMin": 10,
+      "estimatedKcalMax": 14,
       "names": {
         "ja": "お腹まわりウォームアップ: 全身ダイナミックモビリティ",
         "en": "Belly-Area Warm-up: Full-Body Dynamic Mobility",
@@ -415,7 +415,7 @@
         "th": "วอร์มอัพหน้าท้อง: ขยับร่างกายทั้งตัว",
         "vi": "Khởi động vùng bụng: Vận động linh hoạt toàn thân",
         "my": "ဝမ်းဗိုက် အပူပေး: တစ်ကိုယ်လုံး တက်ကြွ လှုပ်ရှားမှု",
-        "sw": "Kuamsha Mwili Tumbo: Uhamaji wa Mwili Mzima"
+        "sw": "Kuamsha Mwili Tumbo: Mazoezi ya Viungo vya Mwili Mzima"
       },
       "descriptions": {
         "ja": "足踏みや股関節・背骨の動きで心拍を上げ、体幹まわりを動かす動的ウォームアップ。30秒+休憩30秒。",
@@ -882,8 +882,8 @@
         }
       ],
       "description": "準備1分: 軽く足踏みしながら心拍を上げ、着地の姿勢を確認する。マウンテンクライマー→ジャンピングスクワット→ハイニー→スケーターホップを40秒+休憩20秒で2周。ジャンプが難しいときは低衝撃アレンジで。手首がつらいときはマウンテンクライマーを椅子やソファの座面に手をついて行う。クールダウン1分: 呼吸を整えて心拍を落ち着け、メイン②へ。痛みや体調不良を感じたらすぐに中止してください。",
-      "estimatedKcalMin": 80,
-      "estimatedKcalMax": 120,
+      "estimatedKcalMin": 50,
+      "estimatedKcalMax": 75,
       "names": {
         "ja": "お腹まわりメイン①: 全身脂肪燃焼HIIT",
         "en": "Belly-Area Main 1: Fat-Burning HIIT",
@@ -1310,8 +1310,8 @@
         }
       ],
       "description": "準備1分: 床に仰向けになり、お腹に意識を向ける。クランチ→バイシクルクランチ→レッグレイズ→ロシアンツイスト→フォアアームプランク→サイドプランク(左右)を30秒+休憩30秒で1周。クールダウン1分: 腰を伸ばして呼吸を整える。痛みや体調不良を感じたらすぐに中止してください。",
-      "estimatedKcalMin": 40,
-      "estimatedKcalMax": 65,
+      "estimatedKcalMin": 30,
+      "estimatedKcalMax": 45,
       "names": {
         "ja": "お腹まわりメイン②: 腹筋・体幹",
         "en": "Belly-Area Main 2: Abs & Core",
@@ -1330,7 +1330,7 @@
         "th": "ช่วงหลัก 2 หน้าท้อง: หน้าท้องและแกนกลางลำตัว",
         "vi": "Phần chính 2 vùng bụng: Cơ bụng và cơ lõi",
         "my": "ဝမ်းဗိုက် အဓိက 2: ဝမ်းဗိုက်နှင့် ကိုယ် အလယ်ပိုင်း",
-        "sw": "Sehemu Kuu 2 Tumbo: Tumbo na Kiini"
+        "sw": "Sehemu Kuu 2 Tumbo: Misuli ya Tumbo na Kiwiliwili"
       },
       "descriptions": {
         "ja": "準備1分: 床に仰向けになり、お腹に意識を向ける。クランチ→バイシクルクランチ→レッグレイズ→ロシアンツイスト→フォアアームプランク→サイドプランク(左右)を30秒+休憩30秒で1周。クールダウン1分: 腰を伸ばして呼吸を整える。痛みや体調不良を感じたらすぐに中止してください。",
@@ -1596,7 +1596,7 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "両膝を抱えて胸に引き寄せ、腰をゆるめる",
-          "illustrationId": "knee-hug-supine",
+          "illustrationId": "knees-to-chest-supine",
           "names": {
             "ja": "膝抱えストレッチ",
             "en": "Knee hug stretch",
@@ -1679,8 +1679,8 @@
         }
       ],
       "description": "腹筋と体幹で疲れたお腹・腰まわりを、40秒+休憩20秒のペースでゆるめるクールダウンストレッチ。",
-      "estimatedKcalMin": 12,
-      "estimatedKcalMax": 24,
+      "estimatedKcalMin": 11,
+      "estimatedKcalMax": 16,
       "names": {
         "ja": "お腹まわりクールダウン: 背中・腰・体幹ほぐし",
         "en": "Belly-Area Cooldown: Back & Core Release",
@@ -1699,7 +1699,7 @@
         "th": "คูลดาวน์หน้าท้อง: คลายหลัง เอว และแกนกลางลำตัว",
         "vi": "Thả lỏng vùng bụng: Thả lỏng lưng, thắt lưng và cơ lõi",
         "my": "ဝမ်းဗိုက် အအေးခံ: ကျော၊ ခါးနှင့် ကိုယ် အလယ်ပိုင်း ဖြေလျှော့",
-        "sw": "Kupoa Tumbo: Kulegeza Mgongo, Kiuno na Kiini"
+        "sw": "Kupoa Tumbo: Kulegeza Mgongo, Kiuno na Misuli ya Tumbo"
       },
       "descriptions": {
         "ja": "腹筋と体幹で疲れたお腹・腰まわりを、40秒+休憩20秒のペースでゆるめるクールダウンストレッチ。",

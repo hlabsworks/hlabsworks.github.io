@@ -14,6 +14,7 @@
     "cooldownCountdownSeconds": 0,
     "createdAt": "2026-12-18T00:00:00Z",
     "updatedAt": "2026-12-18T00:00:00Z",
+    "exerciseType": 0,
     "segments": [
       {
         "id": "cat-box-breathing-4-m1-s1",
@@ -153,7 +154,7 @@
       "th": "หายใจแบบกล่อง 4 นาที",
       "vi": "Hít thở hộp 4 phút",
       "my": "သေတ္တာ အသက်ရှူ 4 မိနစ်",
-      "sw": "Kupumua kwa Sanduku 4"
+      "sw": "Kupumua kwa Sanduku Dakika 4"
     },
     "caution": {
       "ja": "息を止めるのが苦しい場合は、無理をせず通常の呼吸に戻してください。",

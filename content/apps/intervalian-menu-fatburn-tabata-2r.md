@@ -20,7 +20,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fatburn-tabata-2r.j
 準備1分→\(20秒全力\+10秒休憩\)を8本→ラウンド間休憩2分→もう1ラウンド→クールダウン1分。ジャンプが難しければ跳ばないスクワットや足踏みに置き換えてください。痛みや体調不良を感じたらすぐに中止してください。
 
 - 合計時間: 11 分 40 秒（約 12 分）
-- 種類: HIIT・有酸素運動
+- 種類: HIIT
+- レベル: 上級
 
 このメニューのやり方: [タバタ式トレーニングのやり方とタイマーの設定（20 秒・10 秒 × 8）](/apps/intervalian/guides/tabata/)
 

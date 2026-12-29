@@ -337,13 +337,13 @@
           "th": "World's greatest stretch (ขยับสะโพกและช่วงอก)",
           "vi": "World's greatest stretch (mở biên độ hông và cột sống ngực)",
           "my": "World's greatest stretch (တင်ပါးနှင့် ရင်ဘတ်ပိုင်း ကျောရိုး လှုပ်ရှား)",
-          "sw": "World's greatest stretch (uhamaji wa nyonga na uti wa kifua)"
+          "sw": "World's greatest stretch (unyumbufu wa nyonga na uti wa kifua)"
         }
       }
     ],
     "description": "全身を大きく動かして温める動的ウォームアップ。",
-    "estimatedKcalMin": 12,
-    "estimatedKcalMax": 24,
+    "estimatedKcalMin": 10,
+    "estimatedKcalMax": 14,
     "names": {
       "ja": "金曜ウォームアップ: 全身ダイナミックモビリティ",
       "en": "Fri Warm-up: Full-Body Dynamic Mobility",
@@ -362,7 +362,7 @@
       "th": "วอร์มอัพวันศุกร์: ขยับร่างกายทั้งตัว",
       "vi": "Khởi động thứ Sáu: Vận động linh hoạt toàn thân",
       "my": "သောကြာ အပူပေး: တစ်ကိုယ်လုံး တက်ကြွ လှုပ်ရှားမှု",
-      "sw": "Kuamsha Mwili Ijumaa: Uhamaji wa Mwili Mzima"
+      "sw": "Kuamsha Mwili Ijumaa: Mazoezi ya Viungo vya Mwili Mzima"
     },
     "descriptions": {
       "ja": "全身を大きく動かして温める動的ウォームアップ。",

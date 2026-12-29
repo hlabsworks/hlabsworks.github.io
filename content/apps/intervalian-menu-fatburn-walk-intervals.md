@@ -3,7 +3,7 @@
 # 再生成: python3 scripts/intervalian-catalog/build_menu_pages.py build
 title: "脂肪燃焼ウォーキング インターバル(35分)のメニューとタイマー設定"
 url: /apps/intervalian/menus/fatburn-walk-intervals/
-summary: "脂肪燃焼ウォーキング インターバル\\(35分\\)の時間配分（合計 35 分）。早歩き3分とゆっくり歩き2分を繰り返す、ジャンプなしで続けやすい脂肪燃焼ウォーキング。"
+summary: "脂肪燃焼ウォーキング インターバル\\(35分\\)の時間配分（合計 35 分）。はや歩き3分とゆっくり歩き2分を繰り返す、ジャンプなしで続けやすい脂肪燃焼ウォーキング。"
 images: ["/images/apps/intervalian/icon.png"]
 hiddenInRss: true
 showtoc: false
@@ -15,17 +15,18 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fatburn-walk-interv
 
 > このページは、Intervalian の開発元である H Labs Works が書いています。
 
-早歩き3分とゆっくり歩き2分を繰り返す、ジャンプなしで続けやすい脂肪燃焼ウォーキング。単体メニュー版\(無料で取得できます\)。
+はや歩き3分とゆっくり歩き2分を繰り返す、ジャンプなしで続けやすい脂肪燃焼ウォーキング。単体メニュー版\(無料で取得できます\)。
 
-準備1分→ウォームアップ3分→\(早歩き3分\+ゆっくり2分\)を繰り返し、最後は早歩きで終了→クールダウン3分。早歩きは話せるが歌えないくらいの強さが目安です。
+準備1分→ウォームアップ3分→\(はや歩き3分\+ゆっくり2分\)を繰り返し、最後は、はや歩きで終了→クールダウン3分。はや歩きは話せるが歌えないくらいの強さが目安です。
 
 - 合計時間: 35 分
 - 種類: 有酸素運動
+- レベル: 初級
 
 ## ブラウザーで使う
 
 {{< intervalian-timer >}}
-{"v":1,"routine":false,"menus":[{"name":"脂肪燃焼ウォーキング インターバル","sets":1,"prepare":60,"restBetweenSets":0,"cooldown":180,"segments":[{"type":"work","name":"ゆっくり歩く(ウォームアップ)","seconds":180},{"type":"work","name":"早歩き","seconds":180},{"type":"rest","name":"ゆっくり歩く","seconds":120},{"type":"work","name":"早歩き","seconds":180},{"type":"rest","name":"ゆっくり歩く","seconds":120},{"type":"work","name":"早歩き","seconds":180},{"type":"rest","name":"ゆっくり歩く","seconds":120},{"type":"work","name":"早歩き","seconds":180},{"type":"rest","name":"ゆっくり歩く","seconds":120},{"type":"work","name":"早歩き","seconds":180},{"type":"rest","name":"ゆっくり歩く","seconds":120},{"type":"work","name":"早歩き","seconds":180}]}]}
+{"v":1,"routine":false,"menus":[{"name":"脂肪燃焼ウォーキング インターバル","sets":1,"prepare":60,"restBetweenSets":0,"cooldown":180,"segments":[{"type":"work","name":"ゆっくり歩く(ウォームアップ)","seconds":180},{"type":"work","name":"はや歩き","seconds":180},{"type":"rest","name":"ゆっくり歩く","seconds":120},{"type":"work","name":"はや歩き","seconds":180},{"type":"rest","name":"ゆっくり歩く","seconds":120},{"type":"work","name":"はや歩き","seconds":180},{"type":"rest","name":"ゆっくり歩く","seconds":120},{"type":"work","name":"はや歩き","seconds":180},{"type":"rest","name":"ゆっくり歩く","seconds":120},{"type":"work","name":"はや歩き","seconds":180},{"type":"rest","name":"ゆっくり歩く","seconds":120},{"type":"work","name":"はや歩き","seconds":180}]}]}
 {{< /intervalian-timer >}}
 
 ## 時間配分
@@ -48,17 +49,17 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fatburn-walk-interv
 | 順 | 種類 | ステップ名 | 時間 | 説明 |
 |---|---|---|---|---|
 | 1 | アクション | ゆっくり歩く\(ウォームアップ\) | 3 分 | 会話できるペースで心拍を少し上げる |
-| 2 | アクション | 早歩き | 3 分 | 息が弾む程度。脂肪燃焼ゾーン\(Z2\)を目安に |
+| 2 | アクション | はや歩き | 3 分 | 息が弾む程度。脂肪燃焼ゾーン\(Z2\)を目安に |
 | 3 | 休憩 | ゆっくり歩く | 2 分 | ペースを落として呼吸を整える |
-| 4 | アクション | 早歩き | 3 分 | 息が弾む程度。脂肪燃焼ゾーン\(Z2\)を目安に |
+| 4 | アクション | はや歩き | 3 分 | 息が弾む程度。脂肪燃焼ゾーン\(Z2\)を目安に |
 | 5 | 休憩 | ゆっくり歩く | 2 分 | ペースを落として呼吸を整える |
-| 6 | アクション | 早歩き | 3 分 | 息が弾む程度。脂肪燃焼ゾーン\(Z2\)を目安に |
+| 6 | アクション | はや歩き | 3 分 | 息が弾む程度。脂肪燃焼ゾーン\(Z2\)を目安に |
 | 7 | 休憩 | ゆっくり歩く | 2 分 | ペースを落として呼吸を整える |
-| 8 | アクション | 早歩き | 3 分 | 息が弾む程度。脂肪燃焼ゾーン\(Z2\)を目安に |
+| 8 | アクション | はや歩き | 3 分 | 息が弾む程度。脂肪燃焼ゾーン\(Z2\)を目安に |
 | 9 | 休憩 | ゆっくり歩く | 2 分 | ペースを落として呼吸を整える |
-| 10 | アクション | 早歩き | 3 分 | 息が弾む程度。脂肪燃焼ゾーン\(Z2\)を目安に |
+| 10 | アクション | はや歩き | 3 分 | 息が弾む程度。脂肪燃焼ゾーン\(Z2\)を目安に |
 | 11 | 休憩 | ゆっくり歩く | 2 分 | ペースを落として呼吸を整える |
-| 12 | アクション | 早歩き | 3 分 | 息が弾む程度。脂肪燃焼ゾーン\(Z2\)を目安に |
+| 12 | アクション | はや歩き | 3 分 | 息が弾む程度。脂肪燃焼ゾーン\(Z2\)を目安に |
 
 </div>
 
@@ -83,6 +84,7 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 ### 同じ種類のメニュー
 
+- [脂肪燃焼 自転車 Z2 ライド\(40分\)](/apps/intervalian/menus/fatburn-bike-z2/)（40 分）
 - [土曜午後\: リカバリーライド（30分）](/apps/intervalian/menus/sat-pm-recovery/)（30 分）
 - [インターバルウォーキング 30分](/apps/intervalian/menus/interval-walking-30/)（30 分）
 - [インターバル走 30分](/apps/intervalian/menus/interval-run-30/)（30 分）

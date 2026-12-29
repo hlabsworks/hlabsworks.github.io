@@ -18,7 +18,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/bike-training-30min
 全編乗車のまま行える31分ルーティン。乗車ウォームアップ→高強度ペダリング8本→上半身・体幹7本→乗車クールダウン。準備・クールダウンは各1分以内に凝縮し、アクション中心の構成に刷新。各ステップにやり方の説明付き。
 
 - 合計時間: 31 分
-- 種類: HIIT・サイクリング・有酸素運動・筋力トレーニング
+- 種類: 有酸素運動
+- レベル: 上級
 
 ## ブラウザーで使う
 
@@ -174,7 +175,11 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 ### 同じ種類のメニュー
 
+- [インターバルウォーキング 30分](/apps/intervalian/menus/interval-walking-30/)（30 分）
+- [インターバル走 30分](/apps/intervalian/menus/interval-run-30/)（30 分）
+- [脂肪燃焼ウォーキング インターバル\(35分\)](/apps/intervalian/menus/fatburn-walk-intervals/)（35 分）
 - [脂肪燃焼 自転車 Z2 ライド\(40分\)](/apps/intervalian/menus/fatburn-bike-z2/)（40 分）
+- [土曜午後\: リカバリーライド（30分）](/apps/intervalian/menus/sat-pm-recovery/)（30 分）
 
 ### やり方ページ
 

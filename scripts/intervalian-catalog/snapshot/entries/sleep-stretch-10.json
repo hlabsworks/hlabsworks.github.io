@@ -259,7 +259,7 @@
         "durationSeconds": 50,
         "type": 1,
         "description": "仰向けで両膝を抱え、胸に引き寄せる",
-        "illustrationId": "knee-hug-supine",
+        "illustrationId": "knees-to-chest-supine",
         "names": {
           "ja": "仰向け膝抱え",
           "en": "Knee hug",
@@ -538,7 +538,7 @@
       "th": "ยืดก่อนนอน 10 นาที",
       "vi": "Giãn cơ trước khi ngủ 10 phút",
       "my": "အိပ်ခါနီး ဆွဲဆန့် 10 မိနစ်",
-      "sw": "Kunyoosha Kabla ya Kulala 10"
+      "sw": "Kujinyoosha kwa Dakika 10 Kabla ya Kulala"
     },
     "descriptions": {
       "ja": "8種目(各50秒+休憩10秒)→深呼吸2分(合計10分)。反動をつけず、痛みのない範囲でゆっくり行ってください。痛みや体調不良を感じたらすぐに中止してください。体調に合わせて調整してください。",

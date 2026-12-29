@@ -14,6 +14,7 @@
     "cooldownCountdownSeconds": 0,
     "createdAt": "2026-07-20T09:15:00Z",
     "updatedAt": "2026-08-06T13:00:00Z",
+    "exerciseType": 3,
     "segments": [
       {
         "id": "cat-bike-m0-solo-s1",
@@ -196,8 +197,8 @@
       }
     ],
     "description": "すべて自転車に乗ったまま行うウォームアップ。軽いギアから段階的に上げ、最後にメイン①へつなげる。",
-    "estimatedKcalMin": 25,
-    "estimatedKcalMax": 35,
+    "estimatedKcalMin": 30,
+    "estimatedKcalMax": 40,
     "names": {
       "ja": "自転車ウォームアップ: 乗車のまま6分",
       "en": "Bike Warm-up: On-the-Bike 6 min",

@@ -14,6 +14,7 @@
     "cooldownCountdownSeconds": 0,
     "createdAt": "2026-12-25T00:00:00Z",
     "updatedAt": "2026-12-25T00:00:00Z",
+    "exerciseType": 7,
     "segments": [
       {
         "id": "cat-boxing-rounds-12-m1-s1",

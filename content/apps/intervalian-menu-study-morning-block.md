@@ -19,6 +19,7 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-morning-block
 
 - 合計時間: 120 分
 - 種類: 学習
+- レベル: 中級
 
 ## ブラウザーで使う
 

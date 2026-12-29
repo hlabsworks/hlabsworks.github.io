@@ -342,8 +342,8 @@
       }
     ],
     "description": "背中・胸椎・股関節を30秒ずつ動かして温める動的ウォームアップ。",
-    "estimatedKcalMin": 12,
-    "estimatedKcalMax": 24,
+    "estimatedKcalMin": 10,
+    "estimatedKcalMax": 14,
     "names": {
       "ja": "水曜ウォームアップ: 背中・体幹の動的モビリティ",
       "en": "Wed Warm-up: Back & Core Dynamic Mobility",
@@ -362,7 +362,7 @@
       "th": "วอร์มอัพวันพุธ: ขยับหลังและแกนกลางลำตัว",
       "vi": "Khởi động thứ Tư: Vận động linh hoạt lưng và cơ lõi",
       "my": "ဗုဒ္ဓဟူး အပူပေး: ကျောနှင့် ကိုယ် အလယ်ပိုင်း တက်ကြွ လှုပ်ရှားမှု",
-      "sw": "Kuamsha Mwili Jumatano: Uhamaji wa Mgongo na Kiini"
+      "sw": "Kuamsha Mwili Jumatano: Unyumbufu wa Mgongo na Kiuno"
     },
     "descriptions": {
       "ja": "背中・胸椎・股関節を30秒ずつ動かして温める動的ウォームアップ。",

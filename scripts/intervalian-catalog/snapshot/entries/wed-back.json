@@ -395,8 +395,8 @@
         }
       ],
       "description": "背中・胸椎・股関節を30秒ずつ動かして温める動的ウォームアップ。",
-      "estimatedKcalMin": 12,
-      "estimatedKcalMax": 24,
+      "estimatedKcalMin": 10,
+      "estimatedKcalMax": 14,
       "names": {
         "ja": "水曜ウォームアップ: 背中・体幹の動的モビリティ",
         "en": "Wed Warm-up: Back & Core Dynamic Mobility",
@@ -415,7 +415,7 @@
         "th": "วอร์มอัพวันพุธ: ขยับหลังและแกนกลางลำตัว",
         "vi": "Khởi động thứ Tư: Vận động linh hoạt lưng và cơ lõi",
         "my": "ဗုဒ္ဓဟူး အပူပေး: ကျောနှင့် ကိုယ် အလယ်ပိုင်း တက်ကြွ လှုပ်ရှားမှု",
-        "sw": "Kuamsha Mwili Jumatano: Uhamaji wa Mgongo na Kiini"
+        "sw": "Kuamsha Mwili Jumatano: Unyumbufu wa Mgongo na Kiuno"
       },
       "descriptions": {
         "ja": "背中・胸椎・股関節を30秒ずつ動かして温める動的ウォームアップ。",
@@ -882,8 +882,8 @@
         }
       ],
       "description": "準備1分: うつ伏せで肩甲骨を寄せる感覚を確認する。スーパーマン→リバーススノーエンジェル→プローンコブラ→Yレイズを40秒+休憩20秒で2周。クールダウン1分: 背中の力を抜いて息を整え、メイン②へ。",
-      "estimatedKcalMin": 50,
-      "estimatedKcalMax": 80,
+      "estimatedKcalMin": 45,
+      "estimatedKcalMax": 60,
       "names": {
         "ja": "水曜メイン①: 背面強化",
         "en": "Wed Main 1: Back Strengthening",
@@ -1310,8 +1310,8 @@
         }
       ],
       "description": "準備1分: サイドプランクの姿勢を軽く確認する。サイドプランク右→サイドプランク左→レッグレイズを30秒+休憩30秒で2周、仕上げにサイドプランク右をもう1本追加。クールダウン1分: 体側を伸ばして呼吸を整える。",
-      "estimatedKcalMin": 46,
-      "estimatedKcalMax": 72,
+      "estimatedKcalMin": 30,
+      "estimatedKcalMax": 45,
       "names": {
         "ja": "水曜メイン②: 体幹側面",
         "en": "Wed Main 2: Lateral Core",
@@ -1330,7 +1330,7 @@
         "th": "ช่วงหลัก 2 วันพุธ: แกนกลางลำตัวด้านข้าง",
         "vi": "Phần chính 2 thứ Tư: Cơ lõi hai bên",
         "my": "ဗုဒ္ဓဟူး အဓိက 2: ကိုယ် အလယ်ပိုင်း ဘေးဘက်",
-        "sw": "Sehemu Kuu 2 Jumatano: Kiini cha Ubavuni"
+        "sw": "Sehemu Kuu 2 Jumatano: Misuli ya Pembeni ya Tumbo"
       },
       "descriptions": {
         "ja": "準備1分: サイドプランクの姿勢を軽く確認する。サイドプランク右→サイドプランク左→レッグレイズを30秒+休憩30秒で2周、仕上げにサイドプランク右をもう1本追加。クールダウン1分: 体側を伸ばして呼吸を整える。",
@@ -1797,8 +1797,8 @@
         }
       ],
       "description": "背面種目とサイドプランクで疲労した脊柱起立筋・広背筋・僧帽筋を、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",
-      "estimatedKcalMin": 16,
-      "estimatedKcalMax": 32,
+      "estimatedKcalMin": 15,
+      "estimatedKcalMax": 20,
       "names": {
         "ja": "水曜クールダウン: 背中ケアストレッチ",
         "en": "Wed Cooldown: Back-Recovery Stretch",

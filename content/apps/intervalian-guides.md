@@ -17,6 +17,8 @@ ShowShareButtons: false
 
 アプリを入れずに使える、ブラウザー版の[インターバルタイマー（読み上げつき）](/apps/intervalian/timer/)もあります。
 
+終えたワークアウトを健康アプリに残すやり方は、画像付きのページで説明しています。[iPhone の「ヘルスケア」で見る方法](/docs/intervalian/apple-health.html)、[Google Fit・Google Health・Samsung Health で見る方法（Android）](/docs/intervalian/health-connect.html)。
+
 ## [タバタ式トレーニング](/apps/intervalian/guides/tabata/)
 
 20 秒の運動と 10 秒の休憩を 8 回くり返す、約 4 分のトレーニングです。もとになった論文の内容と、タイマーの設定の手順を説明しています。カタログの「脂肪燃焼タバタ 2ラウンド」を取り込んで始めることもできます。

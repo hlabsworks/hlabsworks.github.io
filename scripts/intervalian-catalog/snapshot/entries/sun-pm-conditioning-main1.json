@@ -42,7 +42,7 @@
           "th": "ยืดเพิ่มการเคลื่อนไหว",
           "vi": "Giãn cơ linh hoạt",
           "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
-          "sw": "Kunyoosha kwa uhamaji"
+          "sw": "Kunyoosha viungo"
         }
       },
       {
@@ -101,7 +101,7 @@
           "th": "ยืดเพิ่มการเคลื่อนไหว",
           "vi": "Giãn cơ linh hoạt",
           "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
-          "sw": "Kunyoosha kwa uhamaji"
+          "sw": "Kunyoosha viungo"
         }
       },
       {
@@ -160,7 +160,7 @@
           "th": "ยืดเพิ่มการเคลื่อนไหว",
           "vi": "Giãn cơ linh hoạt",
           "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
-          "sw": "Kunyoosha kwa uhamaji"
+          "sw": "Kunyoosha viungo"
         }
       },
       {
@@ -219,7 +219,7 @@
           "th": "ยืดเพิ่มการเคลื่อนไหว",
           "vi": "Giãn cơ linh hoạt",
           "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
-          "sw": "Kunyoosha kwa uhamaji"
+          "sw": "Kunyoosha viungo"
         }
       },
       {
@@ -278,7 +278,7 @@
           "th": "ยืดเพิ่มการเคลื่อนไหว",
           "vi": "Giãn cơ linh hoạt",
           "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
-          "sw": "Kunyoosha kwa uhamaji"
+          "sw": "Kunyoosha viungo"
         }
       },
       {
@@ -337,7 +337,7 @@
           "th": "ยืดเพิ่มการเคลื่อนไหว",
           "vi": "Giãn cơ linh hoạt",
           "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
-          "sw": "Kunyoosha kwa uhamaji"
+          "sw": "Kunyoosha viungo"
         }
       },
       {
@@ -396,7 +396,7 @@
           "th": "ยืดเพิ่มการเคลื่อนไหว",
           "vi": "Giãn cơ linh hoạt",
           "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
-          "sw": "Kunyoosha kwa uhamaji"
+          "sw": "Kunyoosha viungo"
         }
       },
       {
@@ -455,13 +455,13 @@
           "th": "ยืดเพิ่มการเคลื่อนไหว",
           "vi": "Giãn cơ linh hoạt",
           "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
-          "sw": "Kunyoosha kwa uhamaji"
+          "sw": "Kunyoosha viungo"
         }
       }
     ],
     "description": "準備1分: 呼吸を整え、動かす関節を確認する。肩→股関節→背骨→足首の順にモビリティストレッチを40秒+休憩20秒で8本。クールダウン1分: 深呼吸をして体を落ち着け、メイン②へ。",
-    "estimatedKcalMin": 20,
-    "estimatedKcalMax": 40,
+    "estimatedKcalMin": 16,
+    "estimatedKcalMax": 20,
     "names": {
       "ja": "日曜午後メイン①: モビリティストレッチ",
       "en": "Sun PM Main 1: Mobility Stretch",
@@ -480,7 +480,7 @@
       "th": "ช่วงหลัก 1 บ่ายวันอาทิตย์: ยืดเพิ่มการเคลื่อนไหว",
       "vi": "Phần chính 1 chiều Chủ nhật: Giãn cơ linh hoạt",
       "my": "တနင်္ဂနွေ မွန်းလွဲ အဓိက 1: လှုပ်ရှားမှု ဆွဲဆန့်",
-      "sw": "Sehemu Kuu 1 Jumapili Alasiri: Kunyoosha kwa Uhamaji"
+      "sw": "Sehemu Kuu 1 Jumapili Alasiri: Kunyoosha Viungo"
     },
     "descriptions": {
       "ja": "準備1分: 呼吸を整え、動かす関節を確認する。肩→股関節→背骨→足首の順にモビリティストレッチを40秒+休憩20秒で8本。クールダウン1分: 深呼吸をして体を落ち着け、メイン②へ。",

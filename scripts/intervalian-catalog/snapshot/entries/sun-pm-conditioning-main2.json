@@ -42,7 +42,7 @@
           "th": "ความมั่นคงแกนกลางลำตัว (แพลงก์)",
           "vi": "Ổn định cơ lõi (plank)",
           "my": "ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (Plank)",
-          "sw": "Uthabiti wa kiini (plank)"
+          "sw": "Kaza tumbo na mgongo (plank)"
         }
       },
       {
@@ -101,7 +101,7 @@
           "th": "ความมั่นคงแกนกลางลำตัว (แพลงก์)",
           "vi": "Ổn định cơ lõi (plank)",
           "my": "ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (Plank)",
-          "sw": "Uthabiti wa kiini (plank)"
+          "sw": "Kaza tumbo na mgongo (plank)"
         }
       },
       {
@@ -160,7 +160,7 @@
           "th": "ความมั่นคงแกนกลางลำตัว (แพลงก์)",
           "vi": "Ổn định cơ lõi (plank)",
           "my": "ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (Plank)",
-          "sw": "Uthabiti wa kiini (plank)"
+          "sw": "Kaza tumbo na mgongo (plank)"
         }
       },
       {
@@ -219,7 +219,7 @@
           "th": "ความมั่นคงแกนกลางลำตัว (แพลงก์)",
           "vi": "Ổn định cơ lõi (plank)",
           "my": "ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (Plank)",
-          "sw": "Uthabiti wa kiini (plank)"
+          "sw": "Kaza tumbo na mgongo (plank)"
         }
       },
       {
@@ -278,7 +278,7 @@
           "th": "ความมั่นคงแกนกลางลำตัว (แพลงก์)",
           "vi": "Ổn định cơ lõi (plank)",
           "my": "ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (Plank)",
-          "sw": "Uthabiti wa kiini (plank)"
+          "sw": "Kaza tumbo na mgongo (plank)"
         }
       },
       {
@@ -337,7 +337,7 @@
           "th": "ความมั่นคงแกนกลางลำตัว (แพลงก์)",
           "vi": "Ổn định cơ lõi (plank)",
           "my": "ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (Plank)",
-          "sw": "Uthabiti wa kiini (plank)"
+          "sw": "Kaza tumbo na mgongo (plank)"
         }
       },
       {
@@ -396,13 +396,13 @@
           "th": "ความมั่นคงแกนกลางลำตัว (แพลงก์)",
           "vi": "Ổn định cơ lõi (plank)",
           "my": "ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (Plank)",
-          "sw": "Uthabiti wa kiini (plank)"
+          "sw": "Kaza tumbo na mgongo (plank)"
         }
       }
     ],
     "description": "準備1分: プランク姿勢を軽く確認し、体幹に意識を向ける。コアスタビリティ(プランク)を30秒+休憩30秒で7本。クールダウン1分: 腰を伸ばして呼吸を整える。",
-    "estimatedKcalMin": 36,
-    "estimatedKcalMax": 54,
+    "estimatedKcalMin": 15,
+    "estimatedKcalMax": 20,
     "names": {
       "ja": "日曜午後メイン②: コアスタビリティ",
       "en": "Sun PM Main 2: Core Stability",
@@ -421,7 +421,7 @@
       "th": "ช่วงหลัก 2 บ่ายวันอาทิตย์: ความมั่นคงแกนกลางลำตัว",
       "vi": "Phần chính 2 chiều Chủ nhật: Ổn định cơ lõi",
       "my": "တနင်္ဂနွေ မွန်းလွဲ အဓိက 2: ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု",
-      "sw": "Sehemu Kuu 2 Jumapili Alasiri: Uthabiti wa Kiini"
+      "sw": "Sehemu Kuu 2 Jumapili Alasiri: Kuimarisha Misuli ya Tumbo na Mgongo"
     },
     "descriptions": {
       "ja": "準備1分: プランク姿勢を軽く確認し、体幹に意識を向ける。コアスタビリティ(プランク)を30秒+休憩30秒で7本。クールダウン1分: 腰を伸ばして呼吸を整える。",

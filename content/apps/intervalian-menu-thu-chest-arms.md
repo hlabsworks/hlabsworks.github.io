@@ -19,6 +19,7 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/thu-chest-arms.json
 
 - 合計時間: 33 分 20 秒（約 33 分）
 - 種類: 筋力トレーニング
+- レベル: 中級
 
 ## ブラウザーで使う
 

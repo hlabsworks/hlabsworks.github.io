@@ -342,8 +342,8 @@
       }
     ],
     "description": "胸・肩・三頭筋を30秒ずつ動かして温める動的ウォームアップ。",
-    "estimatedKcalMin": 12,
-    "estimatedKcalMax": 24,
+    "estimatedKcalMin": 10,
+    "estimatedKcalMax": 14,
     "names": {
       "ja": "木曜ウォームアップ: 胸・肩の動的モビリティ",
       "en": "Thu Warm-up: Chest & Shoulder Dynamic Mobility",
@@ -362,7 +362,7 @@
       "th": "วอร์มอัพวันพฤหัสบดี: ขยับอกและไหล่",
       "vi": "Khởi động thứ Năm: Vận động linh hoạt ngực và vai",
       "my": "ကြာသပတေး အပူပေး: ရင်ဘတ်နှင့် ပခုံး တက်ကြွ လှုပ်ရှားမှု",
-      "sw": "Kuamsha Mwili Alhamisi: Uhamaji wa Kifua na Mabega"
+      "sw": "Kuamsha Mwili Alhamisi: Kunyoosha Kifua na Mabega"
     },
     "descriptions": {
       "ja": "胸・肩・三頭筋を30秒ずつ動かして温める動的ウォームアップ。",

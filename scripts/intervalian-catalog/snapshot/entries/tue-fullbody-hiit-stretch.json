@@ -460,8 +460,8 @@
       }
     ],
     "description": "全身HIITと体幹種目で疲労した脚・股関節・腹斜筋を、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",
-    "estimatedKcalMin": 16,
-    "estimatedKcalMax": 32,
+    "estimatedKcalMin": 15,
+    "estimatedKcalMax": 20,
     "names": {
       "ja": "火曜クールダウン: 下肢・体幹ケアストレッチ",
       "en": "Tue Cooldown: Leg & Core Recovery Stretch",
@@ -480,7 +480,7 @@
       "th": "คูลดาวน์วันอังคาร: ยืดดูแลขาและแกนกลางลำตัว",
       "vi": "Thả lỏng thứ Ba: Giãn cơ chăm sóc chân và cơ lõi",
       "my": "အင်္ဂါ အအေးခံ: ခြေထောက်နှင့် ကိုယ် အလယ်ပိုင်း ဂရုစိုက် ဆွဲဆန့်",
-      "sw": "Kupoa Jumanne: Kunyoosha kwa Kutunza Miguu na Kiini"
+      "sw": "Kupoa Jumanne: Kunyoosha kwa Kutunza Miguu na Kiwiliwili"
     },
     "descriptions": {
       "ja": "全身HIITと体幹種目で疲労した脚・股関節・腹斜筋を、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",

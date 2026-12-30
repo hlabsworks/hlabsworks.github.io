@@ -21,6 +21,7 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-exam-mock.jso
 
 - 合計時間: 90 分
 - 種類: 学習
+- レベル: 上級
 
 ## ブラウザーで使う
 

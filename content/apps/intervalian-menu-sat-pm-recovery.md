@@ -20,7 +20,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sat-pm-recovery.jso
 準備1分\: 呼吸を整え、歩き出しのペースを確認する。会話ができる強度で28分歩く\(または軽く自転車を漕ぐ\)。クールダウン1分\: ペースを落として呼吸を整え、心拍を落ち着ける。
 
 - 合計時間: 30 分
-- 種類: 有酸素運動・モビリティ
+- 種類: 有酸素運動
+- レベル: 初級
 
 ## ブラウザーで使う
 
@@ -75,6 +76,7 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 - [インターバルウォーキング 30分](/apps/intervalian/menus/interval-walking-30/)（30 分）
 - [インターバル走 30分](/apps/intervalian/menus/interval-run-30/)（30 分）
 - [脂肪燃焼ウォーキング インターバル\(35分\)](/apps/intervalian/menus/fatburn-walk-intervals/)（35 分）
+- [脂肪燃焼 自転車 Z2 ライド\(40分\)](/apps/intervalian/menus/fatburn-bike-z2/)（40 分）
 
 ### やり方ページ
 

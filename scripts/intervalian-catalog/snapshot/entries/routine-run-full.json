@@ -5,6 +5,7 @@
     "name": "ランニング前後セット",
     "createdAt": "2026-12-18T00:00:00Z",
     "updatedAt": "2026-12-18T00:00:00Z",
+    "exerciseType": 4,
     "items": [
       {
         "id": "cat-routine-run-full-r1-i1",
@@ -73,6 +74,7 @@
       "cooldownCountdownSeconds": 0,
       "createdAt": "2026-12-18T00:00:00Z",
       "updatedAt": "2026-12-18T00:00:00Z",
+      "exerciseType": 4,
       "segments": [
         {
           "id": "cat-routine-run-full-m1-s1",
@@ -778,6 +780,7 @@
       "cooldownCountdownSeconds": 0,
       "createdAt": "2026-12-18T00:00:00Z",
       "updatedAt": "2026-12-18T00:00:00Z",
+      "exerciseType": 4,
       "segments": [
         {
           "id": "cat-routine-run-full-m2-s1",

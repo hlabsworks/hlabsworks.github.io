@@ -19,6 +19,7 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/mon-chest-shoulders
 
 - 合計時間: 33 分 20 秒（約 33 分）
 - 種類: 筋力トレーニング
+- レベル: 上級
 
 ## ブラウザーで使う
 

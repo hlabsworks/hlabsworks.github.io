@@ -18,7 +18,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/sat-am-hill-bike.js
 立ちこぎでの坂道ダッシュと下り・流しを繰り返す高強度インターバル、その後シッティングでの高負荷走行で仕上げるバイクメニュー。下肢の動的ウォームアップと、脚をケアするクールダウンストレッチを前後に組み込みました。メイン①②の準備・クールダウンは各1分に整理し、浮いた時間はアクションで補完。全ステップにやり方の説明付き。
 
 - 合計時間: 34 分 10 秒（約 34 分）
-- 種類: サイクリング・HIIT
+- 種類: 有酸素運動
+- レベル: 上級
 
 ## ブラウザーで使う
 
@@ -188,7 +189,11 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 
 ### 同じ種類のメニュー
 
+- [インターバルウォーキング 30分](/apps/intervalian/menus/interval-walking-30/)（30 分）
+- [インターバル走 30分](/apps/intervalian/menus/interval-run-30/)（30 分）
+- [脂肪燃焼ウォーキング インターバル\(35分\)](/apps/intervalian/menus/fatburn-walk-intervals/)（35 分）
 - [脂肪燃焼 自転車 Z2 ライド\(40分\)](/apps/intervalian/menus/fatburn-bike-z2/)（40 分）
+- [土曜午後\: リカバリーライド（30分）](/apps/intervalian/menus/sat-pm-recovery/)（30 分）
 
 ### やり方ページ
 

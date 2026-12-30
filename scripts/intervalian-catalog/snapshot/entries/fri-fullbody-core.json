@@ -390,13 +390,13 @@
             "th": "World's greatest stretch (ขยับสะโพกและช่วงอก)",
             "vi": "World's greatest stretch (mở biên độ hông và cột sống ngực)",
             "my": "World's greatest stretch (တင်ပါးနှင့် ရင်ဘတ်ပိုင်း ကျောရိုး လှုပ်ရှား)",
-            "sw": "World's greatest stretch (uhamaji wa nyonga na uti wa kifua)"
+            "sw": "World's greatest stretch (unyumbufu wa nyonga na uti wa kifua)"
           }
         }
       ],
       "description": "全身を大きく動かして温める動的ウォームアップ。",
-      "estimatedKcalMin": 12,
-      "estimatedKcalMax": 24,
+      "estimatedKcalMin": 10,
+      "estimatedKcalMax": 14,
       "names": {
         "ja": "金曜ウォームアップ: 全身ダイナミックモビリティ",
         "en": "Fri Warm-up: Full-Body Dynamic Mobility",
@@ -415,7 +415,7 @@
         "th": "วอร์มอัพวันศุกร์: ขยับร่างกายทั้งตัว",
         "vi": "Khởi động thứ Sáu: Vận động linh hoạt toàn thân",
         "my": "သောကြာ အပူပေး: တစ်ကိုယ်လုံး တက်ကြွ လှုပ်ရှားမှု",
-        "sw": "Kuamsha Mwili Ijumaa: Uhamaji wa Mwili Mzima"
+        "sw": "Kuamsha Mwili Ijumaa: Mazoezi ya Viungo vya Mwili Mzima"
       },
       "descriptions": {
         "ja": "全身を大きく動かして温める動的ウォームアップ。",
@@ -882,8 +882,8 @@
         }
       ],
       "description": "準備1分: 軽く足踏みしながら心拍を上げ、着地の姿勢を確認する。マウンテンクライマー→バーピー→ハイニー→スケーターホップを40秒+休憩20秒で2周。クールダウン1分: 呼吸を整えて心拍を落ち着け、メイン②へ。",
-      "estimatedKcalMin": 80,
-      "estimatedKcalMax": 120,
+      "estimatedKcalMin": 50,
+      "estimatedKcalMax": 75,
       "names": {
         "ja": "金曜メイン①: 全身HIIT",
         "en": "Fri Main 1: Full-Body HIIT",
@@ -1310,8 +1310,8 @@
         }
       ],
       "description": "準備1分: ホロウボディの姿勢(腰を床に押し付ける感覚)を確認する。ホロウボディホールド→プランクキープ→ロシアンツイストを30秒+休憩30秒で2周、仕上げにホロウボディホールドをもう1本追加。クールダウン1分: 体幹の力を抜いて呼吸を整える。",
-      "estimatedKcalMin": 46,
-      "estimatedKcalMax": 72,
+      "estimatedKcalMin": 30,
+      "estimatedKcalMax": 45,
       "names": {
         "ja": "金曜メイン②: 体幹保持",
         "en": "Fri Main 2: Core Hold",
@@ -1330,7 +1330,7 @@
         "th": "ช่วงหลัก 2 วันศุกร์: เกร็งค้างแกนกลางลำตัว",
         "vi": "Phần chính 2 thứ Sáu: Giữ cơ lõi",
         "my": "သောကြာ အဓိက 2: ကိုယ် အလယ်ပိုင်း ထိန်းထား",
-        "sw": "Sehemu Kuu 2 Ijumaa: Kushikilia Kiini"
+        "sw": "Sehemu Kuu 2 Ijumaa: Kukaza Misuli ya Tumbo na Mgongo"
       },
       "descriptions": {
         "ja": "準備1分: ホロウボディの姿勢(腰を床に押し付ける感覚)を確認する。ホロウボディホールド→プランクキープ→ロシアンツイストを30秒+休憩30秒で2周、仕上げにホロウボディホールドをもう1本追加。クールダウン1分: 体幹の力を抜いて呼吸を整える。",
@@ -1797,8 +1797,8 @@
         }
       ],
       "description": "全身HIITと体幹保持種目(ホロウボディホールド・ロシアンツイスト)で疲労した脚・胸・腹斜筋を、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",
-      "estimatedKcalMin": 16,
-      "estimatedKcalMax": 32,
+      "estimatedKcalMin": 15,
+      "estimatedKcalMax": 20,
       "names": {
         "ja": "金曜クールダウン: 全身・体幹ケアストレッチ",
         "en": "Fri Cooldown: Full-Body & Core Recovery Stretch",
@@ -1817,7 +1817,7 @@
         "th": "คูลดาวน์วันศุกร์: ยืดดูแลทั้งตัวและแกนกลางลำตัว",
         "vi": "Thả lỏng thứ Sáu: Giãn cơ chăm sóc toàn thân và cơ lõi",
         "my": "သောကြာ အအေးခံ: တစ်ကိုယ်လုံးနှင့် ကိုယ် အလယ်ပိုင်း ဂရုစိုက် ဆွဲဆန့်",
-        "sw": "Kupoa Ijumaa: Kunyoosha kwa Kutunza Mwili Mzima na Kiini"
+        "sw": "Kupoa Ijumaa: Kunyoosha kwa Kutunza Mwili Mzima"
       },
       "descriptions": {
         "ja": "全身HIITと体幹保持種目(ホロウボディホールド・ロシアンツイスト)で疲労した脚・胸・腹斜筋を、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",

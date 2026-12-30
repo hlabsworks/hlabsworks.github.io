@@ -14,6 +14,7 @@
     "cooldownCountdownSeconds": 0,
     "createdAt": "2026-07-26T00:00:00Z",
     "updatedAt": "2026-08-08T13:00:00Z",
+    "exerciseType": 3,
     "segments": [
       {
         "id": "cat-satam-m3-s1-solo",
@@ -460,8 +461,8 @@
       }
     ],
     "description": "坂道ダッシュと高負荷シッティングで使った太もも・お尻・カーフ・ハムストリングを、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",
-    "estimatedKcalMin": 32,
-    "estimatedKcalMax": 48,
+    "estimatedKcalMin": 15,
+    "estimatedKcalMax": 20,
     "names": {
       "ja": "土曜午前クールダウン: 下肢ケアストレッチ",
       "en": "Sat AM Cooldown: Leg-Recovery Stretch",

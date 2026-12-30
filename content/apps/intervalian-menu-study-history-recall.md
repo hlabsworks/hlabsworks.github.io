@@ -21,6 +21,7 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-history-recal
 
 - 合計時間: 40 分
 - 種類: 学習
+- レベル: 中級
 
 ## ブラウザーで使う
 

@@ -342,8 +342,8 @@
       }
     ],
     "description": "足踏みや股関節・背骨の動きで心拍を上げ、体幹まわりを動かす動的ウォームアップ。30秒+休憩30秒。",
-    "estimatedKcalMin": 12,
-    "estimatedKcalMax": 24,
+    "estimatedKcalMin": 10,
+    "estimatedKcalMax": 14,
     "names": {
       "ja": "お腹まわりウォームアップ: 全身ダイナミックモビリティ",
       "en": "Belly-Area Warm-up: Full-Body Dynamic Mobility",
@@ -362,7 +362,7 @@
       "th": "วอร์มอัพหน้าท้อง: ขยับร่างกายทั้งตัว",
       "vi": "Khởi động vùng bụng: Vận động linh hoạt toàn thân",
       "my": "ဝမ်းဗိုက် အပူပေး: တစ်ကိုယ်လုံး တက်ကြွ လှုပ်ရှားမှု",
-      "sw": "Kuamsha Mwili Tumbo: Uhamaji wa Mwili Mzima"
+      "sw": "Kuamsha Mwili Tumbo: Mazoezi ya Viungo vya Mwili Mzima"
     },
     "descriptions": {
       "ja": "足踏みや股関節・背骨の動きで心拍を上げ、体幹まわりを動かす動的ウォームアップ。30秒+休憩30秒。",

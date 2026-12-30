@@ -395,8 +395,8 @@
         }
       ],
       "description": "スクワット・ランジなど全身を軽く動かして温める動的ウォームアップ。",
-      "estimatedKcalMin": 12,
-      "estimatedKcalMax": 24,
+      "estimatedKcalMin": 10,
+      "estimatedKcalMax": 14,
       "names": {
         "ja": "日曜午前ウォームアップ: 全身ダイナミックモビリティ",
         "en": "Sun AM Warm-up: Full-Body Dynamic Mobility",
@@ -415,7 +415,7 @@
         "th": "วอร์มอัพเช้าวันอาทิตย์: ขยับร่างกายทั้งตัว",
         "vi": "Khởi động sáng Chủ nhật: Vận động linh hoạt toàn thân",
         "my": "တနင်္ဂနွေ နံနက် အပူပေး: တစ်ကိုယ်လုံး တက်ကြွ လှုပ်ရှားမှု",
-        "sw": "Kuamsha Mwili Jumapili Asubuhi: Uhamaji wa Mwili Mzima"
+        "sw": "Kuamsha Mwili Jumapili Asubuhi: Mazoezi ya Viungo vya Mwili Mzima"
       },
       "descriptions": {
         "ja": "スクワット・ランジなど全身を軽く動かして温める動的ウォームアップ。",
@@ -882,8 +882,8 @@
         }
       ],
       "description": "準備1分: 軽く足踏みしながら心拍を上げ、フォームを確認する。自重スクワット→ノーマルプッシュアップ→フロントランジ→マウンテンクライマーを40秒+休憩20秒で2周。クールダウン1分: 呼吸を整えて心拍を落ち着け、メイン②へ。",
-      "estimatedKcalMin": 80,
-      "estimatedKcalMax": 120,
+      "estimatedKcalMin": 45,
+      "estimatedKcalMax": 60,
       "names": {
         "ja": "日曜午前メイン①: 全身サーキット",
         "en": "Sun AM Main 1: Full-Body Circuit",
@@ -1310,8 +1310,8 @@
         }
       ],
       "description": "準備1分: 仰向けで骨盤の位置を確認し、下腹部に軽く力を入れる準備をする。レッグレイズ→バイシクルクランチ→プランクニーインを30秒+休憩30秒で2周、仕上げにレッグレイズをもう1本追加。クールダウン1分: 腰を伸ばして呼吸を整える。",
-      "estimatedKcalMin": 46,
-      "estimatedKcalMax": 72,
+      "estimatedKcalMin": 30,
+      "estimatedKcalMax": 45,
       "names": {
         "ja": "日曜午前メイン②: 体幹",
         "en": "Sun AM Main 2: Core",
@@ -1330,7 +1330,7 @@
         "th": "ช่วงหลัก 2 เช้าวันอาทิตย์: แกนกลางลำตัว",
         "vi": "Phần chính 2 sáng Chủ nhật: Cơ lõi",
         "my": "တနင်္ဂနွေ နံနက် အဓိက 2: ကိုယ် အလယ်ပိုင်း",
-        "sw": "Sehemu Kuu 2 Jumapili Asubuhi: Kiini"
+        "sw": "Sehemu Kuu 2 Jumapili Asubuhi: Misuli ya Tumbo na Mgongo"
       },
       "descriptions": {
         "ja": "準備1分: 仰向けで骨盤の位置を確認し、下腹部に軽く力を入れる準備をする。レッグレイズ→バイシクルクランチ→プランクニーインを30秒+休憩30秒で2周、仕上げにレッグレイズをもう1本追加。クールダウン1分: 腰を伸ばして呼吸を整える。",
@@ -1797,8 +1797,8 @@
         }
       ],
       "description": "全身サーキットと体幹種目で疲労した脚・胸・股関節を、40秒+休憩20秒のペースでケアするクールダウンストレッチ。",
-      "estimatedKcalMin": 16,
-      "estimatedKcalMax": 32,
+      "estimatedKcalMin": 15,
+      "estimatedKcalMax": 20,
       "names": {
         "ja": "日曜午前クールダウン: 全身ケアストレッチ",
         "en": "Sun AM Cooldown: Full-Body Recovery Stretch",

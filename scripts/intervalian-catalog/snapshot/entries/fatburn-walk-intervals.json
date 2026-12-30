@@ -14,6 +14,7 @@
     "cooldownCountdownSeconds": 5,
     "createdAt": "2026-12-05T00:00:00Z",
     "updatedAt": "2026-12-05T00:00:00Z",
+    "exerciseType": 5,
     "segments": [
       {
         "id": "cat-walk-m1-s1",
@@ -49,13 +50,13 @@
         "id": "cat-walk-m1-s2",
         "orderIndex": 1,
         "sourceTemplateId": null,
-        "name": "早歩き",
+        "name": "はや歩き",
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
         "illustrationId": null,
         "names": {
-          "ja": "早歩き",
+          "ja": "はや歩き",
           "en": "Brisk walk",
           "de": "Zügig gehen",
           "fr": "Marche rapide",
@@ -108,13 +109,13 @@
         "id": "cat-walk-m1-s4",
         "orderIndex": 3,
         "sourceTemplateId": null,
-        "name": "早歩き",
+        "name": "はや歩き",
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
         "illustrationId": null,
         "names": {
-          "ja": "早歩き",
+          "ja": "はや歩き",
           "en": "Brisk walk",
           "de": "Zügig gehen",
           "fr": "Marche rapide",
@@ -167,13 +168,13 @@
         "id": "cat-walk-m1-s6",
         "orderIndex": 5,
         "sourceTemplateId": null,
-        "name": "早歩き",
+        "name": "はや歩き",
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
         "illustrationId": null,
         "names": {
-          "ja": "早歩き",
+          "ja": "はや歩き",
           "en": "Brisk walk",
           "de": "Zügig gehen",
           "fr": "Marche rapide",
@@ -226,13 +227,13 @@
         "id": "cat-walk-m1-s8",
         "orderIndex": 7,
         "sourceTemplateId": null,
-        "name": "早歩き",
+        "name": "はや歩き",
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
         "illustrationId": null,
         "names": {
-          "ja": "早歩き",
+          "ja": "はや歩き",
           "en": "Brisk walk",
           "de": "Zügig gehen",
           "fr": "Marche rapide",
@@ -285,13 +286,13 @@
         "id": "cat-walk-m1-s10",
         "orderIndex": 9,
         "sourceTemplateId": null,
-        "name": "早歩き",
+        "name": "はや歩き",
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
         "illustrationId": null,
         "names": {
-          "ja": "早歩き",
+          "ja": "はや歩き",
           "en": "Brisk walk",
           "de": "Zügig gehen",
           "fr": "Marche rapide",
@@ -344,13 +345,13 @@
         "id": "cat-walk-m1-s12",
         "orderIndex": 11,
         "sourceTemplateId": null,
-        "name": "早歩き",
+        "name": "はや歩き",
         "durationSeconds": 180,
         "type": 1,
         "description": "息が弾む程度。脂肪燃焼ゾーン(Z2)を目安に",
         "illustrationId": null,
         "names": {
-          "ja": "早歩き",
+          "ja": "はや歩き",
           "en": "Brisk walk",
           "de": "Zügig gehen",
           "fr": "Marche rapide",
@@ -371,7 +372,7 @@
         }
       }
     ],
-    "description": "準備1分→ウォームアップ3分→(早歩き3分+ゆっくり2分)を繰り返し、最後は早歩きで終了→クールダウン3分。早歩きは話せるが歌えないくらいの強さが目安です。",
+    "description": "準備1分→ウォームアップ3分→(はや歩き3分+ゆっくり2分)を繰り返し、最後は、はや歩きで終了→クールダウン3分。はや歩きは話せるが歌えないくらいの強さが目安です。",
     "estimatedKcalMin": 110,
     "estimatedKcalMax": 155,
     "names": {
@@ -395,7 +396,7 @@
       "sw": "Kutembea kwa Vipindi Kuchoma Mafuta"
     },
     "descriptions": {
-      "ja": "準備1分→ウォームアップ3分→(早歩き3分+ゆっくり2分)を繰り返し、最後は早歩きで終了→クールダウン3分。早歩きは話せるが歌えないくらいの強さが目安です。",
+      "ja": "準備1分→ウォームアップ3分→(はや歩き3分+ゆっくり2分)を繰り返し、最後は、はや歩きで終了→クールダウン3分。はや歩きは話せるが歌えないくらいの強さが目安です。",
       "en": "One minute to prepare, a 3-minute easy warm-up, then 3 minutes brisk and 2 minutes easy, repeated, ending on a brisk block, and a 3-minute cooldown. Brisk means you can talk but not sing."
     }
   }

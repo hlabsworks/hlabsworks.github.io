@@ -20,7 +20,8 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/fatburn-bike-z2.jso
 準備1分→イージースピン4分→Z2 15分→ケイデンスアップ2分→Z2 15分→イージースピン3分。話せる強さを保ち、きつくなったらギアを軽くしてください。
 
 - 合計時間: 40 分
-- 種類: サイクリング・有酸素運動
+- 種類: 有酸素運動
+- レベル: 中級
 
 ## ブラウザーで使う
 
@@ -72,6 +73,13 @@ Intervalian は iPhone / iPad と Android で使えます。料金とそのほ�
 ※ Intervalian は医療機器ではなく、病気の診断・治療・予防を目的としていません。効果には個人差があります。運動の強度は体調に合わせて調整し、体調に異常を感じたら中止して医師に相談してください。
 
 ## 関連
+
+### 同じ種類のメニュー
+
+- [土曜午後\: リカバリーライド（30分）](/apps/intervalian/menus/sat-pm-recovery/)（30 分）
+- [インターバルウォーキング 30分](/apps/intervalian/menus/interval-walking-30/)（30 分）
+- [インターバル走 30分](/apps/intervalian/menus/interval-run-30/)（30 分）
+- [脂肪燃焼ウォーキング インターバル\(35分\)](/apps/intervalian/menus/fatburn-walk-intervals/)（35 分）
 
 ### やり方ページ
 

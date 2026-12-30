@@ -49,7 +49,7 @@
       "th": "บ่ายวันอาทิตย์: ขยับร่างกายและฝึกแกนกลางลำตัว",
       "vi": "Chiều Chủ nhật: Vận động linh hoạt & rèn cơ lõi",
       "my": "တနင်္ဂနွေ မွန်းလွဲ: လှုပ်ရှားမှုနှင့် ကိုယ် အလယ်ပိုင်း လေ့ကျင့်",
-      "sw": "Jumapili Alasiri: Uhamaji na Mazoezi ya Kiini"
+      "sw": "Jumapili Alasiri: Kunyoosha Viungo na Mazoezi ya Tumbo na Mgongo"
     }
   },
   "menus": [
@@ -277,8 +277,8 @@
         }
       ],
       "description": "首・手首・足首・肩甲骨を30秒ずつゆっくり動かして関節をゆるめる軽いウォームアップ。",
-      "estimatedKcalMin": 8,
-      "estimatedKcalMax": 16,
+      "estimatedKcalMin": 7,
+      "estimatedKcalMax": 10,
       "names": {
         "ja": "日曜午後ウォームアップ: 関節ほぐし",
         "en": "Sun PM Warm-up: Gentle Joint Loosener",
@@ -346,7 +346,7 @@
             "th": "ยืดเพิ่มการเคลื่อนไหว",
             "vi": "Giãn cơ linh hoạt",
             "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
-            "sw": "Kunyoosha kwa uhamaji"
+            "sw": "Kunyoosha viungo"
           }
         },
         {
@@ -405,7 +405,7 @@
             "th": "ยืดเพิ่มการเคลื่อนไหว",
             "vi": "Giãn cơ linh hoạt",
             "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
-            "sw": "Kunyoosha kwa uhamaji"
+            "sw": "Kunyoosha viungo"
           }
         },
         {
@@ -464,7 +464,7 @@
             "th": "ยืดเพิ่มการเคลื่อนไหว",
             "vi": "Giãn cơ linh hoạt",
             "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
-            "sw": "Kunyoosha kwa uhamaji"
+            "sw": "Kunyoosha viungo"
           }
         },
         {
@@ -523,7 +523,7 @@
             "th": "ยืดเพิ่มการเคลื่อนไหว",
             "vi": "Giãn cơ linh hoạt",
             "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
-            "sw": "Kunyoosha kwa uhamaji"
+            "sw": "Kunyoosha viungo"
           }
         },
         {
@@ -582,7 +582,7 @@
             "th": "ยืดเพิ่มการเคลื่อนไหว",
             "vi": "Giãn cơ linh hoạt",
             "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
-            "sw": "Kunyoosha kwa uhamaji"
+            "sw": "Kunyoosha viungo"
           }
         },
         {
@@ -641,7 +641,7 @@
             "th": "ยืดเพิ่มการเคลื่อนไหว",
             "vi": "Giãn cơ linh hoạt",
             "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
-            "sw": "Kunyoosha kwa uhamaji"
+            "sw": "Kunyoosha viungo"
           }
         },
         {
@@ -700,7 +700,7 @@
             "th": "ยืดเพิ่มการเคลื่อนไหว",
             "vi": "Giãn cơ linh hoạt",
             "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
-            "sw": "Kunyoosha kwa uhamaji"
+            "sw": "Kunyoosha viungo"
           }
         },
         {
@@ -759,13 +759,13 @@
             "th": "ยืดเพิ่มการเคลื่อนไหว",
             "vi": "Giãn cơ linh hoạt",
             "my": "လှုပ်ရှားမှု ဆွဲဆန့်",
-            "sw": "Kunyoosha kwa uhamaji"
+            "sw": "Kunyoosha viungo"
           }
         }
       ],
       "description": "準備1分: 呼吸を整え、動かす関節を確認する。肩→股関節→背骨→足首の順にモビリティストレッチを40秒+休憩20秒で8本。クールダウン1分: 深呼吸をして体を落ち着け、メイン②へ。",
-      "estimatedKcalMin": 20,
-      "estimatedKcalMax": 40,
+      "estimatedKcalMin": 16,
+      "estimatedKcalMax": 20,
       "names": {
         "ja": "日曜午後メイン①: モビリティストレッチ",
         "en": "Sun PM Main 1: Mobility Stretch",
@@ -784,7 +784,7 @@
         "th": "ช่วงหลัก 1 บ่ายวันอาทิตย์: ยืดเพิ่มการเคลื่อนไหว",
         "vi": "Phần chính 1 chiều Chủ nhật: Giãn cơ linh hoạt",
         "my": "တနင်္ဂနွေ မွန်းလွဲ အဓိက 1: လှုပ်ရှားမှု ဆွဲဆန့်",
-        "sw": "Sehemu Kuu 1 Jumapili Alasiri: Kunyoosha kwa Uhamaji"
+        "sw": "Sehemu Kuu 1 Jumapili Alasiri: Kunyoosha Viungo"
       },
       "descriptions": {
         "ja": "準備1分: 呼吸を整え、動かす関節を確認する。肩→股関節→背骨→足首の順にモビリティストレッチを40秒+休憩20秒で8本。クールダウン1分: 深呼吸をして体を落ち着け、メイン②へ。",
@@ -833,7 +833,7 @@
             "th": "ความมั่นคงแกนกลางลำตัว (แพลงก์)",
             "vi": "Ổn định cơ lõi (plank)",
             "my": "ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (Plank)",
-            "sw": "Uthabiti wa kiini (plank)"
+            "sw": "Kaza tumbo na mgongo (plank)"
           }
         },
         {
@@ -892,7 +892,7 @@
             "th": "ความมั่นคงแกนกลางลำตัว (แพลงก์)",
             "vi": "Ổn định cơ lõi (plank)",
             "my": "ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (Plank)",
-            "sw": "Uthabiti wa kiini (plank)"
+            "sw": "Kaza tumbo na mgongo (plank)"
           }
         },
         {
@@ -951,7 +951,7 @@
             "th": "ความมั่นคงแกนกลางลำตัว (แพลงก์)",
             "vi": "Ổn định cơ lõi (plank)",
             "my": "ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (Plank)",
-            "sw": "Uthabiti wa kiini (plank)"
+            "sw": "Kaza tumbo na mgongo (plank)"
           }
         },
         {
@@ -1010,7 +1010,7 @@
             "th": "ความมั่นคงแกนกลางลำตัว (แพลงก์)",
             "vi": "Ổn định cơ lõi (plank)",
             "my": "ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (Plank)",
-            "sw": "Uthabiti wa kiini (plank)"
+            "sw": "Kaza tumbo na mgongo (plank)"
           }
         },
         {
@@ -1069,7 +1069,7 @@
             "th": "ความมั่นคงแกนกลางลำตัว (แพลงก์)",
             "vi": "Ổn định cơ lõi (plank)",
             "my": "ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (Plank)",
-            "sw": "Uthabiti wa kiini (plank)"
+            "sw": "Kaza tumbo na mgongo (plank)"
           }
         },
         {
@@ -1128,7 +1128,7 @@
             "th": "ความมั่นคงแกนกลางลำตัว (แพลงก์)",
             "vi": "Ổn định cơ lõi (plank)",
             "my": "ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (Plank)",
-            "sw": "Uthabiti wa kiini (plank)"
+            "sw": "Kaza tumbo na mgongo (plank)"
           }
         },
         {
@@ -1187,13 +1187,13 @@
             "th": "ความมั่นคงแกนกลางลำตัว (แพลงก์)",
             "vi": "Ổn định cơ lõi (plank)",
             "my": "ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (Plank)",
-            "sw": "Uthabiti wa kiini (plank)"
+            "sw": "Kaza tumbo na mgongo (plank)"
           }
         }
       ],
       "description": "準備1分: プランク姿勢を軽く確認し、体幹に意識を向ける。コアスタビリティ(プランク)を30秒+休憩30秒で7本。クールダウン1分: 腰を伸ばして呼吸を整える。",
-      "estimatedKcalMin": 36,
-      "estimatedKcalMax": 54,
+      "estimatedKcalMin": 15,
+      "estimatedKcalMax": 20,
       "names": {
         "ja": "日曜午後メイン②: コアスタビリティ",
         "en": "Sun PM Main 2: Core Stability",
@@ -1212,7 +1212,7 @@
         "th": "ช่วงหลัก 2 บ่ายวันอาทิตย์: ความมั่นคงแกนกลางลำตัว",
         "vi": "Phần chính 2 chiều Chủ nhật: Ổn định cơ lõi",
         "my": "တနင်္ဂနွေ မွန်းလွဲ အဓိက 2: ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု",
-        "sw": "Sehemu Kuu 2 Jumapili Alasiri: Uthabiti wa Kiini"
+        "sw": "Sehemu Kuu 2 Jumapili Alasiri: Kuimarisha Misuli ya Tumbo na Mgongo"
       },
       "descriptions": {
         "ja": "準備1分: プランク姿勢を軽く確認し、体幹に意識を向ける。コアスタビリティ(プランク)を30秒+休憩30秒で7本。クールダウン1分: 腰を伸ばして呼吸を整える。",
@@ -1478,7 +1478,7 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "仰向けで両膝を抱え、腰とお尻の力を抜く",
-          "illustrationId": "knee-hug-supine",
+          "illustrationId": "knees-to-chest-supine",
           "names": {
             "ja": "仰向けニーハグ（腰・お尻をリラックス）",
             "en": "Lying knee hug (relax lower back and glutes)",
@@ -1679,8 +1679,8 @@
         }
       ],
       "description": "モビリティストレッチとコアスタビリティの後、仰向けの姿勢で全身をゆるめる仕上げのディープリラックスストレッチ。",
-      "estimatedKcalMin": 16,
-      "estimatedKcalMax": 32,
+      "estimatedKcalMin": 15,
+      "estimatedKcalMax": 20,
       "names": {
         "ja": "日曜午後クールダウン: 仕上げのディープリラックス",
         "en": "Sun PM Cooldown: Deep Relaxation Finisher",

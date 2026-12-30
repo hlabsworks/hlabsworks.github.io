@@ -14,6 +14,7 @@
     "cooldownCountdownSeconds": 5,
     "createdAt": "2026-07-21T00:00:00Z",
     "updatedAt": "2026-08-06T13:00:00Z",
+    "exerciseType": 3,
     "segments": [
       {
         "id": "cat-satam-m1-s1-solo",
@@ -76,8 +77,8 @@
       }
     ],
     "description": "準備1分: 軽いギアで回しながら呼吸を整え、前方の安全を確認する。40秒立ちこぎダッシュ+20秒下り・流しを8本。クールダウン1分: ギアを軽くして脚をゆるめ、メイン②へ。",
-    "estimatedKcalMin": 100,
-    "estimatedKcalMax": 140,
+    "estimatedKcalMin": 60,
+    "estimatedKcalMax": 85,
     "names": {
       "ja": "土曜午前メイン①: 坂道ダッシュ",
       "en": "Sat AM Main 1: Hill Dash",

@@ -342,8 +342,8 @@
       }
     ],
     "description": "足踏み・ハイニーなど全身を軽く動かして温める動的ウォームアップ。",
-    "estimatedKcalMin": 12,
-    "estimatedKcalMax": 24,
+    "estimatedKcalMin": 10,
+    "estimatedKcalMax": 14,
     "names": {
       "ja": "火曜ウォームアップ: 全身ダイナミックモビリティ",
       "en": "Tue Warm-up: Full-Body Dynamic Mobility",
@@ -362,7 +362,7 @@
       "th": "วอร์มอัพวันอังคาร: ขยับร่างกายทั้งตัว",
       "vi": "Khởi động thứ Ba: Vận động linh hoạt toàn thân",
       "my": "အင်္ဂါ အပူပေး: တစ်ကိုယ်လုံး တက်ကြွ လှုပ်ရှားမှု",
-      "sw": "Kuamsha Mwili Jumanne: Uhamaji wa Mwili Mzima"
+      "sw": "Kuamsha Mwili Jumanne: Mazoezi ya Viungo vya Mwili Mzima"
     },
     "descriptions": {
       "ja": "足踏み・ハイニーなど全身を軽く動かして温める動的ウォームアップ。",

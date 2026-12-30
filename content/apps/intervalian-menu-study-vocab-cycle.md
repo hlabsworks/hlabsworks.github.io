@@ -21,6 +21,7 @@ generatedFrom: "scripts/intervalian-catalog/snapshot/entries/study-vocab-cycle.j
 
 - 合計時間: 30 分
 - 種類: 学習
+- レベル: 初級
 
 ## ブラウザーで使う
 

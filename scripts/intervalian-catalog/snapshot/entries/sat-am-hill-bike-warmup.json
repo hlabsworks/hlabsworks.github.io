@@ -14,6 +14,7 @@
     "cooldownCountdownSeconds": 0,
     "createdAt": "2026-07-26T00:00:00Z",
     "updatedAt": "2026-08-08T13:00:00Z",
+    "exerciseType": 3,
     "segments": [
       {
         "id": "cat-satam-m0-s1-solo",
@@ -342,8 +343,8 @@
       }
     ],
     "description": "股関節・カーフ・グリップを30秒ずつ動かして温める、乗車前の動的ウォームアップ。",
-    "estimatedKcalMin": 30,
-    "estimatedKcalMax": 42,
+    "estimatedKcalMin": 10,
+    "estimatedKcalMax": 14,
     "names": {
       "ja": "土曜午前ウォームアップ: 下肢のダイナミックモビリティ",
       "en": "Sat AM Warm-up: Dynamic Leg Mobility",
@@ -362,7 +363,7 @@
       "th": "วอร์มอัพเช้าวันเสาร์: ขยับขาแบบเคลื่อนไหว",
       "vi": "Khởi động sáng thứ Bảy: Vận động linh hoạt chân",
       "my": "စနေ နံနက် အပူပေး: ခြေထောက် တက်ကြွ လှုပ်ရှားမှု",
-      "sw": "Kuamsha Mwili Jumamosi Asubuhi: Uhamaji wa Miguu"
+      "sw": "Kuamsha Mwili Jumamosi Asubuhi: Unyumbufu wa Miguu"
     },
     "descriptions": {
       "ja": "股関節・カーフ・グリップを30秒ずつ動かして温める、乗車前の動的ウォームアップ。",

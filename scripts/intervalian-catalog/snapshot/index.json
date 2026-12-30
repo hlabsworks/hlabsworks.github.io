@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2026-12-26T00:00:00Z",
+  "updatedAt": "2026-12-30T01:00:00Z",
   "entries": [
     {
       "id": "newyear-reset-hiit-15",
@@ -24,7 +24,7 @@
         "th": "HIIT รีเซ็ตปีใหม่ 15 นาที",
         "vi": "HIIT khởi động năm mới 15 phút",
         "my": "နှစ်သစ် ပြန်စ HIIT 15 မိနစ်",
-        "sw": "HIIT ya Mwaka Mpya 15"
+        "sw": "HIIT ya Mwaka Mpya Dakika 15"
       },
       "description": {
         "ja": "その場ジョグ、スクワット、腕立て伏せ、マウンテンクライマー、ランジ、プランクの6種目を2周する15分HIIT。年末年始で運動から離れていた人向けです。体調に合わせて調整してください。",
@@ -86,7 +86,7 @@
         "th": "HIIT รีเซ็ตปีใหม่ 15 นาที",
         "vi": "HIIT khởi động năm mới 15 phút",
         "my": "နှစ်သစ် ပြန်စ HIIT 15 မိနစ်",
-        "sw": "HIIT ya Mwaka Mpya 15"
+        "sw": "HIIT ya Mwaka Mpya Dakika 15"
       },
       "description": {
         "en": "A 15-minute HIIT that runs through jogging in place, squats, push-ups, mountain climbers, lunges, and plank twice. For people who have been away from exercise over the holidays. Adjust the intensity to how you feel."
@@ -510,7 +510,7 @@
         "th": "HIIT เผาผลาญไขมัน 20 นาที",
         "vi": "HIIT đốt mỡ 20 phút",
         "my": "HIIT အဆီလောင်ကျွမ်း 20 မိနစ်",
-        "sw": "HIIT Kuchoma Mafuta 20"
+        "sw": "HIIT ya Kuchoma Mafuta Dakika 20"
       },
       "description": {
         "ja": "ウォームアップ1分のあと、6種目(各40秒+休憩20秒)を3周してクールダウン1分。宅トレ中級者向けの20分HIITです。体調に合わせて調整してください。",
@@ -572,7 +572,7 @@
         "th": "HIIT เผาผลาญไขมัน 20 นาที",
         "vi": "HIIT đốt mỡ 20 phút",
         "my": "HIIT အဆီလောင်ကျွမ်း 20 မိနစ်",
-        "sw": "HIIT Kuchoma Mafuta 20"
+        "sw": "HIIT ya Kuchoma Mafuta Dakika 20"
       },
       "description": {
         "en": "A 1-minute warm-up, then 6 exercises (40 seconds each with 20 seconds rest) three times through, and a 1-minute cool-down. A 20-minute HIIT for intermediate home workouts. Adjust the intensity to how you feel."
@@ -758,7 +758,7 @@
         "th": "HIIT สำหรับผู้เริ่มต้น 4 นาที",
         "vi": "HIIT cho người mới 4 phút",
         "my": "အစပြုသူများအတွက် HIIT 4 မိနစ်",
-        "sw": "HIIT ya Wanaoanza Dakika 4"
+        "sw": "HIIT kwa Wanaoanza Dakika 4"
       },
       "description": {
         "ja": "HIITをはじめて試す人向けの4分メニュー。立ったままできる、ジャンプのない4種目を20秒+休憩10秒で2周します。道具はいりません。体調に合わせて調整してください。",
@@ -820,7 +820,7 @@
         "th": "HIIT สำหรับผู้เริ่มต้น 4 นาที",
         "vi": "HIIT cho người mới 4 phút",
         "my": "အစပြုသူများအတွက် HIIT 4 မိနစ်",
-        "sw": "HIIT ya Wanaoanza Dakika 4"
+        "sw": "HIIT kwa Wanaoanza Dakika 4"
       },
       "description": {
         "en": "A 4-minute menu for people trying HIIT for the first time. Four standing moves with no jumping, 20 seconds each with 10 seconds rest, twice through. No equipment needed. Adjust the intensity to how you feel."
@@ -882,7 +882,7 @@
         "th": "เซอร์กิตสำหรับผู้เริ่มต้น 10 นาที",
         "vi": "Vòng tập cho người mới 10 phút",
         "my": "အစပြုသူများအတွက် စက်ဝိုင်း 10 မိနစ်",
-        "sw": "Mzunguko wa Wanaoanza Dakika 10"
+        "sw": "Mzunguko kwa Wanaoanza Dakika 10"
       },
       "description": {
         "ja": "その場足踏みから首回しまで、30秒動いて30秒休む。8種目に最初の2種目をもう1周して10分。運動を始めたばかりの人向けです。痛みが出たら中止してください。体調に合わせて調整してください。",
@@ -943,7 +943,7 @@
         "th": "เซอร์กิตสำหรับผู้เริ่มต้น 10 นาที",
         "vi": "Vòng tập cho người mới 10 phút",
         "my": "အစပြုသူများအတွက် စက်ဝိုင်း 10 မိနစ်",
-        "sw": "Mzunguko wa Wanaoanza Dakika 10"
+        "sw": "Mzunguko kwa Wanaoanza Dakika 10"
       },
       "description": {
         "en": "Eight easy moves, 30 seconds each with 30 seconds rest, plus the first two again for 10 minutes. For people just starting to exercise. Stop if you feel pain. Adjust the intensity to how you feel."
@@ -1248,7 +1248,7 @@
         "th": "ขยับร่างกายยามเช้า 6 นาที",
         "vi": "Vận động buổi sáng 6 phút",
         "my": "နံနက် လှုပ်ရှားမှု 6 မိနစ်",
-        "sw": "Uhamaji wa Asubuhi 6"
+        "sw": "Mazoezi ya Viungo ya Asubuhi Dakika 6"
       },
       "description": {
         "ja": "猫と牛のポーズ、股関節回し、足首回しなど6種目を40秒ずつ。起きてすぐに体をほぐしたい人向けの6分メニューです。体調に合わせて調整してください。",
@@ -1309,7 +1309,7 @@
         "th": "ขยับร่างกายยามเช้า 6 นาที",
         "vi": "Vận động buổi sáng 6 phút",
         "my": "နံနက် လှုပ်ရှားမှု 6 မိနစ်",
-        "sw": "Uhamaji wa Asubuhi 6"
+        "sw": "Mazoezi ya Viungo ya Asubuhi Dakika 6"
       },
       "description": {
         "en": "Six moves for 40 seconds each, including cat-cow, hip circles, and ankle circles. A 6-minute menu for people who like to loosen up after getting out of bed. Adjust the intensity to how you feel."
@@ -1492,7 +1492,7 @@
         "th": "แกนกลางลำตัว 10 นาที",
         "vi": "Cơ lõi 10 phút",
         "my": "ကိုယ် အလယ်ပိုင်း 10 မိနစ်",
-        "sw": "Kiini 10"
+        "sw": "Mazoezi ya Misuli ya Tumbo na Mgongo Dakika 10"
       },
       "description": {
         "ja": "プランク、デッドバグ、サイドプランク左右、バードドッグの5種目を40秒+休憩20秒で2周する10分。体幹に取り組みたい人向けです。体調に合わせて調整してください。",
@@ -1553,7 +1553,7 @@
         "th": "แกนกลางลำตัว 10 นาที",
         "vi": "Cơ lõi 10 phút",
         "my": "ကိုယ် အလယ်ပိုင်း 10 မိနစ်",
-        "sw": "Kiini 10"
+        "sw": "Mazoezi ya Misuli ya Tumbo na Mgongo Dakika 10"
       },
       "description": {
         "en": "Five core moves (plank, dead bug, side planks on each side, and bird dog), 40 seconds each with 20 seconds rest, twice through for 10 minutes. Adjust the intensity to how you feel."
@@ -1972,7 +1972,7 @@
         "th": "ยืดก่อนนอน 10 นาที",
         "vi": "Giãn cơ trước khi ngủ 10 phút",
         "my": "အိပ်ခါနီး ဆွဲဆန့် 10 မိနစ်",
-        "sw": "Kunyoosha Kabla ya Kulala 10"
+        "sw": "Kujinyoosha kwa Dakika 10 Kabla ya Kulala"
       },
       "description": {
         "ja": "首回しから足首回しまで8種目を50秒ずつ行い、最後に深呼吸2分。就寝前にゆっくり体を動かしたい人向けの10分メニューです。体調に合わせて調整してください。",
@@ -2033,7 +2033,7 @@
         "th": "ยืดก่อนนอน 10 นาที",
         "vi": "Giãn cơ trước khi ngủ 10 phút",
         "my": "အိပ်ခါနီး ဆွဲဆန့် 10 မိနစ်",
-        "sw": "Kunyoosha Kabla ya Kulala 10"
+        "sw": "Kujinyoosha kwa Dakika 10 Kabla ya Kulala"
       },
       "description": {
         "en": "Eight slow moves from neck rolls to ankle circles, 50 seconds each, ending with 2 minutes of deep breathing. A 10-minute menu for people who like to move gently before bed. Adjust the intensity to how you feel."
@@ -2216,7 +2216,7 @@
         "th": "EMOM 10 นาที",
         "vi": "EMOM 10 phút",
         "my": "EMOM 10 မိနစ်",
-        "sw": "EMOM 10"
+        "sw": "EMOM Dakika 10"
       },
       "description": {
         "ja": "毎分のはじめに種目をこなし、残りは休むEMOM形式を、30秒の動作と30秒の休憩で近似した10分。スクワット10回など5種目を2周します。体調に合わせて調整してください。",
@@ -2278,7 +2278,7 @@
         "th": "EMOM 10 นาที",
         "vi": "EMOM 10 phút",
         "my": "EMOM 10 မိနစ်",
-        "sw": "EMOM 10"
+        "sw": "EMOM Dakika 10"
       },
       "description": {
         "en": "An EMOM-style 10 minutes, approximated as 30 seconds of work and 30 seconds of rest: five moves such as 10 squats, twice through. Adjust the intensity to how you feel."
@@ -2710,7 +2710,7 @@
         "th": "เซอร์กิตส่วนบน 12 นาที",
         "vi": "Vòng tập thân trên 12 phút",
         "my": "အပေါ်ပိုင်း စက်ဝိုင်း 12 မိနစ်",
-        "sw": "Mzunguko wa Mwili wa Juu 12"
+        "sw": "Mzunguko wa Mwili wa Juu Dakika 12"
       },
       "description": {
         "ja": "腕立て伏せ、椅子ディップス、パイクプッシュアップ、スーパーマン、肩タップ、プランクの6種目を40秒+休憩20秒で2周する12分。腕・胸・背中に取り組みたい人向けです。体調に合わせて調整してください。",
@@ -2771,7 +2771,7 @@
         "th": "เซอร์กิตส่วนบน 12 นาที",
         "vi": "Vòng tập thân trên 12 phút",
         "my": "အပေါ်ပိုင်း စက်ဝိုင်း 12 မိနစ်",
-        "sw": "Mzunguko wa Mwili wa Juu 12"
+        "sw": "Mzunguko wa Mwili wa Juu Dakika 12"
       },
       "description": {
         "en": "Six upper-body moves (push-ups, chair dips, pike push-ups, superman, shoulder taps, and plank), 40 seconds each with 20 seconds rest, twice through for 12 minutes. Adjust the intensity to how you feel."
@@ -2832,7 +2832,7 @@
         "th": "โยคะบนเก้าอี้ 5 นาที",
         "vi": "Yoga trên ghế 5 phút",
         "my": "ကုလားထိုင် ယောဂ 5 မိနစ်",
-        "sw": "Yoga ya Kiti 5"
+        "sw": "Yoga ya Kiti Dakika 5"
       },
       "description": {
         "ja": "座って背伸び、首回し、肩回し、体側伸ばし、座って前屈、深呼吸の6種目を40秒ずつ。仕事の合間に気分を切り替えたい人向けの5分メニューです。体調に合わせて調整してください。",
@@ -2893,7 +2893,7 @@
         "th": "โยคะบนเก้าอี้ 5 นาที",
         "vi": "Yoga trên ghế 5 phút",
         "my": "ကုလားထိုင် ယောဂ 5 မိနစ်",
-        "sw": "Yoga ya Kiti 5"
+        "sw": "Yoga ya Kiti Dakika 5"
       },
       "description": {
         "en": "Six seated moves for 40 seconds each, from reaching up to forward folds and deep breaths. A 5-minute menu for a reset between work tasks. Adjust the intensity to how you feel."
@@ -3072,7 +3072,7 @@
         "th": "หายใจและสมาธิ 5 นาที",
         "vi": "Hít thở & thiền 5 phút",
         "my": "အသက်ရှူနှင့် တရားထိုင် 5 မိနစ်",
-        "sw": "Kupumua na Kutafakari 5"
+        "sw": "Kupumua na Kutafakari Dakika 5"
       },
       "description": {
         "ja": "吸う4秒と吐く6秒を30回繰り返す5分の呼吸メニュー。集中する前や就寝前に落ち着きたい人向けです。体調に合わせて調整してください。",
@@ -3131,7 +3131,7 @@
         "th": "หายใจและสมาธิ 5 นาที",
         "vi": "Hít thở & thiền 5 phút",
         "my": "အသက်ရှူနှင့် တရားထိုင် 5 မိနစ်",
-        "sw": "Kupumua na Kutafakari 5"
+        "sw": "Kupumua na Kutafakari Dakika 5"
       },
       "description": {
         "en": "A 5-minute breathing menu: 30 rounds of a 4-second inhale and a 6-second exhale. For people who want to settle down before focusing or before bed. Adjust it to how you feel."
@@ -3190,7 +3190,7 @@
         "th": "จับเวลาเก็บของ 15 นาที",
         "vi": "Hẹn giờ dọn dẹp 15 phút",
         "my": "ရှင်းလင်း အချိန်မှတ် 15 မိနစ်",
-        "sw": "Kipima Muda cha Kusafisha 15"
+        "sw": "Kipima Muda cha Kusafisha Dakika 15"
       },
       "description": {
         "ja": "15分の片付けと3分の休憩(合計18分)。家事や片付けを区切って進めたい人向けです。体調に合わせて調整してください。",
@@ -3249,7 +3249,7 @@
         "th": "จับเวลาเก็บของ 15 นาที",
         "vi": "Hẹn giờ dọn dẹp 15 phút",
         "my": "ရှင်းလင်း အချိန်မှတ် 15 မိနစ်",
-        "sw": "Kipima Muda cha Kusafisha 15"
+        "sw": "Kipima Muda cha Kusafisha Dakika 15"
       },
       "description": {
         "en": "15 minutes of tidying and a 3-minute break (18 minutes in total). For people who want to tackle housework and clutter in timed blocks. Adjust it to how you feel."
@@ -4170,7 +4170,7 @@
         "th": "ออกกำลังกายทั้งตัวที่บ้าน 30 นาที",
         "vi": "Toàn thân tại nhà 30 phút",
         "my": "အိမ်တွင် တစ်ကိုယ်လုံး 30 မိနစ်",
-        "sw": "Mwili Mzima Nyumbani 30"
+        "sw": "Mwili Mzima Nyumbani (Dakika 30)"
       },
       "description": {
         "ja": "ウォームアップのあと、スクワット、膝つきプッシュアップ、グルートブリッジ、ステップタッチ、ランジ、プランクの6種目(各45秒+休憩15秒)を4周してクールダウンする30分。器具なしで全身を動かしたい人向けです。体調に合わせて調整してください。",
@@ -4233,7 +4233,7 @@
         "th": "ออกกำลังกายทั้งตัวที่บ้าน 30 นาที",
         "vi": "Toàn thân tại nhà 30 phút",
         "my": "အိမ်တွင် တစ်ကိုယ်လုံး 30 မိနစ်",
-        "sw": "Mwili Mzima Nyumbani 30"
+        "sw": "Mwili Mzima Nyumbani (Dakika 30)"
       },
       "description": {
         "en": "A 30-minute home workout: warm-up, 4 rounds of squats, knee push-ups, glute bridges, step touch, lunges and plank (45 seconds each with 15 seconds rest), then a cool-down. For full-body home workouts with no equipment. Adjust the intensity to how you feel."
@@ -5010,7 +5010,7 @@
         "th": "คู่มือแปรงฟัน 2 นาที",
         "vi": "Hướng dẫn đánh răng 2 phút",
         "my": "သွားတိုက် လမ်းညွှန် 2 မိနစ်",
-        "sw": "Mwongozo wa Kupiga Mswaki 2"
+        "sw": "Mwongozo wa Kupiga Mswaki Dakika 2"
       },
       "description": {
         "ja": "右上から左下まで4か所を30秒ずつ音声で案内する2分の歯磨きガイド。磨き残しなく2分磨きたい人向けです。",
@@ -5069,7 +5069,7 @@
         "th": "คู่มือแปรงฟัน 2 นาที",
         "vi": "Hướng dẫn đánh răng 2 phút",
         "my": "သွားတိုက် လမ်းညွှန် 2 မိနစ်",
-        "sw": "Mwongozo wa Kupiga Mswaki 2"
+        "sw": "Mwongozo wa Kupiga Mswaki Dakika 2"
       },
       "description": {
         "en": "A 2-minute toothbrushing guide that announces four areas, 30 seconds each, from upper right to lower left. For people who want to brush a full two minutes without missing a spot."
@@ -5128,7 +5128,7 @@
         "th": "หายใจแบบกล่อง 4 นาที",
         "vi": "Hít thở hộp 4 phút",
         "my": "သေတ္တာ အသက်ရှူ 4 မိနစ်",
-        "sw": "Kupumua kwa Sanduku 4"
+        "sw": "Kupumua kwa Sanduku Dakika 4"
       },
       "description": {
         "ja": "吸う・止める・吐く・止めるを4秒ずつ15回繰り返す4分の呼吸メニュー。集中前や緊張したときに呼吸を整えたい人向けです。息を止めるのが苦しい場合は、無理をせず通常の呼吸に戻してください。",
@@ -5187,7 +5187,7 @@
         "th": "หายใจแบบกล่อง 4 นาที",
         "vi": "Hít thở hộp 4 phút",
         "my": "သေတ္တာ အသက်ရှူ 4 မိနစ်",
-        "sw": "Kupumua kwa Sanduku 4"
+        "sw": "Kupumua kwa Sanduku Dakika 4"
       },
       "description": {
         "en": "A 4-minute breathing menu: inhale, hold, exhale, hold, 4 seconds each, 15 times. For people who want to settle their breathing before focusing or when tense. If holding your breath feels uncomfortable, return to normal breathing."
@@ -5722,7 +5722,7 @@
         "th": "รีเซ็ตท่าทาง 3 นาที",
         "vi": "Đặt lại tư thế 3 phút",
         "my": "ကိုယ်ဟန် ပြန်ညှိ 3 မိနစ်",
-        "sw": "Kuweka Upya Mkao 3"
+        "sw": "Kuweka Upya Mkao Dakika 3"
       },
       "description": {
         "ja": "首、肩、胸、腰を30秒ずつ動かし、深呼吸で締める3分。デスクワークの合間に姿勢を整えたい人向けです。体調に合わせて調整してください。",
@@ -5782,7 +5782,7 @@
         "th": "รีเซ็ตท่าทาง 3 นาที",
         "vi": "Đặt lại tư thế 3 phút",
         "my": "ကိုယ်ဟန် ပြန်ညှိ 3 မိနစ်",
-        "sw": "Kuweka Upya Mkao 3"
+        "sw": "Kuweka Upya Mkao Dakika 3"
       },
       "description": {
         "en": "Three minutes of neck circles, shoulder rolls, a chest opener and torso twists, 30 seconds each, finishing with deep breaths. For desk workers who want to reset their posture between tasks. Adjust it to how you feel."
@@ -6649,6 +6649,8 @@
       "tags": [
         "study"
       ],
+      "category": "study",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 7200,
@@ -6711,6 +6713,8 @@
       "tags": [
         "study"
       ],
+      "category": "study",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 7200,
@@ -6775,6 +6779,8 @@
       "tags": [
         "study"
       ],
+      "category": "study",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 6960,
@@ -6831,6 +6837,8 @@
       "tags": [
         "study"
       ],
+      "category": "study",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 6960,
@@ -6889,6 +6897,8 @@
       "tags": [
         "study"
       ],
+      "category": "study",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 3000,
@@ -6945,6 +6955,8 @@
       "tags": [
         "study"
       ],
+      "category": "study",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 3000,
@@ -7003,6 +7015,8 @@
       "tags": [
         "study"
       ],
+      "category": "study",
+      "level": "beginner",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 1800,
@@ -7059,6 +7073,8 @@
       "tags": [
         "study"
       ],
+      "category": "study",
+      "level": "beginner",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 1800,
@@ -7117,6 +7133,8 @@
       "tags": [
         "study"
       ],
+      "category": "study",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 1200,
@@ -7173,6 +7191,8 @@
       "tags": [
         "study"
       ],
+      "category": "study",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 1200,
@@ -7231,6 +7251,8 @@
       "tags": [
         "study"
       ],
+      "category": "study",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2400,
@@ -7287,6 +7309,8 @@
       "tags": [
         "study"
       ],
+      "category": "study",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2400,
@@ -7345,6 +7369,8 @@
       "tags": [
         "study"
       ],
+      "category": "study",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 5400,
@@ -7401,6 +7427,8 @@
       "tags": [
         "study"
       ],
+      "category": "study",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 5400,
@@ -7459,6 +7487,8 @@
       "tags": [
         "study"
       ],
+      "category": "study",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2700,
@@ -7515,6 +7545,8 @@
       "tags": [
         "study"
       ],
+      "category": "study",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2700,
@@ -7573,6 +7605,8 @@
       "tags": [
         "study"
       ],
+      "category": "study",
+      "level": "beginner",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 1800,
@@ -7629,6 +7663,8 @@
       "tags": [
         "study"
       ],
+      "category": "study",
+      "level": "beginner",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 1800,
@@ -7688,6 +7724,8 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 700,
@@ -7747,6 +7785,8 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 700,
@@ -7801,12 +7841,14 @@
         "sw": "Kutembea kwa Vipindi Kuchoma Mafuta (Dakika 35)"
       },
       "description": {
-        "ja": "早歩き3分とゆっくり歩き2分を繰り返す、ジャンプなしで続けやすい脂肪燃焼ウォーキング。単体メニュー版(無料で取得できます)。",
+        "ja": "はや歩き3分とゆっくり歩き2分を繰り返す、ジャンプなしで続けやすい脂肪燃焼ウォーキング。単体メニュー版(無料で取得できます)。",
         "en": "Walking intervals for fat burning: 3 minutes brisk, 2 minutes easy, repeated, with no jumping. Standalone menu version (free to get)."
       },
       "tags": [
         "cardio"
       ],
+      "category": "cardio",
+      "level": "beginner",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2100,
@@ -7865,6 +7907,8 @@
       "tags": [
         "cardio"
       ],
+      "category": "cardio",
+      "level": "beginner",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2100,
@@ -7927,6 +7971,8 @@
         "cardio",
         "strength"
       ],
+      "category": "hiit",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 1260,
@@ -7987,6 +8033,8 @@
         "cardio",
         "strength"
       ],
+      "category": "hiit",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 1260,
@@ -8048,6 +8096,8 @@
         "cycling",
         "cardio"
       ],
+      "category": "cardio",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2400,
@@ -8107,6 +8157,8 @@
         "cycling",
         "cardio"
       ],
+      "category": "cardio",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-12-05",
       "estimatedSeconds": 2400,
@@ -8170,11 +8222,13 @@
         "cardio",
         "strength"
       ],
+      "category": "cardio",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 1860,
-      "estimatedKcalMin": 205,
-      "estimatedKcalMax": 285,
+      "estimatedKcalMin": 151,
+      "estimatedKcalMax": 215,
       "menuCount": 4,
       "menuEntryIds": [
         "bike-training-30min-warmup",
@@ -8238,11 +8292,13 @@
         "cardio",
         "strength"
       ],
+      "category": "cardio",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-07-23",
       "estimatedSeconds": 1860,
-      "estimatedKcalMin": 205,
-      "estimatedKcalMax": 285,
+      "estimatedKcalMin": 151,
+      "estimatedKcalMax": 215,
       "menuCount": 4,
       "menuEntryIds": [
         "bike-training-30min-warmup-en",
@@ -8309,11 +8365,13 @@
         "strength",
         "mobility"
       ],
+      "category": "cardio",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 360,
-      "estimatedKcalMin": 25,
-      "estimatedKcalMax": 35,
+      "estimatedKcalMin": 30,
+      "estimatedKcalMax": 40,
       "language": "ja",
       "languages": [
         "ja",
@@ -8371,11 +8429,13 @@
         "strength",
         "mobility"
       ],
+      "category": "cardio",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 360,
-      "estimatedKcalMin": 25,
-      "estimatedKcalMax": 35,
+      "estimatedKcalMin": 30,
+      "estimatedKcalMax": 40,
       "language": "en",
       "languages": [
         "ja",
@@ -8434,11 +8494,13 @@
         "cardio",
         "strength"
       ],
+      "category": "cardio",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 600,
-      "estimatedKcalMin": 100,
-      "estimatedKcalMax": 140,
+      "estimatedKcalMin": 60,
+      "estimatedKcalMax": 85,
       "language": "ja",
       "languages": [
         "ja",
@@ -8495,11 +8557,13 @@
         "cardio",
         "strength"
       ],
+      "category": "cardio",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-07-23",
       "estimatedSeconds": 600,
-      "estimatedKcalMin": 100,
-      "estimatedKcalMax": 140,
+      "estimatedKcalMin": 60,
+      "estimatedKcalMax": 85,
       "language": "en",
       "languages": [
         "ja",
@@ -8546,7 +8610,7 @@
         "th": "จักรยานช่วงหลัก 2: เสริมส่วนบนและแกนกลางลำตัว (9 นาที)",
         "vi": "Xe đạp phần chính 2: Tăng cường thân trên & cơ lõi (9 phút)",
         "my": "စက်ဘီး အဓိက 2: အပေါ်ပိုင်းနှင့် ကိုယ် အလယ်ပိုင်း အားဖြည့် (9 မိနစ်)",
-        "sw": "Baiskeli Sehemu Kuu 2: Kuimarisha Mwili wa Juu na Kiini (Dakika 9)"
+        "sw": "Baiskeli Sehemu Kuu 2: Kuimarisha Mwili wa Juu na Misuli ya Tumbo (Dakika 9)"
       },
       "description": {
         "ja": "準備1分→フロントアップ40秒+流し20秒×7本→クールダウン1分。単体メニュー版(無料で取得できます)。",
@@ -8558,11 +8622,13 @@
         "cardio",
         "strength"
       ],
+      "category": "cardio",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 540,
-      "estimatedKcalMin": 60,
-      "estimatedKcalMax": 80,
+      "estimatedKcalMin": 45,
+      "estimatedKcalMax": 65,
       "language": "ja",
       "languages": [
         "ja",
@@ -8608,7 +8674,7 @@
         "th": "จักรยานช่วงหลัก 2: เสริมส่วนบนและแกนกลางลำตัว (9 นาที)",
         "vi": "Xe đạp phần chính 2: Tăng cường thân trên & cơ lõi (9 phút)",
         "my": "စက်ဘီး အဓိက 2: အပေါ်ပိုင်းနှင့် ကိုယ် အလယ်ပိုင်း အားဖြည့် (9 မိနစ်)",
-        "sw": "Baiskeli Sehemu Kuu 2: Kuimarisha Mwili wa Juu na Kiini (Dakika 9)"
+        "sw": "Baiskeli Sehemu Kuu 2: Kuimarisha Mwili wa Juu na Misuli ya Tumbo (Dakika 9)"
       },
       "description": {
         "en": "1-min prep, 7 reps of 40s front-lift work + 20s easy, 1-min cooldown. Standalone menu version (free to get)."
@@ -8619,11 +8685,13 @@
         "cardio",
         "strength"
       ],
+      "category": "cardio",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-07-23",
       "estimatedSeconds": 540,
-      "estimatedKcalMin": 60,
-      "estimatedKcalMax": 80,
+      "estimatedKcalMin": 45,
+      "estimatedKcalMax": 65,
       "language": "en",
       "languages": [
         "ja",
@@ -8683,11 +8751,13 @@
         "strength",
         "mobility"
       ],
+      "category": "cardio",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 360,
-      "estimatedKcalMin": 20,
-      "estimatedKcalMax": 30,
+      "estimatedKcalMin": 16,
+      "estimatedKcalMax": 25,
       "language": "ja",
       "languages": [
         "ja",
@@ -8745,11 +8815,13 @@
         "strength",
         "mobility"
       ],
+      "category": "cardio",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 360,
-      "estimatedKcalMin": 20,
-      "estimatedKcalMax": 30,
+      "estimatedKcalMin": 16,
+      "estimatedKcalMax": 25,
       "language": "en",
       "languages": [
         "ja",
@@ -8805,11 +8877,13 @@
       "tags": [
         "strength"
       ],
+      "category": "strength",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 2000,
-      "estimatedKcalMin": 124,
-      "estimatedKcalMax": 208,
+      "estimatedKcalMin": 100,
+      "estimatedKcalMax": 139,
       "menuCount": 4,
       "menuEntryIds": [
         "mon-chest-shoulders-warmup",
@@ -8862,7 +8936,7 @@
         "th": "วอร์มอัพวันจันทร์: ขยับร่างกายแบบเคลื่อนไหว (7 นาที)",
         "vi": "Khởi động thứ Hai: Vận động linh hoạt (7 phút)",
         "my": "တနင်္လာ အပူပေး: တက်ကြွ လှုပ်ရှားမှု (7 မိနစ်)",
-        "sw": "Kuamsha Mwili Jumatatu: Uhamaji wa Mwendo (Dakika 7)"
+        "sw": "Kuamsha Mwili Jumatatu: Kulegeza Viungo (Dakika 7)"
       },
       "description": {
         "en": "Dynamic shoulder, chest and hip-flexor mobility work matched to Monday's push-up and core routine. Standalone menu version (free to get).",
@@ -8872,11 +8946,13 @@
         "strength",
         "mobility"
       ],
+      "category": "strength",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 390,
-      "estimatedKcalMin": 12,
-      "estimatedKcalMax": 24,
+      "estimatedKcalMin": 10,
+      "estimatedKcalMax": 14,
       "language": "ja",
       "languages": [
         "ja",
@@ -8931,11 +9007,13 @@
       "tags": [
         "strength"
       ],
+      "category": "strength",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 580,
-      "estimatedKcalMin": 50,
-      "estimatedKcalMax": 80,
+      "estimatedKcalMin": 45,
+      "estimatedKcalMax": 60,
       "language": "ja",
       "languages": [
         "ja",
@@ -8990,11 +9068,13 @@
       "tags": [
         "strength"
       ],
+      "category": "strength",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 510,
-      "estimatedKcalMin": 46,
-      "estimatedKcalMax": 72,
+      "estimatedKcalMin": 30,
+      "estimatedKcalMax": 45,
       "language": "ja",
       "languages": [
         "ja",
@@ -9050,11 +9130,13 @@
         "strength",
         "mobility"
       ],
+      "category": "strength",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
-      "estimatedKcalMin": 16,
-      "estimatedKcalMax": 32,
+      "estimatedKcalMin": 15,
+      "estimatedKcalMax": 20,
       "language": "ja",
       "languages": [
         "ja",
@@ -9110,11 +9192,13 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 2000,
-      "estimatedKcalMin": 154,
-      "estimatedKcalMax": 248,
+      "estimatedKcalMin": 105,
+      "estimatedKcalMax": 154,
       "menuCount": 4,
       "menuEntryIds": [
         "tue-fullbody-hiit-warmup",
@@ -9167,7 +9251,7 @@
         "th": "วอร์มอัพวันอังคาร: ขยับร่างกายทั้งตัว (7 นาที)",
         "vi": "Khởi động thứ Ba: Vận động linh hoạt toàn thân (7 phút)",
         "my": "အင်္ဂါ အပူပေး: တစ်ကိုယ်လုံး တက်ကြွ လှုပ်ရှားမှု (7 မိနစ်)",
-        "sw": "Kuamsha Mwili Jumanne: Uhamaji wa Mwili Mzima (Dakika 7)"
+        "sw": "Kuamsha Mwili Jumanne: Mazoezi ya Viungo vya Mwili Mzima (Dakika 7)"
       },
       "description": {
         "en": "Dynamic full-body warm-up preparing for mountain climbers, jump squats and other high-intensity full-body moves. Standalone menu version (free to get).",
@@ -9178,11 +9262,13 @@
         "cardio",
         "mobility"
       ],
+      "category": "hiit",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 390,
-      "estimatedKcalMin": 12,
-      "estimatedKcalMax": 24,
+      "estimatedKcalMin": 10,
+      "estimatedKcalMax": 14,
       "language": "ja",
       "languages": [
         "ja",
@@ -9238,11 +9324,13 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 580,
-      "estimatedKcalMin": 80,
-      "estimatedKcalMax": 120,
+      "estimatedKcalMin": 50,
+      "estimatedKcalMax": 75,
       "language": "ja",
       "languages": [
         "ja",
@@ -9288,7 +9376,7 @@
         "th": "ช่วงหลัก 2 วันอังคาร: แกนกลางลำตัว (9 นาที)",
         "vi": "Phần chính 2 thứ Ba: Cơ lõi (9 phút)",
         "my": "အင်္ဂါ အဓိက 2: ကိုယ် အလယ်ပိုင်း (9 မိနစ်)",
-        "sw": "Sehemu Kuu 2 Jumanne: Kiini (Dakika 9)"
+        "sw": "Sehemu Kuu 2 Jumanne: Misuli ya Tumbo na Mgongo (Dakika 9)"
       },
       "description": {
         "en": "Core-focused finisher with plank twists and leg raises. Standalone menu version (free to get).",
@@ -9298,11 +9386,13 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 510,
-      "estimatedKcalMin": 46,
-      "estimatedKcalMax": 72,
+      "estimatedKcalMin": 30,
+      "estimatedKcalMax": 45,
       "language": "ja",
       "languages": [
         "ja",
@@ -9348,7 +9438,7 @@
         "th": "คูลดาวน์วันอังคาร: ยืดดูแลขาและแกนกลางลำตัว (9 นาที)",
         "vi": "Thả lỏng thứ Ba: Giãn cơ chăm sóc chân và cơ lõi (9 phút)",
         "my": "အင်္ဂါ အအေးခံ: ခြေထောက်နှင့် ကိုယ် အလယ်ပိုင်း ဂရုစိုက် ဆွဲဆန့် (9 မိနစ်)",
-        "sw": "Kupoa Jumanne: Kunyoosha kwa Kutunza Miguu na Kiini (Dakika 9)"
+        "sw": "Kupoa Jumanne: Kunyoosha kwa Kutunza Miguu na Kiwiliwili (Dakika 9)"
       },
       "description": {
         "en": "Static stretches for the legs, hip flexors and obliques worked by the full-body HIIT and core moves. Standalone menu version (free to get).",
@@ -9359,11 +9449,13 @@
         "cardio",
         "mobility"
       ],
+      "category": "hiit",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
-      "estimatedKcalMin": 16,
-      "estimatedKcalMax": 32,
+      "estimatedKcalMin": 15,
+      "estimatedKcalMax": 20,
       "language": "ja",
       "languages": [
         "ja",
@@ -9418,11 +9510,13 @@
       "tags": [
         "strength"
       ],
+      "category": "strength",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 2000,
-      "estimatedKcalMin": 124,
-      "estimatedKcalMax": 208,
+      "estimatedKcalMin": 100,
+      "estimatedKcalMax": 139,
       "menuCount": 4,
       "menuEntryIds": [
         "wed-back-warmup",
@@ -9475,7 +9569,7 @@
         "th": "วอร์มอัพวันพุธ: ขยับหลังและแกนกลางลำตัว (7 นาที)",
         "vi": "Khởi động thứ Tư: Vận động linh hoạt lưng và cơ lõi (7 phút)",
         "my": "ဗုဒ္ဓဟူး အပူပေး: ကျောနှင့် ကိုယ် အလယ်ပိုင်း တက်ကြွ လှုပ်ရှားမှု (7 မိနစ်)",
-        "sw": "Kuamsha Mwili Jumatano: Uhamaji wa Mgongo na Kiini (Dakika 7)"
+        "sw": "Kuamsha Mwili Jumatano: Unyumbufu wa Mgongo na Kiuno (Dakika 7)"
       },
       "description": {
         "en": "Dynamic back and thoracic-spine warm-up preparing for Superman, Y-raise and other back-strengthening moves. Standalone menu version (free to get).",
@@ -9485,11 +9579,13 @@
         "strength",
         "mobility"
       ],
+      "category": "strength",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 390,
-      "estimatedKcalMin": 12,
-      "estimatedKcalMax": 24,
+      "estimatedKcalMin": 10,
+      "estimatedKcalMax": 14,
       "language": "ja",
       "languages": [
         "ja",
@@ -9544,11 +9640,13 @@
       "tags": [
         "strength"
       ],
+      "category": "strength",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 580,
-      "estimatedKcalMin": 50,
-      "estimatedKcalMax": 80,
+      "estimatedKcalMin": 45,
+      "estimatedKcalMax": 60,
       "language": "ja",
       "languages": [
         "ja",
@@ -9594,7 +9692,7 @@
         "th": "ช่วงหลัก 2 วันพุธ: แกนกลางลำตัวด้านข้าง (9 นาที)",
         "vi": "Phần chính 2 thứ Tư: Cơ lõi hai bên (9 phút)",
         "my": "ဗုဒ္ဓဟူး အဓိက 2: ကိုယ် အလယ်ပိုင်း ဘေးဘက် (9 မိနစ်)",
-        "sw": "Sehemu Kuu 2 Jumatano: Kiini cha Ubavuni (Dakika 9)"
+        "sw": "Sehemu Kuu 2 Jumatano: Misuli ya Pembeni ya Tumbo (Dakika 9)"
       },
       "description": {
         "en": "Side planks to finish off lateral core strength. Standalone menu version (free to get).",
@@ -9603,11 +9701,13 @@
       "tags": [
         "strength"
       ],
+      "category": "strength",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 510,
-      "estimatedKcalMin": 46,
-      "estimatedKcalMax": 72,
+      "estimatedKcalMin": 30,
+      "estimatedKcalMax": 45,
       "language": "ja",
       "languages": [
         "ja",
@@ -9663,11 +9763,13 @@
         "strength",
         "mobility"
       ],
+      "category": "strength",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
-      "estimatedKcalMin": 16,
-      "estimatedKcalMax": 32,
+      "estimatedKcalMin": 15,
+      "estimatedKcalMax": 20,
       "language": "ja",
       "languages": [
         "ja",
@@ -9722,11 +9824,13 @@
       "tags": [
         "strength"
       ],
+      "category": "strength",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 2000,
-      "estimatedKcalMin": 124,
-      "estimatedKcalMax": 208,
+      "estimatedKcalMin": 100,
+      "estimatedKcalMax": 139,
       "menuCount": 4,
       "menuEntryIds": [
         "thu-chest-arms-warmup",
@@ -9779,7 +9883,7 @@
         "th": "วอร์มอัพวันพฤหัสบดี: ขยับอกและไหล่ (7 นาที)",
         "vi": "Khởi động thứ Năm: Vận động linh hoạt ngực và vai (7 phút)",
         "my": "ကြာသပတေး အပူပေး: ရင်ဘတ်နှင့် ပခုံး တက်ကြွ လှုပ်ရှားမှု (7 မိနစ်)",
-        "sw": "Kuamsha Mwili Alhamisi: Uhamaji wa Kifua na Mabega (Dakika 7)"
+        "sw": "Kuamsha Mwili Alhamisi: Kunyoosha Kifua na Mabega (Dakika 7)"
       },
       "description": {
         "en": "Dynamic chest, shoulder and triceps warm-up preparing for the push-up variations. Standalone menu version (free to get).",
@@ -9789,11 +9893,13 @@
         "strength",
         "mobility"
       ],
+      "category": "strength",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 390,
-      "estimatedKcalMin": 12,
-      "estimatedKcalMax": 24,
+      "estimatedKcalMin": 10,
+      "estimatedKcalMax": 14,
       "language": "ja",
       "languages": [
         "ja",
@@ -9848,11 +9954,13 @@
       "tags": [
         "strength"
       ],
+      "category": "strength",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 580,
-      "estimatedKcalMin": 50,
-      "estimatedKcalMax": 80,
+      "estimatedKcalMin": 45,
+      "estimatedKcalMax": 60,
       "language": "ja",
       "languages": [
         "ja",
@@ -9907,11 +10015,13 @@
       "tags": [
         "strength"
       ],
+      "category": "strength",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 510,
-      "estimatedKcalMin": 46,
-      "estimatedKcalMax": 72,
+      "estimatedKcalMin": 30,
+      "estimatedKcalMax": 45,
       "language": "ja",
       "languages": [
         "ja",
@@ -9967,11 +10077,13 @@
         "strength",
         "mobility"
       ],
+      "category": "strength",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
-      "estimatedKcalMin": 16,
-      "estimatedKcalMax": 32,
+      "estimatedKcalMin": 15,
+      "estimatedKcalMax": 20,
       "language": "ja",
       "languages": [
         "ja",
@@ -10027,11 +10139,13 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 2000,
-      "estimatedKcalMin": 154,
-      "estimatedKcalMax": 248,
+      "estimatedKcalMin": 105,
+      "estimatedKcalMax": 154,
       "menuCount": 4,
       "menuEntryIds": [
         "fri-fullbody-core-warmup",
@@ -10084,7 +10198,7 @@
         "th": "วอร์มอัพวันศุกร์: ขยับร่างกายทั้งตัว (7 นาที)",
         "vi": "Khởi động thứ Sáu: Vận động linh hoạt toàn thân (7 phút)",
         "my": "သောကြာ အပူပေး: တစ်ကိုယ်လုံး တက်ကြွ လှုပ်ရှားမှု (7 မိနစ်)",
-        "sw": "Kuamsha Mwili Ijumaa: Uhamaji wa Mwili Mzima (Dakika 7)"
+        "sw": "Kuamsha Mwili Ijumaa: Mazoezi ya Viungo vya Mwili Mzima (Dakika 7)"
       },
       "description": {
         "en": "Dynamic full-body warm-up preparing for mountain climbers, burpees and other full-body HIIT moves. Standalone menu version (free to get).",
@@ -10095,11 +10209,13 @@
         "cardio",
         "mobility"
       ],
+      "category": "hiit",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 390,
-      "estimatedKcalMin": 12,
-      "estimatedKcalMax": 24,
+      "estimatedKcalMin": 10,
+      "estimatedKcalMax": 14,
       "language": "ja",
       "languages": [
         "ja",
@@ -10155,11 +10271,13 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 580,
-      "estimatedKcalMin": 80,
-      "estimatedKcalMax": 120,
+      "estimatedKcalMin": 50,
+      "estimatedKcalMax": 75,
       "language": "ja",
       "languages": [
         "ja",
@@ -10205,7 +10323,7 @@
         "th": "ช่วงหลัก 2 วันศุกร์: เกร็งค้างแกนกลางลำตัว (9 นาที)",
         "vi": "Phần chính 2 thứ Sáu: Giữ cơ lõi (9 phút)",
         "my": "သောကြာ အဓိက 2: ကိုယ် အလယ်ပိုင်း ထိန်းထား (9 မိနစ်)",
-        "sw": "Sehemu Kuu 2 Ijumaa: Kushikilia Kiini (Dakika 9)"
+        "sw": "Sehemu Kuu 2 Ijumaa: Kukaza Misuli ya Tumbo na Mgongo (Dakika 9)"
       },
       "description": {
         "en": "Core-holding work like hollow body hold and plank keep. Standalone menu version (free to get).",
@@ -10215,11 +10333,13 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 510,
-      "estimatedKcalMin": 46,
-      "estimatedKcalMax": 72,
+      "estimatedKcalMin": 30,
+      "estimatedKcalMax": 45,
       "language": "ja",
       "languages": [
         "ja",
@@ -10265,7 +10385,7 @@
         "th": "คูลดาวน์วันศุกร์: ยืดดูแลทั้งตัวและแกนกลางลำตัว (9 นาที)",
         "vi": "Thả lỏng thứ Sáu: Giãn cơ chăm sóc toàn thân và cơ lõi (9 phút)",
         "my": "သောကြာ အအေးခံ: တစ်ကိုယ်လုံးနှင့် ကိုယ် အလယ်ပိုင်း ဂရုစိုက် ဆွဲဆန့် (9 မိနစ်)",
-        "sw": "Kupoa Ijumaa: Kunyoosha kwa Kutunza Mwili Mzima na Kiini (Dakika 9)"
+        "sw": "Kupoa Ijumaa: Kunyoosha kwa Kutunza Mwili Mzima (Dakika 9)"
       },
       "description": {
         "en": "Static stretches for the legs, chest and obliques worked by the full-body HIIT and core-holding moves (hollow body hold, Russian twist). Standalone menu version (free to get).",
@@ -10276,11 +10396,13 @@
         "cardio",
         "mobility"
       ],
+      "category": "hiit",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
-      "estimatedKcalMin": 16,
-      "estimatedKcalMax": 32,
+      "estimatedKcalMin": 15,
+      "estimatedKcalMax": 20,
       "language": "ja",
       "languages": [
         "ja",
@@ -10336,11 +10458,13 @@
         "cycling",
         "hiit"
       ],
+      "category": "cardio",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 2050,
-      "estimatedKcalMin": 222,
-      "estimatedKcalMax": 310,
+      "estimatedKcalMin": 130,
+      "estimatedKcalMax": 184,
       "menuCount": 4,
       "menuEntryIds": [
         "sat-am-hill-bike-warmup",
@@ -10393,7 +10517,7 @@
         "th": "วอร์มอัพเช้าวันเสาร์: ขยับขาแบบเคลื่อนไหว (7 นาที)",
         "vi": "Khởi động sáng thứ Bảy: Vận động linh hoạt chân (7 phút)",
         "my": "စနေ နံနက် အပူပေး: ခြေထောက် တက်ကြွ လှုပ်ရှားမှု (7 မိနစ်)",
-        "sw": "Kuamsha Mwili Jumamosi Asubuhi: Uhamaji wa Miguu (Dakika 7)"
+        "sw": "Kuamsha Mwili Jumamosi Asubuhi: Unyumbufu wa Miguu (Dakika 7)"
       },
       "description": {
         "en": "Dynamic hip, glute and grip warm-up preparing for the standing hill-dash intervals. Standalone menu version (free to get).",
@@ -10404,11 +10528,13 @@
         "hiit",
         "mobility"
       ],
+      "category": "cardio",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 390,
-      "estimatedKcalMin": 30,
-      "estimatedKcalMax": 42,
+      "estimatedKcalMin": 10,
+      "estimatedKcalMax": 14,
       "language": "ja",
       "languages": [
         "ja",
@@ -10464,11 +10590,13 @@
         "cycling",
         "hiit"
       ],
+      "category": "cardio",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 600,
-      "estimatedKcalMin": 100,
-      "estimatedKcalMax": 140,
+      "estimatedKcalMin": 60,
+      "estimatedKcalMax": 85,
       "language": "ja",
       "languages": [
         "ja",
@@ -10524,11 +10652,13 @@
         "cycling",
         "hiit"
       ],
+      "category": "cardio",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 540,
-      "estimatedKcalMin": 60,
-      "estimatedKcalMax": 80,
+      "estimatedKcalMin": 45,
+      "estimatedKcalMax": 65,
       "language": "ja",
       "languages": [
         "ja",
@@ -10585,11 +10715,13 @@
         "hiit",
         "mobility"
       ],
+      "category": "cardio",
+      "level": "advanced",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
-      "estimatedKcalMin": 32,
-      "estimatedKcalMax": 48,
+      "estimatedKcalMin": 15,
+      "estimatedKcalMax": 20,
       "language": "ja",
       "languages": [
         "ja",
@@ -10645,11 +10777,13 @@
         "cardio",
         "mobility"
       ],
+      "category": "cardio",
+      "level": "beginner",
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 1800,
-      "estimatedKcalMin": 110,
-      "estimatedKcalMax": 140,
+      "estimatedKcalMin": 90,
+      "estimatedKcalMax": 130,
       "language": "ja",
       "languages": [
         "ja",
@@ -10705,11 +10839,13 @@
         "strength",
         "cardio"
       ],
+      "category": "strength",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 2000,
-      "estimatedKcalMin": 154,
-      "estimatedKcalMax": 248,
+      "estimatedKcalMin": 100,
+      "estimatedKcalMax": 139,
       "menuCount": 4,
       "menuEntryIds": [
         "sun-am-circuit-warmup",
@@ -10762,7 +10898,7 @@
         "th": "วอร์มอัพเช้าวันอาทิตย์: ขยับร่างกายทั้งตัว (7 นาที)",
         "vi": "Khởi động sáng Chủ nhật: Vận động linh hoạt toàn thân (7 phút)",
         "my": "တနင်္ဂနွေ နံနက် အပူပေး: တစ်ကိုယ်လုံး တက်ကြွ လှုပ်ရှားမှု (7 မိနစ်)",
-        "sw": "Kuamsha Mwili Jumapili Asubuhi: Uhamaji wa Mwili Mzima (Dakika 7)"
+        "sw": "Kuamsha Mwili Jumapili Asubuhi: Mazoezi ya Viungo vya Mwili Mzima (Dakika 7)"
       },
       "description": {
         "en": "Dynamic full-body warm-up preparing for the squat, push-up and lunge full-body circuit. Standalone menu version (free to get).",
@@ -10773,11 +10909,13 @@
         "cardio",
         "mobility"
       ],
+      "category": "strength",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 390,
-      "estimatedKcalMin": 12,
-      "estimatedKcalMax": 24,
+      "estimatedKcalMin": 10,
+      "estimatedKcalMax": 14,
       "language": "ja",
       "languages": [
         "ja",
@@ -10833,11 +10971,13 @@
         "strength",
         "cardio"
       ],
+      "category": "strength",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 580,
-      "estimatedKcalMin": 80,
-      "estimatedKcalMax": 120,
+      "estimatedKcalMin": 45,
+      "estimatedKcalMax": 60,
       "language": "ja",
       "languages": [
         "ja",
@@ -10883,7 +11023,7 @@
         "th": "ช่วงหลัก 2 เช้าวันอาทิตย์: แกนกลางลำตัว (9 นาที)",
         "vi": "Phần chính 2 sáng Chủ nhật: Cơ lõi (9 phút)",
         "my": "တနင်္ဂနွေ နံနက် အဓိက 2: ကိုယ် အလယ်ပိုင်း (9 မိနစ်)",
-        "sw": "Sehemu Kuu 2 Jumapili Asubuhi: Kiini (Dakika 9)"
+        "sw": "Sehemu Kuu 2 Jumapili Asubuhi: Misuli ya Tumbo na Mgongo (Dakika 9)"
       },
       "description": {
         "en": "Core-finisher with leg raises and bicycle crunches. Standalone menu version (free to get).",
@@ -10893,11 +11033,13 @@
         "strength",
         "cardio"
       ],
+      "category": "strength",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 510,
-      "estimatedKcalMin": 46,
-      "estimatedKcalMax": 72,
+      "estimatedKcalMin": 30,
+      "estimatedKcalMax": 45,
       "language": "ja",
       "languages": [
         "ja",
@@ -10954,11 +11096,13 @@
         "cardio",
         "mobility"
       ],
+      "category": "strength",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
-      "estimatedKcalMin": 16,
-      "estimatedKcalMax": 32,
+      "estimatedKcalMin": 15,
+      "estimatedKcalMax": 20,
       "language": "ja",
       "languages": [
         "ja",
@@ -11004,7 +11148,7 @@
         "th": "บ่ายวันอาทิตย์: ขยับร่างกายและฝึกแกนกลางลำตัว (31 นาที)",
         "vi": "Chiều Chủ nhật: Vận động linh hoạt & rèn cơ lõi (31 phút)",
         "my": "တနင်္ဂနွေ မွန်းလွဲ: လှုပ်ရှားမှုနှင့် ကိုယ် အလယ်ပိုင်း လေ့ကျင့် (31 မိနစ်)",
-        "sw": "Jumapili Alasiri: Uhamaji na Mazoezi ya Kiini (Dakika 31)"
+        "sw": "Jumapili Alasiri: Kunyoosha Viungo na Mazoezi ya Tumbo na Mgongo (Dakika 31)"
       },
       "description": {
         "en": "A 31-minute weekend wind-down of mobility stretches to open up the joints, followed by core-stability plank holds, now bookended by a gentle joint-loosening warm-up and a deep-relaxation cooldown stretch. Main 1/2 prep and cooldown are now trimmed to 1 minute each, with the freed time replaced by extra action rather than rest, and every step now has a how-to note.",
@@ -11013,11 +11157,13 @@
       "tags": [
         "mobility"
       ],
+      "category": "stretch",
+      "level": "beginner",
       "author": "hlabsworks",
       "publishedAt": "2026-07-20",
       "estimatedSeconds": 1880,
-      "estimatedKcalMin": 80,
-      "estimatedKcalMax": 142,
+      "estimatedKcalMin": 53,
+      "estimatedKcalMax": 70,
       "menuCount": 4,
       "menuEntryIds": [
         "sun-pm-conditioning-warmup",
@@ -11079,11 +11225,13 @@
       "tags": [
         "mobility"
       ],
+      "category": "stretch",
+      "level": "beginner",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 270,
-      "estimatedKcalMin": 8,
-      "estimatedKcalMax": 16,
+      "estimatedKcalMin": 7,
+      "estimatedKcalMax": 10,
       "language": "ja",
       "languages": [
         "ja",
@@ -11129,7 +11277,7 @@
         "th": "ช่วงหลัก 1 บ่ายวันอาทิตย์: ยืดเพิ่มการเคลื่อนไหว (10 นาที)",
         "vi": "Phần chính 1 chiều Chủ nhật: Giãn cơ linh hoạt (10 phút)",
         "my": "တနင်္ဂနွေ မွန်းလွဲ အဓိက 1: လှုပ်ရှားမှု ဆွဲဆန့် (10 မိနစ်)",
-        "sw": "Sehemu Kuu 1 Jumapili Alasiri: Kunyoosha kwa Uhamaji (Dakika 10)"
+        "sw": "Sehemu Kuu 1 Jumapili Alasiri: Kunyoosha Viungo (Dakika 10)"
       },
       "description": {
         "en": "Mobility stretches to open up the joints. Standalone menu version (free to get).",
@@ -11138,11 +11286,13 @@
       "tags": [
         "mobility"
       ],
+      "category": "stretch",
+      "level": "beginner",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 580,
-      "estimatedKcalMin": 20,
-      "estimatedKcalMax": 40,
+      "estimatedKcalMin": 16,
+      "estimatedKcalMax": 20,
       "language": "ja",
       "languages": [
         "ja",
@@ -11188,7 +11338,7 @@
         "th": "ช่วงหลัก 2 บ่ายวันอาทิตย์: ความมั่นคงแกนกลางลำตัว (9 นาที)",
         "vi": "Phần chính 2 chiều Chủ nhật: Ổn định cơ lõi (9 phút)",
         "my": "တနင်္ဂနွေ မွန်းလွဲ အဓိက 2: ကိုယ် အလယ်ပိုင်း တည်ငြိမ်မှု (9 မိနစ်)",
-        "sw": "Sehemu Kuu 2 Jumapili Alasiri: Uthabiti wa Kiini (Dakika 9)"
+        "sw": "Sehemu Kuu 2 Jumapili Alasiri: Kuimarisha Misuli ya Tumbo na Mgongo (Dakika 9)"
       },
       "description": {
         "en": "Core-stability plank holds. Standalone menu version (free to get).",
@@ -11197,11 +11347,13 @@
       "tags": [
         "mobility"
       ],
+      "category": "stretch",
+      "level": "beginner",
       "author": "hlabsworks",
       "publishedAt": "2026-07-21",
       "estimatedSeconds": 510,
-      "estimatedKcalMin": 36,
-      "estimatedKcalMax": 54,
+      "estimatedKcalMin": 15,
+      "estimatedKcalMax": 20,
       "language": "ja",
       "languages": [
         "ja",
@@ -11256,11 +11408,13 @@
       "tags": [
         "mobility"
       ],
+      "category": "stretch",
+      "level": "beginner",
       "author": "hlabsworks",
       "publishedAt": "2026-07-26",
       "estimatedSeconds": 520,
-      "estimatedKcalMin": 16,
-      "estimatedKcalMax": 32,
+      "estimatedKcalMin": 15,
+      "estimatedKcalMax": 20,
       "language": "ja",
       "languages": [
         "ja",
@@ -11316,11 +11470,13 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-11-14",
       "estimatedSeconds": 1880,
-      "estimatedKcalMin": 144,
-      "estimatedKcalMax": 233,
+      "estimatedKcalMin": 101,
+      "estimatedKcalMax": 150,
       "menuCount": 4,
       "menuEntryIds": [
         "belly-fat-burn-warmup",
@@ -11373,7 +11529,7 @@
         "th": "วอร์มอัพหน้าท้อง: ขยับร่างกายทั้งตัว (7 นาที)",
         "vi": "Khởi động vùng bụng: Vận động linh hoạt toàn thân (7 phút)",
         "my": "ဝမ်းဗိုက် အပူပေး: တစ်ကိုယ်လုံး တက်ကြွ လှုပ်ရှားမှု (7 မိနစ်)",
-        "sw": "Kuamsha Mwili Tumbo: Uhamaji wa Mwili Mzima (Dakika 7)"
+        "sw": "Kuamsha Mwili Tumbo: Mazoezi ya Viungo vya Mwili Mzima (Dakika 7)"
       },
       "description": {
         "en": "Dynamic warm-up that raises your heart rate and loosens the hips and spine before the fat-burning HIIT. Standalone menu version (free to get).",
@@ -11384,11 +11540,13 @@
         "cardio",
         "mobility"
       ],
+      "category": "hiit",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-11-14",
       "estimatedSeconds": 390,
-      "estimatedKcalMin": 12,
-      "estimatedKcalMax": 24,
+      "estimatedKcalMin": 10,
+      "estimatedKcalMax": 14,
       "language": "ja",
       "languages": [
         "ja",
@@ -11444,11 +11602,13 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-11-14",
       "estimatedSeconds": 580,
-      "estimatedKcalMin": 80,
-      "estimatedKcalMax": 120,
+      "estimatedKcalMin": 50,
+      "estimatedKcalMax": 75,
       "language": "ja",
       "languages": [
         "ja",
@@ -11494,7 +11654,7 @@
         "th": "ช่วงหลัก 2 หน้าท้อง: หน้าท้องและแกนกลางลำตัว (9 นาที)",
         "vi": "Phần chính 2 vùng bụng: Cơ bụng và cơ lõi (9 phút)",
         "my": "ဝမ်းဗိုက် အဓိက 2: ဝမ်းဗိုက်နှင့် ကိုယ် အလယ်ပိုင်း (9 မိနစ်)",
-        "sw": "Sehemu Kuu 2 Tumbo: Tumbo na Kiini (Dakika 9)"
+        "sw": "Sehemu Kuu 2 Tumbo: Misuli ya Tumbo na Kiwiliwili (Dakika 9)"
       },
       "description": {
         "en": "Abs and core work with crunches, bicycle crunches, leg raises, Russian twists, forearm plank and side planks. Standalone menu version (free to get).",
@@ -11504,11 +11664,13 @@
         "hiit",
         "cardio"
       ],
+      "category": "hiit",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-11-14",
       "estimatedSeconds": 510,
-      "estimatedKcalMin": 40,
-      "estimatedKcalMax": 65,
+      "estimatedKcalMin": 30,
+      "estimatedKcalMax": 45,
       "language": "ja",
       "languages": [
         "ja",
@@ -11554,7 +11716,7 @@
         "th": "คูลดาวน์หน้าท้อง: คลายหลัง เอว และแกนกลางลำตัว (7 นาที)",
         "vi": "Thả lỏng vùng bụng: Thả lỏng lưng, thắt lưng và cơ lõi (7 phút)",
         "my": "ဝမ်းဗိုက် အအေးခံ: ကျော၊ ခါးနှင့် ကိုယ် အလယ်ပိုင်း ဖြေလျှော့ (7 မိနစ်)",
-        "sw": "Kupoa Tumbo: Kulegeza Mgongo, Kiuno na Kiini (Dakika 7)"
+        "sw": "Kupoa Tumbo: Kulegeza Mgongo, Kiuno na Misuli ya Tumbo (Dakika 7)"
       },
       "description": {
         "en": "Cobra, child's pose, supine twists and knee hugs to ease the abs and lower back after the core work. Standalone menu version (free to get).",
@@ -11565,11 +11727,13 @@
         "cardio",
         "mobility"
       ],
+      "category": "hiit",
+      "level": "intermediate",
       "author": "hlabsworks",
       "publishedAt": "2026-11-14",
       "estimatedSeconds": 400,
-      "estimatedKcalMin": 12,
-      "estimatedKcalMax": 24,
+      "estimatedKcalMin": 11,
+      "estimatedKcalMax": 16,
       "language": "ja",
       "languages": [
         "ja",

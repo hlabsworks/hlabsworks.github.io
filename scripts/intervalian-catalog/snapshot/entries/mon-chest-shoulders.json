@@ -395,8 +395,8 @@
         }
       ],
       "description": "肩・胸・股関節前面を30秒ずつ動かして温める動的ウォームアップ。",
-      "estimatedKcalMin": 12,
-      "estimatedKcalMax": 24,
+      "estimatedKcalMin": 10,
+      "estimatedKcalMax": 14,
       "names": {
         "ja": "月曜ウォームアップ: 動的モビリティ",
         "en": "Mon Warm-up: Dynamic Mobility",
@@ -415,7 +415,7 @@
         "th": "วอร์มอัพวันจันทร์: ขยับร่างกายแบบเคลื่อนไหว",
         "vi": "Khởi động thứ Hai: Vận động linh hoạt",
         "my": "တနင်္လာ အပူပေး: တက်ကြွ လှုပ်ရှားမှု",
-        "sw": "Kuamsha Mwili Jumatatu: Uhamaji wa Mwendo"
+        "sw": "Kuamsha Mwili Jumatatu: Kulegeza Viungo"
       },
       "descriptions": {
         "ja": "肩・胸・股関節前面を30秒ずつ動かして温める動的ウォームアップ。",
@@ -882,8 +882,8 @@
         }
       ],
       "description": "準備1分: 手首・肩を軽く回して押す動作に備える。ワイド→デクライン→パイク→ダイヤモンドの4種プッシュアップを40秒+休憩20秒で2周。クールダウン1分: 肩と胸の力を抜いて息を整え、メイン②へ。",
-      "estimatedKcalMin": 50,
-      "estimatedKcalMax": 80,
+      "estimatedKcalMin": 45,
+      "estimatedKcalMax": 60,
       "names": {
         "ja": "月曜メイン①: プッシュアップ4種",
         "en": "Mon Main 1: Push-up Variations",
@@ -1310,8 +1310,8 @@
         }
       ],
       "description": "準備1分: 仰向けで骨盤の位置を確認し、下腹部に軽く力を入れる準備をする。リバースクランチ→バイシクルクランチ→プランクニーインを30秒+休憩30秒で2周、仕上げにリバースクランチをもう1本追加。クールダウン1分: 腰を伸ばして呼吸を整える。",
-      "estimatedKcalMin": 46,
-      "estimatedKcalMax": 72,
+      "estimatedKcalMin": 30,
+      "estimatedKcalMax": 45,
       "names": {
         "ja": "月曜メイン②: 下腹部",
         "en": "Mon Main 2: Lower Abs",
@@ -1773,7 +1773,7 @@
           "durationSeconds": 40,
           "type": 1,
           "description": "仰向けで両膝を抱え、腰と下腹部の力を抜く",
-          "illustrationId": "knee-hug-supine",
+          "illustrationId": "knees-to-chest-supine",
           "names": {
             "ja": "仰向けニーハグ（腰・下腹部をリラックス）",
             "en": "Lying knee hug (relax lower back and lower abs)",
@@ -1797,8 +1797,8 @@
         }
       ],
       "description": "プッシュアップ・下腹部種目で使った胸・三頭筋・肩・体幹を、40秒+休憩20秒のペースで一つずつケアするクールダウンストレッチ。",
-      "estimatedKcalMin": 16,
-      "estimatedKcalMax": 32,
+      "estimatedKcalMin": 15,
+      "estimatedKcalMax": 20,
       "names": {
         "ja": "月曜クールダウン: 筋肉痛ケアストレッチ",
         "en": "Mon Cooldown: DOMS-Relief Stretch",
